@@ -794,6 +794,23 @@
   "noticias_radar": [
     {
       "cat": "cripto",
+      "title": "Hackers da Liquid Network movem 598,5 BTC (US$ 35,5 mi) após meses parados; ataque de setembro levou US$ 320 mi",
+      "link": "https://news.bitcoin.com/crypto-news/liquid-network-hackers-move-598-5-btc-after-months-of-dormancy/",
+      "src": "Bitcoin.com",
+      "t": "2026-11-28T14:45:04-05:00",
+      "score": 3
+    },
+    {
+      "cat": "acoes",
+      "title": "Dólar tem a maior queda semanal desde 2008: -6,6% com efeito Trabuco; Ibovespa salta 6,1% e Embraer afunda 7,5%",
+      "link": "https://www.moneytimes.com.br/efeito-trabuco-dolar-em-queda-e-acao-disparando-33-os-destaques-do-ibovespa-na-semana-jcav/",
+      "src": "Money Times",
+      "t": "2026-11-28T10:22:00-03:00",
+      "score": 4,
+      "viral": true
+    },
+    {
+      "cat": "cripto",
       "title": "Hacker drena 201 mi de tokens ATOS da ponte da Atoshi após phishing; token desaba 79% e negociação é suspensa",
       "link": "https://crypto.news/atoshi-bridge-exploit-201-million-atos/",
       "src": "crypto.news",
@@ -906,24 +923,6 @@
       "src": "Metro1",
       "t": "2026-11-25T18:14:00-03:00",
       "score": 3
-    },
-    {
-      "cat": "cripto",
-      "title": "Ataque sequestra hashrate de mineradores de bitcoin: mais de 1.000 locais visados e até 1,9 EH/s desviados para hackers",
-      "link": "https://www.theblock.co/news/ecosystems/2026-11-25-bitcoin-miners-hit-hashrate-hijacking-attack-exploiting-unencrypted-connections-446723",
-      "src": "The Block",
-      "t": "2026-11-25T19:36:08+00:00",
-      "score": 4,
-      "viral": true
-    },
-    {
-      "cat": "acoes",
-      "title": "Venda em IA derruba Nvidia mais de 7% e Nasdaq cai 2,4%; inflação PCE núcleo vem acima do esperado",
-      "link": "https://www.foxbusiness.com/markets/stocks-11-25-2026",
-      "src": "Fox Business",
-      "t": "2026-11-25T11:36:00-05:00",
-      "score": 4,
-      "viral": true
     }
   ],
   "incidentes": [
