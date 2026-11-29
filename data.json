@@ -819,6 +819,15 @@
     },
     {
       "cat": "cripto",
+      "title": "Token WLFI da família Trump desaba mais de 50% a mínima histórica; stablecoin USD1 cai a US$ 0,94",
+      "link": "https://www.coindesk.com/markets/2026/11/28/trump-linked-crypto-token-wlfi-plunges-over-50",
+      "src": "CoinDesk",
+      "t": "2026-11-28T04:32:51-05:00",
+      "score": 5,
+      "viral": true
+    },
+    {
+      "cat": "cripto",
       "title": "Coreia do Norte lava o roubo de US$ 6,3 bi da Binance por serviços cripto pouco conhecidos, dizem pesquisadores",
       "link": "https://japantimes.co.jp/business/2026/11/28/tech/north-korea-money-laundering-binance",
       "src": "Reuters/Japan Times",
@@ -906,22 +915,6 @@
       "link": "https://crypto.news/bitcoin-price-21shares-53250-stablecoin-supply-decline/",
       "src": "crypto.news",
       "t": "2026-11-26T08:28:38+00:00",
-      "score": 3
-    },
-    {
-      "cat": "acoes",
-      "title": "Trabuco cotado para a Fazenda: Ibovespa quebra 4 quedas seguidas, BTG sobe 5,9% e dólar cai a R$ 5,82",
-      "link": "https://mais.opovo.com.br/jornal/farol/2026/11/26/ibovespa-rompe-sequencia-de-quedas-e-dolar-recua-com-possivel-ida-de-trabuco-para-fazenda.html",
-      "src": "O Povo",
-      "t": "2026-11-25T22:15:00-03:00",
-      "score": 3
-    },
-    {
-      "cat": "acoes",
-      "title": "Dólar cai 1,6% e fecha a R$ 5,81; Ibovespa sobe 1,66% mesmo com novas tarifas de Trump no radar",
-      "link": "https://www.metro1.com.br/noticias/economia/191970,dolar-cai-158percent-e-fecha-a-rdollar-581-ibovespa-sobe-166percent",
-      "src": "Metro1",
-      "t": "2026-11-25T18:14:00-03:00",
       "score": 3
     }
   ],
