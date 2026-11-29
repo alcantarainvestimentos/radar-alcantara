@@ -793,6 +793,14 @@
   },
   "noticias_radar": [
     {
+      "cat": "cripto",
+      "title": "Medo extremo chega a 17 dias seguidos: índice cai a 11 e bitcoin acumula queda de até 26% em novembro",
+      "link": "https://news.bitcoin.com/market-updates/crypto-fear-and-greed-index-hits-11-as-extreme-fear-enters-17th-straight-day/",
+      "src": "Bitcoin.com",
+      "t": "2026-11-29T14:30:24-05:00",
+      "score": 3
+    },
+    {
       "cat": "acoes",
       "title": "Opep+ vai manter cotas de produção de petróleo congeladas no 1º trimestre de 2027, dizem delegados",
       "link": "https://bloomberg.com/news/articles/2026-11-29/opec-to-keep-output-quotas-flat-in-first-quarter-delegates-say",
@@ -907,14 +915,6 @@
       "src": "Livecoins",
       "t": "2026-11-26T18:27:05-03:00",
       "score": 3
-    },
-    {
-      "cat": "acoes",
-      "title": "Efeito Trabuco: Ibovespa dispara mais de 3% e dólar cai firme após Lula sondar banqueiro para a Fazenda",
-      "link": "https://www.cnnbrasil.com.br/economia/money/mercado/mercado-financeiro-ibovespa-dolar-26-novembro-2026/",
-      "src": "CNN Brasil",
-      "t": "2026-11-26T17:15:00-03:00",
-      "score": 4
     }
   ],
   "incidentes": [
