@@ -793,6 +793,22 @@
   },
   "noticias_radar": [
     {
+      "cat": "acoes",
+      "title": "Opep+ vai manter cotas de produção de petróleo congeladas no 1º trimestre de 2027, dizem delegados",
+      "link": "https://bloomberg.com/news/articles/2026-11-29/opec-to-keep-output-quotas-flat-in-first-quarter-delegates-say",
+      "src": "Bloomberg",
+      "t": "2026-11-29T12:00:00+00:00",
+      "score": 2
+    },
+    {
+      "cat": "cripto",
+      "title": "ETFs de bitcoin nos EUA perdem recorde de US$ 5,78 bi em novembro; 8 pregões seguidos de saídas e BTC abaixo de US$ 60 mil",
+      "link": "https://ceoeconomy.com/article/bitcoin-etf-record-november-outflows-eight-day-streak",
+      "src": "CEO Economy",
+      "t": "2026-11-29T06:02:00-05:00",
+      "score": 3
+    },
+    {
       "cat": "cripto",
       "title": "Cryptio manda clientes revogarem todas as chaves de API após invasor tentar mover ativos; novembro já soma US$ 100 mi em hacks",
       "link": "https://cryptoticker.io/en/cryptio-hack-exchange-api-keys-crypto-tools/",
