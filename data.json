@@ -794,6 +794,14 @@
   "noticias_radar": [
     {
       "cat": "cripto",
+      "title": "Cryptio manda clientes revogarem todas as chaves de API após invasor tentar mover ativos; novembro já soma US$ 100 mi em hacks",
+      "link": "https://cryptoticker.io/en/cryptio-hack-exchange-api-keys-crypto-tools/",
+      "src": "CryptoTicker",
+      "t": "2026-11-29T07:23:19+00:00",
+      "score": 3
+    },
+    {
+      "cat": "cripto",
       "title": "Hackers da Liquid Network movem 598,5 BTC (US$ 35,5 mi) após meses parados; ataque de setembro levou US$ 320 mi",
       "link": "https://news.bitcoin.com/crypto-news/liquid-network-hackers-move-598-5-btc-after-months-of-dormancy/",
       "src": "Bitcoin.com",
@@ -891,31 +899,6 @@
       "src": "CNN Brasil",
       "t": "2026-11-26T17:15:00-03:00",
       "score": 4
-    },
-    {
-      "cat": "acoes",
-      "title": "Polícia e Justiça miram Grupo Fictor, que quis comprar o Master: R$ 4,3 bi bloqueados por suspeita de fraude",
-      "link": "https://www.metropoles.com/sao-paulo/grupo-fictor-e-alvo-de-operacao-da-policia-de-sp-contra-fraude-financeira",
-      "src": "Metrópoles",
-      "t": "2026-11-26T06:52:00-03:00",
-      "score": 5,
-      "viral": true
-    },
-    {
-      "cat": "acoes",
-      "title": "Ibovespa dispara e retoma os 172 mil pontos; dólar cai a R$ 5,77 após IPCA-15 de 0,22%",
-      "link": "https://www.moneytimes.com.br/tempo-real-26-11-2026-davs/",
-      "src": "Money Times",
-      "t": "2026-11-26T06:00:00-03:00",
-      "score": 3
-    },
-    {
-      "cat": "cripto",
-      "title": "21Shares alerta que bitcoin pode cair a US$ 53 mil; stablecoins têm maior encolhimento desde colapso da Terra",
-      "link": "https://crypto.news/bitcoin-price-21shares-53250-stablecoin-supply-decline/",
-      "src": "crypto.news",
-      "t": "2026-11-26T08:28:38+00:00",
-      "score": 3
     }
   ],
   "incidentes": [
