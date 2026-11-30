@@ -1,48 +1,48 @@
 {
-  "atualizado_em": "2026-11-27T18:50:00-03:00",
-  "referencia": "Fechamento de sexta, 27/11/2026",
+  "atualizado_em": "2026-11-30T12:45:00-03:00",
+  "referencia": "Pregão de segunda, 30/11/2026 (parcial às 10h30)",
   "postura": {
     "estado": "RISK-ON",
     "positivos": 5,
     "total": 6,
     "desde": "2026-11-26",
     "conviccao": "ALTA",
-    "resumo": "Postura RISK-ON, com 5 de 6 sinais positivos e convicção ALTA (RISK-ON desde 26/11). Com Luiz Carlos Trabuco confirmado como ministro da Fazenda a partir de 2027, o dólar fechou em queda de 3,97%, a R$ 5,5156 (−7,07% na semana), e os DIs longos desabaram. O Ibovespa tocou 183.625 pts, mas devolveu a alta com realização de lucros e fechou a 176.573 pts (−0,13%), ainda +6,13% na semana. Em NY, na sessão curta de Black Friday, o S&P 500 subiu 1,60% e o VIX caiu para 24,0. Único sinal negativo: o VIX segue acima de 20. O Fed deve subir os juros em 9/12."
+    "resumo": "Postura RISK-ON, com 5 de 6 sinais positivos e convicção ALTA (RISK-ON desde 26/11). No meio da manhã, o Ibovespa subia 0,27%, a 177.054 pts, ainda sob o efeito Trabuco, enquanto o dólar devolvia parte da queda de 7% da semana passada e subia 0,75%, a R$ 5,56. O DI jan/31 recuava para 13,82%. Em NY, as bolsas sobem com o rebote da tecnologia (S&P 500 +0,6%, Nasdaq +1,0%) e o VIX cai para 23,3. Focus de hoje: Selic mantida em 13,75% no fim de 2026, IPCA em 5,17%. Único sinal negativo: o VIX segue acima de 20. Fed deve subir os juros em 9/12 (98% no FedWatch)."
   },
   "sinais": [
     {
       "nome": "Ibovespa 5 pregões",
-      "valor": "+6,13%",
+      "valor": "+7,44%",
       "estado": "pos",
       "regra": "Positivo se o índice subiu nos últimos 5 pregões"
     },
     {
       "nome": "Ibovespa 1 mês",
-      "valor": "≈ +0,49%",
+      "valor": "≈ +5% no mês",
       "estado": "pos",
       "regra": "Positivo se o índice está acima de 1 mês atrás"
     },
     {
       "nome": "Dólar 5 pregões",
-      "valor": "−7,05%",
+      "valor": "−6,21%",
       "estado": "pos",
       "regra": "Positivo se o dólar caiu na semana (real mais forte)"
     },
     {
       "nome": "DI longo na semana",
-      "valor": "−1,44 p.p.",
+      "valor": "−1,28 p.p.",
       "estado": "pos",
       "regra": "Positivo se a taxa do DI longo caiu na semana"
     },
     {
       "nome": "VIX",
-      "valor": "24,0",
+      "valor": "23,3",
       "estado": "neg",
       "regra": "Positivo se o VIX está abaixo de 20"
     },
     {
       "nome": "S&P 500 no dia",
-      "valor": "+1,60%",
+      "valor": "+0,62%",
       "estado": "pos",
       "regra": "Positivo se o S&P 500 subiu no último pregão"
     }
@@ -52,78 +52,78 @@
       "codigo": "WIN",
       "nome": "Ibovespa",
       "vies": "baixa",
-      "nivel": "176.573 pts",
-      "dia": -0.13,
-      "semana": 6.13,
+      "nivel": "177.054 pts",
+      "dia": 0.27,
+      "semana": 7.44,
       "mes": 0.49,
-      "nota": "Fechou a 176.573,35 pts (−0,13%) (Money Times, BPMoney), depois de tocar a máxima de 183.625 pts (+3,86%) na abertura com a confirmação de Trabuco na Fazenda; realização de lucros à tarde. Altas: Hapvida +12,0%, Magalu +10,5%, Vamos +10,4%, MRV +9,4%, Tenda +9,2%; Petrobras (PETR4 −3,2%, PETR3 −4,1%), Suzano (−2,6%) e Vale (−2,2%) pesaram. Semana +6,13% (vs 19/11); mês = vs 27/10."
+      "nota": "Parcial: 177.054 pts (+0,27%) às 10h30 (Portal do Agronegócio); abriu a 177.005 pts e seguia acima de 177 mil às 10h54 (Metrópoles), ainda sob o efeito Trabuco e com apoio externo. JPMorgan rebaixou Petrobras para neutra; PETR4 e VALE3 pressionadas, BBAS3 e ITUB4 em recuperação pela manhã (InfoMoney). Sexta: 176.573,35 pts (−0,13%). Semana = vs 23/11 (164.796); mês mantido (vs 27/10)."
     },
     {
       "codigo": "WDO",
       "nome": "Dólar comercial",
       "vies": "alta",
-      "nivel": "R$ 5,52",
-      "dia": -3.97,
-      "semana": -7.05,
+      "nivel": "R$ 5,56",
+      "dia": 0.75,
+      "semana": -6.21,
       "mes": 3.11,
-      "nota": "Fechou a R$ 5,5156 (−3,97%), quinta queda seguida e −7,07% na semana (Money Times, A Crítica); mínima de R$ 5,479 (−4,6%) às 10h40. A B3 ampliou só hoje o limite de baixa do DOL/WDO para −8,4%. Semana = vs 19/11; mês = vs 27/10."
+      "nota": "Parcial: R$ 5,558 (+0,75%) às 10h30 (Portal do Agronegócio), devolvendo parte da queda de 7% da semana passada; DXY a 104,32 (+0,30%). Focus de hoje elevou o câmbio do fim de 2026 para R$ 5,60. Sexta: R$ 5,5146. Semana = vs 23/11 (R$ 5,926); mês mantido."
     },
     {
       "codigo": "DI F31",
       "nome": "Juros longos",
       "vies": "alta",
-      "nivel": "13,66%",
-      "dia": -0.68,
-      "semana": -1.44,
+      "nivel": "13,82%",
+      "dia": -0.11,
+      "semana": -1.28,
       "mes": null,
-      "nota": "Jan/31 a 13,66% (−67,5 pb) às 9h12 (InfoMoney); chegou a cair 97 pb e quase todos os contratos tiveram negociação suspensa por limite; o Tesouro Direto também suspendeu negociações. As taxas fecharam em forte baixa (Money Times), sem taxas de fechamento confirmadas: mantido o dado das 9h12. Semana = vs 15,10% de 12/11."
+      "nota": "Jan/31 a 13,820% (−0,110 p.p.) às 9h29 (InfoMoney); jan/27 13,665%, jan/29 13,615%, jan/33 14,015%, jan/35 14,080%. Semana = vs 15,10% de 12/11."
     },
     {
       "codigo": "BTC",
       "nome": "Bitcoin",
       "vies": "baixa",
-      "nivel": "US$ 61.095",
-      "dia": 0.73,
-      "semana": -1.19,
+      "nivel": "US$ 59.556",
+      "dia": -0.1,
+      "semana": -3.07,
       "mes": null,
-      "nota": "≈US$ 61.095 (+0,73%) no fim da manhã (Yahoo Finance); US$ 61.579 (+1,1% em 24h) pela madrugada (CoinGecko via FinFly). Vencimento de ~US$ 6,6 bi em opções de bitcoin hoje. Fear & Greed em medo extremo. Semana = vs 19/11."
+      "nota": "US$ 59.556 (−0,1% em 24h; faixa 58.695–60.928) por volta de 10h05 (Coinbase via The Company Chronicle). Novembro com queda de ~23%, o pior mês desde 2022; ETFs spot com saída recorde de US$ 5,78 bi no mês (CoinDesk). Fear & Greed em 9 (medo extremo). Semana = vs 23/11 (US$ 61.443)."
     }
   ],
   "fita": [
     {
       "nome": "IBOV",
-      "valor": "176.573",
-      "var": -0.13
+      "valor": "177.054",
+      "var": 0.27
     },
     {
       "nome": "USD/BRL",
-      "valor": "5,52",
-      "var": -3.97
+      "valor": "5,56",
+      "var": 0.75
     },
     {
       "nome": "S&P 500",
-      "valor": "7.297",
-      "var": 1.6
+      "valor": "7.343",
+      "var": 0.62
     },
     {
       "nome": "NASDAQ",
-      "valor": "24.130",
-      "var": 2.3
+      "valor": "24.372",
+      "var": 1.0
     },
     {
       "nome": "DOW",
-      "valor": "50.775",
-      "var": 1.18
+      "valor": "50.974",
+      "var": 0.39
     },
     {
       "nome": "VIX",
-      "valor": "24,0",
-      "var": -15.1
+      "valor": "23,3",
+      "var": -2.06
     },
     {
       "nome": "BRENT",
-      "valor": "94,87",
-      "var": -1.76
+      "valor": "96,06",
+      "var": 0.65
     },
     {
       "nome": "OURO",
@@ -132,13 +132,13 @@
     },
     {
       "nome": "BTC",
-      "valor": "61.095",
-      "var": 0.73
+      "valor": "59.556",
+      "var": -0.1
     },
     {
       "nome": "ETH",
-      "valor": "1.738",
-      "var": 2.31
+      "valor": "1.656",
+      "var": 0.2
     }
   ],
   "valor_justo": [
@@ -162,18 +162,18 @@
   "alertas": [
     {
       "nivel": "atencao",
-      "titulo": "Efeito Trabuco: dólar fecha em queda de 3,97% e Ibovespa devolve a alta",
-      "texto": "Com Luiz Carlos Trabuco confirmado na Fazenda a partir de 2027, o dólar fechou a R$ 5,5156 (−3,97%; −7,07% na semana) e os DIs tiveram negociação suspensa por limite (jan/31 chegou a cair 97 pb). O Ibovespa tocou 183.625 pts (+3,86%), mas fechou a 176.573 pts (−0,13%) com realização de lucros, puxado por Petrobras, Vale e Suzano. Volatilidade alta: cuidado com stops."
+      "titulo": "Ibovespa sobe a 177 mil e dólar devolve parte da queda",
+      "texto": "Às 10h30, o Ibovespa subia 0,27%, a 177.054 pts, e o dólar avançava 0,75%, a R$ 5,558, depois de cair 7% na semana passada com a indicação de Trabuco para a Fazenda. JPMorgan rebaixou Petrobras para neutra. Focus de hoje: IPCA 2026 sobe para 5,17% e câmbio do fim do ano para R$ 5,60; Selic mantida em 13,75%. PIB do 3º tri sai na quarta (2/12)."
     },
     {
       "nivel": "atencao",
-      "titulo": "NY fecha em forte alta na sessão curta; VIX cai para 24",
-      "texto": "S&P 500 +1,60% (7.297), Nasdaq +2,30% e Dow +1,18%, com o VIX em 24,0 (−15%), ainda acima de 20. Na semana, o S&P 500 subiu ~5,6%. O Brent recuou 1,76%, a US$ 94,87, antes da reunião da OPEP+ no domingo. IGP-M de novembro veio em 1,24%, acima do esperado."
+      "titulo": "NY sobe com rebote da tecnologia; payroll na sexta",
+      "texto": "S&P 500 +0,62%, Nasdaq +1,00% e Dow +0,39% pela manhã, com o VIX em 23,3 (−2%). Nvidia abre conferência de desenvolvedores hoje e Jensen Huang vai ao Congresso na semana. Payroll de novembro na sexta (4/12; consenso ~85–90 mil vagas). FedWatch: 98% de chance de alta dos juros em 9/12. Brent a US$ 96,06 (+0,65%) às 8h11."
     },
     {
       "nivel": "atencao",
-      "titulo": "Binance segue com saques em fases após o ataque de outubro",
-      "texto": "Sem novidade hoje sobre a Binance; os saques continuam em fases após o ataque de outubro. O bitcoin segue perto de US$ 61 mil, com o Fear & Greed em medo extremo."
+      "titulo": "Binance: saques ainda parciais; bitcoin rumo ao pior mês desde 2022",
+      "texto": "A Binance liberou os saques um mês após o ataque de outubro, mas algumas redes seguem pausadas. Hoje, a CoinDesk informa que o fundo de emergência da Binance saiu do bitcoin e que a stablecoin USD1 chegou a US$ 0,94 na corretora. O BTC está em US$ 59.556 e cai ~23% em novembro, com saída recorde de US$ 5,78 bi dos ETFs."
     }
   ],
   "indicadores": [
@@ -184,7 +184,7 @@
       "valor": "13,75%",
       "estado": "neutro",
       "selo": "próx. Copom 9/12",
-      "agora": "Mantida em 13,75% em 4/11; o mercado espera manutenção em 9/12. Focus de 23/11: 13,75% no fim de 2026 e 13% no fim de 2027. Luiz Carlos Trabuco aceitou ser ministro da Fazenda a partir de 2027, e os DIs longos caíram para perto da Selic.",
+      "agora": "Mantida em 13,75% em 4/11; o mercado espera manutenção em 9/12. Focus de 30/11: 13,75% no fim de 2026 e 13% no fim de 2027, sem mudança. Trabuco assume a Fazenda em 2027, e os DIs longos seguem perto da Selic.",
       "o_que_e": "A taxa básica de juros definida pelo Copom a cada 45 dias. Serve de base para o CDI e para o custo do crédito no país.",
       "como_ler": "Selic em queda tende a favorecer bolsa, varejo e construção. Uma pausa ou alta pressiona esses setores e fortalece a renda fixa."
     },
@@ -192,10 +192,10 @@
       "id": "ipca",
       "grupo": "Brasil",
       "nome": "IPCA 2026 (Focus)",
-      "valor": "5,15%",
+      "valor": "5,17%",
       "estado": "neg",
-      "selo": "IPCA-15 nov.: 0,22%",
-      "agora": "IPCA-15 de novembro: 0,22% (esperado 0,34%) e 4,64% em 12 meses (IBGE). O IGP-M de novembro subiu 1,24% (esperado 0,94%), com 6,26% em 12 meses (FGV). Focus de 23/11: IPCA de 2026 em 5,15% e de 2027 em 5,12%.",
+      "selo": "Focus 30/11",
+      "agora": "Focus de 30/11: IPCA de 2026 sobe para 5,17% (de 5,15%) e o de 2027 para 5,19% (de 5,12%). IPCA-15 de novembro: 0,22% e 4,64% em 12 meses (IBGE). IGP-M de novembro: 1,24% (FGV).",
       "o_que_e": "A inflação oficial do Brasil, aqui pela mediana das projeções do Boletim Focus para o ano.",
       "como_ler": "Projeções subindo reduzem o espaço para cortes da Selic. Acima de 4,5% o Banco Central está fora da meta."
     },
@@ -203,10 +203,10 @@
       "id": "curva",
       "grupo": "Brasil",
       "nome": "DI janeiro/2031",
-      "valor": "13,66%",
+      "valor": "13,82%",
       "estado": "neutro",
-      "selo": "−67,5 pb às 9h12",
-      "agora": "Jan/31 a 13,66% (−67,5 pb) às 9h12 (InfoMoney); chegou a cair 97 pb e quase todos os contratos tiveram negociação suspensa por limite de oscilação; o Tesouro Direto também suspendeu as negociações. As taxas fecharam em forte baixa (Money Times), mas sem taxas de fechamento confirmadas. Na semana, o jan/31 cai ~1,4 p.p.",
+      "selo": "−0,11 p.p. às 9h29",
+      "agora": "Jan/31 a 13,820% (−0,110 p.p.) às 9h29 (InfoMoney); jan/35 a 14,08%. Na sexta, os DIs desabaram com a confirmação de Trabuco na Fazenda, com negociação suspensa por limite. Desde 12/11, o jan/31 cai ~1,3 p.p.",
       "o_que_e": "A taxa de juros que o mercado cobra para emprestar ao governo até 2031. Mede o prêmio de risco de longo prazo.",
       "como_ler": "DI longo subindo encarece o valuation das ações, principalmente de empresas de crescimento e ligadas ao consumo. Queda costuma anteceder alta da bolsa."
     },
@@ -214,10 +214,10 @@
       "id": "cambio",
       "grupo": "Brasil",
       "nome": "Dólar comercial",
-      "valor": "R$ 5,52",
+      "valor": "R$ 5,56",
       "estado": "neg",
-      "selo": "−3,97% no dia",
-      "agora": "Fechou a R$ 5,5156 (−3,97%), quinta queda seguida e −7,07% na semana (Money Times), com a confirmação de Trabuco na Fazenda; mínima de R$ 5,479 às 10h40. A B3 ampliou o limite de baixa do DOL/WDO para −8,4% só hoje. Focus de 23/11 projeta R$ 5,55 no fim de 2026.",
+      "selo": "+0,75% às 10h30",
+      "agora": "R$ 5,558 (+0,75%) às 10h30 (Portal do Agronegócio), devolvendo parte da queda de 7% da semana passada; DXY a 104,32. Focus de 30/11 elevou a projeção do fim de 2026 para R$ 5,60 (de R$ 5,55).",
       "o_que_e": "A cotação do dólar no mercado à vista.",
       "como_ler": "Dólar subindo favorece exportadoras (Suzano, Embraer, petroleiras) e pressiona a inflação e as empresas endividadas em moeda estrangeira."
     },
@@ -238,8 +238,8 @@
       "nome": "Fed Funds",
       "valor": "3,75–4,00%",
       "estado": "neg",
-      "selo": "97,8% de alta em dez.",
-      "agora": "O CME FedWatch mostra 97,8% de chance de alta de 0,25 p.p. em 9/12, para 4,00–4,25% (InfoMoney, 26/11). O PCE de outubro (3,8%, núcleo 3,3%) reforçou as apostas em mais altas. NY fechou em forte alta na sessão curta de Black Friday.",
+      "selo": "98% de alta em dez.",
+      "agora": "O CME FedWatch mostra 98% de chance de alta de 0,25 p.p. em 9/12, para 4,00–4,25% (InfoMoney, 30/11). Payroll de novembro sai na sexta (4/12). NY sobe nesta segunda com o rebote da tecnologia.",
       "o_que_e": "A taxa básica de juros dos EUA, definida pelo Fomc.",
       "como_ler": "Juros altos nos EUA atraem capital para lá e tendem a fortalecer o dólar contra moedas emergentes como o real."
     },
@@ -269,10 +269,10 @@
       "id": "vix",
       "grupo": "Global",
       "nome": "VIX",
-      "valor": "24,0",
+      "valor": "23,3",
       "estado": "neg",
-      "selo": "−15% hoje",
-      "agora": "24,01 (−4,28 pts, ~−15%) no fechamento da sessão curta de Black Friday, com NY em forte alta (The Company Chronicle). Segue acima de 20, ainda em zona de estresse.",
+      "selo": "−2,1% hoje",
+      "agora": "23,32 (−2,06%) pela manhã (Yahoo Finance), com NY em alta. Segue acima de 20, ainda em zona de estresse.",
       "o_que_e": "O índice de volatilidade implícita do S&P 500, conhecido como o índice do medo.",
       "como_ler": "Abaixo de 15 indica calma, entre 15 e 20 é normal, e acima de 20 o mercado está estressado. Picos costumam vir com fuga de emergentes."
     },
@@ -280,10 +280,10 @@
       "id": "brent",
       "grupo": "Global",
       "nome": "Petróleo Brent",
-      "valor": "US$ 94,87",
+      "valor": "US$ 96,06",
       "estado": "neutro",
-      "selo": "−1,76% no dia",
-      "agora": "Brent a US$ 94,87 (−1,76%) no fim da tarde (Misto Brasil), devolvendo parte da alta de três dias; ainda sobe ~4% na semana. A OPEP+ se reúne no domingo (29/11) e deve manter as metas de produção no 1º tri de 2027 (FinanceFeeds).",
+      "selo": "+0,65% às 8h11",
+      "agora": "Brent a US$ 96,06 (+0,65%) às 8h11 (InfoMoney). No domingo, a OPEP+ manteve a produção do 1º tri de 2027; fontes dizem que o Iraque avalia deixar a OPEP.",
       "o_que_e": "A referência internacional de preço do petróleo.",
       "como_ler": "Brent alto favorece PETR4, PRIO3 e BRAV3, mas pressiona a inflação e os custos de aéreas e logística."
     },
@@ -303,15 +303,15 @@
     "itens": [
       {
         "nome": "BTC",
-        "valor": "US$ 61.095",
-        "var": 0.73,
-        "nota": "≈US$ 61.095 (+0,73%) no fim da manhã de 27/11 (Yahoo Finance); US$ 61.579 (+1,13% em 24h) pela madrugada (CoinGecko via FinFly). Vencimento de ~US$ 6,6 bi em opções hoje. Fear & Greed em medo extremo. A Binance segue com saques em fases após o ataque de outubro."
+        "valor": "US$ 59.556",
+        "var": -0.1,
+        "nota": "US$ 59.556 (−0,1% em 24h; faixa 58.695–60.928) por volta de 10h05 (Coinbase via The Company Chronicle); −2,6% em 7 dias. Novembro com queda de ~23%, o pior mês desde 2022; ETFs spot com saída recorde de US$ 5,78 bi no mês. Fear & Greed em 9. Binance: fundo de emergência saiu do bitcoin (CoinDesk) e saques de algumas redes seguem pausados."
       },
       {
         "nome": "ETH",
-        "valor": "US$ 1.738",
-        "var": 2.31,
-        "nota": "≈US$ 1.738 (+2,31% em 24h) em 27/11 (CoinGecko via FinFly). BNB a US$ 565 (+1%) e Solana a US$ 73 (+2,6%)."
+        "valor": "US$ 1.656",
+        "var": 0.2,
+        "nota": "US$ 1.656 (+0,2% em 24h; −3,8% em 7 dias) por volta de 10h05 (Coinbase via The Company Chronicle)."
       }
     ]
   },
@@ -361,16 +361,22 @@
   },
   "agenda": [
     {
-      "data": "2026-11-29",
+      "data": "2026-12-02",
+      "hora": "09:00",
+      "evento": "PIB do 3º trimestre (IBGE)",
+      "peso": "alto"
+    },
+    {
+      "data": "2026-12-03",
       "hora": "—",
-      "evento": "Reunião da OPEP+ sobre a produção de 2027",
+      "evento": "Jensen Huang (Nvidia) no Senado dos EUA",
       "peso": "medio"
     },
     {
-      "data": "2026-11-30",
-      "hora": "08:25",
-      "evento": "Boletim Focus (BC)",
-      "peso": "medio"
+      "data": "2026-12-04",
+      "hora": "10:30",
+      "evento": "Payroll de novembro (EUA)",
+      "peso": "alto"
     },
     {
       "data": "2026-12-09",
@@ -569,7 +575,7 @@
       "url": "https://finfly.news/en/crypto/crypto-prices-2026-11-27"
     }
   ],
-  "notas": "Fechamento de 27/11: Ibovespa e dólar (Money Times, 18h31); NY no fechamento da sessão curta (13h ET, The Company Chronicle/JBizNews); Brent no fim da tarde (Misto Brasil). DIs sem taxa de fechamento confirmada: mantidas as das 9h12 (InfoMoney). Ouro, BTC, ETH e Treasury 10 anos sem dado de fechamento confiável: mantidos os da manhã. Informação para estudo, não recomendação de investimento.",
+  "notas": "Edição intradiária de segunda, 30/11: Ibovespa e dólar às 10h30 (Portal do Agronegócio) e 10h54 (Metrópoles); DI às 9h29 e Focus (InfoMoney); NY e VIX pela manhã (Yahoo Finance); Brent às 8h11 (InfoMoney); BTC e ETH ~10h05 (Coinbase via The Company Chronicle). Ouro mantido de sexta por divergência entre fontes. Informação para estudo, não recomendação de investimento.",
   "config": {
     "brapi_token": "",
     "whatsapp": "",
@@ -598,46 +604,42 @@
           "selic": 13.0
         }
       ],
-      "focus_fonte": "Focus de 23/11 (fim de 2026 e fim de 2027)",
+      "focus_fonte": "Focus de 30/11 (fim de 2026 e fim de 2027)",
       "curva": {
-        "data": "27/11 às 9h12 (InfoMoney)",
+        "data": "30/11 às 9h29 (InfoMoney)",
         "pontos": [
           {
             "v": "jan/27",
-            "t": 13.65
-          },
-          {
-            "v": "jan/28",
-            "t": 13.645
+            "t": 13.665
           },
           {
             "v": "jan/29",
-            "t": 13.56
+            "t": 13.615
           },
           {
             "v": "jan/31",
-            "t": 13.66
+            "t": 13.82
           },
           {
             "v": "jan/33",
-            "t": 13.895
+            "t": 14.015
           },
           {
             "v": "jan/35",
-            "t": 13.88
+            "t": 14.08
           }
         ]
       },
-      "leitura": "Os DIs desabam nesta sexta com a confirmação de Trabuco na Fazenda: na abertura, jan/31 a 13,66% e jan/35 a 13,88% (−60 a −68 pb nos vértices longos), com negociação suspensa por limite de oscilação. A curva longa voltou para perto da Selic de 13,75%."
+      "leitura": "Depois do tombo de sexta com a confirmação de Trabuco na Fazenda, os DIs recuam mais um pouco nesta segunda: jan/31 a 13,82% (−11 pb) às 9h29. O Focus de 30/11 manteve a Selic em 13,75% no fim de 2026 e 13% em 2027, mas elevou o IPCA de 2026 e 2027."
     },
     "eua": {
       "fed": "3,75–4,00%",
       "efetiva": 3.88,
       "fedwatch": {
         "reuniao": "dez/2026",
-        "alta": 97.8,
-        "manter": 2.2,
-        "fonte": "CME FedWatch via InfoMoney, 26/11: 97,8% de chance de alta em 9/12"
+        "alta": 98.0,
+        "manter": 2.0,
+        "fonte": "CME FedWatch via InfoMoney, 30/11: 98% de chance de alta em 9/12"
       },
       "curva": {
         "data": "28/10",
