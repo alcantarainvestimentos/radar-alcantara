@@ -162,6 +162,11 @@
   "alertas": [
     {
       "nivel": "atencao",
+      "titulo": "Criptografia em xeque: Anthropic vai publicar ataque ao ML-KEM",
+      "texto": "Segundo o Guardian (30/11), a Anthropic deve publicar nesta semana um ataque à criptografia pós-quântica ML-KEM, já usada em navegadores e no Signal. O ataque exige um computador quântico grande, que ainda não existe; uma fonte do governo dos EUA disse à New Scientist que é um resultado teórico, sem ataque prático. Não envolve o RSA do boato de Musk, e o Bitcoin usa outra criptografia (ECDSA). Radar acompanhando."
+    },
+    {
+      "nivel": "atencao",
       "titulo": "Ibovespa sobe a 177 mil e dólar devolve parte da queda",
       "texto": "Às 10h30, o Ibovespa subia 0,27%, a 177.054 pts, e o dólar avançava 0,75%, a R$ 5,558, depois de cair 7% na semana passada com a indicação de Trabuco para a Fazenda. JPMorgan rebaixou Petrobras para neutra. Focus de hoje: IPCA 2026 sobe para 5,17% e câmbio do fim do ano para R$ 5,60; Selic mantida em 13,75%. PIB do 3º tri sai na quarta (2/12)."
     },
@@ -169,11 +174,6 @@
       "nivel": "atencao",
       "titulo": "NY sobe com rebote da tecnologia; payroll na sexta",
       "texto": "S&P 500 +0,62%, Nasdaq +1,00% e Dow +0,39% pela manhã, com o VIX em 23,3 (−2%). Nvidia abre conferência de desenvolvedores hoje e Jensen Huang vai ao Congresso na semana. Payroll de novembro na sexta (4/12; consenso ~85–90 mil vagas). FedWatch: 98% de chance de alta dos juros em 9/12. Brent a US$ 96,06 (+0,65%) às 8h11."
-    },
-    {
-      "nivel": "atencao",
-      "titulo": "Binance: saques ainda parciais; bitcoin rumo ao pior mês desde 2022",
-      "texto": "A Binance liberou os saques um mês após o ataque de outubro, mas algumas redes seguem pausadas. Hoje, a CoinDesk informa que o fundo de emergência da Binance saiu do bitcoin e que a stablecoin USD1 chegou a US$ 0,94 na corretora. O BTC está em US$ 59.556 e cai ~23% em novembro, com saída recorde de US$ 5,78 bi dos ETFs."
     }
   ],
   "indicadores": [
@@ -795,6 +795,15 @@
   },
   "noticias_radar": [
     {
+      "cat": "cripto",
+      "title": "URGENTE: Anthropic vai anunciar ataque ao ML-KEM, criptografia 'à prova de quântico' usada em navegadores — exige computador quântico que ainda não existe",
+      "link": "https://fourweekmba.com/ai-guardian-anthropics-result-affects-ml-kem-needs-quantum/",
+      "src": "The Guardian via FourWeekMBA",
+      "t": "2026-11-30T16:40:00-03:00",
+      "score": 5,
+      "viral": true
+    },
+    {
       "cat": "acoes",
       "title": "Dólar volta a subir e bate R$ 5,56 após tombo de 7% na semana; Focus eleva inflação e dívida pública chega a 83,7% do PIB",
       "link": "https://www.metropoles.com/brasil/ibovespa-hoje-30-11",
@@ -916,8 +925,7 @@
       "link": "https://www.coindesk.com/markets/2026/11/28/trump-linked-crypto-token-wlfi-plunges-over-50",
       "src": "CoinDesk",
       "t": "2026-11-28T04:32:51-05:00",
-      "score": 5,
-      "viral": true
+      "score": 5
     },
     {
       "cat": "cripto",
@@ -946,6 +954,21 @@
   ],
   "incidentes": [
     "Câmara aprova ajuste fiscal sem alterações (vai à sanção); dólar recua quase 2% e Ibovespa sobe cerca de 1% na manhã de 24/11",
+    {
+      "id": "criptografia-mlkem-2026-11-30",
+      "tipo": "anomalia",
+      "plataforma": "Criptografia pós-quântica (ML-KEM) · Anthropic",
+      "titulo": "Guardian: Anthropic vai anunciar ataque ao ML-KEM, a criptografia feita para resistir a computadores quânticos; só funciona em computador quântico, que ainda não existe. Boato do RSA-2048 (Musk) segue SEM prova",
+      "status": "aberto",
+      "t_detectado": "2026-11-30T18:10:00-03:00",
+      "t_atualizado": "2026-11-30T18:10:00-03:00",
+      "fontes": [
+        "https://fourweekmba.com/ai-guardian-anthropics-result-affects-ml-kem-needs-quantum/",
+        "https://www.cyberkendra.com/2026/11/anthropic-lattice-paper-not-rsa-quantum-cryptanalysis.html",
+        "https://socradar.io/blog/rsa-2048-break-rumor-ai-cryptanalysis/",
+        "https://bitcoinworld.co.in/musk-ai-rsa-2048-rumor/"
+      ]
+    },
     {
       "id": "fictor-operacao-2026-11-26",
       "tipo": "escandalo",
