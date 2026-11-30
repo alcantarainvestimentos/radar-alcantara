@@ -1,30 +1,30 @@
 {
-  "atualizado_em": "2026-11-30T12:45:00-03:00",
-  "referencia": "Pregão de segunda, 30/11/2026 (parcial às 10h30)",
+  "atualizado_em": "2026-11-30T18:40:00-03:00",
+  "referencia": "Fechamento de segunda, 30/11/2026",
   "postura": {
     "estado": "RISK-ON",
     "positivos": 5,
     "total": 6,
     "desde": "2026-11-26",
     "conviccao": "ALTA",
-    "resumo": "Postura RISK-ON, com 5 de 6 sinais positivos e convicção ALTA (RISK-ON desde 26/11). No meio da manhã, o Ibovespa subia 0,27%, a 177.054 pts, ainda sob o efeito Trabuco, enquanto o dólar devolvia parte da queda de 7% da semana passada e subia 0,75%, a R$ 5,56. O DI jan/31 recuava para 13,82%. Em NY, as bolsas sobem com o rebote da tecnologia (S&P 500 +0,6%, Nasdaq +1,0%) e o VIX cai para 23,3. Focus de hoje: Selic mantida em 13,75% no fim de 2026, IPCA em 5,17%. Único sinal negativo: o VIX segue acima de 20. Fed deve subir os juros em 9/12 (98% no FedWatch)."
+    "resumo": "Postura RISK-ON, com 5 de 6 sinais positivos e convicção ALTA (RISK-ON desde 26/11). O Ibovespa fechou em alta de 1,01%, a 178.348 pts, e encerrou novembro acima dos 178 mil, ainda sob o efeito Trabuco; Magazine Luiza disparou 15,7%. O dólar subiu 0,97%, a R$ 5,568, e interrompeu cinco quedas seguidas. Em NY, a tecnologia puxou o S&P 500 (+0,65%) e o Nasdaq (+1,45%). O Bitcoin fechou novembro abaixo de US$ 59 mil, no pior mês desde 2022. Único sinal negativo: o VIX segue acima de 20. Fed deve subir os juros em 9/12 (98% no FedWatch)."
   },
   "sinais": [
     {
       "nome": "Ibovespa 5 pregões",
-      "valor": "+7,44%",
+      "valor": "+8,22%",
       "estado": "pos",
       "regra": "Positivo se o índice subiu nos últimos 5 pregões"
     },
     {
       "nome": "Ibovespa 1 mês",
-      "valor": "≈ +5% no mês",
+      "valor": "≈ +6% em novembro",
       "estado": "pos",
       "regra": "Positivo se o índice está acima de 1 mês atrás"
     },
     {
       "nome": "Dólar 5 pregões",
-      "valor": "−6,21%",
+      "valor": "−6,04%",
       "estado": "pos",
       "regra": "Positivo se o dólar caiu na semana (real mais forte)"
     },
@@ -42,7 +42,7 @@
     },
     {
       "nome": "S&P 500 no dia",
-      "valor": "+0,62%",
+      "valor": "+0,65%",
       "estado": "pos",
       "regra": "Positivo se o S&P 500 subiu no último pregão"
     }
@@ -52,21 +52,21 @@
       "codigo": "WIN",
       "nome": "Ibovespa",
       "vies": "baixa",
-      "nivel": "177.054 pts",
-      "dia": 0.27,
-      "semana": 7.44,
+      "nivel": "178.348 pts",
+      "dia": 1.01,
+      "semana": 8.22,
       "mes": 0.49,
-      "nota": "Parcial: 177.054 pts (+0,27%) às 10h30 (Portal do Agronegócio); abriu a 177.005 pts e seguia acima de 177 mil às 10h54 (Metrópoles), ainda sob o efeito Trabuco e com apoio externo. JPMorgan rebaixou Petrobras para neutra; PETR4 e VALE3 pressionadas, BBAS3 e ITUB4 em recuperação pela manhã (InfoMoney). Sexta: 176.573,35 pts (−0,13%). Semana = vs 23/11 (164.796); mês mantido (vs 27/10)."
+      "nota": "Fechamento: 178.348,24 pts (+1,01%), mínima de 176.621 e máxima de 178.848; volume de R$ 37,9 bi (BPMoney). Destaques: MGLU3 +15,7%, USIM5 +5,2%, EMBJ3 +4,7%; NATU3 −3,7% e BRAV3 −2,8%. Em novembro, o índice subiu mais de 6% (Money Times). Semana = vs 23/11 (164.796); mês mantido (vs 27/10)."
     },
     {
       "codigo": "WDO",
       "nome": "Dólar comercial",
       "vies": "alta",
-      "nivel": "R$ 5,56",
-      "dia": 0.75,
-      "semana": -6.21,
+      "nivel": "R$ 5,57",
+      "dia": 0.97,
+      "semana": -6.04,
       "mes": 3.11,
-      "nota": "Parcial: R$ 5,558 (+0,75%) às 10h30 (Portal do Agronegócio), devolvendo parte da queda de 7% da semana passada; DXY a 104,32 (+0,30%). Focus de hoje elevou o câmbio do fim de 2026 para R$ 5,60. Sexta: R$ 5,5146. Semana = vs 23/11 (R$ 5,926); mês mantido."
+      "nota": "Fechamento: R$ 5,568 (+0,97%), fim de cinco quedas seguidas, em dia de formação da Ptax de fim de mês; DXY a 104,38 (+0,35%). Em novembro, o dólar subiu 2,28% contra o real (BPMoney). Semana = vs 23/11 (R$ 5,926); mês mantido."
     },
     {
       "codigo": "DI F31",
@@ -82,38 +82,38 @@
       "codigo": "BTC",
       "nome": "Bitcoin",
       "vies": "baixa",
-      "nivel": "US$ 59.556",
-      "dia": -0.1,
-      "semana": -3.07,
+      "nivel": "US$ 58.284",
+      "dia": -2.65,
+      "semana": -5.14,
       "mes": null,
-      "nota": "US$ 59.556 (−0,1% em 24h; faixa 58.695–60.928) por volta de 10h05 (Coinbase via The Company Chronicle). Novembro com queda de ~23%, o pior mês desde 2022; ETFs spot com saída recorde de US$ 5,78 bi no mês (CoinDesk). Fear & Greed em 9 (medo extremo). Semana = vs 23/11 (US$ 61.443)."
+      "nota": "US$ 58.284 (−2,65% em 24h) às 18h01 (CoinGecko via MarketAlleys); mínima perto de US$ 58.500 no fim da manhã (Bitcoin.com). Novembro fechou com queda de ~23,6%, o pior mês desde 2022, com saída recorde de US$ 5,8 bi dos ETFs spot. Strategy sai do índice MSCI USA hoje. Fear & Greed em 19 (medo extremo). Semana = vs 23/11 (US$ 61.443)."
     }
   ],
   "fita": [
     {
       "nome": "IBOV",
-      "valor": "177.054",
-      "var": 0.27
+      "valor": "178.348",
+      "var": 1.01
     },
     {
       "nome": "USD/BRL",
-      "valor": "5,56",
-      "var": 0.75
+      "valor": "5,57",
+      "var": 0.97
     },
     {
       "nome": "S&P 500",
-      "valor": "7.343",
-      "var": 0.62
+      "valor": "7.345",
+      "var": 0.65
     },
     {
       "nome": "NASDAQ",
-      "valor": "24.372",
-      "var": 1.0
+      "valor": "24.479",
+      "var": 1.45
     },
     {
       "nome": "DOW",
-      "valor": "50.974",
-      "var": 0.39
+      "valor": "50.824",
+      "var": 0.1
     },
     {
       "nome": "VIX",
@@ -122,8 +122,8 @@
     },
     {
       "nome": "BRENT",
-      "valor": "96,06",
-      "var": 0.65
+      "valor": "95,66",
+      "var": 0.23
     },
     {
       "nome": "OURO",
@@ -132,13 +132,13 @@
     },
     {
       "nome": "BTC",
-      "valor": "59.556",
-      "var": -0.1
+      "valor": "58.284",
+      "var": -2.65
     },
     {
       "nome": "ETH",
-      "valor": "1.656",
-      "var": 0.2
+      "valor": "1.631",
+      "var": -1.32
     }
   ],
   "valor_justo": [
@@ -167,13 +167,13 @@
     },
     {
       "nivel": "atencao",
-      "titulo": "Ibovespa sobe a 177 mil e dólar devolve parte da queda",
-      "texto": "Às 10h30, o Ibovespa subia 0,27%, a 177.054 pts, e o dólar avançava 0,75%, a R$ 5,558, depois de cair 7% na semana passada com a indicação de Trabuco para a Fazenda. JPMorgan rebaixou Petrobras para neutra. Focus de hoje: IPCA 2026 sobe para 5,17% e câmbio do fim do ano para R$ 5,60; Selic mantida em 13,75%. PIB do 3º tri sai na quarta (2/12)."
+      "titulo": "Ibovespa fecha novembro acima de 178 mil; dólar sobe",
+      "texto": "O Ibovespa subiu 1,01%, a 178.348 pts, e acumulou alta de mais de 6% em novembro, com o efeito Trabuco. Magazine Luiza disparou 15,7%. O dólar subiu 0,97%, a R$ 5,568, e interrompeu cinco quedas seguidas, mas acumulou alta de 2,28% no mês. PIB do 3º tri sai na quarta (2/12)."
     },
     {
       "nivel": "atencao",
-      "titulo": "NY sobe com rebote da tecnologia; payroll na sexta",
-      "texto": "S&P 500 +0,62%, Nasdaq +1,00% e Dow +0,39% pela manhã, com o VIX em 23,3 (−2%). Nvidia abre conferência de desenvolvedores hoje e Jensen Huang vai ao Congresso na semana. Payroll de novembro na sexta (4/12; consenso ~85–90 mil vagas). FedWatch: 98% de chance de alta dos juros em 9/12. Brent a US$ 96,06 (+0,65%) às 8h11."
+      "titulo": "Nasdaq sobe 1,45% no fim do mês; Bitcoin abaixo de US$ 59 mil",
+      "texto": "S&P 500 +0,65% (7.345), Nasdaq +1,45% (24.479) e Dow +0,10%, com o rebote da tecnologia; mesmo assim, o S&P cai cerca de 2,5% em novembro. Bitcoin a US$ 58.284 (−2,65%), fechando o pior mês desde 2022. Payroll de novembro na sexta (4/12). FedWatch: 98% de chance de alta dos juros em 9/12."
     }
   ],
   "indicadores": [
@@ -214,10 +214,10 @@
       "id": "cambio",
       "grupo": "Brasil",
       "nome": "Dólar comercial",
-      "valor": "R$ 5,56",
+      "valor": "R$ 5,57",
       "estado": "neg",
-      "selo": "+0,75% às 10h30",
-      "agora": "R$ 5,558 (+0,75%) às 10h30 (Portal do Agronegócio), devolvendo parte da queda de 7% da semana passada; DXY a 104,32. Focus de 30/11 elevou a projeção do fim de 2026 para R$ 5,60 (de R$ 5,55).",
+      "selo": "+0,97% no fechamento",
+      "agora": "R$ 5,568 (+0,97%) no fechamento (BPMoney), fim de cinco quedas seguidas; DXY a 104,38. Em novembro, alta de 2,28%. Focus de 30/11 elevou a projeção do fim de 2026 para R$ 5,60 (de R$ 5,55).",
       "o_que_e": "A cotação do dólar no mercado à vista.",
       "como_ler": "Dólar subindo favorece exportadoras (Suzano, Embraer, petroleiras) e pressiona a inflação e as empresas endividadas em moeda estrangeira."
     },
@@ -280,10 +280,10 @@
       "id": "brent",
       "grupo": "Global",
       "nome": "Petróleo Brent",
-      "valor": "US$ 96,06",
+      "valor": "US$ 95,66",
       "estado": "neutro",
-      "selo": "+0,65% às 8h11",
-      "agora": "Brent a US$ 96,06 (+0,65%) às 8h11 (InfoMoney). No domingo, a OPEP+ manteve a produção do 1º tri de 2027; fontes dizem que o Iraque avalia deixar a OPEP.",
+      "selo": "+0,23% no fechamento",
+      "agora": "Brent (jan/27) a US$ 95,66 (+0,23%) e WTI a US$ 82,40 (−0,82%) no fechamento (BPMoney). No domingo, a OPEP+ manteve a produção do 1º tri de 2027.",
       "o_que_e": "A referência internacional de preço do petróleo.",
       "como_ler": "Brent alto favorece PETR4, PRIO3 e BRAV3, mas pressiona a inflação e os custos de aéreas e logística."
     },
@@ -303,15 +303,15 @@
     "itens": [
       {
         "nome": "BTC",
-        "valor": "US$ 59.556",
-        "var": -0.1,
-        "nota": "US$ 59.556 (−0,1% em 24h; faixa 58.695–60.928) por volta de 10h05 (Coinbase via The Company Chronicle); −2,6% em 7 dias. Novembro com queda de ~23%, o pior mês desde 2022; ETFs spot com saída recorde de US$ 5,78 bi no mês. Fear & Greed em 9. Binance: fundo de emergência saiu do bitcoin (CoinDesk) e saques de algumas redes seguem pausados."
+        "valor": "US$ 58.284",
+        "var": -2.65,
+        "nota": "US$ 58.284 (−2,65% em 24h) às 18h01 (CoinGecko via MarketAlleys). Novembro com queda de ~23,6%, o pior mês desde 2022; ETFs spot com saída recorde de US$ 5,8 bi no mês. Strategy comprou 1.195 BTC e sai do MSCI USA hoje. Fear & Greed em 19 (medo extremo). Binance: fundo de emergência saiu do bitcoin (CoinDesk) e saques de algumas redes seguem pausados."
       },
       {
         "nome": "ETH",
-        "valor": "US$ 1.656",
-        "var": 0.2,
-        "nota": "US$ 1.656 (+0,2% em 24h; −3,8% em 7 dias) por volta de 10h05 (Coinbase via The Company Chronicle)."
+        "valor": "US$ 1.631",
+        "var": -1.32,
+        "nota": "US$ 1.630,73 (−1,32% em 24h) às 18h01 (CoinGecko via MarketAlleys)."
       }
     ]
   },
@@ -535,6 +535,12 @@
       "ibov": 176573.35,
       "dolar": 5.5156,
       "btc": 61095
+    },
+    {
+      "data": "2026-11-30",
+      "ibov": 178348.24,
+      "dolar": 5.568,
+      "btc": 58284
     }
   ],
   "fontes": [
