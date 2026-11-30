@@ -1,1267 +1,1267 @@
 {
- "atualizado_em": "2026-11-27T18:50:00-03:00",
- "referencia": "Fechamento de sexta, 27/11/2026",
- "postura": {
-  "estado": "RISK-ON",
-  "positivos": 5,
-  "total": 6,
-  "desde": "2026-11-26",
-  "conviccao": "ALTA",
-  "resumo": "Postura RISK-ON, com 5 de 6 sinais positivos e convicção ALTA (RISK-ON desde 26/11). Com Luiz Carlos Trabuco confirmado como ministro da Fazenda a partir de 2027, o dólar fechou em queda de 3,97%, a R$ 5,5156 (−7,07% na semana), e os DIs longos desabaram. O Ibovespa tocou 183.625 pts, mas devolveu a alta com realização de lucros e fechou a 176.573 pts (−0,13%), ainda +6,13% na semana. Em NY, na sessão curta de Black Friday, o S&P 500 subiu 1,60% e o VIX caiu para 24,0. Único sinal negativo: o VIX segue acima de 20. O Fed deve subir os juros em 9/12."
- },
- "sinais": [
-  {
-   "nome": "Ibovespa 5 pregões",
-   "valor": "+6,13%",
-   "estado": "pos",
-   "regra": "Positivo se o índice subiu nos últimos 5 pregões"
-  },
-  {
-   "nome": "Ibovespa 1 mês",
-   "valor": "≈ +0,49%",
-   "estado": "pos",
-   "regra": "Positivo se o índice está acima de 1 mês atrás"
-  },
-  {
-   "nome": "Dólar 5 pregões",
-   "valor": "−7,05%",
-   "estado": "pos",
-   "regra": "Positivo se o dólar caiu na semana (real mais forte)"
-  },
-  {
-   "nome": "DI longo na semana",
-   "valor": "−1,44 p.p.",
-   "estado": "pos",
-   "regra": "Positivo se a taxa do DI longo caiu na semana"
-  },
-  {
-   "nome": "VIX",
-   "valor": "24,0",
-   "estado": "neg",
-   "regra": "Positivo se o VIX está abaixo de 20"
-  },
-  {
-   "nome": "S&P 500 no dia",
-   "valor": "+1,60%",
-   "estado": "pos",
-   "regra": "Positivo se o S&P 500 subiu no último pregão"
-  }
- ],
- "mercados": [
-  {
-   "codigo": "WIN",
-   "nome": "Ibovespa",
-   "vies": "baixa",
-   "nivel": "176.573 pts",
-   "dia": -0.13,
-   "semana": 6.13,
-   "mes": 0.49,
-   "nota": "Fechou a 176.573,35 pts (−0,13%) (Money Times, BPMoney), depois de tocar a máxima de 183.625 pts (+3,86%) na abertura com a confirmação de Trabuco na Fazenda; realização de lucros à tarde. Altas: Hapvida +12,0%, Magalu +10,5%, Vamos +10,4%, MRV +9,4%, Tenda +9,2%; Petrobras (PETR4 −3,2%, PETR3 −4,1%), Suzano (−2,6%) e Vale (−2,2%) pesaram. Semana +6,13% (vs 19/11); mês = vs 27/10."
-  },
-  {
-   "codigo": "WDO",
-   "nome": "Dólar comercial",
-   "vies": "alta",
-   "nivel": "R$ 5,52",
-   "dia": -3.97,
-   "semana": -7.05,
-   "mes": 3.11,
-   "nota": "Fechou a R$ 5,5156 (−3,97%), quinta queda seguida e −7,07% na semana (Money Times, A Crítica); mínima de R$ 5,479 (−4,6%) às 10h40. A B3 ampliou só hoje o limite de baixa do DOL/WDO para −8,4%. Semana = vs 19/11; mês = vs 27/10."
-  },
-  {
-   "codigo": "DI F31",
-   "nome": "Juros longos",
-   "vies": "alta",
-   "nivel": "13,66%",
-   "dia": -0.68,
-   "semana": -1.44,
-   "mes": null,
-   "nota": "Jan/31 a 13,66% (−67,5 pb) às 9h12 (InfoMoney); chegou a cair 97 pb e quase todos os contratos tiveram negociação suspensa por limite; o Tesouro Direto também suspendeu negociações. As taxas fecharam em forte baixa (Money Times), sem taxas de fechamento confirmadas: mantido o dado das 9h12. Semana = vs 15,10% de 12/11."
-  },
-  {
-   "codigo": "BTC",
-   "nome": "Bitcoin",
-   "vies": "baixa",
-   "nivel": "US$ 61.095",
-   "dia": 0.73,
-   "semana": -1.19,
-   "mes": null,
-   "nota": "≈US$ 61.095 (+0,73%) no fim da manhã (Yahoo Finance); US$ 61.579 (+1,1% em 24h) pela madrugada (CoinGecko via FinFly). Vencimento de ~US$ 6,6 bi em opções de bitcoin hoje. Fear & Greed em medo extremo. Semana = vs 19/11."
-  }
- ],
- "fita": [
-  {
-   "nome": "IBOV",
-   "valor": "176.573",
-   "var": -0.13
-  },
-  {
-   "nome": "USD/BRL",
-   "valor": "5,52",
-   "var": -3.97
-  },
-  {
-   "nome": "S&P 500",
-   "valor": "7.297",
-   "var": 1.6
-  },
-  {
-   "nome": "NASDAQ",
-   "valor": "24.130",
-   "var": 2.3
-  },
-  {
-   "nome": "DOW",
-   "valor": "50.775",
-   "var": 1.18
-  },
-  {
-   "nome": "VIX",
-   "valor": "24,0",
-   "var": -15.1
-  },
-  {
-   "nome": "BRENT",
-   "valor": "94,87",
-   "var": -1.76
-  },
-  {
-   "nome": "OURO",
-   "valor": "≈3.666",
-   "var": 2.85
-  },
-  {
-   "nome": "BTC",
-   "valor": "61.095",
-   "var": 0.73
-  },
-  {
-   "nome": "ETH",
-   "valor": "1.738",
-   "var": 2.31
-  }
- ],
- "valor_justo": [
-  {
-   "titulo": "Ibovespa",
-   "rotulo": "Abaixo da média histórica",
-   "justo": "P/L 10x (média)",
-   "atual": "176.573 pts (~8,3x)",
-   "gap": -16.9,
-   "detalhe": "Referência Itaú BBA (27/10): Ibovespa a 7,9x P/L com 167.922 pts, contra média de 10 anos de 10x. Ajustado proporcionalmente ao fechamento de 27/11 (176.573 pts), ~8,3x, desconto de ~17%."
-  },
-  {
-   "titulo": "Dólar vs Focus",
-   "rotulo": "Em linha com a expectativa",
-   "justo": "R$ 5,55",
-   "atual": "R$ 5,52",
-   "gap": -0.6,
-   "detalhe": "Focus de 23/11 projeta o dólar do fim de 2026 a R$ 5,55. Com o fechamento de 27/11 a R$ 5,5156, o câmbio já está ~0,6% abaixo da projeção."
-  }
- ],
- "alertas": [
-  {
-   "nivel": "atencao",
-   "titulo": "Efeito Trabuco: dólar fecha em queda de 3,97% e Ibovespa devolve a alta",
-   "texto": "Com Luiz Carlos Trabuco confirmado na Fazenda a partir de 2027, o dólar fechou a R$ 5,5156 (−3,97%; −7,07% na semana) e os DIs tiveram negociação suspensa por limite (jan/31 chegou a cair 97 pb). O Ibovespa tocou 183.625 pts (+3,86%), mas fechou a 176.573 pts (−0,13%) com realização de lucros, puxado por Petrobras, Vale e Suzano. Volatilidade alta: cuidado com stops."
-  },
-  {
-   "nivel": "atencao",
-   "titulo": "NY fecha em forte alta na sessão curta; VIX cai para 24",
-   "texto": "S&P 500 +1,60% (7.297), Nasdaq +2,30% e Dow +1,18%, com o VIX em 24,0 (−15%), ainda acima de 20. Na semana, o S&P 500 subiu ~5,6%. O Brent recuou 1,76%, a US$ 94,87, antes da reunião da OPEP+ no domingo. IGP-M de novembro veio em 1,24%, acima do esperado."
-  },
-  {
-   "nivel": "atencao",
-   "titulo": "Binance segue com saques em fases após o ataque de outubro",
-   "texto": "Sem novidade hoje sobre a Binance; os saques continuam em fases após o ataque de outubro. O bitcoin segue perto de US$ 61 mil, com o Fear & Greed em medo extremo."
-  }
- ],
- "indicadores": [
-  {
-   "id": "selic",
-   "grupo": "Brasil",
-   "nome": "Selic",
-   "valor": "13,75%",
-   "estado": "neutro",
-   "selo": "próx. Copom 9/12",
-   "agora": "Mantida em 13,75% em 4/11; o mercado espera manutenção em 9/12. Focus de 23/11: 13,75% no fim de 2026 e 13% no fim de 2027. Luiz Carlos Trabuco aceitou ser ministro da Fazenda a partir de 2027, e os DIs longos caíram para perto da Selic.",
-   "o_que_e": "A taxa básica de juros definida pelo Copom a cada 45 dias. Serve de base para o CDI e para o custo do crédito no país.",
-   "como_ler": "Selic em queda tende a favorecer bolsa, varejo e construção. Uma pausa ou alta pressiona esses setores e fortalece a renda fixa."
-  },
-  {
-   "id": "ipca",
-   "grupo": "Brasil",
-   "nome": "IPCA 2026 (Focus)",
-   "valor": "5,15%",
-   "estado": "neg",
-   "selo": "IPCA-15 nov.: 0,22%",
-   "agora": "IPCA-15 de novembro: 0,22% (esperado 0,34%) e 4,64% em 12 meses (IBGE). O IGP-M de novembro subiu 1,24% (esperado 0,94%), com 6,26% em 12 meses (FGV). Focus de 23/11: IPCA de 2026 em 5,15% e de 2027 em 5,12%.",
-   "o_que_e": "A inflação oficial do Brasil, aqui pela mediana das projeções do Boletim Focus para o ano.",
-   "como_ler": "Projeções subindo reduzem o espaço para cortes da Selic. Acima de 4,5% o Banco Central está fora da meta."
-  },
-  {
-   "id": "curva",
-   "grupo": "Brasil",
-   "nome": "DI janeiro/2031",
-   "valor": "13,66%",
-   "estado": "neutro",
-   "selo": "−67,5 pb às 9h12",
-   "agora": "Jan/31 a 13,66% (−67,5 pb) às 9h12 (InfoMoney); chegou a cair 97 pb e quase todos os contratos tiveram negociação suspensa por limite de oscilação; o Tesouro Direto também suspendeu as negociações. As taxas fecharam em forte baixa (Money Times), mas sem taxas de fechamento confirmadas. Na semana, o jan/31 cai ~1,4 p.p.",
-   "o_que_e": "A taxa de juros que o mercado cobra para emprestar ao governo até 2031. Mede o prêmio de risco de longo prazo.",
-   "como_ler": "DI longo subindo encarece o valuation das ações, principalmente de empresas de crescimento e ligadas ao consumo. Queda costuma anteceder alta da bolsa."
-  },
-  {
-   "id": "cambio",
-   "grupo": "Brasil",
-   "nome": "Dólar comercial",
-   "valor": "R$ 5,52",
-   "estado": "neg",
-   "selo": "−3,97% no dia",
-   "agora": "Fechou a R$ 5,5156 (−3,97%), quinta queda seguida e −7,07% na semana (Money Times), com a confirmação de Trabuco na Fazenda; mínima de R$ 5,479 às 10h40. A B3 ampliou o limite de baixa do DOL/WDO para −8,4% só hoje. Focus de 23/11 projeta R$ 5,55 no fim de 2026.",
-   "o_que_e": "A cotação do dólar no mercado à vista.",
-   "como_ler": "Dólar subindo favorece exportadoras (Suzano, Embraer, petroleiras) e pressiona a inflação e as empresas endividadas em moeda estrangeira."
-  },
-  {
-   "id": "emprego",
-   "grupo": "Brasil",
-   "nome": "Desemprego (IBGE)",
-   "valor": "5,1%",
-   "estado": "pos",
-   "selo": "trimestre até out.",
-   "agora": "5,1% no trimestre até outubro, em linha com o esperado e abaixo dos 5,2% anteriores (IBGE). O mercado de trabalho segue apertado, o que sustenta o consumo, mas também a inflação de serviços.",
-   "o_que_e": "A taxa de desocupação da PNAD Contínua, em trimestre móvel.",
-   "como_ler": "Desemprego baixo é bom para a economia, mas dificulta a queda da inflação e o corte de juros."
-  },
-  {
-   "id": "fed",
-   "grupo": "EUA",
-   "nome": "Fed Funds",
-   "valor": "3,75–4,00%",
-   "estado": "neg",
-   "selo": "97,8% de alta em dez.",
-   "agora": "O CME FedWatch mostra 97,8% de chance de alta de 0,25 p.p. em 9/12, para 4,00–4,25% (InfoMoney, 26/11). O PCE de outubro (3,8%, núcleo 3,3%) reforçou as apostas em mais altas. NY fechou em forte alta na sessão curta de Black Friday.",
-   "o_que_e": "A taxa básica de juros dos EUA, definida pelo Fomc.",
-   "como_ler": "Juros altos nos EUA atraem capital para lá e tendem a fortalecer o dólar contra moedas emergentes como o real."
-  },
-  {
-   "id": "pce",
-   "grupo": "EUA",
-   "nome": "PCE (set.)",
-   "valor": "3,8% a/a",
-   "estado": "neg",
-   "selo": "núcleo 3,3%",
-   "agora": "PCE de outubro: +0,3% no mês e 3,8% em 12 meses (de 3,6%), em linha; o núcleo subiu 0,3% e foi a 3,3% (esperado 3,2%; setembro 3,1%). O PIB do 3º tri foi revisado para +4,3% anualizado (Stocktwits, Exame).",
-   "o_que_e": "A medida de inflação preferida do Fed, baseada nos gastos de consumo.",
-   "como_ler": "PCE subindo aumenta a chance de alta de juros nos EUA. Dados abaixo do esperado aliviam os mercados emergentes."
-  },
-  {
-   "id": "treasury",
-   "grupo": "EUA",
-   "nome": "Treasury 10 anos",
-   "valor": "≈4,84%",
-   "estado": "neg",
-   "selo": "manhã",
-   "agora": "O 10 anos caiu para perto de 4,84% pela manhã (Yahoo Finance), contra ~4,90% na quarta; o painel do Yahoo mostra 4,906%, sem horário. NY tem sessão curta hoje (Black Friday).",
-   "o_que_e": "O rendimento do título de 10 anos do governo americano, referência global de juros.",
-   "como_ler": "Acima de 4,5% os juros pesam sobre as ações no mundo todo. Quedas costumam aliviar a bolsa brasileira e o real."
-  },
-  {
-   "id": "vix",
-   "grupo": "Global",
-   "nome": "VIX",
-   "valor": "24,0",
-   "estado": "neg",
-   "selo": "−15% hoje",
-   "agora": "24,01 (−4,28 pts, ~−15%) no fechamento da sessão curta de Black Friday, com NY em forte alta (The Company Chronicle). Segue acima de 20, ainda em zona de estresse.",
-   "o_que_e": "O índice de volatilidade implícita do S&P 500, conhecido como o índice do medo.",
-   "como_ler": "Abaixo de 15 indica calma, entre 15 e 20 é normal, e acima de 20 o mercado está estressado. Picos costumam vir com fuga de emergentes."
-  },
-  {
-   "id": "brent",
-   "grupo": "Global",
-   "nome": "Petróleo Brent",
-   "valor": "US$ 94,87",
-   "estado": "neutro",
-   "selo": "−1,76% no dia",
-   "agora": "Brent a US$ 94,87 (−1,76%) no fim da tarde (Misto Brasil), devolvendo parte da alta de três dias; ainda sobe ~4% na semana. A OPEP+ se reúne no domingo (29/11) e deve manter as metas de produção no 1º tri de 2027 (FinanceFeeds).",
-   "o_que_e": "A referência internacional de preço do petróleo.",
-   "como_ler": "Brent alto favorece PETR4, PRIO3 e BRAV3, mas pressiona a inflação e os custos de aéreas e logística."
-  },
-  {
-   "id": "ouro",
-   "grupo": "Global",
-   "nome": "Ouro",
-   "valor": "≈US$ 3.666",
-   "estado": "neutro",
-   "selo": "+2,85% hoje",
-   "agora": "Ouro a US$ 3.666 (+2,85%) no fim da manhã (Yahoo Finance); Investing mostra US$ 3.630 (+2,67%).",
-   "o_que_e": "O preço da onça-troy de ouro.",
-   "como_ler": "Ouro subindo sinaliza busca por proteção. Quedas fortes junto com bolsas podem indicar venda forçada para cobrir perdas."
-  }
- ],
- "cripto": {
-  "itens": [
-   {
-    "nome": "BTC",
-    "valor": "US$ 61.095",
-    "var": 0.73,
-    "nota": "≈US$ 61.095 (+0,73%) no fim da manhã de 27/11 (Yahoo Finance); US$ 61.579 (+1,13% em 24h) pela madrugada (CoinGecko via FinFly). Vencimento de ~US$ 6,6 bi em opções hoje. Fear & Greed em medo extremo. A Binance segue com saques em fases após o ataque de outubro."
-   },
-   {
-    "nome": "ETH",
-    "valor": "US$ 1.738",
-    "var": 2.31,
-    "nota": "≈US$ 1.738 (+2,31% em 24h) em 27/11 (CoinGecko via FinFly). BNB a US$ 565 (+1%) e Solana a US$ 73 (+2,6%)."
-   }
-  ]
- },
- "setores": {
-  "periodo": "27/11/2026 (fechamento)",
-  "altas": [
-   {
-    "ticker": "HAPV3",
-    "var": 12.0
-   },
-   {
-    "ticker": "MGLU3",
-    "var": 10.47
-   },
-   {
-    "ticker": "VAMO3",
-    "var": 10.36
-   },
-   {
-    "ticker": "MRVE3",
-    "var": 9.38
-   },
-   {
-    "ticker": "TEND3",
-    "var": 9.15
-   }
-  ],
-  "baixas": [
-   {
-    "ticker": "PETR3",
-    "var": -4.11
-   },
-   {
-    "ticker": "PETR4",
-    "var": -3.17
-   },
-   {
-    "ticker": "SUZB3",
-    "var": -2.57
-   },
-   {
-    "ticker": "VALE3",
-    "var": -2.21
-   }
-  ],
-  "leitura": "Fechamento (Misto Brasil): varejo, construção e saúde, sensíveis a juros, dispararam com a queda dos DIs; bancos (BTG +4,45%, BB +3,39%) também subiram. Petrobras caiu com a compra de participação em bloco na Bacia de Campos e o Brent em baixa; Vale e Suzano sofreram com o real forte (BPMoney)."
- },
- "agenda": [
-  {
-   "data": "2026-11-29",
-   "hora": "—",
-   "evento": "Reunião da OPEP+ sobre a produção de 2027",
-   "peso": "medio"
-  },
-  {
-   "data": "2026-11-30",
-   "hora": "08:25",
-   "evento": "Boletim Focus (BC)",
-   "peso": "medio"
-  },
-  {
-   "data": "2026-12-09",
-   "hora": "—",
-   "evento": "Decisões de juros do Fed e do Copom",
-   "peso": "alto"
-  }
- ],
- "historico": [
-  {
-   "data": "2026-09-30",
-   "ibov": 186340.46,
-   "dolar": 5.172,
-   "btc": 83342
-  },
-  {
-   "data": "2026-10-23",
-   "ibov": 205082.56,
-   "dolar": 4.993,
-   "btc": null
-  },
-  {
-   "data": "2026-10-26",
-   "ibov": 176611,
-   "dolar": 5.407,
-   "btc": null
-  },
-  {
-   "data": "2026-10-27",
-   "ibov": 175710.05,
-   "dolar": 5.349,
-   "btc": null
-  },
-  {
-   "data": "2026-10-28",
-   "ibov": 170999,
-   "dolar": 5.34,
-   "btc": null
-  },
-  {
-   "data": "2026-10-29",
-   "ibov": 169186.42,
-   "dolar": 5.387,
-   "btc": null
-  },
-  {
-   "data": "2026-10-30",
-   "ibov": 167921.8,
-   "dolar": 5.444,
-   "btc": 77894
-  },
-  {
-   "data": "2026-11-03",
-   "ibov": 165528.92,
-   "dolar": 5.487,
-   "btc": null
-  },
-  {
-   "data": "2026-11-04",
-   "ibov": 167563.47,
-   "dolar": 5.4518,
-   "btc": null
-  },
-  {
-   "data": "2026-11-05",
-   "ibov": 166191.45,
-   "dolar": 5.4886,
-   "btc": 75855
-  },
-  {
-   "data": "2026-11-06",
-   "ibov": 168404.68,
-   "dolar": 5.508,
-   "btc": 75637
-  },
-  {
-   "data": "2026-11-09",
-   "ibov": 171906.5,
-   "dolar": 5.5058,
-   "btc": 74800
-  },
-  {
-   "data": "2026-11-10",
-   "ibov": 170809,
-   "dolar": 5.586,
-   "btc": 73363
-  },
-  {
-   "data": "2026-11-11",
-   "ibov": 172060.43,
-   "dolar": 5.562,
-   "btc": 73745
-  },
-  {
-   "data": "2026-11-12",
-   "ibov": 170700,
-   "dolar": 5.6507,
-   "btc": 71545
-  },
-  {
-   "data": "2026-11-13",
-   "ibov": 172257,
-   "dolar": 5.6549,
-   "btc": 68469
-  },
-  {
-   "data": "2026-11-16",
-   "ibov": 169168,
-   "dolar": 5.777,
-   "btc": 64967
-  },
-  {
-   "data": "2026-11-17",
-   "ibov": 169816.64,
-   "dolar": 5.782,
-   "btc": 63716
-  },
-  {
-   "data": "2026-11-18",
-   "ibov": 167537.95,
-   "dolar": 5.8667,
-   "btc": 62450
-  },
-  {
-   "data": "2026-11-19",
-   "ibov": 166376.43,
-   "dolar": 5.934,
-   "btc": 61828
-  },
-  {
-   "data": "2026-11-23",
-   "ibov": 164796.05,
-   "dolar": 5.926,
-   "btc": 61443
-  },
-  {
-   "data": "2026-11-24",
-   "ibov": 164089.81,
-   "dolar": 5.9107,
-   "btc": 60195
-  },
-  {
-   "data": "2026-11-25",
-   "ibov": 166684.61,
-   "dolar": 5.817,
-   "btc": 60225
-  },
-  {
-   "data": "2026-11-26",
-   "ibov": 176799.84,
-   "dolar": 5.744,
-   "btc": 60734
-  },
-  {
-   "data": "2026-11-27",
-   "ibov": 176573.35,
-   "dolar": 5.5156,
-   "btc": 61095
-  }
- ],
- "fontes": [
-  {
-   "nome": "Money Times — Ibovespa fecha em queda após euforia com Trabuco (27/11)",
-   "url": "https://www.moneytimes.com.br/ibovespa-fecha-em-queda-apos-euforia-com-trabuco-na-fazenda-mas-acumula-ganhos-de-mais-de-6-na-semana-davs/"
-  },
-  {
-   "nome": "BPMoney — Ibovespa fecha em queda após perder força do efeito Trabuco (27/11)",
-   "url": "https://bpmoney.com.br/mercado/ibovespa-fecha-em-queda-apos-perder-forca-do-efeito-trabuco/"
-  },
-  {
-   "nome": "Misto Brasil — Dólar despenca 4% a R$ 5,51 (27/11)",
-   "url": "https://mistobrasil.com/2026/11/27/dolar-despenca-4-a-r-551-e-ibovespa-fecha-em-leve-alta/"
-  },
-  {
-   "nome": "A Crítica — Dólar despenca a R$ 5,51 com efeito Trabuco (27/11)",
-   "url": "https://acritica.net/economia/dolar-despenca-r-5-51-efeito-trabuco-ibovespa-devolve-ganhos-fecha-estavel/"
-  },
-  {
-   "nome": "InfoMoney — Ibovespa hoje ao vivo (27/11)",
-   "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-27112026/"
-  },
-  {
-   "nome": "Gazeta Mercantil — Juros futuros desabam com Trabuco (27/11)",
-   "url": "https://gazetamercantil.com/juros-futuros-dis-queda-trabuco-ministerio-fazenda"
-  },
-  {
-   "nome": "The Company Chronicle — S&P 500 +1,6% na sessão curta (27/11)",
-   "url": "https://thecompanychronicle.com/story/stocks-close-sp500-up-1-6-percent-nasdaq-up-2-3-percent-vix-24-half-day-november-27-2026"
-  },
-  {
-   "nome": "FinanceFeeds — Brent antes da OPEP+ (27/11)",
-   "url": "https://financefeeds.com/brent-crude-oil-price-96-30-friday-opec-plus-set-to-hold-q1-output-sunday-bull-100-bear-92-57/"
-  },
-  {
-   "nome": "FinFly — preços cripto (27/11)",
-   "url": "https://finfly.news/en/crypto/crypto-prices-2026-11-27"
-  }
- ],
- "notas": "Fechamento de 27/11: Ibovespa e dólar (Money Times, 18h31); NY no fechamento da sessão curta (13h ET, The Company Chronicle/JBizNews); Brent no fim da tarde (Misto Brasil). DIs sem taxa de fechamento confirmada: mantidas as das 9h12 (InfoMoney). Ouro, BTC, ETH e Treasury 10 anos sem dado de fechamento confiável: mantidos os da manhã. Informação para estudo, não recomendação de investimento.",
- "config": {
-  "brapi_token": "",
-  "whatsapp": "",
-  "instagram": "alcantarainvestimentos"
- },
- "juros_liquidez": {
-  "brasil": {
-   "selic": "13,75%",
-   "copom": {
-    "data": "2026-11-04",
-    "manter": 62,
-    "cortar": 28,
-    "fonte": "Termômetro do Copom (Valor Investe), 27/10"
-   },
-   "focus": [
+  "atualizado_em": "2026-11-27T18:50:00-03:00",
+  "referencia": "Fechamento de sexta, 27/11/2026",
+  "postura": {
+    "estado": "RISK-ON",
+    "positivos": 5,
+    "total": 6,
+    "desde": "2026-11-26",
+    "conviccao": "ALTA",
+    "resumo": "Postura RISK-ON, com 5 de 6 sinais positivos e convicção ALTA (RISK-ON desde 26/11). Com Luiz Carlos Trabuco confirmado como ministro da Fazenda a partir de 2027, o dólar fechou em queda de 3,97%, a R$ 5,5156 (−7,07% na semana), e os DIs longos desabaram. O Ibovespa tocou 183.625 pts, mas devolveu a alta com realização de lucros e fechou a 176.573 pts (−0,13%), ainda +6,13% na semana. Em NY, na sessão curta de Black Friday, o S&P 500 subiu 1,60% e o VIX caiu para 24,0. Único sinal negativo: o VIX segue acima de 20. O Fed deve subir os juros em 9/12."
+  },
+  "sinais": [
     {
-     "rotulo": "Hoje",
-     "selic": 13.75
+      "nome": "Ibovespa 5 pregões",
+      "valor": "+6,13%",
+      "estado": "pos",
+      "regra": "Positivo se o índice subiu nos últimos 5 pregões"
     },
     {
-     "rotulo": "Fim 2026",
-     "selic": 13.75
+      "nome": "Ibovespa 1 mês",
+      "valor": "≈ +0,49%",
+      "estado": "pos",
+      "regra": "Positivo se o índice está acima de 1 mês atrás"
     },
     {
-     "rotulo": "Fim 2027",
-     "selic": 13.0
+      "nome": "Dólar 5 pregões",
+      "valor": "−7,05%",
+      "estado": "pos",
+      "regra": "Positivo se o dólar caiu na semana (real mais forte)"
+    },
+    {
+      "nome": "DI longo na semana",
+      "valor": "−1,44 p.p.",
+      "estado": "pos",
+      "regra": "Positivo se a taxa do DI longo caiu na semana"
+    },
+    {
+      "nome": "VIX",
+      "valor": "24,0",
+      "estado": "neg",
+      "regra": "Positivo se o VIX está abaixo de 20"
+    },
+    {
+      "nome": "S&P 500 no dia",
+      "valor": "+1,60%",
+      "estado": "pos",
+      "regra": "Positivo se o S&P 500 subiu no último pregão"
     }
-   ],
-   "focus_fonte": "Focus de 23/11 (fim de 2026 e fim de 2027)",
-   "curva": {
-    "data": "27/11 às 9h12 (InfoMoney)",
-    "pontos": [
-     {
-      "v": "jan/27",
-      "t": 13.65
-     },
-     {
-      "v": "jan/28",
-      "t": 13.645
-     },
-     {
-      "v": "jan/29",
-      "t": 13.56
-     },
-     {
-      "v": "jan/31",
-      "t": 13.66
-     },
-     {
-      "v": "jan/33",
-      "t": 13.895
-     },
-     {
-      "v": "jan/35",
-      "t": 13.88
-     }
-    ]
-   },
-   "leitura": "Os DIs desabam nesta sexta com a confirmação de Trabuco na Fazenda: na abertura, jan/31 a 13,66% e jan/35 a 13,88% (−60 a −68 pb nos vértices longos), com negociação suspensa por limite de oscilação. A curva longa voltou para perto da Selic de 13,75%."
-  },
-  "eua": {
-   "fed": "3,75–4,00%",
-   "efetiva": 3.88,
-   "fedwatch": {
-    "reuniao": "dez/2026",
-    "alta": 97.8,
-    "manter": 2.2,
-    "fonte": "CME FedWatch via InfoMoney, 26/11: 97,8% de chance de alta em 9/12"
-   },
-   "curva": {
-    "data": "28/10",
-    "pontos": [
-     {
-      "v": "3m",
-      "t": 4.18
-     },
-     {
-      "v": "2a",
-      "t": 4.67
-     },
-     {
-      "v": "5a",
-      "t": 4.85
-     },
-     {
-      "v": "10a",
-      "t": 5.05
-     },
-     {
-      "v": "30a",
-      "t": 5.37
-     }
-    ]
-   },
-   "leitura": "O PCE de outubro subiu para 3,8% ao ano (núcleo 3,3%), acima do esperado no núcleo, e reforçou a alta do Fed em 9/12 (~97% no CME FedWatch em 24/11), com apostas em mais altas depois."
-  },
-  "credito_eua": {
-   "hy_oas": 3.14,
-   "data": "28/10",
-   "media": 3.21,
-   "min": 2.59,
-   "max": 4.69,
-   "periodo": "mai/2023 a out/2026",
-   "sinais": [
+  ],
+  "mercados": [
     {
-     "estado": "neutro",
-     "texto": "Spread high yield em 3,14%, perto da média recente (3,21%): o crédito médio ainda não precifica estresse."
+      "codigo": "WIN",
+      "nome": "Ibovespa",
+      "vies": "baixa",
+      "nivel": "176.573 pts",
+      "dia": -0.13,
+      "semana": 6.13,
+      "mes": 0.49,
+      "nota": "Fechou a 176.573,35 pts (−0,13%) (Money Times, BPMoney), depois de tocar a máxima de 183.625 pts (+3,86%) na abertura com a confirmação de Trabuco na Fazenda; realização de lucros à tarde. Altas: Hapvida +12,0%, Magalu +10,5%, Vamos +10,4%, MRV +9,4%, Tenda +9,2%; Petrobras (PETR4 −3,2%, PETR3 −4,1%), Suzano (−2,6%) e Vale (−2,2%) pesaram. Semana +6,13% (vs 19/11); mês = vs 27/10."
     },
     {
-     "estado": "neg",
-     "texto": "Spreads dos papéis CCC, os de pior nota, nas máximas em 4 anos: estresse concentrado nas empresas mais frágeis."
+      "codigo": "WDO",
+      "nome": "Dólar comercial",
+      "vies": "alta",
+      "nivel": "R$ 5,52",
+      "dia": -3.97,
+      "semana": -7.05,
+      "mes": 3.11,
+      "nota": "Fechou a R$ 5,5156 (−3,97%), quinta queda seguida e −7,07% na semana (Money Times, A Crítica); mínima de R$ 5,479 (−4,6%) às 10h40. A B3 ampliou só hoje o limite de baixa do DOL/WDO para −8,4%. Semana = vs 19/11; mês = vs 27/10."
     },
     {
-     "estado": "neg",
-     "texto": "High yield europeu no spread mais largo desde 2009 (29/10)."
+      "codigo": "DI F31",
+      "nome": "Juros longos",
+      "vies": "alta",
+      "nivel": "13,66%",
+      "dia": -0.68,
+      "semana": -1.44,
+      "mes": null,
+      "nota": "Jan/31 a 13,66% (−67,5 pb) às 9h12 (InfoMoney); chegou a cair 97 pb e quase todos os contratos tiveram negociação suspensa por limite; o Tesouro Direto também suspendeu negociações. As taxas fecharam em forte baixa (Money Times), sem taxas de fechamento confirmadas: mantido o dado das 9h12. Semana = vs 15,10% de 12/11."
+    },
+    {
+      "codigo": "BTC",
+      "nome": "Bitcoin",
+      "vies": "baixa",
+      "nivel": "US$ 61.095",
+      "dia": 0.73,
+      "semana": -1.19,
+      "mes": null,
+      "nota": "≈US$ 61.095 (+0,73%) no fim da manhã (Yahoo Finance); US$ 61.579 (+1,1% em 24h) pela madrugada (CoinGecko via FinFly). Vencimento de ~US$ 6,6 bi em opções de bitcoin hoje. Fear & Greed em medo extremo. Semana = vs 19/11."
     }
-   ],
-   "fonte": "ICE BofA US High Yield OAS (FRED, via MacroRadar); Seeking Alpha; Bloomberg"
+  ],
+  "fita": [
+    {
+      "nome": "IBOV",
+      "valor": "176.573",
+      "var": -0.13
+    },
+    {
+      "nome": "USD/BRL",
+      "valor": "5,52",
+      "var": -3.97
+    },
+    {
+      "nome": "S&P 500",
+      "valor": "7.297",
+      "var": 1.6
+    },
+    {
+      "nome": "NASDAQ",
+      "valor": "24.130",
+      "var": 2.3
+    },
+    {
+      "nome": "DOW",
+      "valor": "50.775",
+      "var": 1.18
+    },
+    {
+      "nome": "VIX",
+      "valor": "24,0",
+      "var": -15.1
+    },
+    {
+      "nome": "BRENT",
+      "valor": "94,87",
+      "var": -1.76
+    },
+    {
+      "nome": "OURO",
+      "valor": "≈3.666",
+      "var": 2.85
+    },
+    {
+      "nome": "BTC",
+      "valor": "61.095",
+      "var": 0.73
+    },
+    {
+      "nome": "ETH",
+      "valor": "1.738",
+      "var": 2.31
+    }
+  ],
+  "valor_justo": [
+    {
+      "titulo": "Ibovespa",
+      "rotulo": "Abaixo da média histórica",
+      "justo": "P/L 10x (média)",
+      "atual": "176.573 pts (~8,3x)",
+      "gap": -16.9,
+      "detalhe": "Referência Itaú BBA (27/10): Ibovespa a 7,9x P/L com 167.922 pts, contra média de 10 anos de 10x. Ajustado proporcionalmente ao fechamento de 27/11 (176.573 pts), ~8,3x, desconto de ~17%."
+    },
+    {
+      "titulo": "Dólar vs Focus",
+      "rotulo": "Em linha com a expectativa",
+      "justo": "R$ 5,55",
+      "atual": "R$ 5,52",
+      "gap": -0.6,
+      "detalhe": "Focus de 23/11 projeta o dólar do fim de 2026 a R$ 5,55. Com o fechamento de 27/11 a R$ 5,5156, o câmbio já está ~0,6% abaixo da projeção."
+    }
+  ],
+  "alertas": [
+    {
+      "nivel": "atencao",
+      "titulo": "Efeito Trabuco: dólar fecha em queda de 3,97% e Ibovespa devolve a alta",
+      "texto": "Com Luiz Carlos Trabuco confirmado na Fazenda a partir de 2027, o dólar fechou a R$ 5,5156 (−3,97%; −7,07% na semana) e os DIs tiveram negociação suspensa por limite (jan/31 chegou a cair 97 pb). O Ibovespa tocou 183.625 pts (+3,86%), mas fechou a 176.573 pts (−0,13%) com realização de lucros, puxado por Petrobras, Vale e Suzano. Volatilidade alta: cuidado com stops."
+    },
+    {
+      "nivel": "atencao",
+      "titulo": "NY fecha em forte alta na sessão curta; VIX cai para 24",
+      "texto": "S&P 500 +1,60% (7.297), Nasdaq +2,30% e Dow +1,18%, com o VIX em 24,0 (−15%), ainda acima de 20. Na semana, o S&P 500 subiu ~5,6%. O Brent recuou 1,76%, a US$ 94,87, antes da reunião da OPEP+ no domingo. IGP-M de novembro veio em 1,24%, acima do esperado."
+    },
+    {
+      "nivel": "atencao",
+      "titulo": "Binance segue com saques em fases após o ataque de outubro",
+      "texto": "Sem novidade hoje sobre a Binance; os saques continuam em fases após o ataque de outubro. O bitcoin segue perto de US$ 61 mil, com o Fear & Greed em medo extremo."
+    }
+  ],
+  "indicadores": [
+    {
+      "id": "selic",
+      "grupo": "Brasil",
+      "nome": "Selic",
+      "valor": "13,75%",
+      "estado": "neutro",
+      "selo": "próx. Copom 9/12",
+      "agora": "Mantida em 13,75% em 4/11; o mercado espera manutenção em 9/12. Focus de 23/11: 13,75% no fim de 2026 e 13% no fim de 2027. Luiz Carlos Trabuco aceitou ser ministro da Fazenda a partir de 2027, e os DIs longos caíram para perto da Selic.",
+      "o_que_e": "A taxa básica de juros definida pelo Copom a cada 45 dias. Serve de base para o CDI e para o custo do crédito no país.",
+      "como_ler": "Selic em queda tende a favorecer bolsa, varejo e construção. Uma pausa ou alta pressiona esses setores e fortalece a renda fixa."
+    },
+    {
+      "id": "ipca",
+      "grupo": "Brasil",
+      "nome": "IPCA 2026 (Focus)",
+      "valor": "5,15%",
+      "estado": "neg",
+      "selo": "IPCA-15 nov.: 0,22%",
+      "agora": "IPCA-15 de novembro: 0,22% (esperado 0,34%) e 4,64% em 12 meses (IBGE). O IGP-M de novembro subiu 1,24% (esperado 0,94%), com 6,26% em 12 meses (FGV). Focus de 23/11: IPCA de 2026 em 5,15% e de 2027 em 5,12%.",
+      "o_que_e": "A inflação oficial do Brasil, aqui pela mediana das projeções do Boletim Focus para o ano.",
+      "como_ler": "Projeções subindo reduzem o espaço para cortes da Selic. Acima de 4,5% o Banco Central está fora da meta."
+    },
+    {
+      "id": "curva",
+      "grupo": "Brasil",
+      "nome": "DI janeiro/2031",
+      "valor": "13,66%",
+      "estado": "neutro",
+      "selo": "−67,5 pb às 9h12",
+      "agora": "Jan/31 a 13,66% (−67,5 pb) às 9h12 (InfoMoney); chegou a cair 97 pb e quase todos os contratos tiveram negociação suspensa por limite de oscilação; o Tesouro Direto também suspendeu as negociações. As taxas fecharam em forte baixa (Money Times), mas sem taxas de fechamento confirmadas. Na semana, o jan/31 cai ~1,4 p.p.",
+      "o_que_e": "A taxa de juros que o mercado cobra para emprestar ao governo até 2031. Mede o prêmio de risco de longo prazo.",
+      "como_ler": "DI longo subindo encarece o valuation das ações, principalmente de empresas de crescimento e ligadas ao consumo. Queda costuma anteceder alta da bolsa."
+    },
+    {
+      "id": "cambio",
+      "grupo": "Brasil",
+      "nome": "Dólar comercial",
+      "valor": "R$ 5,52",
+      "estado": "neg",
+      "selo": "−3,97% no dia",
+      "agora": "Fechou a R$ 5,5156 (−3,97%), quinta queda seguida e −7,07% na semana (Money Times), com a confirmação de Trabuco na Fazenda; mínima de R$ 5,479 às 10h40. A B3 ampliou o limite de baixa do DOL/WDO para −8,4% só hoje. Focus de 23/11 projeta R$ 5,55 no fim de 2026.",
+      "o_que_e": "A cotação do dólar no mercado à vista.",
+      "como_ler": "Dólar subindo favorece exportadoras (Suzano, Embraer, petroleiras) e pressiona a inflação e as empresas endividadas em moeda estrangeira."
+    },
+    {
+      "id": "emprego",
+      "grupo": "Brasil",
+      "nome": "Desemprego (IBGE)",
+      "valor": "5,1%",
+      "estado": "pos",
+      "selo": "trimestre até out.",
+      "agora": "5,1% no trimestre até outubro, em linha com o esperado e abaixo dos 5,2% anteriores (IBGE). O mercado de trabalho segue apertado, o que sustenta o consumo, mas também a inflação de serviços.",
+      "o_que_e": "A taxa de desocupação da PNAD Contínua, em trimestre móvel.",
+      "como_ler": "Desemprego baixo é bom para a economia, mas dificulta a queda da inflação e o corte de juros."
+    },
+    {
+      "id": "fed",
+      "grupo": "EUA",
+      "nome": "Fed Funds",
+      "valor": "3,75–4,00%",
+      "estado": "neg",
+      "selo": "97,8% de alta em dez.",
+      "agora": "O CME FedWatch mostra 97,8% de chance de alta de 0,25 p.p. em 9/12, para 4,00–4,25% (InfoMoney, 26/11). O PCE de outubro (3,8%, núcleo 3,3%) reforçou as apostas em mais altas. NY fechou em forte alta na sessão curta de Black Friday.",
+      "o_que_e": "A taxa básica de juros dos EUA, definida pelo Fomc.",
+      "como_ler": "Juros altos nos EUA atraem capital para lá e tendem a fortalecer o dólar contra moedas emergentes como o real."
+    },
+    {
+      "id": "pce",
+      "grupo": "EUA",
+      "nome": "PCE (set.)",
+      "valor": "3,8% a/a",
+      "estado": "neg",
+      "selo": "núcleo 3,3%",
+      "agora": "PCE de outubro: +0,3% no mês e 3,8% em 12 meses (de 3,6%), em linha; o núcleo subiu 0,3% e foi a 3,3% (esperado 3,2%; setembro 3,1%). O PIB do 3º tri foi revisado para +4,3% anualizado (Stocktwits, Exame).",
+      "o_que_e": "A medida de inflação preferida do Fed, baseada nos gastos de consumo.",
+      "como_ler": "PCE subindo aumenta a chance de alta de juros nos EUA. Dados abaixo do esperado aliviam os mercados emergentes."
+    },
+    {
+      "id": "treasury",
+      "grupo": "EUA",
+      "nome": "Treasury 10 anos",
+      "valor": "≈4,84%",
+      "estado": "neg",
+      "selo": "manhã",
+      "agora": "O 10 anos caiu para perto de 4,84% pela manhã (Yahoo Finance), contra ~4,90% na quarta; o painel do Yahoo mostra 4,906%, sem horário. NY tem sessão curta hoje (Black Friday).",
+      "o_que_e": "O rendimento do título de 10 anos do governo americano, referência global de juros.",
+      "como_ler": "Acima de 4,5% os juros pesam sobre as ações no mundo todo. Quedas costumam aliviar a bolsa brasileira e o real."
+    },
+    {
+      "id": "vix",
+      "grupo": "Global",
+      "nome": "VIX",
+      "valor": "24,0",
+      "estado": "neg",
+      "selo": "−15% hoje",
+      "agora": "24,01 (−4,28 pts, ~−15%) no fechamento da sessão curta de Black Friday, com NY em forte alta (The Company Chronicle). Segue acima de 20, ainda em zona de estresse.",
+      "o_que_e": "O índice de volatilidade implícita do S&P 500, conhecido como o índice do medo.",
+      "como_ler": "Abaixo de 15 indica calma, entre 15 e 20 é normal, e acima de 20 o mercado está estressado. Picos costumam vir com fuga de emergentes."
+    },
+    {
+      "id": "brent",
+      "grupo": "Global",
+      "nome": "Petróleo Brent",
+      "valor": "US$ 94,87",
+      "estado": "neutro",
+      "selo": "−1,76% no dia",
+      "agora": "Brent a US$ 94,87 (−1,76%) no fim da tarde (Misto Brasil), devolvendo parte da alta de três dias; ainda sobe ~4% na semana. A OPEP+ se reúne no domingo (29/11) e deve manter as metas de produção no 1º tri de 2027 (FinanceFeeds).",
+      "o_que_e": "A referência internacional de preço do petróleo.",
+      "como_ler": "Brent alto favorece PETR4, PRIO3 e BRAV3, mas pressiona a inflação e os custos de aéreas e logística."
+    },
+    {
+      "id": "ouro",
+      "grupo": "Global",
+      "nome": "Ouro",
+      "valor": "≈US$ 3.666",
+      "estado": "neutro",
+      "selo": "+2,85% hoje",
+      "agora": "Ouro a US$ 3.666 (+2,85%) no fim da manhã (Yahoo Finance); Investing mostra US$ 3.630 (+2,67%).",
+      "o_que_e": "O preço da onça-troy de ouro.",
+      "como_ler": "Ouro subindo sinaliza busca por proteção. Quedas fortes junto com bolsas podem indicar venda forçada para cobrir perdas."
+    }
+  ],
+  "cripto": {
+    "itens": [
+      {
+        "nome": "BTC",
+        "valor": "US$ 61.095",
+        "var": 0.73,
+        "nota": "≈US$ 61.095 (+0,73%) no fim da manhã de 27/11 (Yahoo Finance); US$ 61.579 (+1,13% em 24h) pela madrugada (CoinGecko via FinFly). Vencimento de ~US$ 6,6 bi em opções hoje. Fear & Greed em medo extremo. A Binance segue com saques em fases após o ataque de outubro."
+      },
+      {
+        "nome": "ETH",
+        "valor": "US$ 1.738",
+        "var": 2.31,
+        "nota": "≈US$ 1.738 (+2,31% em 24h) em 27/11 (CoinGecko via FinFly). BNB a US$ 565 (+1%) e Solana a US$ 73 (+2,6%)."
+      }
+    ]
   },
-  "liquidez": {
-   "m2_global": 103.66,
-   "m2_data": "ago/2026",
-   "m2_nota": "Recorde. Subiu cerca de US$ 1 tri em agosto, 10º mês seguido de alta. Soma do M2 de EUA, Zona do Euro, Japão e China.",
-   "m2_fonte": "MacroMicro, via CoinGabbar (28/09)",
-   "fed_ativos": 6745.6,
-   "tga": 1015.6,
-   "rrp": 325.8,
-   "reservas": 2895.2,
-   "fed_data": "28/10",
-   "fed_semana": -8.0,
-   "fed_ano": 158.6,
-   "fed_fonte": "Federal Reserve, H.4.1 de 28/10",
-   "leitura": "Liquidez global em recorde costuma sustentar ativos de risco e cripto com defasagem. No curto prazo, o TGA acima de US$ 1 tri drena reservas do sistema nos EUA."
-  }
- },
- "cursos": {
-  "titulo": "Cursos e e-books",
-  "intro": "Coleção Alcantara de Educação Financeira, por Kaynander C. Alcantara: sete níveis, do orçamento às criptomoedas, em PDF com pagamento por Pix ou cartão (versões em inglês e espanhol na Hotmart). Conteúdo educativo; não é recomendação de investimento.",
-  "itens": [
-   {
-    "tipo": "Coleção completa",
-    "titulo": "7 e-books · do orçamento às criptomoedas",
-    "descricao": "A trilha inteira da Coleção Alcantara de Educação Financeira. Os 7 avulsos somam R$ 189.",
-    "status": "disponivel",
-    "preco": "R$ 99",
-    "link": "https://pay.kiwify.com.br/oFHy0ir"
-   },
-   {
-    "tipo": "E-book · Nível 1",
-    "titulo": "Dominando suas Finanças",
-    "descricao": "Orçamento, reserva de emergência e primeiros investimentos.",
-    "status": "disponivel",
-    "preco": "R$ 27",
-    "link": "https://pay.kiwify.com.br/9o6BQVf"
-   },
-   {
-    "tipo": "E-book · Nível 2",
-    "titulo": "Guia Prático da Independência Financeira",
-    "descricao": "Mentalidade, renda passiva, dívidas e o seu número da independência.",
-    "status": "disponivel",
-    "preco": "R$ 27",
-    "link": "https://pay.kiwify.com.br/eYUJ5rg"
-   },
-   {
-    "tipo": "E-book · Nível 3",
-    "titulo": "Investindo do Zero",
-    "descricao": "Conta, corretora e primeira aplicação, passo a passo.",
-    "status": "disponivel",
-    "preco": "R$ 27",
-    "link": "https://pay.kiwify.com.br/OaGNlC9"
-   },
-   {
-    "tipo": "E-book · Nível 4",
-    "titulo": "Multiplicando Patrimônio",
-    "descricao": "Juros compostos, carteira diversificada e estratégias de longo prazo.",
-    "status": "disponivel",
-    "preco": "R$ 27",
-    "link": "https://pay.kiwify.com.br/7nSZTBd"
-   },
-   {
-    "tipo": "E-book · Nível 5",
-    "titulo": "Renda Fixa ou Variável",
-    "descricao": "Como escolher entre segurança e potencial de retorno.",
-    "status": "disponivel",
-    "preco": "R$ 27",
-    "link": "https://pay.kiwify.com.br/LTx0Dfr"
-   },
-   {
-    "tipo": "E-book · Nível 6",
-    "titulo": "Diversificação de Investimentos",
-    "descricao": "Como distribuir o patrimônio e reduzir riscos.",
-    "status": "disponivel",
-    "preco": "R$ 27",
-    "link": "https://pay.kiwify.com.br/aZMMO9B"
-   },
-   {
-    "tipo": "E-book · Nível 7",
-    "titulo": "Criptomoedas",
-    "descricao": "Entender, comprar, guardar e declarar ativos digitais.",
-    "status": "disponivel",
-    "preco": "R$ 27",
-    "link": "https://pay.kiwify.com.br/NRQOXMy"
-   },
-   {
-    "tipo": "E-book",
-    "titulo": "Dólar e câmbio para empresas",
-    "descricao": "Como funciona o câmbio, o que encarece a operação e quando faz sentido usar OTC.",
-    "status": "em_breve",
-    "preco": "",
-    "link": ""
-   },
-   {
-    "tipo": "Curso",
-    "titulo": "Lendo o mercado com o Radar",
-    "descricao": "Postura do dia, curva de juros, liquidez e crédito: como cada indicador do Radar se encaixa.",
-    "status": "em_breve",
-    "preco": "",
-    "link": ""
-   }
+  "setores": {
+    "periodo": "27/11/2026 (fechamento)",
+    "altas": [
+      {
+        "ticker": "HAPV3",
+        "var": 12.0
+      },
+      {
+        "ticker": "MGLU3",
+        "var": 10.47
+      },
+      {
+        "ticker": "VAMO3",
+        "var": 10.36
+      },
+      {
+        "ticker": "MRVE3",
+        "var": 9.38
+      },
+      {
+        "ticker": "TEND3",
+        "var": 9.15
+      }
+    ],
+    "baixas": [
+      {
+        "ticker": "PETR3",
+        "var": -4.11
+      },
+      {
+        "ticker": "PETR4",
+        "var": -3.17
+      },
+      {
+        "ticker": "SUZB3",
+        "var": -2.57
+      },
+      {
+        "ticker": "VALE3",
+        "var": -2.21
+      }
+    ],
+    "leitura": "Fechamento (Misto Brasil): varejo, construção e saúde, sensíveis a juros, dispararam com a queda dos DIs; bancos (BTG +4,45%, BB +3,39%) também subiram. Petrobras caiu com a compra de participação em bloco na Bacia de Campos e o Brent em baixa; Vale e Suzano sofreram com o real forte (BPMoney)."
+  },
+  "agenda": [
+    {
+      "data": "2026-11-29",
+      "hora": "—",
+      "evento": "Reunião da OPEP+ sobre a produção de 2027",
+      "peso": "medio"
+    },
+    {
+      "data": "2026-11-30",
+      "hora": "08:25",
+      "evento": "Boletim Focus (BC)",
+      "peso": "medio"
+    },
+    {
+      "data": "2026-12-09",
+      "hora": "—",
+      "evento": "Decisões de juros do Fed e do Copom",
+      "peso": "alto"
+    }
+  ],
+  "historico": [
+    {
+      "data": "2026-09-30",
+      "ibov": 186340.46,
+      "dolar": 5.172,
+      "btc": 83342
+    },
+    {
+      "data": "2026-10-23",
+      "ibov": 205082.56,
+      "dolar": 4.993,
+      "btc": null
+    },
+    {
+      "data": "2026-10-26",
+      "ibov": 176611,
+      "dolar": 5.407,
+      "btc": null
+    },
+    {
+      "data": "2026-10-27",
+      "ibov": 175710.05,
+      "dolar": 5.349,
+      "btc": null
+    },
+    {
+      "data": "2026-10-28",
+      "ibov": 170999,
+      "dolar": 5.34,
+      "btc": null
+    },
+    {
+      "data": "2026-10-29",
+      "ibov": 169186.42,
+      "dolar": 5.387,
+      "btc": null
+    },
+    {
+      "data": "2026-10-30",
+      "ibov": 167921.8,
+      "dolar": 5.444,
+      "btc": 77894
+    },
+    {
+      "data": "2026-11-03",
+      "ibov": 165528.92,
+      "dolar": 5.487,
+      "btc": null
+    },
+    {
+      "data": "2026-11-04",
+      "ibov": 167563.47,
+      "dolar": 5.4518,
+      "btc": null
+    },
+    {
+      "data": "2026-11-05",
+      "ibov": 166191.45,
+      "dolar": 5.4886,
+      "btc": 75855
+    },
+    {
+      "data": "2026-11-06",
+      "ibov": 168404.68,
+      "dolar": 5.508,
+      "btc": 75637
+    },
+    {
+      "data": "2026-11-09",
+      "ibov": 171906.5,
+      "dolar": 5.5058,
+      "btc": 74800
+    },
+    {
+      "data": "2026-11-10",
+      "ibov": 170809,
+      "dolar": 5.586,
+      "btc": 73363
+    },
+    {
+      "data": "2026-11-11",
+      "ibov": 172060.43,
+      "dolar": 5.562,
+      "btc": 73745
+    },
+    {
+      "data": "2026-11-12",
+      "ibov": 170700,
+      "dolar": 5.6507,
+      "btc": 71545
+    },
+    {
+      "data": "2026-11-13",
+      "ibov": 172257,
+      "dolar": 5.6549,
+      "btc": 68469
+    },
+    {
+      "data": "2026-11-16",
+      "ibov": 169168,
+      "dolar": 5.777,
+      "btc": 64967
+    },
+    {
+      "data": "2026-11-17",
+      "ibov": 169816.64,
+      "dolar": 5.782,
+      "btc": 63716
+    },
+    {
+      "data": "2026-11-18",
+      "ibov": 167537.95,
+      "dolar": 5.8667,
+      "btc": 62450
+    },
+    {
+      "data": "2026-11-19",
+      "ibov": 166376.43,
+      "dolar": 5.934,
+      "btc": 61828
+    },
+    {
+      "data": "2026-11-23",
+      "ibov": 164796.05,
+      "dolar": 5.926,
+      "btc": 61443
+    },
+    {
+      "data": "2026-11-24",
+      "ibov": 164089.81,
+      "dolar": 5.9107,
+      "btc": 60195
+    },
+    {
+      "data": "2026-11-25",
+      "ibov": 166684.61,
+      "dolar": 5.817,
+      "btc": 60225
+    },
+    {
+      "data": "2026-11-26",
+      "ibov": 176799.84,
+      "dolar": 5.744,
+      "btc": 60734
+    },
+    {
+      "data": "2026-11-27",
+      "ibov": 176573.35,
+      "dolar": 5.5156,
+      "btc": 61095
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "Money Times — Ibovespa fecha em queda após euforia com Trabuco (27/11)",
+      "url": "https://www.moneytimes.com.br/ibovespa-fecha-em-queda-apos-euforia-com-trabuco-na-fazenda-mas-acumula-ganhos-de-mais-de-6-na-semana-davs/"
+    },
+    {
+      "nome": "BPMoney — Ibovespa fecha em queda após perder força do efeito Trabuco (27/11)",
+      "url": "https://bpmoney.com.br/mercado/ibovespa-fecha-em-queda-apos-perder-forca-do-efeito-trabuco/"
+    },
+    {
+      "nome": "Misto Brasil — Dólar despenca 4% a R$ 5,51 (27/11)",
+      "url": "https://mistobrasil.com/2026/11/27/dolar-despenca-4-a-r-551-e-ibovespa-fecha-em-leve-alta/"
+    },
+    {
+      "nome": "A Crítica — Dólar despenca a R$ 5,51 com efeito Trabuco (27/11)",
+      "url": "https://acritica.net/economia/dolar-despenca-r-5-51-efeito-trabuco-ibovespa-devolve-ganhos-fecha-estavel/"
+    },
+    {
+      "nome": "InfoMoney — Ibovespa hoje ao vivo (27/11)",
+      "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-27112026/"
+    },
+    {
+      "nome": "Gazeta Mercantil — Juros futuros desabam com Trabuco (27/11)",
+      "url": "https://gazetamercantil.com/juros-futuros-dis-queda-trabuco-ministerio-fazenda"
+    },
+    {
+      "nome": "The Company Chronicle — S&P 500 +1,6% na sessão curta (27/11)",
+      "url": "https://thecompanychronicle.com/story/stocks-close-sp500-up-1-6-percent-nasdaq-up-2-3-percent-vix-24-half-day-november-27-2026"
+    },
+    {
+      "nome": "FinanceFeeds — Brent antes da OPEP+ (27/11)",
+      "url": "https://financefeeds.com/brent-crude-oil-price-96-30-friday-opec-plus-set-to-hold-q1-output-sunday-bull-100-bear-92-57/"
+    },
+    {
+      "nome": "FinFly — preços cripto (27/11)",
+      "url": "https://finfly.news/en/crypto/crypto-prices-2026-11-27"
+    }
+  ],
+  "notas": "Fechamento de 27/11: Ibovespa e dólar (Money Times, 18h31); NY no fechamento da sessão curta (13h ET, The Company Chronicle/JBizNews); Brent no fim da tarde (Misto Brasil). DIs sem taxa de fechamento confirmada: mantidas as das 9h12 (InfoMoney). Ouro, BTC, ETH e Treasury 10 anos sem dado de fechamento confiável: mantidos os da manhã. Informação para estudo, não recomendação de investimento.",
+  "config": {
+    "brapi_token": "",
+    "whatsapp": "",
+    "instagram": "alcantarainvestimentos"
+  },
+  "juros_liquidez": {
+    "brasil": {
+      "selic": "13,75%",
+      "copom": {
+        "data": "2026-11-04",
+        "manter": 62,
+        "cortar": 28,
+        "fonte": "Termômetro do Copom (Valor Investe), 27/10"
+      },
+      "focus": [
+        {
+          "rotulo": "Hoje",
+          "selic": 13.75
+        },
+        {
+          "rotulo": "Fim 2026",
+          "selic": 13.75
+        },
+        {
+          "rotulo": "Fim 2027",
+          "selic": 13.0
+        }
+      ],
+      "focus_fonte": "Focus de 23/11 (fim de 2026 e fim de 2027)",
+      "curva": {
+        "data": "27/11 às 9h12 (InfoMoney)",
+        "pontos": [
+          {
+            "v": "jan/27",
+            "t": 13.65
+          },
+          {
+            "v": "jan/28",
+            "t": 13.645
+          },
+          {
+            "v": "jan/29",
+            "t": 13.56
+          },
+          {
+            "v": "jan/31",
+            "t": 13.66
+          },
+          {
+            "v": "jan/33",
+            "t": 13.895
+          },
+          {
+            "v": "jan/35",
+            "t": 13.88
+          }
+        ]
+      },
+      "leitura": "Os DIs desabam nesta sexta com a confirmação de Trabuco na Fazenda: na abertura, jan/31 a 13,66% e jan/35 a 13,88% (−60 a −68 pb nos vértices longos), com negociação suspensa por limite de oscilação. A curva longa voltou para perto da Selic de 13,75%."
+    },
+    "eua": {
+      "fed": "3,75–4,00%",
+      "efetiva": 3.88,
+      "fedwatch": {
+        "reuniao": "dez/2026",
+        "alta": 97.8,
+        "manter": 2.2,
+        "fonte": "CME FedWatch via InfoMoney, 26/11: 97,8% de chance de alta em 9/12"
+      },
+      "curva": {
+        "data": "28/10",
+        "pontos": [
+          {
+            "v": "3m",
+            "t": 4.18
+          },
+          {
+            "v": "2a",
+            "t": 4.67
+          },
+          {
+            "v": "5a",
+            "t": 4.85
+          },
+          {
+            "v": "10a",
+            "t": 5.05
+          },
+          {
+            "v": "30a",
+            "t": 5.37
+          }
+        ]
+      },
+      "leitura": "O PCE de outubro subiu para 3,8% ao ano (núcleo 3,3%), acima do esperado no núcleo, e reforçou a alta do Fed em 9/12 (~97% no CME FedWatch em 24/11), com apostas em mais altas depois."
+    },
+    "credito_eua": {
+      "hy_oas": 3.14,
+      "data": "28/10",
+      "media": 3.21,
+      "min": 2.59,
+      "max": 4.69,
+      "periodo": "mai/2023 a out/2026",
+      "sinais": [
+        {
+          "estado": "neutro",
+          "texto": "Spread high yield em 3,14%, perto da média recente (3,21%): o crédito médio ainda não precifica estresse."
+        },
+        {
+          "estado": "neg",
+          "texto": "Spreads dos papéis CCC, os de pior nota, nas máximas em 4 anos: estresse concentrado nas empresas mais frágeis."
+        },
+        {
+          "estado": "neg",
+          "texto": "High yield europeu no spread mais largo desde 2009 (29/10)."
+        }
+      ],
+      "fonte": "ICE BofA US High Yield OAS (FRED, via MacroRadar); Seeking Alpha; Bloomberg"
+    },
+    "liquidez": {
+      "m2_global": 103.66,
+      "m2_data": "ago/2026",
+      "m2_nota": "Recorde. Subiu cerca de US$ 1 tri em agosto, 10º mês seguido de alta. Soma do M2 de EUA, Zona do Euro, Japão e China.",
+      "m2_fonte": "MacroMicro, via CoinGabbar (28/09)",
+      "fed_ativos": 6745.6,
+      "tga": 1015.6,
+      "rrp": 325.8,
+      "reservas": 2895.2,
+      "fed_data": "28/10",
+      "fed_semana": -8.0,
+      "fed_ano": 158.6,
+      "fed_fonte": "Federal Reserve, H.4.1 de 28/10",
+      "leitura": "Liquidez global em recorde costuma sustentar ativos de risco e cripto com defasagem. No curto prazo, o TGA acima de US$ 1 tri drena reservas do sistema nos EUA."
+    }
+  },
+  "cursos": {
+    "titulo": "Cursos e e-books",
+    "intro": "Coleção Alcantara de Educação Financeira, por Kaynander C. Alcantara: sete níveis, do orçamento às criptomoedas, em PDF com pagamento por Pix ou cartão (versões em inglês e espanhol na Hotmart). Conteúdo educativo; não é recomendação de investimento.",
+    "itens": [
+      {
+        "tipo": "Coleção completa",
+        "titulo": "7 e-books · do orçamento às criptomoedas",
+        "descricao": "A trilha inteira da Coleção Alcantara de Educação Financeira. Os 7 avulsos somam R$ 189.",
+        "status": "disponivel",
+        "preco": "R$ 99",
+        "link": "https://pay.kiwify.com.br/oFHy0ir"
+      },
+      {
+        "tipo": "E-book · Nível 1",
+        "titulo": "Dominando suas Finanças",
+        "descricao": "Orçamento, reserva de emergência e primeiros investimentos.",
+        "status": "disponivel",
+        "preco": "R$ 27",
+        "link": "https://pay.kiwify.com.br/9o6BQVf"
+      },
+      {
+        "tipo": "E-book · Nível 2",
+        "titulo": "Guia Prático da Independência Financeira",
+        "descricao": "Mentalidade, renda passiva, dívidas e o seu número da independência.",
+        "status": "disponivel",
+        "preco": "R$ 27",
+        "link": "https://pay.kiwify.com.br/eYUJ5rg"
+      },
+      {
+        "tipo": "E-book · Nível 3",
+        "titulo": "Investindo do Zero",
+        "descricao": "Conta, corretora e primeira aplicação, passo a passo.",
+        "status": "disponivel",
+        "preco": "R$ 27",
+        "link": "https://pay.kiwify.com.br/OaGNlC9"
+      },
+      {
+        "tipo": "E-book · Nível 4",
+        "titulo": "Multiplicando Patrimônio",
+        "descricao": "Juros compostos, carteira diversificada e estratégias de longo prazo.",
+        "status": "disponivel",
+        "preco": "R$ 27",
+        "link": "https://pay.kiwify.com.br/7nSZTBd"
+      },
+      {
+        "tipo": "E-book · Nível 5",
+        "titulo": "Renda Fixa ou Variável",
+        "descricao": "Como escolher entre segurança e potencial de retorno.",
+        "status": "disponivel",
+        "preco": "R$ 27",
+        "link": "https://pay.kiwify.com.br/LTx0Dfr"
+      },
+      {
+        "tipo": "E-book · Nível 6",
+        "titulo": "Diversificação de Investimentos",
+        "descricao": "Como distribuir o patrimônio e reduzir riscos.",
+        "status": "disponivel",
+        "preco": "R$ 27",
+        "link": "https://pay.kiwify.com.br/aZMMO9B"
+      },
+      {
+        "tipo": "E-book · Nível 7",
+        "titulo": "Criptomoedas",
+        "descricao": "Entender, comprar, guardar e declarar ativos digitais.",
+        "status": "disponivel",
+        "preco": "R$ 27",
+        "link": "https://pay.kiwify.com.br/NRQOXMy"
+      },
+      {
+        "tipo": "E-book",
+        "titulo": "Dólar e câmbio para empresas",
+        "descricao": "Como funciona o câmbio, o que encarece a operação e quando faz sentido usar OTC.",
+        "status": "em_breve",
+        "preco": "",
+        "link": ""
+      },
+      {
+        "tipo": "Curso",
+        "titulo": "Lendo o mercado com o Radar",
+        "descricao": "Postura do dia, curva de juros, liquidez e crédito: como cada indicador do Radar se encaixa.",
+        "status": "em_breve",
+        "preco": "",
+        "link": ""
+      }
+    ]
+  },
+  "noticias_radar": [
+    {
+      "cat": "cripto",
+      "title": "Musk diz ter ouvido que um laboratório de IA quebrou o RSA de 2.048 bits (criptografia de bancos e e-mail) — sem prova: nenhum lab confirmou e o recorde com IA é de 896 bits",
+      "link": "https://tickernews.co/elon-musks-rumours-about-ai-lab-cracking-rsa-2048-remain-unproven/",
+      "src": "Ticker News / X (Elon Musk)",
+      "t": "2026-11-29T21:12:00-03:00",
+      "score": 4,
+      "viral": true
+    },
+    {
+      "cat": "cripto",
+      "title": "Medo extremo chega a 17 dias seguidos: índice cai a 11 e bitcoin acumula queda de até 26% em novembro",
+      "link": "https://news.bitcoin.com/market-updates/crypto-fear-and-greed-index-hits-11-as-extreme-fear-enters-17th-straight-day/",
+      "src": "Bitcoin.com",
+      "t": "2026-11-29T14:30:24-05:00",
+      "score": 3
+    },
+    {
+      "cat": "acoes",
+      "title": "Dois petroleiros, um deles superpetroleiro, batem em minas e pegam fogo em Hormuz; houthis ameaçam portos sauditas",
+      "link": "https://gulfnews.com/uae/middle-east-war-5-things-uae-residents-need-to-know-today-nov-29-2026-1.500765207",
+      "src": "Gulf News",
+      "t": "2026-11-29T20:08:00+04:00",
+      "score": 4,
+      "viral": true
+    },
+    {
+      "cat": "acoes",
+      "title": "Opep+ vai manter cotas de produção de petróleo congeladas no 1º trimestre de 2027, dizem delegados",
+      "link": "https://bloomberg.com/news/articles/2026-11-29/opec-to-keep-output-quotas-flat-in-first-quarter-delegates-say",
+      "src": "Bloomberg",
+      "t": "2026-11-29T12:00:00+00:00",
+      "score": 2
+    },
+    {
+      "cat": "cripto",
+      "title": "ETFs de bitcoin nos EUA perdem recorde de US$ 5,78 bi em novembro; 8 pregões seguidos de saídas e BTC abaixo de US$ 60 mil",
+      "link": "https://ceoeconomy.com/article/bitcoin-etf-record-november-outflows-eight-day-streak",
+      "src": "CEO Economy",
+      "t": "2026-11-29T06:02:00-05:00",
+      "score": 3
+    },
+    {
+      "cat": "cripto",
+      "title": "Cryptio manda clientes revogarem todas as chaves de API após invasor tentar mover ativos; novembro já soma US$ 100 mi em hacks",
+      "link": "https://cryptoticker.io/en/cryptio-hack-exchange-api-keys-crypto-tools/",
+      "src": "CryptoTicker",
+      "t": "2026-11-29T07:23:19+00:00",
+      "score": 3
+    },
+    {
+      "cat": "cripto",
+      "title": "Hackers da Liquid Network movem 598,5 BTC (US$ 35,5 mi) após meses parados; ataque de setembro levou US$ 320 mi",
+      "link": "https://news.bitcoin.com/crypto-news/liquid-network-hackers-move-598-5-btc-after-months-of-dormancy/",
+      "src": "Bitcoin.com",
+      "t": "2026-11-28T14:45:04-05:00",
+      "score": 3
+    },
+    {
+      "cat": "acoes",
+      "title": "Dólar tem a maior queda semanal desde 2008: -6,6% com efeito Trabuco; Ibovespa salta 6,1% e Embraer afunda 7,5%",
+      "link": "https://www.moneytimes.com.br/efeito-trabuco-dolar-em-queda-e-acao-disparando-33-os-destaques-do-ibovespa-na-semana-jcav/",
+      "src": "Money Times",
+      "t": "2026-11-28T10:22:00-03:00",
+      "score": 4,
+      "viral": true
+    },
+    {
+      "cat": "cripto",
+      "title": "Hacker drena 201 mi de tokens ATOS da ponte da Atoshi após phishing; token desaba 79% e negociação é suspensa",
+      "link": "https://crypto.news/atoshi-bridge-exploit-201-million-atos/",
+      "src": "crypto.news",
+      "t": "2026-11-28T10:09:47+00:00",
+      "score": 2
+    },
+    {
+      "cat": "cripto",
+      "title": "Token WLFI da família Trump desaba mais de 50% a mínima histórica; stablecoin USD1 cai a US$ 0,94",
+      "link": "https://www.coindesk.com/markets/2026/11/28/trump-linked-crypto-token-wlfi-plunges-over-50",
+      "src": "CoinDesk",
+      "t": "2026-11-28T04:32:51-05:00",
+      "score": 5,
+      "viral": true
+    },
+    {
+      "cat": "cripto",
+      "title": "Coreia do Norte lava o roubo de US$ 6,3 bi da Binance por serviços cripto pouco conhecidos, dizem pesquisadores",
+      "link": "https://japantimes.co.jp/business/2026/11/28/tech/north-korea-money-laundering-binance",
+      "src": "Reuters/Japan Times",
+      "t": "2026-11-28T09:00:00+00:00",
+      "score": 4,
+      "viral": true
+    },
+    {
+      "cat": "cripto",
+      "title": "Bitcoin perde os US$ 60 mil mesmo com Wall Street na melhor semana em mais de um ano; ETFs somam US$ 5,4 bi de saques em novembro",
+      "link": "https://www.fool.com/coverage/stock-market-today/2026/11/27/crypto-market-today-nov-27-bitcoin-falls-below-usd60-000-as-crypto-markets-struggle-despite-wall-street-s-biggest-rally-in-over-a-year/",
+      "src": "Motley Fool",
+      "t": "2026-11-27T17:13:00-05:00",
+      "score": 3
+    },
+    {
+      "cat": "acoes",
+      "title": "Efeito Trabuco: dólar desaba 3,97% e fecha a R$ 5,51; Ibovespa encerra o dia perto dos 177 mil pontos",
+      "link": "https://www.band.com.br/economia/dolar-fecha-a-r-551-com-efeito-trabuco-e-ibovespa-vai-aos-177-mil-pts",
+      "src": "Band",
+      "t": "2026-11-27T17:45:00-03:00",
+      "score": 4
+    },
+    {
+      "cat": "acoes",
+      "title": "Trabuco aceita a Fazenda e dólar despenca mais de 3%, a R$ 5,54; Ibovespa disparou 6,07% na véspera",
+      "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-27112026/",
+      "src": "InfoMoney",
+      "t": "2026-11-27T09:24:00-03:00",
+      "score": 5,
+      "viral": true
+    },
+    {
+      "cat": "cripto",
+      "title": "Binance libera saques de vez um mês após hack de US$ 6,3 bi; algumas redes ainda seguem pausadas",
+      "link": "https://finance.yahoo.com/markets/crypto/articles/binance-lifts-withdrawal-suspension-6-101518918.html",
+      "src": "Unchained/Yahoo Finance",
+      "t": "2026-11-27T07:15:00-03:00",
+      "score": 3
+    },
+    {
+      "cat": "cripto",
+      "title": "Bitcoin volta a US$ 61 mil após mínima de 2 anos em US$ 57 mil e mira 1ª alta semanal em 8 semanas",
+      "link": "https://www.analyticsinsight.net/news/bitcoin-recovers-above-usd-61400-eyes-first-weekly-gain-in-eight-weeks-as-crypto-markets-rebound",
+      "src": "Analytics Insight",
+      "t": "2026-11-27T09:00:00+05:30",
+      "score": 2
+    }
+  ],
+  "incidentes": [
+    "Câmara aprova ajuste fiscal sem alterações (vai à sanção); dólar recua quase 2% e Ibovespa sobe cerca de 1% na manhã de 24/11",
+    {
+      "id": "fictor-operacao-2026-11-26",
+      "tipo": "escandalo",
+      "plataforma": "Grupo Fictor",
+      "titulo": "Operação mira o Grupo Fictor, que tentou comprar o Master: buscas contra CEO e sócios e bloqueio de até R$ 4,3 bi por suspeita de fraude financeira",
+      "status": "aberto",
+      "t_detectado": "2026-11-26T13:45:00-03:00",
+      "t_atualizado": "2026-11-26T13:45:00-03:00",
+      "fontes": [
+        "https://www.metropoles.com/sao-paulo/grupo-fictor-e-alvo-de-operacao-da-policia-de-sp-contra-fraude-financeira",
+        "https://www.otempo.com.br/politica/judiciario/2026/11/26/ceo-do-grupo-fictor-que-tentou-comprar-o-master-e-alvo-de-buscas-e-bloqueio-de-ate-r-4-3-bilhoes",
+        "https://www.correiobraziliense.com.br/brasil/2026/11/7544729-ceo-da-fictor-e-alvo-de-operacao-da-pf-contra-fraudes-na-caixa.html"
+      ],
+      "nota": "Confirmado: buscas e bloqueio determinados. Não confirmado: culpa dos investigados; não há condenação."
+    },
+    {
+      "id": "virada-nasdaq-asia-2026-11-24",
+      "tipo": "virada",
+      "plataforma": "Nasdaq, Nvidia, Taiwan, Kospi",
+      "titulo": "Mercado vira: Nasdaq +6,5% e S&P 500 +4,7% em Nova York; Taiwan sobe 9% e Kospi 6,5% na Ásia com a volta de Huang à Nvidia",
+      "status": "aberto",
+      "t_detectado": "2026-11-24T08:45:00-03:00",
+      "t_atualizado": "2026-11-24T08:45:00-03:00",
+      "fontes": [
+        "https://www.ksat.com/business/2026/11/24/asian-stocks-rally-after-wall-street-rebound-as-jensen-huang-returns-as-nvidias-ceo/"
+      ]
+    },
+    {
+      "id": "nvidia-gentlemen-ransomware-2026-11-23",
+      "tipo": "anomalia",
+      "plataforma": "Nvidia",
+      "titulo": "Grupo de ransomware The Gentlemen lista a Nvidia em seu site com contagem de 10 dias; Nvidia investiga possível incidente ligado a terceiros",
+      "status": "aberto",
+      "t_detectado": "2026-11-23T20:40:00-03:00",
+      "t_atualizado": "2026-11-23T20:40:00-03:00",
+      "fontes": [
+        "https://www.bleepingcomputer.com/news/security/nvidia-investigating-gentlemen-ransomware-breach-claims/",
+        "https://securityweek.com/nvidia-responds-to-gentlemen-ransomware-claim",
+        "https://olhardigital.com.br/2026/11/23/seguranca/nvidia-investiga-possivel-vazamento-de-dados-apos-ameaca-de-grupo-hacker",
+        "https://timesbrasil.com.br/brasil/grupo-hacker-ameaca-divulgar-supostos-dados-da-nvidia-em-10-dias-empresa-ainda-nao-se-pronunciou/"
+      ],
+      "nota": "Confirmado: o grupo reivindica o ataque e a Nvidia diz investigar. Não confirmado: invasão, volume e tipo de dados; nenhuma prova foi publicada até agora."
+    },
+    {
+      "id": "dolar-r6-2026-11-23",
+      "tipo": "mercado_cambio",
+      "plataforma": "Dólar / Ibovespa",
+      "titulo": "Dólar bate R$ 6 pela primeira vez desde abril de 2025 com foco na votação do ajuste fiscal na Câmara; Ibovespa abre em queda e dólar recua depois da máxima",
+      "status": "aberto",
+      "t_detectado": "2026-11-23T12:45:00-03:00",
+      "t_atualizado": "2026-11-23T12:45:00-03:00",
+      "fontes": [
+        "https://www.cnnbrasil.com.br/economia/money/mercado/mercado-financeiro-ibovespa-dolar-23-novembro-2026/",
+        "https://folhadealphaville.com.br/nacional/2026/11/23/dolar-chega-a-r-6-pela-primeira-vez-desde-abril-de-2025.html"
+      ],
+      "nota": "Confirmado: dólar tocou R$ 6 na segunda (23), primeira vez desde abril de 2025, com Ibovespa em queda e votação do pacote fiscal no radar (CNN Brasil, Folha). Fechamento do dia não verificado."
+    },
+    {
+      "id": "bb-fazendas-fantasmas-pf-2026-11-22",
+      "tipo": "escandalo",
+      "plataforma": "Banco do Brasil / crédito rural",
+      "titulo": "PF investiga fraudes em crédito rural com 'fazendas fantasmas' (Operação Agroghost II); BB nega ter emprestado a propriedades inexistentes e o número de R$ 256 bi que circula nas redes é apontado como falso",
+      "status": "aberto",
+      "t_detectado": "2026-11-22T15:45:00-03:00",
+      "t_atualizado": "2026-11-22T15:45:00-03:00",
+      "fontes": [
+        "https://timesbrasil.com.br/brasil/fazendas-fantasmas-pf-investiga-fraudes-em-credito-rural-banco-do-brasil-nega-emprestimos-a-propriedades-inexistentes/",
+        "https://www.metropoles.com/colunas/dinheiro-e-negocios/fazendas-fantasmas-o-que-a-policia-investiga-e-o-que-diz-o-banco-do-brasil",
+        "https://www.suno.com.br/noticias/banco-do-brasil-bbas3-fazendas-fantasmas-fraude/"
+      ],
+      "nota": "Confirmado: a PF investiga fraudes em operações de crédito rural (garantias com registros suspeitos) e o BB nega o vínculo. Não confirmado: o valor de R$ 256 bi atribuído ao BB, desmentido por checagens. Sem story: pauta só no site."
+    },
+    {
+      "id": "bitcoin-minima-2anos-2026-11-21",
+      "tipo": "mercado_cripto",
+      "plataforma": "Bitcoin / mercado cripto",
+      "titulo": "Bitcoin cai a perto de US$ 55 mil, mínima em dois anos, com liquidações de bilhões em posições alavancadas; depois recupera e volta a ~US$ 60 mil",
+      "status": "aberto",
+      "t_detectado": "2026-11-22T09:45:00-03:00",
+      "t_atualizado": "2026-11-22T09:45:00-03:00",
+      "fontes": [
+        "https://247wallst.com/investing/2026/11/21/bitcoin-crashes-below-56000-as-2-7-billion-crypto-liquidation-wipes-out-traders/",
+        "https://www.nst.com.my/business/economy/2026/11/1583217/bitcoin-rises-after-falling-two-year-low",
+        "https://za.investing.com/news/forex-news/bitcoin-rises-over-2-to-more-than-60000-4590320"
+      ],
+      "nota": "Mínima de dois anos e rebote são reportados por Reuters/agências; o valor das liquidações varia por fonte (US$ 1,9 bi a 2,7 bi) e não é tratado como confirmado. Atualização de alerta já publicado; sem novo story."
+    },
+    {
+      "id": "eua-fbi-usda-ciber-2026-11-20",
+      "tipo": "ciber",
+      "plataforma": "FBI / USDA (EUA)",
+      "titulo": "FBI investiga possível invasão ao seu banco de dados criminal (NCIC) e relatos apontam que o sistema de pagamentos a fazendeiros do USDA também foi violado; segunda brecha no FBI desde setembro",
+      "status": "aberto",
+      "t_detectado": "2026-11-21T13:50:00-03:00",
+      "t_atualizado": "2026-11-21T13:50:00-03:00",
+      "fontes": [
+        "https://www.cnn.com/2026/11/20/politics/fbi-hacked-again-target-crime-database",
+        "https://www.nbcnews.com/politics/justice-department/fbi-investigating-potential-breach-crime-database-rcna610536",
+        "https://www.metropoles.com/mundo/hackers-invadem-banco-de-dados-criminal-do-fbi-e-sistema-agricola-dos-eua"
+      ],
+      "nota": "Confirmado: o FBI investiga a possível brecha (CNN, NBC). USDA: invasão ao sistema de pagamentos ainda aparece como 'segundo relatos'. Autoria e extensão não confirmadas. Sem story (suspeita): pauta só no site."
+    },
+    {
+      "id": "master-esteves-pf-2026-11-20",
+      "tipo": "escandalo",
+      "plataforma": "Banco Master / BTG",
+      "titulo": "André Esteves (BTG) diz à PF que o Master era 'banco muito pequeno, inexpressivo' e que o BTG desistiu de comprá-lo por falta de garantias sobre os ativos",
+      "status": "aberto",
+      "t_detectado": "2026-11-20T19:45:00-03:00",
+      "t_atualizado": "2026-11-20T19:45:00-03:00",
+      "fontes": [
+        "https://metropoles.com/colunas/manoela-alcantara/esteves-diz-a-pf-que-btg-desistiu-de-comprar-master-por-falta-de-garantias",
+        "https://www.folhape.com.br/economia/andre-esteves-depoe-a-pf-master-era-um-banco-muito-pequeno/525248/"
+      ],
+      "nota": "Depoimento reportado por Metrópoles e Folha PE; investigação segue em curso. Sem story: pauta só no site."
+    },
+    {
+      "id": "dolar-593-bc-leilao-2026-11-19",
+      "tipo": "mercado_br",
+      "plataforma": "Dólar / Banco Central",
+      "titulo": "Dólar fecha a R$ 5,93 (+~1,1%), maior nível em 19 meses, mesmo após leilão de US$ 1 bi do BC; Ibovespa recua em meio a temor fiscal",
+      "status": "aberto",
+      "t_detectado": "2026-11-19T18:35:00-03:00",
+      "t_atualizado": "2026-11-19T18:35:00-03:00",
+      "fontes": [
+        "https://www.cnnbrasil.com.br/economia/money/mercado/mercado-financeiro-ibovespa-dolar-19-novembro-2026/",
+        "https://bpmoney.com.br/mercado/ibovespa-cai-dolar-renova-maxima-19-meses-r-593/",
+        "https://timesbrasil.com.br/brasil/economia-brasileira/apesar-de-intervencao-do-bc-dolar-fecha-a-r-593/"
+      ]
+    },
+    {
+      "id": "ifood-vazamento-2026-11-19",
+      "tipo": "anomalia",
+      "plataforma": "iFood",
+      "titulo": "iFood sofre ataque hacker e informa vazamento de dados de clientes, entregadores e restaurantes (telefones, CPFs e contas bancárias citados)",
+      "status": "aberto",
+      "t_detectado": "2026-11-19T17:45:00-03:00",
+      "t_atualizado": "2026-11-19T17:45:00-03:00",
+      "fontes": [
+        "https://olhardigital.com.br/2026/11/19/seguranca/ifood-sofre-ataque-hacker-que-expoe-dados-de-clientes-e-entregadores",
+        "https://canaltech.com.br/mercado/ifood-sofre-ataque-hacker-e-expoe-dados-de-clientes-e-entregadores-veja-o-que-vazou/",
+        "https://www.cnnbrasil.com.br/economia/money/tecnologia/ifood-revela-vazamento-de-dados-de-usuarios-entregadores-e-parceiros/"
+      ]
+    },
+    {
+      "id": "visa-mc-jpm-fornecedores-2026-11-19",
+      "tipo": "financeiro",
+      "plataforma": "Visa, Mastercard e JPMorgan (fornecedores terceiros)",
+      "titulo": "Visa, Mastercard e JPMorgan dizem que fornecedores terceiros foram alvo de ataque cibernético; grupo hacker n0n reivindica dados",
+      "status": "aberto",
+      "t_detectado": "2026-11-19T17:45:00-03:00",
+      "t_atualizado": "2026-11-19T17:45:00-03:00",
+      "fontes": [
+        "https://finance.yahoo.com/markets/article/jpmorgan-visa-and-mastercard-disclose-cyberattack-on-third-party-vendors-190314490.html",
+        "https://qz.com/hackers-leak-visa-mastercard-jpmorgan-data-vendors-111926",
+        "https://bpmoney.com.br/inovacao/tecnologia/visa-mastercard-jpmorgan-fornecedores-ataque-cibernetico/"
+      ]
+    },
+    {
+      "id": "mercado-wallstreet-2026-11-19",
+      "tipo": "mundo",
+      "plataforma": "Wall Street (Dow, S&P 500, Nasdaq)",
+      "titulo": "Wall Street cai forte mesmo com estreia da Anthropic; Dow chegou a perder ~800 pontos",
+      "status": "aberto",
+      "t_detectado": "2026-11-19T16:30:00-03:00",
+      "t_atualizado": "2026-11-19T16:30:00-03:00",
+      "fontes": [
+        "https://www.baltimoresun.com/2026/11/19/us-stocks-anthropic-ipo/",
+        "https://finance.yahoo.com/markets/live/stock-market-today-thursday-november-19-dow-sp-500-nasdaq-anthropic-ipo-live-141306032.html",
+        "https://www.koreatimes.co.kr/world/20261120/wall-st-falls-sharply-as-anthropic-debut-fails-to-reignite-ai-trade"
+      ]
+    },
+    {
+      "id": "mundo-cupula-shenzhen-2026-11-19",
+      "tipo": "mundo",
+      "plataforma": "Cúpula Trump–Xi–Putin (Shenzhen, China)",
+      "titulo": "Trump, Xi e Putin encerram 1ª cúpula trilateral com 'declaração de paz' de quatro pontos: mais petróleo, risco nuclear, reforma da ONU e imunidade de líderes; sem menção à Ucrânia",
+      "status": "aberto",
+      "t_detectado": "2026-11-19T14:30:00-03:00",
+      "t_atualizado": "2026-11-19T14:30:00-03:00",
+      "fontes": [
+        "https://thehill.com/policy/international/6229659-trump-xi-putin-peace-declaration-china-summit",
+        "https://www.cnnbrasil.com.br/internacional/china-eua-e-russia-anunciam-declaracao-conjunta-diz-midia-chinesa/",
+        "https://timesbrasil.com.br/mundo/china-eua-e-russia-adotam-declaracao-de-paz-em-cupula-historica-entre-xi-trump-e-putin/",
+        "https://www.cbsnews.com/news/trump-xi-putin-china-apec-summit/"
+      ]
+    },
+    {
+      "id": "optimizely-2026-11-17",
+      "tipo": "financeiro",
+      "plataforma": "Optimizely (BBC, CNN, Zoom, IKEA, Air France, HSBC EAU, Ledger)",
+      "titulo": "Código malicioso em ~178 sites via Optimizely tentou roubar cartões e dados de cripto; incidente contido",
+      "status": "contido",
+      "t_detectado": "2026-11-17T22:45:00Z",
+      "t_atualizado": "2026-11-17T22:45:00Z",
+      "fontes": [
+        "https://g1.globo.com/"
+      ]
+    },
+    {
+      "id": "mundo-franca-freezers-ira-2026-11",
+      "tipo": "anomalia",
+      "plataforma": "Supermercados na França e em mais 9 países europeus",
+      "titulo": "França acusa unidade cibernética da Guarda Revolucionária do Irã de sabotar freezers de 700 supermercados; ataques chegaram a pelo menos 10 países",
+      "status": "aberto",
+      "t_detectado": "2026-11-14T15:50:00Z",
+      "t_atualizado": "2026-11-14T15:50:00Z",
+      "fontes": [
+        "https://www.al-monitor.com/originals/2026/11/france-says-iran-behind-unprecedented-cyberattacks-fridges",
+        "https://www.folhape.com.br/noticias/franca-aponta-ira-como-responsavel-por-ataques-ciberneticos-a/523220/"
+      ]
+    },
+    {
+      "id": "mundo-porto-santos-ciber-2026-11-07",
+      "tipo": "anomalia",
+      "plataforma": "Porto de Santos (Autoridade Portuária)",
+      "titulo": "Ataque hacker derruba sistemas administrativos do Porto de Santos; PF investiga. Pedido de resgate de 23 BTC citado nas redes ainda não confirmado pela imprensa",
+      "status": "parcialmente normalizado",
+      "t_detectado": "2026-11-07T06:00:00Z",
+      "t_atualizado": "2026-11-14T15:50:00Z",
+      "fontes": [
+        "https://investnews.com.br/negocios/ataque-hacker-porto-de-santos/",
+        "https://timesbrasil.com.br/brasil/porto-de-santos-cria-gabinete-de-crise-apos-ataque-cibernetico/",
+        "https://tecnoblog.net/noticias/dois-ataques-hacker-brasil-resgate-bitcoin-ransomware/"
+      ]
+    },
+    {
+      "id": "nvidia-ceo-2026-11-12",
+      "tipo": "empresa",
+      "plataforma": "Nvidia",
+      "titulo": "Jensen Huang renuncia como CEO e deixa o conselho; Colette Kress é CEO interina; NVDA cai mais de 10%",
+      "status": "aberto",
+      "t_detectado": "2026-11-12T14:20:00Z",
+      "t_atualizado": "2026-11-12T14:35:00Z",
+      "fontes": [
+        "https://www.cnn.com/2026/11/12/tech/jensen-huang-nvidia-resigns",
+        "https://www.tomshardware.com/tech-industry/nvidia-confirms-jensen-huang-has-resigned-as-ceo-colette-kress-executive-vice-president-and-chief-financial-officer-appointed-interim-ceo"
+      ]
+    },
+    {
+      "id": "nubank-mercadopago-2026-11-06",
+      "plataforma": "Nubank e Mercado Pago",
+      "titulo": "Nubank normalizou depósitos e saques de cripto na noite de 6/11; Mercado Pago segue sem previsão",
+      "status": "encerrado",
+      "t_detectado": "2026-11-06T20:35:00Z",
+      "t_atualizado": "2026-11-14T16:30:00-03:00",
+      "fontes": [
+        "https://www.metropoles.com/brasil/entenda-por-que-nubank-e-mercado-pago-suspenderam-saques-de-cripto",
+        "https://www.cnnbrasil.com.br/economia/money/tecnologia/mercado-pago-suspende-transferencias-de-criptomoedas/",
+        "https://www.seudinheiro.com/2026/economia/nubank-volta-a-liberar-operacoes-com-criptomoedas-veja-o-que-diz-a-fintech-miql/"
+      ],
+      "tipo": "financeiro"
+    },
+    {
+      "id": "mercadobitcoin-2026-11-02",
+      "plataforma": "Mercado Bitcoin",
+      "titulo": "Ataque hacker; saques, depósitos e negociação suspensos; reabertura parcial (só consulta) em 9/11",
+      "status": "saques suspensos",
+      "t_detectado": "2026-11-06T14:30:00Z",
+      "t_atualizado": "2026-11-06T14:30:00Z",
+      "fontes": [
+        "https://www.otempo.com.br/economia/2026/11/6/mercado-bitcoin-reabre-na-segunda-9-so-para-consulta-de-saldo-saques-seguem-suspensos",
+        "https://www.bloomberglinea.com.br/crypto/mercado-bitcoin-sofre-ataque-hacker-de-us-40-mi-mas-descarta-perdas-para-clientes/"
+      ],
+      "tipo": "financeiro"
+    },
+    {
+      "id": "binance-2026-10",
+      "plataforma": "Binance",
+      "titulo": "Ataque de US$ 6,3 bi: Binance encerra a suspensão de saques e diz ter concluído a recuperação (27/11)",
+      "status": "saques normalizados",
+      "t_detectado": "2026-11-06T14:30:00Z",
+      "t_atualizado": "2026-11-27T15:40:00-03:00",
+      "fontes": [
+        "https://www.coindesk.com/markets/2026/11/27/binance-says-its-withdrawal-suspension-is-over-four-weeks-after-a-usd6-3-billion-hack",
+        "https://finance.yahoo.com/markets/crypto/articles/binance-lifts-withdrawal-suspension-6-101518918.html"
+      ],
+      "tipo": "financeiro"
+    },
+    {
+      "id": "nvidia-ceo-2026-11-08",
+      "tipo": "empresa",
+      "plataforma": "Nvidia",
+      "titulo": "Conselho da Nvidia abre investigação independente após reportagem de que o CEO Jensen Huang foi alvo de esforço de inteligência estrangeira; Huang segue no cargo",
+      "status": "investigação aberta; mercado fechado",
+      "t_detectado": "2026-11-08T23:50:00Z",
+      "t_atualizado": "2026-11-09T00:10:00Z",
+      "fontes": [
+        "https://www.investing.com/news/stock-market-news/nvidia-launches-probe-after-report-ceo-huang-was-target-of-foreign-intelligence-5010307",
+        "https://www.cnbc.com/2026/11/08/nvidia-jensen-huang-investigation-china-spy.html",
+        "https://www.cnn.com/2026/11/08/business/nvidia-investigation-ceo-jensen-huang",
+        "https://www.cnnbrasil.com.br/economia/money/tecnologia/nvidia-vai-apurar-se-ceo-foi-alvo-de-acao-de-inteligencia-estrangeira/",
+        "https://www.bloomberg.com/news/articles/2026-11-08/nvidia-board-to-probe-spying-case-after-ceo-jensen-huang-admits-infidelity"
+      ]
+    },
+    {
+      "id": "bb-agro-inadimplencia-2026-11-13",
+      "tipo": "escandalo",
+      "plataforma": "Banco do Brasil e agro",
+      "titulo": "BB diz ter 31 mil produtores rurais inadimplentes (6,92% de atraso no agro, provisões de R$ 42,6 bi); Aprosoja contesta e acusa generalização",
+      "status": "aberto",
+      "t_detectado": "2026-11-16T19:30:00-03:00",
+      "t_atualizado": "2026-11-16T19:30:00-03:00",
+      "fontes": [
+        "https://www.otempo.com.br/economia/2026/11/13/banco-do-brasil-tem-31-mil-produtores-rurais-inadimplentes-diz-ceo",
+        "https://redehoje.com.br/2026/11/16/agronegocio-banco-do-brasil-aponta-aumento-da-inadimplencia-entre-produtores-rurais-e-aprosoja-contesta-declaracoes/"
+      ]
+    },
+    {
+      "id": "eua-bancos-apps-2026-11-16",
+      "tipo": "anomalia",
+      "plataforma": "JPMorgan Chase, Bank of America, Wells Fargo, U.S. Bank, Truist e Zelle",
+      "titulo": "Apps e sites de grandes bancos dos EUA e o Zelle apresentam falhas; Chase fala em falha técnica e CNBC diz que não há indício de ataque; resolução não confirmada",
+      "status": "aberto",
+      "t_detectado": "2026-11-16T22:05:00-03:00",
+      "t_atualizado": "2026-11-16T22:05:00-03:00",
+      "fontes": [
+        "https://www.cbsnews.com/news/banks-online-service-outages-jpmorgan-chase-bank-of-america-wells-fargo/",
+        "https://www.aljazeera.com/news/2026/11/16/thousands-report-difficulties-accessing-accounts-online-at-major-us-banks"
+      ]
+    },
+    {
+      "id": "iphone-seed-2026-11-23",
+      "tipo": "anomalia",
+      "plataforma": "iPhone / carteiras cripto",
+      "titulo": "Campanha de anúncios maliciosos explora iPhones desatualizados para roubar frases-semente em 47 países",
+      "status": "aberto",
+      "t_detectado": "2026-11-24T09:40:00-03:00",
+      "t_atualizado": "2026-11-24T09:40:00-03:00",
+      "fontes": [
+        "https://www.forbes.com/sites/digital-assets/2026/11/23/nation-state-grade-iphone-hack-leaves-crypto-wallets-password-managers-data-messages-and-photos-at-risk/",
+        "https://www.cryptotimes.io/2026/11/23/iphone-crypto-wallets-targeted-by-malicious-ads-in-47-countries/"
+      ]
+    }
   ]
- },
- "noticias_radar": [
-  {
-   "cat": "cripto",
-   "title": "Musk diz ter ouvido que um laboratório de IA quebrou o RSA de 2.048 bits (criptografia de bancos e e-mail) — sem prova: nenhum lab confirmou e o recorde com IA é de 896 bits",
-   "link": "https://tickernews.co/elon-musks-rumours-about-ai-lab-cracking-rsa-2048-remain-unproven/",
-   "src": "Ticker News / X (Elon Musk)",
-   "t": "2026-11-29T21:12:00-03:00",
-   "score": 4,
-   "viral": true
-  },
-  {
-   "cat": "cripto",
-   "title": "Medo extremo chega a 17 dias seguidos: índice cai a 11 e bitcoin acumula queda de até 26% em novembro",
-   "link": "https://news.bitcoin.com/market-updates/crypto-fear-and-greed-index-hits-11-as-extreme-fear-enters-17th-straight-day/",
-   "src": "Bitcoin.com",
-   "t": "2026-11-29T14:30:24-05:00",
-   "score": 3
-  },
-  {
-   "cat": "acoes",
-   "title": "Dois petroleiros, um deles superpetroleiro, batem em minas e pegam fogo em Hormuz; houthis ameaçam portos sauditas",
-   "link": "https://gulfnews.com/uae/middle-east-war-5-things-uae-residents-need-to-know-today-nov-29-2026-1.500765207",
-   "src": "Gulf News",
-   "t": "2026-11-29T20:08:00+04:00",
-   "score": 4,
-   "viral": true
-  },
-  {
-   "cat": "acoes",
-   "title": "Opep+ vai manter cotas de produção de petróleo congeladas no 1º trimestre de 2027, dizem delegados",
-   "link": "https://bloomberg.com/news/articles/2026-11-29/opec-to-keep-output-quotas-flat-in-first-quarter-delegates-say",
-   "src": "Bloomberg",
-   "t": "2026-11-29T12:00:00+00:00",
-   "score": 2
-  },
-  {
-   "cat": "cripto",
-   "title": "ETFs de bitcoin nos EUA perdem recorde de US$ 5,78 bi em novembro; 8 pregões seguidos de saídas e BTC abaixo de US$ 60 mil",
-   "link": "https://ceoeconomy.com/article/bitcoin-etf-record-november-outflows-eight-day-streak",
-   "src": "CEO Economy",
-   "t": "2026-11-29T06:02:00-05:00",
-   "score": 3
-  },
-  {
-   "cat": "cripto",
-   "title": "Cryptio manda clientes revogarem todas as chaves de API após invasor tentar mover ativos; novembro já soma US$ 100 mi em hacks",
-   "link": "https://cryptoticker.io/en/cryptio-hack-exchange-api-keys-crypto-tools/",
-   "src": "CryptoTicker",
-   "t": "2026-11-29T07:23:19+00:00",
-   "score": 3
-  },
-  {
-   "cat": "cripto",
-   "title": "Hackers da Liquid Network movem 598,5 BTC (US$ 35,5 mi) após meses parados; ataque de setembro levou US$ 320 mi",
-   "link": "https://news.bitcoin.com/crypto-news/liquid-network-hackers-move-598-5-btc-after-months-of-dormancy/",
-   "src": "Bitcoin.com",
-   "t": "2026-11-28T14:45:04-05:00",
-   "score": 3
-  },
-  {
-   "cat": "acoes",
-   "title": "Dólar tem a maior queda semanal desde 2008: -6,6% com efeito Trabuco; Ibovespa salta 6,1% e Embraer afunda 7,5%",
-   "link": "https://www.moneytimes.com.br/efeito-trabuco-dolar-em-queda-e-acao-disparando-33-os-destaques-do-ibovespa-na-semana-jcav/",
-   "src": "Money Times",
-   "t": "2026-11-28T10:22:00-03:00",
-   "score": 4,
-   "viral": true
-  },
-  {
-   "cat": "cripto",
-   "title": "Hacker drena 201 mi de tokens ATOS da ponte da Atoshi após phishing; token desaba 79% e negociação é suspensa",
-   "link": "https://crypto.news/atoshi-bridge-exploit-201-million-atos/",
-   "src": "crypto.news",
-   "t": "2026-11-28T10:09:47+00:00",
-   "score": 2
-  },
-  {
-   "cat": "cripto",
-   "title": "Token WLFI da família Trump desaba mais de 50% a mínima histórica; stablecoin USD1 cai a US$ 0,94",
-   "link": "https://www.coindesk.com/markets/2026/11/28/trump-linked-crypto-token-wlfi-plunges-over-50",
-   "src": "CoinDesk",
-   "t": "2026-11-28T04:32:51-05:00",
-   "score": 5,
-   "viral": true
-  },
-  {
-   "cat": "cripto",
-   "title": "Coreia do Norte lava o roubo de US$ 6,3 bi da Binance por serviços cripto pouco conhecidos, dizem pesquisadores",
-   "link": "https://japantimes.co.jp/business/2026/11/28/tech/north-korea-money-laundering-binance",
-   "src": "Reuters/Japan Times",
-   "t": "2026-11-28T09:00:00+00:00",
-   "score": 4,
-   "viral": true
-  },
-  {
-   "cat": "cripto",
-   "title": "Bitcoin perde os US$ 60 mil mesmo com Wall Street na melhor semana em mais de um ano; ETFs somam US$ 5,4 bi de saques em novembro",
-   "link": "https://www.fool.com/coverage/stock-market-today/2026/11/27/crypto-market-today-nov-27-bitcoin-falls-below-usd60-000-as-crypto-markets-struggle-despite-wall-street-s-biggest-rally-in-over-a-year/",
-   "src": "Motley Fool",
-   "t": "2026-11-27T17:13:00-05:00",
-   "score": 3
-  },
-  {
-   "cat": "acoes",
-   "title": "Efeito Trabuco: dólar desaba 3,97% e fecha a R$ 5,51; Ibovespa encerra o dia perto dos 177 mil pontos",
-   "link": "https://www.band.com.br/economia/dolar-fecha-a-r-551-com-efeito-trabuco-e-ibovespa-vai-aos-177-mil-pts",
-   "src": "Band",
-   "t": "2026-11-27T17:45:00-03:00",
-   "score": 4
-  },
-  {
-   "cat": "acoes",
-   "title": "Trabuco aceita a Fazenda e dólar despenca mais de 3%, a R$ 5,54; Ibovespa disparou 6,07% na véspera",
-   "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-27112026/",
-   "src": "InfoMoney",
-   "t": "2026-11-27T09:24:00-03:00",
-   "score": 5,
-   "viral": true
-  },
-  {
-   "cat": "cripto",
-   "title": "Binance libera saques de vez um mês após hack de US$ 6,3 bi; algumas redes ainda seguem pausadas",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/binance-lifts-withdrawal-suspension-6-101518918.html",
-   "src": "Unchained/Yahoo Finance",
-   "t": "2026-11-27T07:15:00-03:00",
-   "score": 3
-  },
-  {
-   "cat": "cripto",
-   "title": "Bitcoin volta a US$ 61 mil após mínima de 2 anos em US$ 57 mil e mira 1ª alta semanal em 8 semanas",
-   "link": "https://www.analyticsinsight.net/news/bitcoin-recovers-above-usd-61400-eyes-first-weekly-gain-in-eight-weeks-as-crypto-markets-rebound",
-   "src": "Analytics Insight",
-   "t": "2026-11-27T09:00:00+05:30",
-   "score": 2
-  }
- ],
- "incidentes": [
-  "Câmara aprova ajuste fiscal sem alterações (vai à sanção); dólar recua quase 2% e Ibovespa sobe cerca de 1% na manhã de 24/11",
-  {
-   "id": "fictor-operacao-2026-11-26",
-   "tipo": "escandalo",
-   "plataforma": "Grupo Fictor",
-   "titulo": "Operação mira o Grupo Fictor, que tentou comprar o Master: buscas contra CEO e sócios e bloqueio de até R$ 4,3 bi por suspeita de fraude financeira",
-   "status": "aberto",
-   "t_detectado": "2026-11-26T13:45:00-03:00",
-   "t_atualizado": "2026-11-26T13:45:00-03:00",
-   "fontes": [
-    "https://www.metropoles.com/sao-paulo/grupo-fictor-e-alvo-de-operacao-da-policia-de-sp-contra-fraude-financeira",
-    "https://www.otempo.com.br/politica/judiciario/2026/11/26/ceo-do-grupo-fictor-que-tentou-comprar-o-master-e-alvo-de-buscas-e-bloqueio-de-ate-r-4-3-bilhoes",
-    "https://www.correiobraziliense.com.br/brasil/2026/11/7544729-ceo-da-fictor-e-alvo-de-operacao-da-pf-contra-fraudes-na-caixa.html"
-   ],
-   "nota": "Confirmado: buscas e bloqueio determinados. Não confirmado: culpa dos investigados; não há condenação."
-  },
-  {
-   "id": "virada-nasdaq-asia-2026-11-24",
-   "tipo": "virada",
-   "plataforma": "Nasdaq, Nvidia, Taiwan, Kospi",
-   "titulo": "Mercado vira: Nasdaq +6,5% e S&P 500 +4,7% em Nova York; Taiwan sobe 9% e Kospi 6,5% na Ásia com a volta de Huang à Nvidia",
-   "status": "aberto",
-   "t_detectado": "2026-11-24T08:45:00-03:00",
-   "t_atualizado": "2026-11-24T08:45:00-03:00",
-   "fontes": [
-    "https://www.ksat.com/business/2026/11/24/asian-stocks-rally-after-wall-street-rebound-as-jensen-huang-returns-as-nvidias-ceo/"
-   ]
-  },
-  {
-   "id": "nvidia-gentlemen-ransomware-2026-11-23",
-   "tipo": "anomalia",
-   "plataforma": "Nvidia",
-   "titulo": "Grupo de ransomware The Gentlemen lista a Nvidia em seu site com contagem de 10 dias; Nvidia investiga possível incidente ligado a terceiros",
-   "status": "aberto",
-   "t_detectado": "2026-11-23T20:40:00-03:00",
-   "t_atualizado": "2026-11-23T20:40:00-03:00",
-   "fontes": [
-    "https://www.bleepingcomputer.com/news/security/nvidia-investigating-gentlemen-ransomware-breach-claims/",
-    "https://securityweek.com/nvidia-responds-to-gentlemen-ransomware-claim",
-    "https://olhardigital.com.br/2026/11/23/seguranca/nvidia-investiga-possivel-vazamento-de-dados-apos-ameaca-de-grupo-hacker",
-    "https://timesbrasil.com.br/brasil/grupo-hacker-ameaca-divulgar-supostos-dados-da-nvidia-em-10-dias-empresa-ainda-nao-se-pronunciou/"
-   ],
-   "nota": "Confirmado: o grupo reivindica o ataque e a Nvidia diz investigar. Não confirmado: invasão, volume e tipo de dados; nenhuma prova foi publicada até agora."
-  },
-  {
-   "id": "dolar-r6-2026-11-23",
-   "tipo": "mercado_cambio",
-   "plataforma": "Dólar / Ibovespa",
-   "titulo": "Dólar bate R$ 6 pela primeira vez desde abril de 2025 com foco na votação do ajuste fiscal na Câmara; Ibovespa abre em queda e dólar recua depois da máxima",
-   "status": "aberto",
-   "t_detectado": "2026-11-23T12:45:00-03:00",
-   "t_atualizado": "2026-11-23T12:45:00-03:00",
-   "fontes": [
-    "https://www.cnnbrasil.com.br/economia/money/mercado/mercado-financeiro-ibovespa-dolar-23-novembro-2026/",
-    "https://folhadealphaville.com.br/nacional/2026/11/23/dolar-chega-a-r-6-pela-primeira-vez-desde-abril-de-2025.html"
-   ],
-   "nota": "Confirmado: dólar tocou R$ 6 na segunda (23), primeira vez desde abril de 2025, com Ibovespa em queda e votação do pacote fiscal no radar (CNN Brasil, Folha). Fechamento do dia não verificado."
-  },
-  {
-   "id": "bb-fazendas-fantasmas-pf-2026-11-22",
-   "tipo": "escandalo",
-   "plataforma": "Banco do Brasil / crédito rural",
-   "titulo": "PF investiga fraudes em crédito rural com 'fazendas fantasmas' (Operação Agroghost II); BB nega ter emprestado a propriedades inexistentes e o número de R$ 256 bi que circula nas redes é apontado como falso",
-   "status": "aberto",
-   "t_detectado": "2026-11-22T15:45:00-03:00",
-   "t_atualizado": "2026-11-22T15:45:00-03:00",
-   "fontes": [
-    "https://timesbrasil.com.br/brasil/fazendas-fantasmas-pf-investiga-fraudes-em-credito-rural-banco-do-brasil-nega-emprestimos-a-propriedades-inexistentes/",
-    "https://www.metropoles.com/colunas/dinheiro-e-negocios/fazendas-fantasmas-o-que-a-policia-investiga-e-o-que-diz-o-banco-do-brasil",
-    "https://www.suno.com.br/noticias/banco-do-brasil-bbas3-fazendas-fantasmas-fraude/"
-   ],
-   "nota": "Confirmado: a PF investiga fraudes em operações de crédito rural (garantias com registros suspeitos) e o BB nega o vínculo. Não confirmado: o valor de R$ 256 bi atribuído ao BB, desmentido por checagens. Sem story: pauta só no site."
-  },
-  {
-   "id": "bitcoin-minima-2anos-2026-11-21",
-   "tipo": "mercado_cripto",
-   "plataforma": "Bitcoin / mercado cripto",
-   "titulo": "Bitcoin cai a perto de US$ 55 mil, mínima em dois anos, com liquidações de bilhões em posições alavancadas; depois recupera e volta a ~US$ 60 mil",
-   "status": "aberto",
-   "t_detectado": "2026-11-22T09:45:00-03:00",
-   "t_atualizado": "2026-11-22T09:45:00-03:00",
-   "fontes": [
-    "https://247wallst.com/investing/2026/11/21/bitcoin-crashes-below-56000-as-2-7-billion-crypto-liquidation-wipes-out-traders/",
-    "https://www.nst.com.my/business/economy/2026/11/1583217/bitcoin-rises-after-falling-two-year-low",
-    "https://za.investing.com/news/forex-news/bitcoin-rises-over-2-to-more-than-60000-4590320"
-   ],
-   "nota": "Mínima de dois anos e rebote são reportados por Reuters/agências; o valor das liquidações varia por fonte (US$ 1,9 bi a 2,7 bi) e não é tratado como confirmado. Atualização de alerta já publicado; sem novo story."
-  },
-  {
-   "id": "eua-fbi-usda-ciber-2026-11-20",
-   "tipo": "ciber",
-   "plataforma": "FBI / USDA (EUA)",
-   "titulo": "FBI investiga possível invasão ao seu banco de dados criminal (NCIC) e relatos apontam que o sistema de pagamentos a fazendeiros do USDA também foi violado; segunda brecha no FBI desde setembro",
-   "status": "aberto",
-   "t_detectado": "2026-11-21T13:50:00-03:00",
-   "t_atualizado": "2026-11-21T13:50:00-03:00",
-   "fontes": [
-    "https://www.cnn.com/2026/11/20/politics/fbi-hacked-again-target-crime-database",
-    "https://www.nbcnews.com/politics/justice-department/fbi-investigating-potential-breach-crime-database-rcna610536",
-    "https://www.metropoles.com/mundo/hackers-invadem-banco-de-dados-criminal-do-fbi-e-sistema-agricola-dos-eua"
-   ],
-   "nota": "Confirmado: o FBI investiga a possível brecha (CNN, NBC). USDA: invasão ao sistema de pagamentos ainda aparece como 'segundo relatos'. Autoria e extensão não confirmadas. Sem story (suspeita): pauta só no site."
-  },
-  {
-   "id": "master-esteves-pf-2026-11-20",
-   "tipo": "escandalo",
-   "plataforma": "Banco Master / BTG",
-   "titulo": "André Esteves (BTG) diz à PF que o Master era 'banco muito pequeno, inexpressivo' e que o BTG desistiu de comprá-lo por falta de garantias sobre os ativos",
-   "status": "aberto",
-   "t_detectado": "2026-11-20T19:45:00-03:00",
-   "t_atualizado": "2026-11-20T19:45:00-03:00",
-   "fontes": [
-    "https://metropoles.com/colunas/manoela-alcantara/esteves-diz-a-pf-que-btg-desistiu-de-comprar-master-por-falta-de-garantias",
-    "https://www.folhape.com.br/economia/andre-esteves-depoe-a-pf-master-era-um-banco-muito-pequeno/525248/"
-   ],
-   "nota": "Depoimento reportado por Metrópoles e Folha PE; investigação segue em curso. Sem story: pauta só no site."
-  },
-  {
-   "id": "dolar-593-bc-leilao-2026-11-19",
-   "tipo": "mercado_br",
-   "plataforma": "Dólar / Banco Central",
-   "titulo": "Dólar fecha a R$ 5,93 (+~1,1%), maior nível em 19 meses, mesmo após leilão de US$ 1 bi do BC; Ibovespa recua em meio a temor fiscal",
-   "status": "aberto",
-   "t_detectado": "2026-11-19T18:35:00-03:00",
-   "t_atualizado": "2026-11-19T18:35:00-03:00",
-   "fontes": [
-    "https://www.cnnbrasil.com.br/economia/money/mercado/mercado-financeiro-ibovespa-dolar-19-novembro-2026/",
-    "https://bpmoney.com.br/mercado/ibovespa-cai-dolar-renova-maxima-19-meses-r-593/",
-    "https://timesbrasil.com.br/brasil/economia-brasileira/apesar-de-intervencao-do-bc-dolar-fecha-a-r-593/"
-   ]
-  },
-  {
-   "id": "ifood-vazamento-2026-11-19",
-   "tipo": "anomalia",
-   "plataforma": "iFood",
-   "titulo": "iFood sofre ataque hacker e informa vazamento de dados de clientes, entregadores e restaurantes (telefones, CPFs e contas bancárias citados)",
-   "status": "aberto",
-   "t_detectado": "2026-11-19T17:45:00-03:00",
-   "t_atualizado": "2026-11-19T17:45:00-03:00",
-   "fontes": [
-    "https://olhardigital.com.br/2026/11/19/seguranca/ifood-sofre-ataque-hacker-que-expoe-dados-de-clientes-e-entregadores",
-    "https://canaltech.com.br/mercado/ifood-sofre-ataque-hacker-e-expoe-dados-de-clientes-e-entregadores-veja-o-que-vazou/",
-    "https://www.cnnbrasil.com.br/economia/money/tecnologia/ifood-revela-vazamento-de-dados-de-usuarios-entregadores-e-parceiros/"
-   ]
-  },
-  {
-   "id": "visa-mc-jpm-fornecedores-2026-11-19",
-   "tipo": "financeiro",
-   "plataforma": "Visa, Mastercard e JPMorgan (fornecedores terceiros)",
-   "titulo": "Visa, Mastercard e JPMorgan dizem que fornecedores terceiros foram alvo de ataque cibernético; grupo hacker n0n reivindica dados",
-   "status": "aberto",
-   "t_detectado": "2026-11-19T17:45:00-03:00",
-   "t_atualizado": "2026-11-19T17:45:00-03:00",
-   "fontes": [
-    "https://finance.yahoo.com/markets/article/jpmorgan-visa-and-mastercard-disclose-cyberattack-on-third-party-vendors-190314490.html",
-    "https://qz.com/hackers-leak-visa-mastercard-jpmorgan-data-vendors-111926",
-    "https://bpmoney.com.br/inovacao/tecnologia/visa-mastercard-jpmorgan-fornecedores-ataque-cibernetico/"
-   ]
-  },
-  {
-   "id": "mercado-wallstreet-2026-11-19",
-   "tipo": "mundo",
-   "plataforma": "Wall Street (Dow, S&P 500, Nasdaq)",
-   "titulo": "Wall Street cai forte mesmo com estreia da Anthropic; Dow chegou a perder ~800 pontos",
-   "status": "aberto",
-   "t_detectado": "2026-11-19T16:30:00-03:00",
-   "t_atualizado": "2026-11-19T16:30:00-03:00",
-   "fontes": [
-    "https://www.baltimoresun.com/2026/11/19/us-stocks-anthropic-ipo/",
-    "https://finance.yahoo.com/markets/live/stock-market-today-thursday-november-19-dow-sp-500-nasdaq-anthropic-ipo-live-141306032.html",
-    "https://www.koreatimes.co.kr/world/20261120/wall-st-falls-sharply-as-anthropic-debut-fails-to-reignite-ai-trade"
-   ]
-  },
-  {
-   "id": "mundo-cupula-shenzhen-2026-11-19",
-   "tipo": "mundo",
-   "plataforma": "Cúpula Trump–Xi–Putin (Shenzhen, China)",
-   "titulo": "Trump, Xi e Putin encerram 1ª cúpula trilateral com 'declaração de paz' de quatro pontos: mais petróleo, risco nuclear, reforma da ONU e imunidade de líderes; sem menção à Ucrânia",
-   "status": "aberto",
-   "t_detectado": "2026-11-19T14:30:00-03:00",
-   "t_atualizado": "2026-11-19T14:30:00-03:00",
-   "fontes": [
-    "https://thehill.com/policy/international/6229659-trump-xi-putin-peace-declaration-china-summit",
-    "https://www.cnnbrasil.com.br/internacional/china-eua-e-russia-anunciam-declaracao-conjunta-diz-midia-chinesa/",
-    "https://timesbrasil.com.br/mundo/china-eua-e-russia-adotam-declaracao-de-paz-em-cupula-historica-entre-xi-trump-e-putin/",
-    "https://www.cbsnews.com/news/trump-xi-putin-china-apec-summit/"
-   ]
-  },
-  {
-   "id": "optimizely-2026-11-17",
-   "tipo": "financeiro",
-   "plataforma": "Optimizely (BBC, CNN, Zoom, IKEA, Air France, HSBC EAU, Ledger)",
-   "titulo": "Código malicioso em ~178 sites via Optimizely tentou roubar cartões e dados de cripto; incidente contido",
-   "status": "contido",
-   "t_detectado": "2026-11-17T22:45:00Z",
-   "t_atualizado": "2026-11-17T22:45:00Z",
-   "fontes": [
-    "https://g1.globo.com/"
-   ]
-  },
-  {
-   "id": "mundo-franca-freezers-ira-2026-11",
-   "tipo": "anomalia",
-   "plataforma": "Supermercados na França e em mais 9 países europeus",
-   "titulo": "França acusa unidade cibernética da Guarda Revolucionária do Irã de sabotar freezers de 700 supermercados; ataques chegaram a pelo menos 10 países",
-   "status": "aberto",
-   "t_detectado": "2026-11-14T15:50:00Z",
-   "t_atualizado": "2026-11-14T15:50:00Z",
-   "fontes": [
-    "https://www.al-monitor.com/originals/2026/11/france-says-iran-behind-unprecedented-cyberattacks-fridges",
-    "https://www.folhape.com.br/noticias/franca-aponta-ira-como-responsavel-por-ataques-ciberneticos-a/523220/"
-   ]
-  },
-  {
-   "id": "mundo-porto-santos-ciber-2026-11-07",
-   "tipo": "anomalia",
-   "plataforma": "Porto de Santos (Autoridade Portuária)",
-   "titulo": "Ataque hacker derruba sistemas administrativos do Porto de Santos; PF investiga. Pedido de resgate de 23 BTC citado nas redes ainda não confirmado pela imprensa",
-   "status": "parcialmente normalizado",
-   "t_detectado": "2026-11-07T06:00:00Z",
-   "t_atualizado": "2026-11-14T15:50:00Z",
-   "fontes": [
-    "https://investnews.com.br/negocios/ataque-hacker-porto-de-santos/",
-    "https://timesbrasil.com.br/brasil/porto-de-santos-cria-gabinete-de-crise-apos-ataque-cibernetico/",
-    "https://tecnoblog.net/noticias/dois-ataques-hacker-brasil-resgate-bitcoin-ransomware/"
-   ]
-  },
-  {
-   "id": "nvidia-ceo-2026-11-12",
-   "tipo": "empresa",
-   "plataforma": "Nvidia",
-   "titulo": "Jensen Huang renuncia como CEO e deixa o conselho; Colette Kress é CEO interina; NVDA cai mais de 10%",
-   "status": "aberto",
-   "t_detectado": "2026-11-12T14:20:00Z",
-   "t_atualizado": "2026-11-12T14:35:00Z",
-   "fontes": [
-    "https://www.cnn.com/2026/11/12/tech/jensen-huang-nvidia-resigns",
-    "https://www.tomshardware.com/tech-industry/nvidia-confirms-jensen-huang-has-resigned-as-ceo-colette-kress-executive-vice-president-and-chief-financial-officer-appointed-interim-ceo"
-   ]
-  },
-  {
-   "id": "nubank-mercadopago-2026-11-06",
-   "plataforma": "Nubank e Mercado Pago",
-   "titulo": "Nubank normalizou depósitos e saques de cripto na noite de 6/11; Mercado Pago segue sem previsão",
-   "status": "encerrado",
-   "t_detectado": "2026-11-06T20:35:00Z",
-   "t_atualizado": "2026-11-14T16:30:00-03:00",
-   "fontes": [
-    "https://www.metropoles.com/brasil/entenda-por-que-nubank-e-mercado-pago-suspenderam-saques-de-cripto",
-    "https://www.cnnbrasil.com.br/economia/money/tecnologia/mercado-pago-suspende-transferencias-de-criptomoedas/",
-    "https://www.seudinheiro.com/2026/economia/nubank-volta-a-liberar-operacoes-com-criptomoedas-veja-o-que-diz-a-fintech-miql/"
-   ],
-   "tipo": "financeiro"
-  },
-  {
-   "id": "mercadobitcoin-2026-11-02",
-   "plataforma": "Mercado Bitcoin",
-   "titulo": "Ataque hacker; saques, depósitos e negociação suspensos; reabertura parcial (só consulta) em 9/11",
-   "status": "saques suspensos",
-   "t_detectado": "2026-11-06T14:30:00Z",
-   "t_atualizado": "2026-11-06T14:30:00Z",
-   "fontes": [
-    "https://www.otempo.com.br/economia/2026/11/6/mercado-bitcoin-reabre-na-segunda-9-so-para-consulta-de-saldo-saques-seguem-suspensos",
-    "https://www.bloomberglinea.com.br/crypto/mercado-bitcoin-sofre-ataque-hacker-de-us-40-mi-mas-descarta-perdas-para-clientes/"
-   ],
-   "tipo": "financeiro"
-  },
-  {
-   "id": "binance-2026-10",
-   "plataforma": "Binance",
-   "titulo": "Ataque de US$ 6,3 bi: Binance encerra a suspensão de saques e diz ter concluído a recuperação (27/11)",
-   "status": "saques normalizados",
-   "t_detectado": "2026-11-06T14:30:00Z",
-   "t_atualizado": "2026-11-27T15:40:00-03:00",
-   "fontes": [
-    "https://www.coindesk.com/markets/2026/11/27/binance-says-its-withdrawal-suspension-is-over-four-weeks-after-a-usd6-3-billion-hack",
-    "https://finance.yahoo.com/markets/crypto/articles/binance-lifts-withdrawal-suspension-6-101518918.html"
-   ],
-   "tipo": "financeiro"
-  },
-  {
-   "id": "nvidia-ceo-2026-11-08",
-   "tipo": "empresa",
-   "plataforma": "Nvidia",
-   "titulo": "Conselho da Nvidia abre investigação independente após reportagem de que o CEO Jensen Huang foi alvo de esforço de inteligência estrangeira; Huang segue no cargo",
-   "status": "investigação aberta; mercado fechado",
-   "t_detectado": "2026-11-08T23:50:00Z",
-   "t_atualizado": "2026-11-09T00:10:00Z",
-   "fontes": [
-    "https://www.investing.com/news/stock-market-news/nvidia-launches-probe-after-report-ceo-huang-was-target-of-foreign-intelligence-5010307",
-    "https://www.cnbc.com/2026/11/08/nvidia-jensen-huang-investigation-china-spy.html",
-    "https://www.cnn.com/2026/11/08/business/nvidia-investigation-ceo-jensen-huang",
-    "https://www.cnnbrasil.com.br/economia/money/tecnologia/nvidia-vai-apurar-se-ceo-foi-alvo-de-acao-de-inteligencia-estrangeira/",
-    "https://www.bloomberg.com/news/articles/2026-11-08/nvidia-board-to-probe-spying-case-after-ceo-jensen-huang-admits-infidelity"
-   ]
-  },
-  {
-   "id": "bb-agro-inadimplencia-2026-11-13",
-   "tipo": "escandalo",
-   "plataforma": "Banco do Brasil e agro",
-   "titulo": "BB diz ter 31 mil produtores rurais inadimplentes (6,92% de atraso no agro, provisões de R$ 42,6 bi); Aprosoja contesta e acusa generalização",
-   "status": "aberto",
-   "t_detectado": "2026-11-16T19:30:00-03:00",
-   "t_atualizado": "2026-11-16T19:30:00-03:00",
-   "fontes": [
-    "https://www.otempo.com.br/economia/2026/11/13/banco-do-brasil-tem-31-mil-produtores-rurais-inadimplentes-diz-ceo",
-    "https://redehoje.com.br/2026/11/16/agronegocio-banco-do-brasil-aponta-aumento-da-inadimplencia-entre-produtores-rurais-e-aprosoja-contesta-declaracoes/"
-   ]
-  },
-  {
-   "id": "eua-bancos-apps-2026-11-16",
-   "tipo": "anomalia",
-   "plataforma": "JPMorgan Chase, Bank of America, Wells Fargo, U.S. Bank, Truist e Zelle",
-   "titulo": "Apps e sites de grandes bancos dos EUA e o Zelle apresentam falhas; Chase fala em falha técnica e CNBC diz que não há indício de ataque; resolução não confirmada",
-   "status": "aberto",
-   "t_detectado": "2026-11-16T22:05:00-03:00",
-   "t_atualizado": "2026-11-16T22:05:00-03:00",
-   "fontes": [
-    "https://www.cbsnews.com/news/banks-online-service-outages-jpmorgan-chase-bank-of-america-wells-fargo/",
-    "https://www.aljazeera.com/news/2026/11/16/thousands-report-difficulties-accessing-accounts-online-at-major-us-banks"
-   ]
-  },
-  {
-   "id": "iphone-seed-2026-11-23",
-   "tipo": "anomalia",
-   "plataforma": "iPhone / carteiras cripto",
-   "titulo": "Campanha de anúncios maliciosos explora iPhones desatualizados para roubar frases-semente em 47 países",
-   "status": "aberto",
-   "t_detectado": "2026-11-24T09:40:00-03:00",
-   "t_atualizado": "2026-11-24T09:40:00-03:00",
-   "fontes": [
-    "https://www.forbes.com/sites/digital-assets/2026/11/23/nation-state-grade-iphone-hack-leaves-crypto-wallets-password-managers-data-messages-and-photos-at-risk/",
-    "https://www.cryptotimes.io/2026/11/23/iphone-crypto-wallets-targeted-by-malicious-ads-in-47-countries/"
-   ]
-  }
- ]
 }
