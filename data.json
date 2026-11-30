@@ -793,6 +793,31 @@
   },
   "noticias_radar": [
     {
+      "cat": "acoes",
+      "title": "Musk perto de fundir SpaceX e Tesla em troca só de ações — seria a maior união corporativa da história; acordo pode sair até o fim do ano",
+      "link": "https://www.home.saxo/en-ch/content/articles/morning-brew/morning-brew-november-30-2026-30112026",
+      "src": "Saxo Bank",
+      "t": "2026-11-30T07:00:00+01:00",
+      "score": 4,
+      "viral": true
+    },
+    {
+      "cat": "acoes",
+      "title": "Mercado já precifica 99% de chance de o Fed SUBIR juros em dezembro; Treasury de 10 anos a 4,93% e Nvidia acumula -26% em novembro",
+      "link": "https://www.home.saxo/en-ch/content/articles/morning-brew/morning-brew-november-30-2026-30112026",
+      "src": "Saxo Bank",
+      "t": "2026-11-30T06:59:00+01:00",
+      "score": 3
+    },
+    {
+      "cat": "acoes",
+      "title": "Coreia do Sul manda financeiras reforçarem fundo de estabilização da bolsa após índice despencar à mínima de 10 meses",
+      "link": "https://www.home.saxo/en-ch/content/articles/morning-brew/morning-brew-november-30-2026-30112026",
+      "src": "Saxo Bank",
+      "t": "2026-11-30T06:58:00+01:00",
+      "score": 3
+    },
+    {
       "cat": "cripto",
       "title": "Musk diz ter ouvido que um laboratório de IA quebrou o RSA de 2.048 bits (criptografia de bancos e e-mail) — sem prova: nenhum lab confirmou e o recorde com IA é de 896 bits",
       "link": "https://tickernews.co/elon-musks-rumours-about-ai-lab-cracking-rsa-2048-remain-unproven/",
@@ -882,8 +907,7 @@
       "link": "https://japantimes.co.jp/business/2026/11/28/tech/north-korea-money-laundering-binance",
       "src": "Reuters/Japan Times",
       "t": "2026-11-28T09:00:00+00:00",
-      "score": 4,
-      "viral": true
+      "score": 4
     },
     {
       "cat": "cripto",
@@ -907,24 +931,7 @@
       "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-27112026/",
       "src": "InfoMoney",
       "t": "2026-11-27T09:24:00-03:00",
-      "score": 5,
-      "viral": true
-    },
-    {
-      "cat": "cripto",
-      "title": "Binance libera saques de vez um mês após hack de US$ 6,3 bi; algumas redes ainda seguem pausadas",
-      "link": "https://finance.yahoo.com/markets/crypto/articles/binance-lifts-withdrawal-suspension-6-101518918.html",
-      "src": "Unchained/Yahoo Finance",
-      "t": "2026-11-27T07:15:00-03:00",
-      "score": 3
-    },
-    {
-      "cat": "cripto",
-      "title": "Bitcoin volta a US$ 61 mil após mínima de 2 anos em US$ 57 mil e mira 1ª alta semanal em 8 semanas",
-      "link": "https://www.analyticsinsight.net/news/bitcoin-recovers-above-usd-61400-eyes-first-weekly-gain-in-eight-weeks-as-crypto-markets-rebound",
-      "src": "Analytics Insight",
-      "t": "2026-11-27T09:00:00+05:30",
-      "score": 2
+      "score": 5
     }
   ],
   "incidentes": [
