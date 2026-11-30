@@ -802,6 +802,15 @@
     },
     {
       "cat": "acoes",
+      "title": "Dois petroleiros, um deles superpetroleiro, batem em minas e pegam fogo em Hormuz; houthis ameaçam portos sauditas",
+      "link": "https://gulfnews.com/uae/middle-east-war-5-things-uae-residents-need-to-know-today-nov-29-2026-1.500765207",
+      "src": "Gulf News",
+      "t": "2026-11-29T20:08:00+04:00",
+      "score": 4,
+      "viral": true
+    },
+    {
+      "cat": "acoes",
       "title": "Opep+ vai manter cotas de produção de petróleo congeladas no 1º trimestre de 2027, dizem delegados",
       "link": "https://bloomberg.com/news/articles/2026-11-29/opec-to-keep-output-quotas-flat-in-first-quarter-delegates-say",
       "src": "Bloomberg",
@@ -907,14 +916,6 @@
       "src": "Analytics Insight",
       "t": "2026-11-27T09:00:00+05:30",
       "score": 2
-    },
-    {
-      "cat": "cripto",
-      "title": "PF caça hackers em MT que invadiram e-mail, extorquiram vítima e desviaram R$ 350 mil em cripto; alerta veio do Reino Unido",
-      "link": "https://livecoins.com.br/alerta-do-reino-unido-leva-pf-a-investigar-furto-de-r-350-mil-em-criptomoedas-no-mato-grosso/",
-      "src": "Livecoins",
-      "t": "2026-11-26T18:27:05-03:00",
-      "score": 3
     }
   ],
   "incidentes": [
