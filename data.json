@@ -802,12 +802,36 @@
   "noticias_radar": [
     {
       "cat": "cripto",
+      "title": "Anthropic publica os papers: nada foi quebrado na prática — ataque teórico ao ML-KEM não atinge RSA nem o bitcoin, dizem criptógrafos",
+      "link": "https://www.zerohedge.com/crypto/bitcoin-hit-58k-ai-broke-encryption-panic-then-anthropic-released-papers-nothing-was-broken",
+      "src": "ZeroHedge",
+      "t": "2026-11-30T20:30:00-03:00",
+      "score": 3
+    },
+    {
+      "cat": "acoes",
+      "title": "Ibovespa sobe 1%, recupera os 178 mil pontos e fecha novembro com alta de 6,2%, a 2ª maior do ano; dólar volta a subir",
+      "link": "https://exame.com/invest/mercados/ibovespa-hoje-30-11-2026/",
+      "src": "Exame",
+      "t": "2026-11-30T17:45:00-03:00",
+      "score": 2
+    },
+    {
+      "cat": "cripto",
       "title": "URGENTE: Anthropic vai anunciar ataque ao ML-KEM, criptografia 'à prova de quântico' usada em navegadores — exige computador quântico que ainda não existe",
       "link": "https://fourweekmba.com/ai-guardian-anthropics-result-affects-ml-kem-needs-quantum/",
       "src": "The Guardian via FourWeekMBA",
       "t": "2026-11-30T16:40:00-03:00",
       "score": 5,
       "viral": true
+    },
+    {
+      "cat": "cripto",
+      "title": "Bitcoin cai a US$ 58,4 mil e fica de fora da recuperação das big techs; cripto não acompanha alta de Wall Street",
+      "link": "https://cointelegraph.com/markets/bitcoin-misses-tech-rally-anthropic-reclaims-100",
+      "src": "Cointelegraph",
+      "t": "2026-11-30T14:12:32-03:00",
+      "score": 3
     },
     {
       "cat": "acoes",
@@ -939,22 +963,6 @@
       "link": "https://japantimes.co.jp/business/2026/11/28/tech/north-korea-money-laundering-binance",
       "src": "Reuters/Japan Times",
       "t": "2026-11-28T09:00:00+00:00",
-      "score": 4
-    },
-    {
-      "cat": "cripto",
-      "title": "Bitcoin perde os US$ 60 mil mesmo com Wall Street na melhor semana em mais de um ano; ETFs somam US$ 5,4 bi de saques em novembro",
-      "link": "https://www.fool.com/coverage/stock-market-today/2026/11/27/crypto-market-today-nov-27-bitcoin-falls-below-usd60-000-as-crypto-markets-struggle-despite-wall-street-s-biggest-rally-in-over-a-year/",
-      "src": "Motley Fool",
-      "t": "2026-11-27T17:13:00-05:00",
-      "score": 3
-    },
-    {
-      "cat": "acoes",
-      "title": "Efeito Trabuco: dólar desaba 3,97% e fecha a R$ 5,51; Ibovespa encerra o dia perto dos 177 mil pontos",
-      "link": "https://www.band.com.br/economia/dolar-fecha-a-r-551-com-efeito-trabuco-e-ibovespa-vai-aos-177-mil-pts",
-      "src": "Band",
-      "t": "2026-11-27T17:45:00-03:00",
       "score": 4
     }
   ],
