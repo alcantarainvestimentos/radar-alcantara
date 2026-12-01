@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-01T18:40:00-03:00",
+  "atualizado_em": "2026-12-01T20:50:00-03:00",
   "referencia": "Fechamento de terça, 01/12/2026",
   "postura": {
     "estado": "RISK-ON",
@@ -160,6 +160,11 @@
     }
   ],
   "alertas": [
+    {
+      "nivel": "critico",
+      "titulo": "Morre Warren Buffett, aos 96 anos",
+      "texto": "A Berkshire Hathaway anunciou nesta terça (01/12) que Warren Buffett, o 'Oráculo de Omaha', morreu tranquilamente aos 96 anos. Ele transformou uma têxtil em crise num conglomerado de mais de US$ 1 trilhão e presidiu a Berkshire de 1970 a setembro de 2026, quando passou a presidência do conselho ao filho Howard Buffett; Greg Abel é o CEO. Fique de olho na reação das ações da Berkshire (BRK.A/BRK.B) amanhã (CNN Brasil, InfoMoney, Investing.com)."
+    },
     {
       "nivel": "atencao",
       "titulo": "Trabuco estreia sem medidas e Ibovespa cai 2,08%",
@@ -830,6 +835,15 @@
     ]
   },
   "noticias_radar": [
+    {
+      "cat": "mercado",
+      "title": "Morre Warren Buffett, o investidor mais influente de todos os tempos, aos 96 anos",
+      "link": "https://www.infomoney.com.br/mercados/morre-warren-buffett-o-investidor-mais-influente-de-todos-os-tempos-aos-96-anos/",
+      "src": "InfoMoney",
+      "t": "2026-12-01T20:19:00-03:00",
+      "score": 5,
+      "viral": true
+    },
     {
       "cat": "cripto",
       "title": "Binance dispara ordens judiciais direto para milhares de carteiras de bitcoin para recuperar parte do hack de US$ 6,4 bi",
