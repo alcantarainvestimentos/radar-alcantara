@@ -1,0 +1,14 @@
+{
+  "tema": "Trump avalia participação do governo dos EUA na Nvidia (Semafor)",
+  "resumo": "Semafor: Casa Branca considera participação acionária na Nvidia; ação chegou a subir ~4% após cair ~25% em novembro. Nada decidido.",
+  "legenda": "RADAR · VIRADA: Trump avalia colocar o governo dos EUA como sócio da Nvidia, segundo o Semafor. A ação chegou a subir cerca de 4% hoje, depois de cair cerca de 25% em novembro. Nada foi decidido nem anunciado oficialmente. Acompanhe ao vivo no Radar, link na bio. Informativo, não é recomendação. @kaaka_alcantara",
+  "fontes": [
+    "https://forbes.it/2026/12/01/azioni-nvidia-trump-partecipazione-governo-chip/",
+    "https://br.investing.com/news/stock-market-news/ibovespa-e-dolar-hoje-estreia-de-trabuco-caged-fraco-e-nvidia-no-radar-2141278",
+    "https://elfinanciero.com.mx/mundo/2026/12/01/trump-planea-que-el-gobierno-de-eu-adquiera-acciones-de-nvidia-ha-considerado-la-idea-en-privado"
+  ],
+  "slot": "alerta",
+  "type": "story",
+  "tag": "kaaka_alcantara",
+  "autopublicar": true
+}

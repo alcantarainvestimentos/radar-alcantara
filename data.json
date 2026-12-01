@@ -991,6 +991,21 @@
     }
   ],
   "incidentes": [
+    {
+      "id": "nvidia-participacao-governo-2026-12-01",
+      "tipo": "virada",
+      "plataforma": "Nvidia · Governo dos EUA",
+      "titulo": "Trump avalia participação do governo dos EUA na Nvidia, diz Semafor; ação chegou a subir cerca de 4% após cair ~25% em novembro",
+      "status": "aberto",
+      "t_detectado": "2026-12-01T15:40:00-03:00",
+      "t_atualizado": "2026-12-01T15:40:00-03:00",
+      "fontes": [
+        "https://forbes.it/2026/12/01/azioni-nvidia-trump-partecipazione-governo-chip/",
+        "https://elfinanciero.com.mx/mundo/2026/12/01/trump-planea-que-el-gobierno-de-eu-adquiera-acciones-de-nvidia-ha-considerado-la-idea-en-privado",
+        "https://br.investing.com/news/stock-market-news/ibovespa-e-dolar-hoje-estreia-de-trabuco-caged-fraco-e-nvidia-no-radar-2141278"
+      ],
+      "nota": "Confirmado: reportagem do Semafor e alta da ação. Não confirmado: decisão ou anúncio oficial da Casa Branca."
+    },
     "Câmara aprova ajuste fiscal sem alterações (vai à sanção); dólar recua quase 2% e Ibovespa sobe cerca de 1% na manhã de 24/11",
     {
       "id": "criptografia-mlkem-2026-11-30",
