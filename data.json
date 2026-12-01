@@ -1,30 +1,30 @@
 {
-  "atualizado_em": "2026-12-01T12:45:00-03:00",
-  "referencia": "Pregão de terça, 01/12/2026 (parcial às 12h45)",
+  "atualizado_em": "2026-12-01T18:40:00-03:00",
+  "referencia": "Fechamento de terça, 01/12/2026",
   "postura": {
     "estado": "RISK-ON",
-    "positivos": 5,
+    "positivos": 6,
     "total": 6,
     "desde": "2026-11-26",
     "conviccao": "ALTA",
-    "resumo": "Postura RISK-ON, com 5 de 6 sinais positivos e convicção ALTA (RISK-ON desde 26/11). No meio do pregão, o Ibovespa devolve parte do ganho de novembro: caía 0,91%, a 176.724 pts, às 11h19, à espera da primeira fala de Trabuco no almoço da Febraban. O dólar recuava a R$ 5,55 pela manhã. Em NY, S&P 500 (+0,19%) e Nasdaq (+0,31%) sobem; o ISM industrial veio em 55,4 e o Jolts forte (7,74 mi vagas) empurrou o Treasury de 10 anos para 5,04%. Petróleo dispara ~5% com tensão Israel–Irã. Bitcoin volta a US$ 61 mil; a Binance teve nova pane nos saques, já normalizada. Único sinal negativo: o VIX, em 20,1, segue acima de 20."
+    "resumo": "Postura RISK-ON, com 6 de 6 sinais positivos e convicção ALTA (RISK-ON desde 26/11). O Ibovespa caiu 2,08%, a 174.631 pts, e o dólar subiu 0,33%, a R$ 5,587, após a primeira fala de Trabuco na Febraban, vista como genérica: prometeu cumprir metas fiscais, conter gastos e estabilizar a dívida, sem medidas. Em NY, alta pelo 3º dia: S&P 500 +0,81% e Nasdaq +1,31%, puxados por chips, mesmo com o Treasury de 10 anos a 5,05% após ISM e Jolts fortes. O VIX caiu para 19,3, abaixo de 20, e virou o último sinal para positivo. Brent sobe ~4,7% com minas em Ormuz. Bitcoin fecha o dia perto de US$ 60 mil (+2%)."
   },
   "sinais": [
     {
       "nome": "Ibovespa 5 pregões",
-      "valor": "+7,70%",
+      "valor": "+6,42%",
       "estado": "pos",
       "regra": "Positivo se o índice subiu nos últimos 5 pregões"
     },
     {
       "nome": "Ibovespa 1 mês",
-      "valor": "+5,24%",
+      "valor": "+4,00%",
       "estado": "pos",
       "regra": "Positivo se o índice está acima de 1 mês atrás"
     },
     {
       "nome": "Dólar 5 pregões",
-      "valor": "−6,07%",
+      "valor": "−5,48%",
       "estado": "pos",
       "regra": "Positivo se o dólar caiu na semana (real mais forte)"
     },
@@ -36,13 +36,13 @@
     },
     {
       "nome": "VIX",
-      "valor": "20,1",
-      "estado": "neg",
+      "valor": "19,3",
+      "estado": "pos",
       "regra": "Positivo se o VIX está abaixo de 20"
     },
     {
       "nome": "S&P 500 no dia",
-      "valor": "+0,19%",
+      "valor": "+0,81%",
       "estado": "pos",
       "regra": "Positivo se o S&P 500 subiu no último pregão"
     }
@@ -52,21 +52,21 @@
       "codigo": "WIN",
       "nome": "Ibovespa",
       "vies": "baixa",
-      "nivel": "176.724 pts",
-      "dia": -0.91,
-      "semana": 7.7,
-      "mes": 5.24,
-      "nota": "Parcial: 176.723,81 pts (−0,91%) às 11h19, na mínima do dia; abriu a 178.288 e chegou a 178.969 (+0,35%) (Canal Rural). Mercado aguarda a primeira fala de Trabuco no almoço da Febraban. Petrobras sobe com o petróleo; Vale Day em NY. Semana = vs 24/11 (164.090); mês = vs 30/10 (167.922)."
+      "nivel": "174.631 pts",
+      "dia": -2.08,
+      "semana": 6.42,
+      "mes": 4.0,
+      "nota": "Fechou a 174.631,18 pts (−2,08%), perdendo os 175 mil pontos após a primeira fala pública de Trabuco na Febraban, que prometeu cumprir metas, conter gastos e estabilizar a dívida, sem medidas concretas (Agora Litoral, InfoMoney). Localiza e Movida tombaram ~7% com dado de depreciação de carros. Semana = vs 24/11 (164.090); mês = vs 30/10 (167.922)."
     },
     {
       "codigo": "WDO",
       "nome": "Dólar comercial",
       "vies": "alta",
-      "nivel": "R$ 5,55",
-      "dia": -0.28,
-      "semana": -6.07,
-      "mes": 1.98,
-      "nota": "R$ 5,552 (−0,28%) às 10h20 (Portal do Agronegócio); às 9h10 tocou R$ 5,54 (CNN Brasil). DXY a 104,21 (−0,2%), após pico de 20 meses. O Money Times indica que o dólar ganhou força no fim da manhã, perto de R$ 5,60. Semana = vs 24/11 (R$ 5,911); mês = vs 30/10 (R$ 5,444)."
+      "nivel": "R$ 5,59",
+      "dia": 0.33,
+      "semana": -5.48,
+      "mes": 2.63,
+      "nota": "Fechou a R$ 5,587 (+0,33%), revertendo a queda da manhã (R$ 5,552 às 10h20) depois da fala de Trabuco e com o Treasury de 10 anos acima de 5% (Agora Litoral). Semana = vs 24/11 (R$ 5,911); mês = vs 30/10 (R$ 5,444)."
     },
     {
       "codigo": "DI F31",
@@ -76,64 +76,64 @@
       "dia": -0.11,
       "semana": -1.28,
       "mes": null,
-      "nota": "Juros futuros em queda nesta manhã, frente aos ajustes de segunda (CNN Brasil), sem taxas publicadas. Última referência: jan/31 a 13,820% em 30/11 às 9h29 (InfoMoney). Semana = vs 15,10% de 12/11."
+      "nota": "Sem taxas de fechamento publicadas hoje; o Tesouro Direto mostrou prefixados longos em leve alta, com o 2032 acima de 14% antes da fala de Trabuco (InfoMoney, Acionista). Última referência: jan/31 a 13,820% em 30/11 às 9h29 (InfoMoney). Semana = vs 15,10% de 12/11."
     },
     {
       "codigo": "BTC",
       "nome": "Bitcoin",
       "vies": "baixa",
-      "nivel": "US$ 61.192",
-      "dia": 2.62,
-      "semana": 1.66,
+      "nivel": "US$ 60.138",
+      "dia": 2.06,
+      "semana": -0.09,
       "mes": null,
-      "nota": "US$ 61.192 (+2,62% em 24h) às 10h03 de Brasília (TokenPost); perto de US$ 60 mil às 12h21 (CoinDesk). Binance teve nova pane técnica nos saques nesta manhã, normalizada com fila pendente. Novembro foi o pior mês desde 2022. Semana = vs 24/11 (US$ 60.195)."
+      "nota": "US$ 60.138 (+2,06%) no fim da tarde (Yahoo Finance), depois de tocar US$ 61 mil e de mínima perto de US$ 57.800 na madrugada (CoinDesk). ETFs à vista tiveram o 9º dia seguido de saídas (US$ 423,5 mi na segunda). Binance teve pane nos saques nesta terça. Semana = vs 24/11 (US$ 60.195)."
     }
   ],
   "fita": [
     {
       "nome": "IBOV",
-      "valor": "176.724",
-      "var": -0.91
+      "valor": "174.631",
+      "var": -2.08
     },
     {
       "nome": "USD/BRL",
-      "valor": "5,55",
-      "var": -0.28
+      "valor": "5,59",
+      "var": 0.33
     },
     {
       "nome": "S&P 500",
-      "valor": "7.359",
-      "var": 0.19
+      "valor": "7.404",
+      "var": 0.81
     },
     {
       "nome": "NASDAQ",
-      "valor": "24.556",
-      "var": 0.31
+      "valor": "24.800",
+      "var": 1.31
     },
     {
       "nome": "DOW",
-      "valor": "50.790",
-      "var": -0.07
+      "valor": "50.935",
+      "var": 0.22
     },
     {
       "nome": "VIX",
-      "valor": "20,1",
-      "var": -8.52
+      "valor": "19,3",
+      "var": -11.99
     },
     {
       "nome": "BRENT",
-      "valor": "95,66",
-      "var": 0.23
+      "valor": "94,67",
+      "var": 4.68
     },
     {
       "nome": "OURO",
-      "valor": "3.657",
-      "var": -0.23
+      "valor": "3.636",
+      "var": -0.82
     },
     {
       "nome": "BTC",
-      "valor": "61.192",
-      "var": 2.62
+      "valor": "60.138",
+      "var": 2.06
     },
     {
       "nome": "ETH",
@@ -162,18 +162,18 @@
   "alertas": [
     {
       "nivel": "atencao",
+      "titulo": "Trabuco estreia sem medidas e Ibovespa cai 2,08%",
+      "texto": "Na primeira fala pública, na Febraban, Trabuco disse que 'a responsabilidade fiscal não pode ser tratada como uma escolha de ocasião' e citou metas fiscais, contenção de gastos e estabilização da dívida, mas sem medidas concretas. O Ibovespa perdeu os 175 mil pontos (174.631, −2,08%) e o dólar subiu a R$ 5,587 (Agora Litoral, InfoMoney). Galípolo defendeu a PEC da autonomia financeira do BC."
+    },
+    {
+      "nivel": "atencao",
       "titulo": "Binance: nova pane nos saques nesta terça",
       "texto": "A Binance relatou um problema técnico nos saques por volta do meio-dia e previu normalização em cerca de 45 minutos (crypto.news). Segundo a BusinessUpturn, o problema foi resolvido antes do prazo, mas ainda havia fila de saques pendentes. É a nova falha dias depois da retomada pós-ataque de US$ 6,3 bi, e após a troca dos 7,5 mil BTC do fundo SAFU por US$ 500 mi em USDC. Radar acompanhando."
     },
     {
       "nivel": "atencao",
-      "titulo": "EUA: ISM e Jolts fortes, Treasury de 10 anos a 5,04%",
-      "texto": "O ISM industrial de novembro veio em 55,4 (esperado 55,0), com preços pagos caindo a 70,2; o Jolts mostrou 7,74 mi de vagas em outubro, acima dos 7,46 mi esperados. O Treasury de 10 anos subiu ~11 pb, a 5,04%, e o WTI salta ~5% com relato sobre Israel e Irã (CoinDesk). Dados fortes reforçam a alta do Fed em 9/12."
-    },
-    {
-      "nivel": "atencao",
-      "titulo": "Criptografia em xeque: Anthropic vai publicar ataque ao ML-KEM",
-      "texto": "Segundo o Guardian (30/11), a Anthropic deve publicar nesta semana um ataque à criptografia pós-quântica ML-KEM, já usada em navegadores e no Signal. O ataque exige um computador quântico grande, que ainda não existe; uma fonte do governo dos EUA disse à New Scientist que é um resultado teórico, sem ataque prático. Não envolve o RSA do boato de Musk, e o Bitcoin usa outra criptografia (ECDSA). Radar acompanhando."
+      "titulo": "EUA: Treasury de 10 anos a 5,05% e petróleo dispara",
+      "texto": "ISM industrial em 55,4 e Jolts com 7,7 mi de vagas levaram o Treasury de 10 anos a 5,05% (+13 pb), consolidando a alta do Fed em 9/12. Mesmo assim, S&P 500 (+0,81%) e Nasdaq (+1,31%) subiram pelo 3º dia, com Nvidia +2,7%. O Brent subiu ~4,7%, a US$ 94,67, após o Irã relatar petroleiros atingidos por minas em Ormuz (The National, Yahoo Finance)."
     }
   ],
   "indicadores": [
@@ -205,8 +205,8 @@
       "nome": "DI janeiro/2031",
       "valor": "13,82%",
       "estado": "neutro",
-      "selo": "em queda pela manhã",
-      "agora": "Os juros futuros recuam nesta manhã frente aos ajustes de segunda (CNN Brasil), sem taxas publicadas. Última referência: jan/31 a 13,820% em 30/11 às 9h29 (InfoMoney); jan/35 a 14,08%. Desde 12/11, o jan/31 cai ~1,3 p.p.",
+      "selo": "sem fechamento hoje",
+      "agora": "Sem taxas de fechamento publicadas hoje; os prefixados do Tesouro tiveram leve alta, com o 2032 acima de 14% antes da fala de Trabuco (InfoMoney, Acionista). Última referência: jan/31 a 13,820% em 30/11 às 9h29 (InfoMoney); jan/35 a 14,08%. Desde 12/11, o jan/31 cai ~1,3 p.p.",
       "o_que_e": "A taxa de juros que o mercado cobra para emprestar ao governo até 2031. Mede o prêmio de risco de longo prazo.",
       "como_ler": "DI longo subindo encarece o valuation das ações, principalmente de empresas de crescimento e ligadas ao consumo. Queda costuma anteceder alta da bolsa."
     },
@@ -214,10 +214,10 @@
       "id": "cambio",
       "grupo": "Brasil",
       "nome": "Dólar comercial",
-      "valor": "R$ 5,55",
+      "valor": "R$ 5,59",
       "estado": "neg",
-      "selo": "−0,28% às 10h20",
-      "agora": "R$ 5,552 (−0,28%) às 10h20 (Portal do Agronegócio), com expectativa pela fala de Trabuco na Febraban; DXY a 104,21. O Money Times indica que o dólar ganhou força no fim da manhã, perto de R$ 5,60. Focus de 30/11 projeta R$ 5,60 no fim de 2026.",
+      "selo": "+0,33% no fechamento",
+      "agora": "Fechou a R$ 5,587 (+0,33%), depois de cair a R$ 5,55 pela manhã; virou após a fala de Trabuco e com o Treasury de 10 anos acima de 5% (Agora Litoral). Focus de 30/11 projeta R$ 5,60 no fim de 2026.",
       "o_que_e": "A cotação do dólar no mercado à vista.",
       "como_ler": "Dólar subindo favorece exportadoras (Suzano, Embraer, petroleiras) e pressiona a inflação e as empresas endividadas em moeda estrangeira."
     },
@@ -239,7 +239,7 @@
       "valor": "3,75–4,00%",
       "estado": "neg",
       "selo": "98% de alta em dez.",
-      "agora": "O CME FedWatch mostrava 98% de chance de alta de 0,25 p.p. em 9/12, para 4,00–4,25% (InfoMoney, 30/11). Nesta terça, ISM industrial (55,4) e Jolts (7,74 mi de vagas, acima do esperado) vieram fortes. Payroll de novembro sai na sexta (4/12).",
+      "agora": "O CME FedWatch mostrava 98% de chance de alta de 0,25 p.p. em 9/12, para 4,00–4,25% (InfoMoney, 30/11). ISM industrial (55,4) e Jolts (7,7 mi de vagas) vieram fortes nesta terça e levaram o 10 anos a 5,05%. Payroll de novembro sai na sexta (4/12).",
       "o_que_e": "A taxa básica de juros dos EUA, definida pelo Fomc.",
       "como_ler": "Juros altos nos EUA atraem capital para lá e tendem a fortalecer o dólar contra moedas emergentes como o real."
     },
@@ -258,10 +258,10 @@
       "id": "treasury",
       "grupo": "EUA",
       "nome": "Treasury 10 anos",
-      "valor": "≈5,04%",
+      "valor": "≈5,05%",
       "estado": "neg",
-      "selo": "+11,5 pb hoje",
-      "agora": "O 10 anos sobe para 5,044% (+11,5 pb) depois do ISM e do Jolts fortes; o 2 anos está em 4,83% (CoinDesk, 1/12).",
+      "selo": "+13 pb hoje",
+      "agora": "O 10 anos fechou perto de 5,05% (+13 pb) depois do ISM (55,4) e do Jolts (7,7 mi de vagas) fortes (Yahoo Finance, CNBC). O mercado dá como certa a alta do Fed em 9/12.",
       "o_que_e": "O rendimento do título de 10 anos do governo americano, referência global de juros.",
       "como_ler": "Acima de 4,5% os juros pesam sobre as ações no mundo todo. Quedas costumam aliviar a bolsa brasileira e o real."
     },
@@ -269,10 +269,10 @@
       "id": "vix",
       "grupo": "Global",
       "nome": "VIX",
-      "valor": "20,1",
-      "estado": "neg",
-      "selo": "−8,5% hoje",
-      "agora": "20,09 (−8,52%) no meio da sessão (Yahoo Finance), com NY em leve alta. Recua forte, mas segue acima de 20.",
+      "valor": "19,3",
+      "estado": "neutro",
+      "selo": "−12% hoje",
+      "agora": "19,33 (−11,99%) no fechamento (Yahoo Finance), com NY em alta pelo 3º dia. Voltou para baixo de 20.",
       "o_que_e": "O índice de volatilidade implícita do S&P 500, conhecido como o índice do medo.",
       "como_ler": "Abaixo de 15 indica calma, entre 15 e 20 é normal, e acima de 20 o mercado está estressado. Picos costumam vir com fuga de emergentes."
     },
@@ -280,10 +280,10 @@
       "id": "brent",
       "grupo": "Global",
       "nome": "Petróleo Brent",
-      "valor": "US$ 95,66",
+      "valor": "US$ 94,67",
       "estado": "neutro",
-      "selo": "+0,23% no fechamento",
-      "agora": "Brent sem cotação confiável de hoje; última referência: US$ 95,66 (+0,23%) no fechamento de 30/11 (BPMoney). Nesta terça, o WTI (jan/27) salta ~5%, a US$ 86,56 (Yahoo Finance), com ataques a navios em Ormuz e relato sobre Israel e Irã.",
+      "selo": "+4,7% hoje",
+      "agora": "Brent a US$ 94,67 (+4,68%) e WTI a US$ 86,45 (+4,92%) nesta terça (The National), depois de a Guarda Revolucionária do Irã dizer que três petroleiros bateram em minas ao sair de Ormuz e de ameaça de bloquear exportações do Golfo.",
       "o_que_e": "A referência internacional de preço do petróleo.",
       "como_ler": "Brent alto favorece PETR4, PRIO3 e BRAV3, mas pressiona a inflação e os custos de aéreas e logística."
     },
@@ -291,10 +291,10 @@
       "id": "ouro",
       "grupo": "Global",
       "nome": "Ouro",
-      "valor": "≈US$ 3.657",
+      "valor": "≈US$ 3.636",
       "estado": "neutro",
-      "selo": "−0,23% hoje",
-      "agora": "Ouro a US$ 3.657 (−0,23%) no meio da sessão (Yahoo Finance), devolvendo pouco da alta de segunda.",
+      "selo": "−0,82% hoje",
+      "agora": "Ouro a US$ 3.635,80 (−0,82%) no fechamento (Yahoo Finance), com o Treasury de 10 anos acima de 5%.",
       "o_que_e": "O preço da onça-troy de ouro.",
       "como_ler": "Ouro subindo sinaliza busca por proteção. Quedas fortes junto com bolsas podem indicar venda forçada para cobrir perdas."
     }
@@ -303,9 +303,9 @@
     "itens": [
       {
         "nome": "BTC",
-        "valor": "US$ 61.192",
-        "var": 2.62,
-        "nota": "US$ 61.192 (+2,62% em 24h) às 8h03 de NY / 10h03 de Brasília (TokenPost); perto de US$ 60 mil às 12h21 (CoinDesk). Liquidações de US$ 206 mi em 24h. Binance teve pane nos saques nesta manhã, já normalizada com fila. Strategy saiu do MSCI USA. Dominância do BTC em 57,9%."
+        "valor": "US$ 60.138",
+        "var": 2.06,
+        "nota": "US$ 60.138 (+2,06%) no fim da tarde (Yahoo Finance); chegou acima de US$ 61 mil depois de mínima perto de US$ 57.800 (CoinDesk). Alta ajudada pela Anthropic dizer que sua pesquisa sobre criptografia não traz ameaça imediata. ETFs com 9º dia de saídas; Fear & Greed em 12 (medo extremo). Binance teve pane nos saques nesta terça."
       },
       {
         "nome": "ETH",
@@ -541,6 +541,12 @@
       "ibov": 178348.24,
       "dolar": 5.568,
       "btc": 58284
+    },
+    {
+      "data": "2026-12-01",
+      "ibov": 174631.18,
+      "dolar": 5.587,
+      "btc": 60138
     }
   ],
   "fontes": [
