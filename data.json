@@ -801,6 +801,23 @@
   },
   "noticias_radar": [
     {
+      "cat": "acoes",
+      "title": "Emprego trava: Caged cria só 3.271 vagas em outubro, contra 77,5 mil esperadas; dívida bruta sobe a 83,7% do PIB",
+      "link": "https://br.investing.com/news/stock-market-news/ibovespa-e-dolar-hoje-estreia-de-trabuco-caged-fraco-e-nvidia-no-radar-2141278",
+      "src": "Investing.com",
+      "t": "2026-12-01T09:17:00-03:00",
+      "score": 4
+    },
+    {
+      "cat": "acoes",
+      "title": "Trump avalia participação do governo dos EUA na Nvidia, diz Semafor; ação já despencou cerca de 25% em novembro",
+      "link": "https://br.investing.com/news/stock-market-news/ibovespa-e-dolar-hoje-estreia-de-trabuco-caged-fraco-e-nvidia-no-radar-2141278#nvidia",
+      "src": "Investing.com",
+      "t": "2026-12-01T09:16:00-03:00",
+      "score": 4,
+      "viral": true
+    },
+    {
       "cat": "cripto",
       "title": "Rede Cosmos Hub fica parada por 12 horas após falha de segurança crítica; validadores aplicam patch de emergência e prometem reinício hoje",
       "link": "https://crypto.news/cosmos-hub-emergency-security-patch-december-1-restart/",
@@ -814,6 +831,14 @@
       "link": "https://www.zerohedge.com/crypto/bitcoin-hit-58k-ai-broke-encryption-panic-then-anthropic-released-papers-nothing-was-broken",
       "src": "ZeroHedge",
       "t": "2026-11-30T20:30:00-03:00",
+      "score": 3
+    },
+    {
+      "cat": "cripto",
+      "title": "Bitcoin acumula US$ 9,1 bi em perdas realizadas e 8 semanas seguidas de queda; recuperação em dezembro fica em dúvida",
+      "link": "https://fxstreet.com/cryptocurrencies/news/bitcoins-eight-week-losing-streak-puts-december-recovery-in-doubt-bitfinex-202611302150",
+      "src": "FXStreet",
+      "t": "2026-11-30T21:50:00+00:00",
       "score": 3
     },
     {
@@ -939,15 +964,6 @@
       "src": "Bitcoin.com",
       "t": "2026-11-28T14:45:04-05:00",
       "score": 3
-    },
-    {
-      "cat": "acoes",
-      "title": "Dólar tem a maior queda semanal desde 2008: -6,6% com efeito Trabuco; Ibovespa salta 6,1% e Embraer afunda 7,5%",
-      "link": "https://www.moneytimes.com.br/efeito-trabuco-dolar-em-queda-e-acao-disparando-33-os-destaques-do-ibovespa-na-semana-jcav/",
-      "src": "Money Times",
-      "t": "2026-11-28T10:22:00-03:00",
-      "score": 4,
-      "viral": true
     }
   ],
   "incidentes": [
