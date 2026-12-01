@@ -802,6 +802,14 @@
   "noticias_radar": [
     {
       "cat": "cripto",
+      "title": "Rede Cosmos Hub fica parada por 12 horas após falha de segurança crítica; validadores aplicam patch de emergência e prometem reinício hoje",
+      "link": "https://crypto.news/cosmos-hub-emergency-security-patch-december-1-restart/",
+      "src": "crypto.news",
+      "t": "2026-12-01T09:40:00+00:00",
+      "score": 3
+    },
+    {
+      "cat": "cripto",
       "title": "Anthropic publica os papers: nada foi quebrado na prática — ataque teórico ao ML-KEM não atinge RSA nem o bitcoin, dizem criptógrafos",
       "link": "https://www.zerohedge.com/crypto/bitcoin-hit-58k-ai-broke-encryption-panic-then-anthropic-released-papers-nothing-was-broken",
       "src": "ZeroHedge",
@@ -940,30 +948,6 @@
       "t": "2026-11-28T10:22:00-03:00",
       "score": 4,
       "viral": true
-    },
-    {
-      "cat": "cripto",
-      "title": "Hacker drena 201 mi de tokens ATOS da ponte da Atoshi após phishing; token desaba 79% e negociação é suspensa",
-      "link": "https://crypto.news/atoshi-bridge-exploit-201-million-atos/",
-      "src": "crypto.news",
-      "t": "2026-11-28T10:09:47+00:00",
-      "score": 2
-    },
-    {
-      "cat": "cripto",
-      "title": "Token WLFI da família Trump desaba mais de 50% a mínima histórica; stablecoin USD1 cai a US$ 0,94",
-      "link": "https://www.coindesk.com/markets/2026/11/28/trump-linked-crypto-token-wlfi-plunges-over-50",
-      "src": "CoinDesk",
-      "t": "2026-11-28T04:32:51-05:00",
-      "score": 5
-    },
-    {
-      "cat": "cripto",
-      "title": "Coreia do Norte lava o roubo de US$ 6,3 bi da Binance por serviços cripto pouco conhecidos, dizem pesquisadores",
-      "link": "https://japantimes.co.jp/business/2026/11/28/tech/north-korea-money-laundering-binance",
-      "src": "Reuters/Japan Times",
-      "t": "2026-11-28T09:00:00+00:00",
-      "score": 4
     }
   ],
   "incidentes": [
