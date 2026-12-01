@@ -825,6 +825,31 @@
   },
   "noticias_radar": [
     {
+      "cat": "cripto",
+      "title": "Binance dispara ordens judiciais direto para milhares de carteiras de bitcoin para recuperar parte do hack de US$ 6,4 bi",
+      "link": "https://www.theblock.co/news/regulation/2026-12-01-binance-dusts-thousands-bitcoin-addresses-court-orders-tied-6-4-billion-hack-448314",
+      "src": "The Block",
+      "t": "2026-12-01T13:00:00-03:00",
+      "score": 4,
+      "viral": true
+    },
+    {
+      "cat": "acoes",
+      "title": "Ibovespa cai com o fiscal de um eventual 'Lula 4' no radar; dólar perto da estabilidade",
+      "link": "https://www.moneytimes.com.br/tempo-real-01-12-2026-davs-lils/",
+      "src": "Money Times",
+      "t": "2026-12-01T11:00:00-03:00",
+      "score": 3
+    },
+    {
+      "cat": "cripto",
+      "title": "Bitcoin volta aos US$ 61 mil depois do susto da IA com a criptografia e do tombo de novembro",
+      "link": "https://news.bitcoin.com/market-updates/bitcoin-reclaims-61000-ai-encryption-scare-november-plunge/",
+      "src": "Bitcoin.com",
+      "t": "2026-12-01T10:30:00-03:00",
+      "score": 3
+    },
+    {
       "cat": "acoes",
       "title": "Emprego trava: Caged cria só 3.271 vagas em outubro, contra 77,5 mil esperadas; dívida bruta sobe a 83,7% do PIB",
       "link": "https://br.investing.com/news/stock-market-news/ibovespa-e-dolar-hoje-estreia-de-trabuco-caged-fraco-e-nvidia-no-radar-2141278",
@@ -840,6 +865,14 @@
       "t": "2026-12-01T09:16:00-03:00",
       "score": 4,
       "viral": true
+    },
+    {
+      "cat": "cripto",
+      "title": "Repique do bitcoin está por um fio: empresas param de comprar e ETFs seguem sangrando, alerta CoinDesk",
+      "link": "https://www.coindesk.com/daybook-us/2026/12/01/bitcoin-rebound-on-thin-ice-as-corporate-accumulation-stalls-etfs-bleed",
+      "src": "CoinDesk",
+      "t": "2026-12-01T09:00:00-03:00",
+      "score": 3
     },
     {
       "cat": "cripto",
@@ -954,8 +987,7 @@
       "link": "https://gulfnews.com/uae/middle-east-war-5-things-uae-residents-need-to-know-today-nov-29-2026-1.500765207",
       "src": "Gulf News",
       "t": "2026-11-29T20:08:00+04:00",
-      "score": 4,
-      "viral": true
+      "score": 4
     },
     {
       "cat": "acoes",
@@ -979,14 +1011,6 @@
       "link": "https://cryptoticker.io/en/cryptio-hack-exchange-api-keys-crypto-tools/",
       "src": "CryptoTicker",
       "t": "2026-11-29T07:23:19+00:00",
-      "score": 3
-    },
-    {
-      "cat": "cripto",
-      "title": "Hackers da Liquid Network movem 598,5 BTC (US$ 35,5 mi) após meses parados; ataque de setembro levou US$ 320 mi",
-      "link": "https://news.bitcoin.com/crypto-news/liquid-network-hackers-move-598-5-btc-after-months-of-dormancy/",
-      "src": "Bitcoin.com",
-      "t": "2026-11-28T14:45:04-05:00",
       "score": 3
     }
   ],
