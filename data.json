@@ -812,6 +812,14 @@
   "noticias_radar": [
     {
       "cat": "acoes",
+      "title": "Departamento de Justiça dos EUA intima Nvidia em investigação de contrabando de chips para a China; ação cai cerca de 3% e arrasta setor de chips",
+      "link": "https://finance.yahoo.com/technology/articles/nvidia-shares-fall-report-doj-111557195.html",
+      "src": "Yahoo Finance",
+      "t": "2026-12-02T13:00:00-03:00",
+      "score": 4
+    },
+    {
+      "cat": "acoes",
       "title": "PIB do Brasil encolhe 0,4% no 3º tri, 1ª queda desde 2021 e pior que o previsto; consumo cai de novo e cresce o risco de recessão técnica",
       "link": "https://www.infomoney.com.br/economia/pib-terceiro-trimestre-2026-ibge-021226/",
       "src": "InfoMoney",
@@ -825,6 +833,14 @@
       "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-02122026/",
       "src": "InfoMoney",
       "t": "2026-12-02T10:30:00-03:00",
+      "score": 3
+    },
+    {
+      "cat": "cripto",
+      "title": "ETFs de bitcoin à vista chegam a 10 dias seguidos de saques e repique do BTC perde força perto dos US$ 60 mil",
+      "link": "https://www.coindesk.com/markets/2026/12/02/spot-bitcoin-etf-outflow-streak-hits-10-days-as-price-rebound-fades",
+      "src": "CoinDesk",
+      "t": "2026-12-02T12:00:00+00:00",
       "score": 3
     },
     {
@@ -1021,22 +1037,6 @@
       "link": "https://tickernews.co/elon-musks-rumours-about-ai-lab-cracking-rsa-2048-remain-unproven/",
       "src": "Ticker News / X (Elon Musk)",
       "t": "2026-11-29T21:12:00-03:00",
-      "score": 4
-    },
-    {
-      "cat": "cripto",
-      "title": "Medo extremo chega a 17 dias seguidos: índice cai a 11 e bitcoin acumula queda de até 26% em novembro",
-      "link": "https://news.bitcoin.com/market-updates/crypto-fear-and-greed-index-hits-11-as-extreme-fear-enters-17th-straight-day/",
-      "src": "Bitcoin.com",
-      "t": "2026-11-29T14:30:24-05:00",
-      "score": 3
-    },
-    {
-      "cat": "acoes",
-      "title": "Dois petroleiros, um deles superpetroleiro, batem em minas e pegam fogo em Hormuz; houthis ameaçam portos sauditas",
-      "link": "https://gulfnews.com/uae/middle-east-war-5-things-uae-residents-need-to-know-today-nov-29-2026-1.500765207",
-      "src": "Gulf News",
-      "t": "2026-11-29T20:08:00+04:00",
       "score": 4
     }
   ],
