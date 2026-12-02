@@ -1036,6 +1036,20 @@
   ],
   "incidentes": [
     {
+      "id": "pf-black-token-2026-12-01",
+      "tipo": "escandalo",
+      "plataforma": "PF · Bancos (Caixa, Itaú, Bradesco, BV)",
+      "titulo": "PF deflagra Operação Black Token contra grupo suspeito de ataques cibernéticos a bancos; prejuízo de R$ 3 milhões",
+      "status": "aberto",
+      "t_detectado": "2026-12-01T21:35:00-03:00",
+      "t_atualizado": "2026-12-01T21:35:00-03:00",
+      "fontes": [
+        "https://www.otempo.com.br/politica/judiciario/2026/12/1/pf-federal-faz-operacao-contra-hackers-que-atacaram-caixa-itau-bradesco-e-bv",
+        "https://portalofato.com.br/2026/12/01/operacao-black-token-pf-mira-grupo-suspeito-de-ataques-ciberneticos-que-causaram-prejuizo-de-r-3-milhoes/"
+      ],
+      "nota": "Confirmado: operação da PF e prejuízo de cerca de R$ 3 milhões a bancos (valor movimentado teria chegado a R$ 36 milhões, segundo veículos regionais). Sem impacto relatado em contas de clientes; fontes de peso ainda não confirmadas por esta varredura."
+    },
+    {
       "id": "nvidia-participacao-governo-2026-12-01",
       "tipo": "virada",
       "plataforma": "Nvidia · Governo dos EUA",
