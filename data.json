@@ -836,6 +836,23 @@
   },
   "noticias_radar": [
     {
+      "cat": "acoes",
+      "title": "OpenAI deve queimar US$ 45 bi em caixa em 2026, 80% acima do previsto; Nasdaq futuro cai 1% e juro de 10 anos dos EUA passa de 5%",
+      "link": "https://br.investing.com/news/economy-news/warren-buffett-morre-aos-96-anos-jensen-huang-no-congresso-americano-2142481",
+      "src": "Investing.com",
+      "t": "2026-12-02T06:04:00-03:00",
+      "score": 4,
+      "viral": true
+    },
+    {
+      "cat": "cripto",
+      "title": "Bitcoin volta a perder os US$ 60 mil com Nvidia sob fogo no Congresso; ETFs de bitcoin somam 5 semanas seguidas de saques",
+      "link": "https://www.coindesk.com/markets/2026/12/02/bitcoin-whipsaws-around-usd60-000-as-nvidia-scrutiny-stalls-the-ai-rebound",
+      "src": "CoinDesk",
+      "t": "2026-12-02T04:49:00+00:00",
+      "score": 3
+    },
+    {
       "cat": "mercado",
       "title": "Morre Warren Buffett, o investidor mais influente de todos os tempos, aos 96 anos",
       "link": "https://www.infomoney.com.br/mercados/morre-warren-buffett-o-investidor-mais-influente-de-todos-os-tempos-aos-96-anos/",
@@ -911,6 +928,14 @@
       "score": 3
     },
     {
+      "cat": "acoes",
+      "title": "IBGE divulga PIB hoje e mercado espera 1ª queda da economia desde 2021, sufocada por juros altos e famílias endividadas",
+      "link": "https://www.infomoney.com.br/economia/previa-pib-3-trimestre-2026-o-que-esperar/",
+      "src": "InfoMoney",
+      "t": "2026-12-01T05:00:00-03:00",
+      "score": 3
+    },
+    {
       "cat": "cripto",
       "title": "Anthropic publica os papers: nada foi quebrado na prática — ataque teórico ao ML-KEM não atinge RSA nem o bitcoin, dizem criptógrafos",
       "link": "https://www.zerohedge.com/crypto/bitcoin-hit-58k-ai-broke-encryption-panic-then-anthropic-released-papers-nothing-was-broken",
@@ -940,8 +965,7 @@
       "link": "https://fourweekmba.com/ai-guardian-anthropics-result-affects-ml-kem-needs-quantum/",
       "src": "The Guardian via FourWeekMBA",
       "t": "2026-11-30T16:40:00-03:00",
-      "score": 5,
-      "viral": true
+      "score": 5
     },
     {
       "cat": "cripto",
@@ -1030,14 +1054,6 @@
       "link": "https://ceoeconomy.com/article/bitcoin-etf-record-november-outflows-eight-day-streak",
       "src": "CEO Economy",
       "t": "2026-11-29T06:02:00-05:00",
-      "score": 3
-    },
-    {
-      "cat": "cripto",
-      "title": "Cryptio manda clientes revogarem todas as chaves de API após invasor tentar mover ativos; novembro já soma US$ 100 mi em hacks",
-      "link": "https://cryptoticker.io/en/cryptio-hack-exchange-api-keys-crypto-tools/",
-      "src": "CryptoTicker",
-      "t": "2026-11-29T07:23:19+00:00",
       "score": 3
     }
   ],
