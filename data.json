@@ -1,30 +1,30 @@
 {
-  "atualizado_em": "2026-12-02T12:40:00-03:00",
-  "referencia": "Pregão de quarta-feira, 02/12/2026 (parcial às 12h40)",
+  "atualizado_em": "2026-12-02T18:40:00-03:00",
+  "referencia": "Fechamento de quarta-feira, 02/12/2026",
   "postura": {
     "estado": "RISK-ON",
     "positivos": 5,
     "total": 6,
     "desde": "2026-11-26",
     "conviccao": "ALTA",
-    "resumo": "Postura RISK-ON, com 5 de 6 sinais positivos e convicção ALTA (RISK-ON desde 26/11). O PIB do 3º trimestre caiu 0,4% (IBGE), a primeira queda desde 2021 e pior que o consenso de −0,3%, puxado por serviços e comércio. O Ibovespa recuava 0,26%, a ~174,1 mil pts, por volta das 11h, e as manchetes do fim da manhã já falam em perda dos 173 mil pontos. Dólar perto de R$ 5,58, com o BC ofertando até US$ 2 bi em leilões. Em NY, o S&P 500 (−0,16%) virou o único sinal negativo: Nasdaq cai 0,8% com a Nvidia pressionada pela audiência de Huang no Congresso, enquanto o Dow sobe 0,5%. Brent a ~US$ 96 com ataques em Ormuz; Bitcoin abaixo de US$ 60 mil."
+    "resumo": "Postura RISK-ON, com 5 de 6 sinais positivos e convicção ALTA (RISK-ON desde 26/11). O Ibovespa fechou em queda de 1,15%, a 172.625 pts, pressionado pelo PIB do 3º trimestre (−0,4%, a primeira queda desde 2021) e pela cautela fiscal; varejo e locadoras lideraram as perdas. O dólar ficou estável em R$ 5,587, com o BC ofertando até US$ 2 bi, e os DIs longos caíram (jan/35 −11 pb) com a transição na Fazenda. Em NY, o S&P 500 fechou praticamente estável (−0,03%), único sinal negativo: Nasdaq −0,45% com a Nvidia antes do depoimento de Huang no Senado, Dow +0,64%. Brent a ~US$ 96 com ataques em Ormuz; Bitcoin abaixo de US$ 60 mil."
   },
   "sinais": [
     {
       "nome": "Ibovespa 5 pregões",
-      "valor": "+4,45%",
+      "valor": "+3,56%",
       "estado": "pos",
       "regra": "Positivo se o índice subiu nos últimos 5 pregões"
     },
     {
       "nome": "Ibovespa 1 mês",
-      "valor": "+3,68%",
+      "valor": "+2,80%",
       "estado": "pos",
       "regra": "Positivo se o índice está acima de 1 mês atrás"
     },
     {
       "nome": "Dólar 5 pregões",
-      "valor": "−4,07%",
+      "valor": "−3,95%",
       "estado": "pos",
       "regra": "Positivo se o dólar caiu na semana (real mais forte)"
     },
@@ -36,13 +36,13 @@
     },
     {
       "nome": "VIX",
-      "valor": "19,3",
+      "valor": "19,7",
       "estado": "pos",
       "regra": "Positivo se o VIX está abaixo de 20"
     },
     {
       "nome": "S&P 500 no dia",
-      "valor": "−0,16%",
+      "valor": "−0,03%",
       "estado": "neg",
       "regra": "Positivo se o S&P 500 subiu no último pregão"
     }
@@ -52,21 +52,21 @@
       "codigo": "WIN",
       "nome": "Ibovespa",
       "vies": "baixa",
-      "nivel": "174.100 pts",
-      "dia": -0.26,
-      "semana": 4.45,
-      "mes": 3.68,
-      "nota": "~174,1 mil pts (−0,26%) por volta das 11h (Metrópoles); abriu com leve queda após o PIB do 3º tri (−0,4%) e, segundo manchetes do fim da manhã (InfoMoney, Money Times), passou a cair abaixo dos 173 mil pontos. Varejo alimentar (Assaí −3%, Mateus −2,4%) e bancos caíam; Petrobras subia com o Brent (BPMoney, 10h08). Semana = vs 25/11 (166.685); mês = vs 30/10 (167.922)."
+      "nivel": "172.625 pts",
+      "dia": -1.15,
+      "semana": 3.56,
+      "mes": 2.8,
+      "nota": "Fechou a 172.625,31 pts (−1,15%), pior nível em uma semana, após o PIB do 3º tri (−0,4%) e com cautela fiscal (BPMoney, Money Times). Quedas de Magazine Luiza (−11,1%), CSN (−7,9%), Tenda (−7,2%), Vamos (−6,8%) e Localiza (−6,6%); Embraer subiu 3,8% e Hapvida, 2,4%. Semana = vs 25/11 (166.685); mês = vs 30/10 (167.922)."
     },
     {
       "codigo": "WDO",
       "nome": "Dólar comercial",
       "vies": "alta",
-      "nivel": "R$ 5,58",
-      "dia": -0.12,
-      "semana": -4.07,
-      "mes": 2.5,
-      "nota": "Perto de R$ 5,58 às 10h30 (Metrópoles), depois de abrir a R$ 5,572 e tocar R$ 5,59 após o PIB (A Rede). O BC anunciou dois leilões de venda de dólar de até US$ 2 bi no total. Semana = vs 25/11 (R$ 5,817); mês = vs 30/10 (R$ 5,444)."
+      "nivel": "R$ 5,587",
+      "dia": 0.01,
+      "semana": -3.95,
+      "mes": 2.63,
+      "nota": "Fechou estável a R$ 5,587 (+0,01%) (BPMoney), depois de tocar R$ 5,59 com o PIB; o BC fez leilões de venda de até US$ 2 bi. Semana = vs 25/11 (R$ 5,817); mês = vs 30/10 (R$ 5,444)."
     },
     {
       "codigo": "DI F31",
@@ -76,54 +76,54 @@
       "dia": -0.04,
       "semana": -1.25,
       "mes": null,
-      "nota": "Jan/31 a 13,850% (−4 pb) às 9h11 (InfoMoney); os DIs operavam em queda no início do pregão com o PIB fraco (BPMoney). Jan/27 a 13,666% e jan/35 a 14,110%. Semana = vs 15,10% de 12/11."
+      "nota": "Jan/31 a 13,850% (−4 pb) às 9h11, último dado do vértice (InfoMoney). No fechamento, os DIs caíram com o PIB negativo e o início da transição Durigan–Trabuco na Fazenda: jan/28 a 13,605% (−3 pb) e jan/35 a 14,075% (−11 pb) (InfoMoney). Semana = vs 15,10% de 12/11."
     },
     {
       "codigo": "BTC",
       "nome": "Bitcoin",
       "vies": "baixa",
-      "nivel": "US$ 59.734",
-      "dia": -1.4,
-      "semana": -0.8,
+      "nivel": "US$ 59.184",
+      "dia": -1.78,
+      "semana": -1.73,
       "mes": null,
-      "nota": "US$ 59.734 (−1,4% em 24h) às 8h06 ET (Coinbase via Company Chronicle); ~US$ 59,4 mil no fim da manhã em NY. ETFs à vista tiveram o 10º dia seguido de saídas (US$ 314 mi na terça; US$ 4,18 bi na sequência, SoSoValue). Fear & Greed em 12 (medo extremo). Semana = vs 25/11 (US$ 60.225)."
+      "nota": "US$ 59.184 (−1,8% em 24h) por volta das 13h ET (Bitcoin.com), abaixo dos US$ 60 mil com a pressão sobre a Nvidia e o 10º dia seguido de saídas dos ETFs à vista (US$ 314 mi na terça, SoSoValue). Semana = vs 25/11 (US$ 60.225)."
     }
   ],
   "fita": [
     {
       "nome": "IBOV",
-      "valor": "174.100",
-      "var": -0.26
+      "valor": "172.625",
+      "var": -1.15
     },
     {
       "nome": "USD/BRL",
-      "valor": "5,58",
-      "var": -0.12
+      "valor": "5,59",
+      "var": 0.01
     },
     {
       "nome": "S&P 500",
-      "valor": "7.393",
-      "var": -0.16
+      "valor": "7.402",
+      "var": -0.03
     },
     {
       "nome": "NASDAQ",
-      "valor": "24.602",
-      "var": -0.8
+      "valor": "24.689",
+      "var": -0.45
     },
     {
       "nome": "DOW",
-      "valor": "51.204",
-      "var": 0.53
+      "valor": "51.260",
+      "var": 0.64
     },
     {
       "nome": "VIX",
-      "valor": "19,3",
-      "var": -11.99
+      "valor": "19,7",
+      "var": 2.28
     },
     {
       "nome": "BRENT",
-      "valor": "96,24",
-      "var": 1.5
+      "valor": "96,20",
+      "var": 1.49
     },
     {
       "nome": "OURO",
@@ -132,13 +132,13 @@
     },
     {
       "nome": "BTC",
-      "valor": "59.734",
-      "var": -1.4
+      "valor": "59.184",
+      "var": -1.78
     },
     {
       "nome": "ETH",
-      "valor": "1.677",
-      "var": -1.5
+      "valor": "1.659",
+      "var": -1.1
     }
   ],
   "valor_justo": [
@@ -163,12 +163,12 @@
     {
       "nivel": "atencao",
       "titulo": "PIB cai 0,4% no 3º tri, 1ª queda desde 2021",
-      "texto": "O IBGE informou recuo de 0,4% do PIB no 3º trimestre ante o 2º, pior que o consenso de −0,3% (Reuters) e a primeira queda desde o 2º tri de 2021. Serviços caíram 0,4% (comércio −1,3%), consumo das famílias −0,1% e investimentos −0,7%; o 2º tri foi revisado para +0,3%. Na comparação anual, +1,1%. Ibovespa opera em queda e o BC oferta até US$ 2 bi em leilões de dólar (IBGE, InfoMoney, A Rede)."
+      "texto": "O IBGE informou recuo de 0,4% do PIB no 3º trimestre ante o 2º, pior que o consenso de −0,3% (Reuters) e a primeira queda desde o 2º tri de 2021. Serviços caíram 0,4% (comércio −1,3%), consumo das famílias −0,1% e investimentos −0,7%. O Ibovespa fechou em queda de 1,15%, a 172,6 mil pts, e os DIs recuaram (IBGE, InfoMoney, BPMoney)."
     },
     {
       "nivel": "atencao",
       "titulo": "Binance: pane de 72 min nos saques (terça)",
-      "texto": "Na terça (01/12), a Binance suspendeu os saques por problema técnico das 11h27 às 12h39 (Brasília); às 11h47 disse que o problema estava resolvido e às 12h39 que toda a fila havia sido processada, sem informar a causa (Yahoo Finance, CoinCentral). Nenhuma nova falha relatada nesta quarta. É o novo susto depois da retomada pós-ataque de US$ 6,3 bi. Radar acompanhando."
+      "texto": "Na terça (01/12), a Binance suspendeu os saques por problema técnico das 11h27 às 12h39 (Brasília) e depois disse que toda a fila havia sido processada, sem informar a causa (Yahoo Finance, CoinCentral). Nesta quarta, sem nova falha; o co-CEO Richard Teng pediu desculpas pelo ataque de US$ 6,3 bi de outubro e disse que o fundo SAFU está em US$ 500 mi, metade da meta, sem prazo para recompor (CoinDesk). Alguns networks seguem em manutenção."
     },
     {
       "nivel": "atencao",
@@ -205,8 +205,8 @@
       "nome": "DI janeiro/2031",
       "valor": "13,85%",
       "estado": "neutro",
-      "selo": "−4 pb às 9h11",
-      "agora": "Jan/31 a 13,850% (−4 pb) às 9h11 (InfoMoney); jan/27 a 13,666%, jan/33 a 14,045% e jan/35 a 14,110%. Os DIs abriram em queda com o PIB do 3º tri abaixo do esperado.",
+      "selo": "jan/35 −11 pb no dia",
+      "agora": "Jan/31 a 13,850% (−4 pb) às 9h11 (InfoMoney), último dado do vértice. No fechamento, jan/28 a 13,605% (−3 pb) e jan/35 a 14,075% (−11 pb), com o PIB negativo e o início da transição na Fazenda (Durigan e Trabuco almoçaram em Brasília).",
       "o_que_e": "A taxa de juros que o mercado cobra para emprestar ao governo até 2031. Mede o prêmio de risco de longo prazo.",
       "como_ler": "DI longo subindo encarece o valuation das ações, principalmente de empresas de crescimento e ligadas ao consumo. Queda costuma anteceder alta da bolsa."
     },
@@ -214,10 +214,10 @@
       "id": "cambio",
       "grupo": "Brasil",
       "nome": "Dólar comercial",
-      "valor": "R$ 5,58",
+      "valor": "R$ 5,59",
       "estado": "neg",
-      "selo": "~estável às 10h30",
-      "agora": "Perto de R$ 5,58 às 10h30 (Metrópoles), após tocar R$ 5,59 com o PIB. O BC anunciou leilões de venda de até US$ 2 bi. Focus de 30/11 projeta R$ 5,60 no fim de 2026.",
+      "selo": "estável no dia",
+      "agora": "Fechou a R$ 5,587 (+0,01%) (BPMoney), após tocar R$ 5,59 com o PIB. O BC fez leilões de venda de até US$ 2 bi. Focus de 30/11 projeta R$ 5,60 no fim de 2026.",
       "o_que_e": "A cotação do dólar no mercado à vista.",
       "como_ler": "Dólar subindo favorece exportadoras (Suzano, Embraer, petroleiras) e pressiona a inflação e as empresas endividadas em moeda estrangeira."
     },
@@ -239,7 +239,7 @@
       "valor": "3,75–4,00%",
       "estado": "neg",
       "selo": "98% de alta em dez.",
-      "agora": "Pesquisa Reuters com 93 economistas aponta alta de 0,25 p.p. em 9/12, para 4,00–4,25%; o CME FedWatch mostrava 98% de chance (InfoMoney, 30/11). O ADP de novembro veio em 76 mil vagas, abaixo das 80 mil esperadas.",
+      "agora": "Pesquisa Reuters com 93 economistas aponta alta de 0,25 p.p. em 9/12, para 4,00–4,25%; o CME FedWatch mostra a alta quase integralmente precificada. O ADP de novembro veio em 76 mil vagas, abaixo das 80 mil esperadas; payroll sai na sexta.",
       "o_que_e": "A taxa básica de juros dos EUA, definida pelo Fomc.",
       "como_ler": "Juros altos nos EUA atraem capital para lá e tendem a fortalecer o dólar contra moedas emergentes como o real."
     },
@@ -260,8 +260,8 @@
       "nome": "Treasury 10 anos",
       "valor": "≈5,08%",
       "estado": "neg",
-      "selo": "+3 pb às 9h41 ET",
-      "agora": "O 10 anos subia a ~5,08% (de 5,054%) às 9h41 ET (JournalArta), com o mercado precificando a alta do Fed em dezembro.",
+      "selo": "+2 pb às 16h40",
+      "agora": "O 10 anos subia 2 pb, a 5,076%, às 16h40 de Brasília (InfoMoney), acima de 5% pela 2ª sessão, com o mercado precificando quase integralmente a alta do Fed em 9/12.",
       "o_que_e": "O rendimento do título de 10 anos do governo americano, referência global de juros.",
       "como_ler": "Acima de 4,5% os juros pesam sobre as ações no mundo todo. Quedas costumam aliviar a bolsa brasileira e o real."
     },
@@ -269,10 +269,10 @@
       "id": "vix",
       "grupo": "Global",
       "nome": "VIX",
-      "valor": "19,3",
+      "valor": "19,7",
       "estado": "neutro",
-      "selo": "−12% hoje",
-      "agora": "Fechou terça a 19,25 (TheStreet), menor nível desde 12/11 e abaixo de 20. Sem cotação intradiária confiável hoje; valor mantido.",
+      "selo": "+2,3% hoje",
+      "agora": "19,70 (+2,28%) às 12h03 ET (ad-hoc-news), depois de fechar terça a 19,26, menor nível desde 12/11. Segue abaixo de 20.",
       "o_que_e": "O índice de volatilidade implícita do S&P 500, conhecido como o índice do medo.",
       "como_ler": "Abaixo de 15 indica calma, entre 15 e 20 é normal, e acima de 20 o mercado está estressado. Picos costumam vir com fuga de emergentes."
     },
@@ -280,10 +280,10 @@
       "id": "brent",
       "grupo": "Global",
       "nome": "Petróleo Brent",
-      "valor": "US$ 96,24",
+      "valor": "US$ 96,20",
       "estado": "neutro",
       "selo": "+1,5% hoje",
-      "agora": "Brent a US$ 96,24 (+1,5%) e WTI a US$ 87,67 (+1,5%) às 8h12 ET (BNN Bloomberg), com o Irã ampliando ataques a navios em Ormuz.",
+      "agora": "Brent a US$ 96,20 (+1,49%) e WTI a US$ 87,96 (+1,79%) (FinScans), com o Irã relatando novos navios atingidos por minas em Ormuz.",
       "o_que_e": "A referência internacional de preço do petróleo.",
       "como_ler": "Brent alto favorece PETR4, PRIO3 e BRAV3, mas pressiona a inflação e os custos de aéreas e logística."
     },
@@ -303,15 +303,15 @@
     "itens": [
       {
         "nome": "BTC",
-        "valor": "US$ 59.734",
-        "var": -1.4,
-        "nota": "US$ 59.734 (−1,4% em 24h) às 8h06 ET (Coinbase via Company Chronicle), preso perto dos US$ 60 mil com o Treasury de 10 anos acima de 5%. ETFs à vista: 10º dia seguido de saídas (US$ 314 mi na terça, US$ 4,18 bi na sequência, SoSoValue). Fear & Greed em 12 (medo extremo). Binance sem nova falha hoje."
+        "valor": "US$ 59.184",
+        "var": -1.78,
+        "nota": "US$ 59.184 (−1,8% em 24h) por volta das 13h ET (Bitcoin.com), abaixo de US$ 60 mil com a tensão em torno da Nvidia e o Treasury de 10 anos acima de 5%. ETFs à vista: 10º dia seguido de saídas (US$ 314 mi na terça, SoSoValue). Binance sem nova falha hoje."
       },
       {
         "nome": "ETH",
-        "valor": "US$ 1.677",
-        "var": -1.5,
-        "nota": "US$ 1.677 (−1,5% em 24h) às 8h06 ET (Company Chronicle). Em novembro, o ETH caiu 26%, com saídas de US$ 1,49 bi dos ETFs (crypto.news)."
+        "valor": "US$ 1.659",
+        "var": -1.1,
+        "nota": "US$ 1.659 (−1,1% em 24h) por volta das 13h ET (Bitcoin.com). Em novembro, o ETH caiu 26%, com saídas de US$ 1,49 bi dos ETFs (crypto.news)."
       }
     ]
   },
@@ -547,6 +547,12 @@
       "ibov": 174631.18,
       "dolar": 5.587,
       "btc": 60138
+    },
+    {
+      "data": "2026-12-02",
+      "ibov": 172625.31,
+      "dolar": 5.587,
+      "btc": 59184
     }
   ],
   "fontes": [
