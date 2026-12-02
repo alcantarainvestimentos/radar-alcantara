@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-12-01T20:50:00-03:00",
-  "referencia": "Fechamento de terça, 01/12/2026",
+  "atualizado_em": "2026-12-02T09:15:00-03:00",
+  "referencia": "Fechamento de terça, 01/12/2026 · pré-abertura 9h",
   "postura": {
     "estado": "RISK-ON",
     "positivos": 6,
@@ -310,13 +310,13 @@
         "nome": "BTC",
         "valor": "US$ 60.138",
         "var": 2.06,
-        "nota": "US$ 60.138 (+2,06%) no fim da tarde (Yahoo Finance); chegou acima de US$ 61 mil depois de mínima perto de US$ 57.800 (CoinDesk). Alta ajudada pela Anthropic dizer que sua pesquisa sobre criptografia não traz ameaça imediata. ETFs com 9º dia de saídas; Fear & Greed em 12 (medo extremo). Binance teve pane nos saques nesta terça."
+        "nota": "US$ 60.138 (+2,06%) no fim da tarde (Yahoo Finance); chegou acima de US$ 61 mil depois de mínima perto de US$ 57.800 (CoinDesk). Alta ajudada pela Anthropic dizer que sua pesquisa sobre criptografia não traz ameaça imediata. ETFs com 9º dia de saídas; Fear & Greed em 12 (medo extremo). Binance teve pane nos saques nesta terça. | 02/12 cedo: volta a perder os US$ 60 mil (boletim 8h)."
       },
       {
         "nome": "ETH",
         "valor": "US$ 1.718",
         "var": 3.51,
-        "nota": "US$ 1.718 (+3,51% em 24h) pela manhã (TokenPost). Dominância do ETH em 9,9%."
+        "nota": "US$ 1.718 (+3,51% em 24h) pela manhã (TokenPost). Dominância do ETH em 9,9%. | 02/12 cedo: perto de US$ 1.659."
       }
     ]
   },
