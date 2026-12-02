@@ -1,36 +1,36 @@
 {
-  "atualizado_em": "2026-12-02T09:15:00-03:00",
-  "referencia": "Fechamento de terça, 01/12/2026 · pré-abertura 9h",
+  "atualizado_em": "2026-12-02T12:40:00-03:00",
+  "referencia": "Pregão de quarta-feira, 02/12/2026 (parcial às 12h40)",
   "postura": {
     "estado": "RISK-ON",
-    "positivos": 6,
+    "positivos": 5,
     "total": 6,
     "desde": "2026-11-26",
     "conviccao": "ALTA",
-    "resumo": "Postura RISK-ON, com 6 de 6 sinais positivos e convicção ALTA (RISK-ON desde 26/11). O Ibovespa caiu 2,08%, a 174.631 pts, e o dólar subiu 0,33%, a R$ 5,587, após a primeira fala de Trabuco na Febraban, vista como genérica: prometeu cumprir metas fiscais, conter gastos e estabilizar a dívida, sem medidas. Em NY, alta pelo 3º dia: S&P 500 +0,81% e Nasdaq +1,31%, puxados por chips, mesmo com o Treasury de 10 anos a 5,05% após ISM e Jolts fortes. O VIX caiu para 19,3, abaixo de 20, e virou o último sinal para positivo. Brent sobe ~4,7% com minas em Ormuz. Bitcoin fecha o dia perto de US$ 60 mil (+2%)."
+    "resumo": "Postura RISK-ON, com 5 de 6 sinais positivos e convicção ALTA (RISK-ON desde 26/11). O PIB do 3º trimestre caiu 0,4% (IBGE), a primeira queda desde 2021 e pior que o consenso de −0,3%, puxado por serviços e comércio. O Ibovespa recuava 0,26%, a ~174,1 mil pts, por volta das 11h, e as manchetes do fim da manhã já falam em perda dos 173 mil pontos. Dólar perto de R$ 5,58, com o BC ofertando até US$ 2 bi em leilões. Em NY, o S&P 500 (−0,16%) virou o único sinal negativo: Nasdaq cai 0,8% com a Nvidia pressionada pela audiência de Huang no Congresso, enquanto o Dow sobe 0,5%. Brent a ~US$ 96 com ataques em Ormuz; Bitcoin abaixo de US$ 60 mil."
   },
   "sinais": [
     {
       "nome": "Ibovespa 5 pregões",
-      "valor": "+6,42%",
+      "valor": "+4,45%",
       "estado": "pos",
       "regra": "Positivo se o índice subiu nos últimos 5 pregões"
     },
     {
       "nome": "Ibovespa 1 mês",
-      "valor": "+4,00%",
+      "valor": "+3,68%",
       "estado": "pos",
       "regra": "Positivo se o índice está acima de 1 mês atrás"
     },
     {
       "nome": "Dólar 5 pregões",
-      "valor": "−5,48%",
+      "valor": "−4,07%",
       "estado": "pos",
       "regra": "Positivo se o dólar caiu na semana (real mais forte)"
     },
     {
       "nome": "DI longo na semana",
-      "valor": "−1,28 p.p.",
+      "valor": "−1,25 p.p.",
       "estado": "pos",
       "regra": "Positivo se a taxa do DI longo caiu na semana"
     },
@@ -42,8 +42,8 @@
     },
     {
       "nome": "S&P 500 no dia",
-      "valor": "+0,81%",
-      "estado": "pos",
+      "valor": "−0,16%",
+      "estado": "neg",
       "regra": "Positivo se o S&P 500 subiu no último pregão"
     }
   ],
@@ -52,68 +52,68 @@
       "codigo": "WIN",
       "nome": "Ibovespa",
       "vies": "baixa",
-      "nivel": "174.631 pts",
-      "dia": -2.08,
-      "semana": 6.42,
-      "mes": 4.0,
-      "nota": "Fechou a 174.631,18 pts (−2,08%), perdendo os 175 mil pontos após a primeira fala pública de Trabuco na Febraban, que prometeu cumprir metas, conter gastos e estabilizar a dívida, sem medidas concretas (Agora Litoral, InfoMoney). Localiza e Movida tombaram ~7% com dado de depreciação de carros. Semana = vs 24/11 (164.090); mês = vs 30/10 (167.922)."
+      "nivel": "174.100 pts",
+      "dia": -0.26,
+      "semana": 4.45,
+      "mes": 3.68,
+      "nota": "~174,1 mil pts (−0,26%) por volta das 11h (Metrópoles); abriu com leve queda após o PIB do 3º tri (−0,4%) e, segundo manchetes do fim da manhã (InfoMoney, Money Times), passou a cair abaixo dos 173 mil pontos. Varejo alimentar (Assaí −3%, Mateus −2,4%) e bancos caíam; Petrobras subia com o Brent (BPMoney, 10h08). Semana = vs 25/11 (166.685); mês = vs 30/10 (167.922)."
     },
     {
       "codigo": "WDO",
       "nome": "Dólar comercial",
       "vies": "alta",
-      "nivel": "R$ 5,59",
-      "dia": 0.33,
-      "semana": -5.48,
-      "mes": 2.63,
-      "nota": "Fechou a R$ 5,587 (+0,33%), revertendo a queda da manhã (R$ 5,552 às 10h20) depois da fala de Trabuco e com o Treasury de 10 anos acima de 5% (Agora Litoral). Semana = vs 24/11 (R$ 5,911); mês = vs 30/10 (R$ 5,444)."
+      "nivel": "R$ 5,58",
+      "dia": -0.12,
+      "semana": -4.07,
+      "mes": 2.5,
+      "nota": "Perto de R$ 5,58 às 10h30 (Metrópoles), depois de abrir a R$ 5,572 e tocar R$ 5,59 após o PIB (A Rede). O BC anunciou dois leilões de venda de dólar de até US$ 2 bi no total. Semana = vs 25/11 (R$ 5,817); mês = vs 30/10 (R$ 5,444)."
     },
     {
       "codigo": "DI F31",
       "nome": "Juros longos",
       "vies": "alta",
-      "nivel": "13,82%",
-      "dia": -0.11,
-      "semana": -1.28,
+      "nivel": "13,85%",
+      "dia": -0.04,
+      "semana": -1.25,
       "mes": null,
-      "nota": "Sem taxas de fechamento publicadas hoje; o Tesouro Direto mostrou prefixados longos em leve alta, com o 2032 acima de 14% antes da fala de Trabuco (InfoMoney, Acionista). Última referência: jan/31 a 13,820% em 30/11 às 9h29 (InfoMoney). Semana = vs 15,10% de 12/11."
+      "nota": "Jan/31 a 13,850% (−4 pb) às 9h11 (InfoMoney); os DIs operavam em queda no início do pregão com o PIB fraco (BPMoney). Jan/27 a 13,666% e jan/35 a 14,110%. Semana = vs 15,10% de 12/11."
     },
     {
       "codigo": "BTC",
       "nome": "Bitcoin",
       "vies": "baixa",
-      "nivel": "US$ 60.138",
-      "dia": 2.06,
-      "semana": -0.09,
+      "nivel": "US$ 59.734",
+      "dia": -1.4,
+      "semana": -0.8,
       "mes": null,
-      "nota": "US$ 60.138 (+2,06%) no fim da tarde (Yahoo Finance), depois de tocar US$ 61 mil e de mínima perto de US$ 57.800 na madrugada (CoinDesk). ETFs à vista tiveram o 9º dia seguido de saídas (US$ 423,5 mi na segunda). Binance teve pane nos saques nesta terça. Semana = vs 24/11 (US$ 60.195)."
+      "nota": "US$ 59.734 (−1,4% em 24h) às 8h06 ET (Coinbase via Company Chronicle); ~US$ 59,4 mil no fim da manhã em NY. ETFs à vista tiveram o 10º dia seguido de saídas (US$ 314 mi na terça; US$ 4,18 bi na sequência, SoSoValue). Fear & Greed em 12 (medo extremo). Semana = vs 25/11 (US$ 60.225)."
     }
   ],
   "fita": [
     {
       "nome": "IBOV",
-      "valor": "174.631",
-      "var": -2.08
+      "valor": "174.100",
+      "var": -0.26
     },
     {
       "nome": "USD/BRL",
-      "valor": "5,59",
-      "var": 0.33
+      "valor": "5,58",
+      "var": -0.12
     },
     {
       "nome": "S&P 500",
-      "valor": "7.404",
-      "var": 0.81
+      "valor": "7.393",
+      "var": -0.16
     },
     {
       "nome": "NASDAQ",
-      "valor": "24.800",
-      "var": 1.31
+      "valor": "24.602",
+      "var": -0.8
     },
     {
       "nome": "DOW",
-      "valor": "50.935",
-      "var": 0.22
+      "valor": "51.204",
+      "var": 0.53
     },
     {
       "nome": "VIX",
@@ -122,23 +122,23 @@
     },
     {
       "nome": "BRENT",
-      "valor": "94,67",
-      "var": 4.68
+      "valor": "96,24",
+      "var": 1.5
     },
     {
       "nome": "OURO",
-      "valor": "3.636",
-      "var": -0.82
+      "valor": "3.676",
+      "var": 1.33
     },
     {
       "nome": "BTC",
-      "valor": "60.138",
-      "var": 2.06
+      "valor": "59.734",
+      "var": -1.4
     },
     {
       "nome": "ETH",
-      "valor": "1.718",
-      "var": 3.51
+      "valor": "1.677",
+      "var": -1.5
     }
   ],
   "valor_justo": [
@@ -161,24 +161,19 @@
   ],
   "alertas": [
     {
-      "nivel": "critico",
+      "nivel": "atencao",
+      "titulo": "PIB cai 0,4% no 3º tri, 1ª queda desde 2021",
+      "texto": "O IBGE informou recuo de 0,4% do PIB no 3º trimestre ante o 2º, pior que o consenso de −0,3% (Reuters) e a primeira queda desde o 2º tri de 2021. Serviços caíram 0,4% (comércio −1,3%), consumo das famílias −0,1% e investimentos −0,7%; o 2º tri foi revisado para +0,3%. Na comparação anual, +1,1%. Ibovespa opera em queda e o BC oferta até US$ 2 bi em leilões de dólar (IBGE, InfoMoney, A Rede)."
+    },
+    {
+      "nivel": "atencao",
+      "titulo": "Binance: pane de 72 min nos saques (terça)",
+      "texto": "Na terça (01/12), a Binance suspendeu os saques por problema técnico das 11h27 às 12h39 (Brasília); às 11h47 disse que o problema estava resolvido e às 12h39 que toda a fila havia sido processada, sem informar a causa (Yahoo Finance, CoinCentral). Nenhuma nova falha relatada nesta quarta. É o novo susto depois da retomada pós-ataque de US$ 6,3 bi. Radar acompanhando."
+    },
+    {
+      "nivel": "atencao",
       "titulo": "Morre Warren Buffett, aos 96 anos",
-      "texto": "A Berkshire Hathaway anunciou nesta terça (01/12) que Warren Buffett, o 'Oráculo de Omaha', morreu tranquilamente aos 96 anos. Ele transformou uma têxtil em crise num conglomerado de mais de US$ 1 trilhão e presidiu a Berkshire de 1970 a setembro de 2026, quando passou a presidência do conselho ao filho Howard Buffett; Greg Abel é o CEO. Fique de olho na reação das ações da Berkshire (BRK.A/BRK.B) amanhã (CNN Brasil, InfoMoney, Investing.com)."
-    },
-    {
-      "nivel": "atencao",
-      "titulo": "Trabuco estreia sem medidas e Ibovespa cai 2,08%",
-      "texto": "Na primeira fala pública, na Febraban, Trabuco disse que 'a responsabilidade fiscal não pode ser tratada como uma escolha de ocasião' e citou metas fiscais, contenção de gastos e estabilização da dívida, mas sem medidas concretas. O Ibovespa perdeu os 175 mil pontos (174.631, −2,08%) e o dólar subiu a R$ 5,587 (Agora Litoral, InfoMoney). Galípolo defendeu a PEC da autonomia financeira do BC."
-    },
-    {
-      "nivel": "atencao",
-      "titulo": "Binance: nova pane nos saques nesta terça",
-      "texto": "A Binance relatou um problema técnico nos saques por volta do meio-dia e previu normalização em cerca de 45 minutos (crypto.news). Segundo a BusinessUpturn, o problema foi resolvido antes do prazo, mas ainda havia fila de saques pendentes. É a nova falha dias depois da retomada pós-ataque de US$ 6,3 bi, e após a troca dos 7,5 mil BTC do fundo SAFU por US$ 500 mi em USDC. Radar acompanhando."
-    },
-    {
-      "nivel": "atencao",
-      "titulo": "EUA: Treasury de 10 anos a 5,05% e petróleo dispara",
-      "texto": "ISM industrial em 55,4 e Jolts com 7,7 mi de vagas levaram o Treasury de 10 anos a 5,05% (+13 pb), consolidando a alta do Fed em 9/12. Mesmo assim, S&P 500 (+0,81%) e Nasdaq (+1,31%) subiram pelo 3º dia, com Nvidia +2,7%. O Brent subiu ~4,7%, a US$ 94,67, após o Irã relatar petroleiros atingidos por minas em Ormuz (The National, Yahoo Finance)."
+      "texto": "A Berkshire Hathaway anunciou nesta terça (01/12) que Warren Buffett, o 'Oráculo de Omaha', morreu tranquilamente aos 96 anos. Ele transformou uma têxtil em crise num conglomerado de mais de US$ 1 trilhão e presidiu a Berkshire de 1970 a setembro de 2026, quando passou a presidência do conselho ao filho Howard Buffett; Greg Abel é o CEO. As ações da Berkshire caíam cerca de 1% no pré-mercado desta quarta (BNN Bloomberg) (CNN Brasil, InfoMoney, Investing.com)."
     }
   ],
   "indicadores": [
@@ -208,10 +203,10 @@
       "id": "curva",
       "grupo": "Brasil",
       "nome": "DI janeiro/2031",
-      "valor": "13,82%",
+      "valor": "13,85%",
       "estado": "neutro",
-      "selo": "sem fechamento hoje",
-      "agora": "Sem taxas de fechamento publicadas hoje; os prefixados do Tesouro tiveram leve alta, com o 2032 acima de 14% antes da fala de Trabuco (InfoMoney, Acionista). Última referência: jan/31 a 13,820% em 30/11 às 9h29 (InfoMoney); jan/35 a 14,08%. Desde 12/11, o jan/31 cai ~1,3 p.p.",
+      "selo": "−4 pb às 9h11",
+      "agora": "Jan/31 a 13,850% (−4 pb) às 9h11 (InfoMoney); jan/27 a 13,666%, jan/33 a 14,045% e jan/35 a 14,110%. Os DIs abriram em queda com o PIB do 3º tri abaixo do esperado.",
       "o_que_e": "A taxa de juros que o mercado cobra para emprestar ao governo até 2031. Mede o prêmio de risco de longo prazo.",
       "como_ler": "DI longo subindo encarece o valuation das ações, principalmente de empresas de crescimento e ligadas ao consumo. Queda costuma anteceder alta da bolsa."
     },
@@ -219,10 +214,10 @@
       "id": "cambio",
       "grupo": "Brasil",
       "nome": "Dólar comercial",
-      "valor": "R$ 5,59",
+      "valor": "R$ 5,58",
       "estado": "neg",
-      "selo": "+0,33% no fechamento",
-      "agora": "Fechou a R$ 5,587 (+0,33%), depois de cair a R$ 5,55 pela manhã; virou após a fala de Trabuco e com o Treasury de 10 anos acima de 5% (Agora Litoral). Focus de 30/11 projeta R$ 5,60 no fim de 2026.",
+      "selo": "~estável às 10h30",
+      "agora": "Perto de R$ 5,58 às 10h30 (Metrópoles), após tocar R$ 5,59 com o PIB. O BC anunciou leilões de venda de até US$ 2 bi. Focus de 30/11 projeta R$ 5,60 no fim de 2026.",
       "o_que_e": "A cotação do dólar no mercado à vista.",
       "como_ler": "Dólar subindo favorece exportadoras (Suzano, Embraer, petroleiras) e pressiona a inflação e as empresas endividadas em moeda estrangeira."
     },
@@ -244,7 +239,7 @@
       "valor": "3,75–4,00%",
       "estado": "neg",
       "selo": "98% de alta em dez.",
-      "agora": "O CME FedWatch mostrava 98% de chance de alta de 0,25 p.p. em 9/12, para 4,00–4,25% (InfoMoney, 30/11). ISM industrial (55,4) e Jolts (7,7 mi de vagas) vieram fortes nesta terça e levaram o 10 anos a 5,05%. Payroll de novembro sai na sexta (4/12).",
+      "agora": "Pesquisa Reuters com 93 economistas aponta alta de 0,25 p.p. em 9/12, para 4,00–4,25%; o CME FedWatch mostrava 98% de chance (InfoMoney, 30/11). O ADP de novembro veio em 76 mil vagas, abaixo das 80 mil esperadas.",
       "o_que_e": "A taxa básica de juros dos EUA, definida pelo Fomc.",
       "como_ler": "Juros altos nos EUA atraem capital para lá e tendem a fortalecer o dólar contra moedas emergentes como o real."
     },
@@ -263,10 +258,10 @@
       "id": "treasury",
       "grupo": "EUA",
       "nome": "Treasury 10 anos",
-      "valor": "≈5,05%",
+      "valor": "≈5,08%",
       "estado": "neg",
-      "selo": "+13 pb hoje",
-      "agora": "O 10 anos fechou perto de 5,05% (+13 pb) depois do ISM (55,4) e do Jolts (7,7 mi de vagas) fortes (Yahoo Finance, CNBC). O mercado dá como certa a alta do Fed em 9/12.",
+      "selo": "+3 pb às 9h41 ET",
+      "agora": "O 10 anos subia a ~5,08% (de 5,054%) às 9h41 ET (JournalArta), com o mercado precificando a alta do Fed em dezembro.",
       "o_que_e": "O rendimento do título de 10 anos do governo americano, referência global de juros.",
       "como_ler": "Acima de 4,5% os juros pesam sobre as ações no mundo todo. Quedas costumam aliviar a bolsa brasileira e o real."
     },
@@ -277,7 +272,7 @@
       "valor": "19,3",
       "estado": "neutro",
       "selo": "−12% hoje",
-      "agora": "19,33 (−11,99%) no fechamento (Yahoo Finance), com NY em alta pelo 3º dia. Voltou para baixo de 20.",
+      "agora": "Fechou terça a 19,25 (TheStreet), menor nível desde 12/11 e abaixo de 20. Sem cotação intradiária confiável hoje; valor mantido.",
       "o_que_e": "O índice de volatilidade implícita do S&P 500, conhecido como o índice do medo.",
       "como_ler": "Abaixo de 15 indica calma, entre 15 e 20 é normal, e acima de 20 o mercado está estressado. Picos costumam vir com fuga de emergentes."
     },
@@ -285,10 +280,10 @@
       "id": "brent",
       "grupo": "Global",
       "nome": "Petróleo Brent",
-      "valor": "US$ 94,67",
+      "valor": "US$ 96,24",
       "estado": "neutro",
-      "selo": "+4,7% hoje",
-      "agora": "Brent a US$ 94,67 (+4,68%) e WTI a US$ 86,45 (+4,92%) nesta terça (The National), depois de a Guarda Revolucionária do Irã dizer que três petroleiros bateram em minas ao sair de Ormuz e de ameaça de bloquear exportações do Golfo.",
+      "selo": "+1,5% hoje",
+      "agora": "Brent a US$ 96,24 (+1,5%) e WTI a US$ 87,67 (+1,5%) às 8h12 ET (BNN Bloomberg), com o Irã ampliando ataques a navios em Ormuz.",
       "o_que_e": "A referência internacional de preço do petróleo.",
       "como_ler": "Brent alto favorece PETR4, PRIO3 e BRAV3, mas pressiona a inflação e os custos de aéreas e logística."
     },
@@ -296,10 +291,10 @@
       "id": "ouro",
       "grupo": "Global",
       "nome": "Ouro",
-      "valor": "≈US$ 3.636",
+      "valor": "≈US$ 3.676",
       "estado": "neutro",
-      "selo": "−0,82% hoje",
-      "agora": "Ouro a US$ 3.635,80 (−0,82%) no fechamento (Yahoo Finance), com o Treasury de 10 anos acima de 5%.",
+      "selo": "+1,3% hoje",
+      "agora": "Ouro a US$ 3.675,80 (+1,33%) às 9h41 ET (JournalArta).",
       "o_que_e": "O preço da onça-troy de ouro.",
       "como_ler": "Ouro subindo sinaliza busca por proteção. Quedas fortes junto com bolsas podem indicar venda forçada para cobrir perdas."
     }
@@ -308,15 +303,15 @@
     "itens": [
       {
         "nome": "BTC",
-        "valor": "US$ 60.138",
-        "var": 2.06,
-        "nota": "US$ 60.138 (+2,06%) no fim da tarde (Yahoo Finance); chegou acima de US$ 61 mil depois de mínima perto de US$ 57.800 (CoinDesk). Alta ajudada pela Anthropic dizer que sua pesquisa sobre criptografia não traz ameaça imediata. ETFs com 9º dia de saídas; Fear & Greed em 12 (medo extremo). Binance teve pane nos saques nesta terça. | 02/12 cedo: volta a perder os US$ 60 mil (boletim 8h)."
+        "valor": "US$ 59.734",
+        "var": -1.4,
+        "nota": "US$ 59.734 (−1,4% em 24h) às 8h06 ET (Coinbase via Company Chronicle), preso perto dos US$ 60 mil com o Treasury de 10 anos acima de 5%. ETFs à vista: 10º dia seguido de saídas (US$ 314 mi na terça, US$ 4,18 bi na sequência, SoSoValue). Fear & Greed em 12 (medo extremo). Binance sem nova falha hoje."
       },
       {
         "nome": "ETH",
-        "valor": "US$ 1.718",
-        "var": 3.51,
-        "nota": "US$ 1.718 (+3,51% em 24h) pela manhã (TokenPost). Dominância do ETH em 9,9%. | 02/12 cedo: perto de US$ 1.659."
+        "valor": "US$ 1.677",
+        "var": -1.5,
+        "nota": "US$ 1.677 (−1,5% em 24h) às 8h06 ET (Company Chronicle). Em novembro, o ETH caiu 26%, com saídas de US$ 1,49 bi dos ETFs (crypto.news)."
       }
     ]
   },
@@ -367,14 +362,14 @@
   "agenda": [
     {
       "data": "2026-12-02",
-      "hora": "09:00",
-      "evento": "PIB do 3º trimestre (IBGE)",
-      "peso": "alto"
+      "hora": "após fechamento NY",
+      "evento": "Balanços de Salesforce e Snowflake (EUA)",
+      "peso": "medio"
     },
     {
       "data": "2026-12-03",
       "hora": "—",
-      "evento": "Jensen Huang (Nvidia) no Senado dos EUA",
+      "evento": "Jensen Huang (Nvidia) depõe no Comitê Bancário do Senado dos EUA",
       "peso": "medio"
     },
     {
@@ -556,67 +551,47 @@
   ],
   "fontes": [
     {
-      "nome": "Canal Rural — Ibovespa recua e aguarda fala de Trabuco (01/12)",
-      "url": "https://www.canalrural.com.br/economia/ibovespa-recua-e-mercado-aguarda-fala-de-trabuco-em-evento-da-febraban/"
+      "nome": "IBGE — PIB varia −0,4% no 3º trimestre de 2026 (02/12)",
+      "url": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48823-pib-varia-0-4-no-terceiro-trimestre-de-2026"
     },
     {
-      "nome": "Portal do Agronegócio — Dólar recua a R$ 5,55 com Trabuco no radar (01/12)",
-      "url": "https://www.portaldoagronegocio.com.br/economia/mercado-financeiro/noticias/dolar-recua-a-r-5-55-com-trabuco-no-radar"
+      "nome": "InfoMoney — Ibovespa hoje ao vivo (02/12)",
+      "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-02122026/"
     },
     {
-      "nome": "CNN Brasil — Dólar cai diante de evento com Trabuco (01/12)",
-      "url": "https://www.cnnbrasil.com.br/economia/money/mercado/mercado-financeiro-ibovespa-dolar-01-dezembro-2026/"
+      "nome": "Metrópoles — Ibovespa opera em queda com PIB abaixo do esperado (02/12)",
+      "url": "https://www.metropoles.com/brasil/ibovespa-hoje-02-12"
     },
     {
-      "nome": "Money Times — Tempo real (01/12)",
-      "url": "https://www.moneytimes.com.br/tempo-real-01-12-2026-davs-lils/"
+      "nome": "BPMoney — Ibovespa oscila após queda de 0,4% do PIB (02/12)",
+      "url": "https://bpmoney.com.br/economia/ibovespa-oscila-apos-queda-de-04-do-pib-dolar-recua-a-r-558/"
     },
     {
-      "nome": "Yahoo Finance — Stock market today (01/12)",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-jensen-huang-151344304.html"
+      "nome": "A Rede — Dólar chega a R$ 5,59 após queda do PIB (02/12)",
+      "url": "https://arede.info/cotidiano/696887/ibovespa-oscila-e-dolar-chega-a-r-559-apos-primeira-queda-do-pib-brasileiro-em-cinco-anos"
     },
     {
-      "nome": "CoinDesk — Live updates: ISM, Jolts e Bitcoin (01/12)",
-      "url": "https://www.coindesk.com/tech/2026/12/01/live-updates-bitcoin-bounces-after-disastrous-november"
+      "nome": "JournalArta — Nasdaq cai e Dow sobe na abertura (02/12)",
+      "url": "https://journalarta.com/en/2026/12/02/nasdaq-composite-falls-at-us-open-while-dow-jones-climbs/"
     },
     {
-      "nome": "TokenPost — Bitcoin sobe 2,62% (01/12)",
-      "url": "https://www.tokenpost.com/news/investing/66099"
+      "nome": "BNN Bloomberg — Nvidia e IA pesam em NY (02/12)",
+      "url": "https://www.bnnbloomberg.ca/markets/2026/12/02/us-futures-mixed-tech-sector-falls-ahead-of-appearance-by-nvidias-general-counsel-before-congress/"
     },
     {
-      "nome": "crypto.news — Binance tem nova pane nos saques (01/12)",
-      "url": "https://crypto.news/binance-faces-fresh-withdrawal-disruption-days-after-6-3b-hack-recovery/"
+      "nome": "Company Chronicle — Bitcoin a US$ 59.734 (02/12)",
+      "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-2-2026"
     },
     {
-      "nome": "BusinessUpturn — Binance resolve pane nos saques (01/12)",
-      "url": "https://businessupturn.com/usa/money/cryptocurrency/binance-resolves-withdrawal-disruption-warns-users-of-pending-transaction-backlog/"
+      "nome": "Yahoo Finance — Binance resolve pane nos saques (01/12)",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/binance-resolves-unexpected-withdrawal-disruption-175217437.html"
     },
     {
-      "nome": "Longbridge — Nikkei fecha +0,47% e segura os 60 mil (01/12)",
-      "url": "https://longbridge.com/en/news/307305108"
-    },
-    {
-      "nome": "Longbridge — Hang Seng cai 0,44% (01/12)",
-      "url": "https://longbridge.com/en/news/307318370"
-    },
-    {
-      "nome": "MLQ — Bolsas europeias abrem +0,6% (01/12)",
-      "url": "https://mlq.ai/news/european-stocks-open-06-higher-at-a-one-week-high-before-euro-zone-inflation-data/"
-    },
-    {
-      "nome": "TokenPost — Bitcoin a US$ 60.880 (01/12)",
-      "url": "https://www.tokenpost.com/news/investing/65813"
-    },
-    {
-      "nome": "MarketAlleys — Ether a US$ 1.685,66 (01/12)",
-      "url": "https://www.marketalleys.com/post/ether-at-1-685-66-on-dec-1-up-0-91-over-24-hours-2026-12-01"
-    },
-    {
-      "nome": "Exame — Ibovespa sobe 1% e tem 2ª maior alta mensal do ano (30/11)",
-      "url": "https://exame.com/invest/mercados/ibovespa-hoje-30-11-2026/"
+      "nome": "TheStreet Pro — Stock market today (02/12)",
+      "url": "https://pro.thestreet.com/stock-market-today/2026-12-02"
     }
   ],
-  "notas": "Atualização intradiária de terça, 01/12, às 12h45: Brasil com dados da manhã (Ibovespa às 11h19, dólar às 10h20), NY e cripto do meio da sessão (fontes listadas). Brent e DIs mantidos da edição anterior por falta de cotação confiável de hoje. Informação para estudo, não recomendação de investimento.",
+  "notas": "Atualização intradiária de quarta, 02/12, às 12h40: Ibovespa às ~11h, dólar às 10h30, DIs às 9h11, NY às 9h41 ET, Brent às 8h12 ET e cripto às 8h06 ET (fontes listadas). VIX mantido do fechamento de terça por falta de cotação confiável de hoje. Informação para estudo, não recomendação de investimento.",
   "config": {
     "brapi_token": "",
     "whatsapp": "",
