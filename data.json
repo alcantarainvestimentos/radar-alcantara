@@ -817,6 +817,23 @@
   },
   "noticias_radar": [
     {
+      "cat": "cripto",
+      "title": "Bitcoin despenca abaixo de US$ 57 mil com mercado voltando a falar em alta de 0,5 ponto nos juros do Fed",
+      "link": "https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces",
+      "src": "CoinDesk",
+      "t": "2026-12-03T06:30:00-03:00",
+      "score": 5,
+      "viral": true
+    },
+    {
+      "cat": "acoes",
+      "title": "Jensen Huang depõe hoje no Senado dos EUA e vai admitir que 'não viu com clareza' os riscos da China; futuros de Nova York caem",
+      "link": "https://knpr.org/npr/2026-12-03/nvidias-huang-to-tell-senate-he-did-not-see-clearly-chinas-geopolitical-risks",
+      "src": "NPR",
+      "t": "2026-12-03T05:00:00-03:00",
+      "score": 4
+    },
+    {
       "cat": "acoes",
       "title": "Wall Street fecha sem direção, mas Nvidia volta a pesar e derruba o Nasdaq em meio a intimação do Departamento de Justiça",
       "link": "https://www.infomoney.com.br/mercados/wall-street-encerra-o-dia-sem-direcao-unica-nvidia-pesa-sobre-nasdaq/",
@@ -922,8 +939,7 @@
       "link": "https://www.theblock.co/news/regulation/2026-12-01-binance-dusts-thousands-bitcoin-addresses-court-orders-tied-6-4-billion-hack-448314",
       "src": "The Block",
       "t": "2026-12-01T13:00:00-03:00",
-      "score": 4,
-      "viral": true
+      "score": 4
     },
     {
       "cat": "acoes",
@@ -1035,30 +1051,6 @@
       "link": "https://fortune.com/article/price-of-bitcoin-11-30-2026/",
       "src": "Fortune",
       "t": "2026-11-30T08:15:00-05:00",
-      "score": 3
-    },
-    {
-      "cat": "acoes",
-      "title": "Musk perto de fundir SpaceX e Tesla em troca só de ações — seria a maior união corporativa da história; acordo pode sair até o fim do ano",
-      "link": "https://www.home.saxo/en-ch/content/articles/morning-brew/morning-brew-november-30-2026-30112026",
-      "src": "Saxo Bank",
-      "t": "2026-11-30T07:00:00+01:00",
-      "score": 4
-    },
-    {
-      "cat": "acoes",
-      "title": "Mercado já precifica 99% de chance de o Fed SUBIR juros em dezembro; Treasury de 10 anos a 4,93% e Nvidia acumula -26% em novembro",
-      "link": "https://www.home.saxo/en-ch/content/articles/morning-brew/morning-brew-november-30-2026-30112026",
-      "src": "Saxo Bank",
-      "t": "2026-11-30T06:59:00+01:00",
-      "score": 3
-    },
-    {
-      "cat": "acoes",
-      "title": "Coreia do Sul manda financeiras reforçarem fundo de estabilização da bolsa após índice despencar à mínima de 10 meses",
-      "link": "https://www.home.saxo/en-ch/content/articles/morning-brew/morning-brew-november-30-2026-30112026",
-      "src": "Saxo Bank",
-      "t": "2026-11-30T06:58:00+01:00",
       "score": 3
     }
   ],
