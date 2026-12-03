@@ -1,48 +1,48 @@
 {
-  "atualizado_em": "2026-12-03T09:12:00-03:00",
-  "referencia": "Fechamento de quarta-feira, 02/12/2026 · pré-abertura quinta, 03/12",
+  "atualizado_em": "2026-12-03T12:45:00-03:00",
+  "referencia": "Pregão de quinta-feira, 03/12/2026 (parcial às 12h45)",
   "postura": {
-    "estado": "RISK-ON",
-    "positivos": 5,
+    "estado": "NEUTRO",
+    "positivos": 3,
     "total": 6,
-    "desde": "2026-11-26",
-    "conviccao": "ALTA",
-    "resumo": "Postura RISK-ON, com 5 de 6 sinais positivos e convicção ALTA (RISK-ON desde 26/11). O Ibovespa fechou em queda de 1,15%, a 172.625 pts, pressionado pelo PIB do 3º trimestre (−0,4%, a primeira queda desde 2021) e pela cautela fiscal; varejo e locadoras lideraram as perdas. O dólar ficou estável em R$ 5,587, com o BC ofertando até US$ 2 bi, e os DIs longos caíram (jan/35 −11 pb) com a transição na Fazenda. Em NY, o S&P 500 fechou praticamente estável (−0,03%), único sinal negativo: Nasdaq −0,45% com a Nvidia antes do depoimento de Huang no Senado, Dow +0,64%. Brent a ~US$ 96 com ataques em Ormuz; Bitcoin abaixo de US$ 60 mil."
+    "desde": "2026-12-03",
+    "conviccao": "MÉDIA",
+    "resumo": "Postura NEUTRO, com 3 de 6 sinais positivos e convicção MÉDIA (NEUTRO desde hoje, 03/12; antes RISK-ON). O Ibovespa opera perto da estabilidade, a 172,6 mil pts, mas já acumula −2,4% em 5 pregões; a produção industrial caiu 0,2% em outubro e o mercado espera o pacote fiscal de R$ 70–80 bi negociado por Lula com Alcolumbre e Motta. O dólar sobe a R$ 5,62 e os DIs longos avançam ~10 pb. Em NY, S&P 500 −0,7% e VIX acima de 20 (20,2) com Nvidia (Huang no Senado) e o alerta da NSA sobre criptografia, que derrubou o Bitcoin ~15%, para perto de US$ 51 mil."
   },
   "sinais": [
     {
       "nome": "Ibovespa 5 pregões",
-      "valor": "+3,56%",
-      "estado": "pos",
+      "valor": "−2,39%",
+      "estado": "neg",
       "regra": "Positivo se o índice subiu nos últimos 5 pregões"
     },
     {
       "nome": "Ibovespa 1 mês",
-      "valor": "+2,80%",
+      "valor": "+2,77%",
       "estado": "pos",
       "regra": "Positivo se o índice está acima de 1 mês atrás"
     },
     {
       "nome": "Dólar 5 pregões",
-      "valor": "−3,95%",
+      "valor": "−2,16%",
       "estado": "pos",
       "regra": "Positivo se o dólar caiu na semana (real mais forte)"
     },
     {
       "nome": "DI longo na semana",
-      "valor": "−1,25 p.p.",
+      "valor": "−1,13 p.p.",
       "estado": "pos",
       "regra": "Positivo se a taxa do DI longo caiu na semana"
     },
     {
       "nome": "VIX",
-      "valor": "19,7",
-      "estado": "pos",
+      "valor": "20,2",
+      "estado": "neg",
       "regra": "Positivo se o VIX está abaixo de 20"
     },
     {
       "nome": "S&P 500 no dia",
-      "valor": "−0,03%",
+      "valor": "−0,69%",
       "estado": "neg",
       "regra": "Positivo se o S&P 500 subiu no último pregão"
     }
@@ -52,93 +52,93 @@
       "codigo": "WIN",
       "nome": "Ibovespa",
       "vies": "baixa",
-      "nivel": "172.625 pts",
-      "dia": -1.15,
-      "semana": 3.56,
-      "mes": 2.8,
-      "nota": "Fechou a 172.625,31 pts (−1,15%), pior nível em uma semana, após o PIB do 3º tri (−0,4%) e com cautela fiscal (BPMoney, Money Times). Quedas de Magazine Luiza (−11,1%), CSN (−7,9%), Tenda (−7,2%), Vamos (−6,8%) e Localiza (−6,6%); Embraer subiu 3,8% e Hapvida, 2,4%. Semana = vs 25/11 (166.685); mês = vs 30/10 (167.922)."
+      "nivel": "172.567 pts",
+      "dia": -0.03,
+      "semana": -2.39,
+      "mes": 2.77,
+      "nota": "172.567 pts (−0,03%) por volta das 10h22 (BPMoney), perto da estabilidade apesar do exterior negativo; às 10h15 marcava 172.305 (−0,19%) (Portal do Agronegócio). Pesam a produção industrial de outubro (−0,2%) e a espera pelo pacote fiscal de R$ 70–80 bi; Petrobras recua e Vale sobe. Semana = vs 26/11 (176.800); mês = vs 30/10 (167.922)."
     },
     {
       "codigo": "WDO",
       "nome": "Dólar comercial",
       "vies": "alta",
-      "nivel": "R$ 5,587",
-      "dia": 0.01,
-      "semana": -3.95,
-      "mes": 2.63,
-      "nota": "Fechou estável a R$ 5,587 (+0,01%) (BPMoney), depois de tocar R$ 5,59 com o PIB; o BC fez leilões de venda de até US$ 2 bi. Semana = vs 25/11 (R$ 5,817); mês = vs 30/10 (R$ 5,444)."
+      "nivel": "R$ 5,62",
+      "dia": 0.62,
+      "semana": -2.16,
+      "mes": 3.23,
+      "nota": "R$ 5,620 (+0,62%) às 9h48 e ainda a R$ 5,62 às 10h22 (Portal do Agronegócio, BPMoney), com aversão global ao risco e espera pelas medidas fiscais. Semana = vs 26/11 (R$ 5,744); mês = vs 30/10 (R$ 5,444)."
     },
     {
       "codigo": "DI F31",
       "nome": "Juros longos",
       "vies": "alta",
-      "nivel": "13,85%",
-      "dia": -0.04,
-      "semana": -1.25,
+      "nivel": "13,98%",
+      "dia": 0.09,
+      "semana": -1.13,
       "mes": null,
-      "nota": "Jan/31 a 13,850% (−4 pb) às 9h11, último dado do vértice (InfoMoney). No fechamento, os DIs caíram com o PIB negativo e o início da transição Durigan–Trabuco na Fazenda: jan/28 a 13,605% (−3 pb) e jan/35 a 14,075% (−11 pb) (InfoMoney). Semana = vs 15,10% de 12/11."
+      "nota": "Jan/31 a 13,975% (+9 pb) às 9h11 (InfoMoney); jan/35 a 14,20% (+10 pb). Os DIs sobem em toda a curva à espera do pacote fiscal, mesmo após a queda da produção industrial (Jornal do Comércio). Semana = vs 15,10% de 12/11."
     },
     {
       "codigo": "BTC",
       "nome": "Bitcoin",
       "vies": "baixa",
-      "nivel": "US$ 59.184",
-      "dia": -1.78,
-      "semana": -1.73,
+      "nivel": "US$ 51.061",
+      "dia": -14.72,
+      "semana": -15.93,
       "mes": null,
-      "nota": "US$ 59.184 (−1,8% em 24h) por volta das 13h ET (Bitcoin.com), abaixo dos US$ 60 mil com a pressão sobre a Nvidia e o 10º dia seguido de saídas dos ETFs à vista (US$ 314 mi na terça, SoSoValue). Semana = vs 25/11 (US$ 60.225)."
+      "nota": "US$ 51.061 (−14,7% em 24h) às 10h24 ET (The Coin Republic), menor nível desde ago/2024, após a NSA mandar migrar para criptografia pós-quântica e a Cloudflare alertar sobre RSA e curvas elípticas. Cerca de US$ 1,8 bi em posições alavancadas liquidadas; índice de medo em 7 (CoinDesk). Semana = vs 26/11 (US$ 60.734)."
     }
   ],
   "fita": [
     {
       "nome": "IBOV",
-      "valor": "172.625",
-      "var": -1.15
-    },
-    {
-      "nome": "USD/BRL",
-      "valor": "5,59",
-      "var": 0.01
-    },
-    {
-      "nome": "S&P 500",
-      "valor": "7.402",
+      "valor": "172.567",
       "var": -0.03
     },
     {
+      "nome": "USD/BRL",
+      "valor": "5,62",
+      "var": 0.62
+    },
+    {
+      "nome": "S&P 500",
+      "valor": "7.351",
+      "var": -0.69
+    },
+    {
       "nome": "NASDAQ",
-      "valor": "24.689",
-      "var": -0.45
+      "valor": "24.534",
+      "var": -0.63
     },
     {
       "nome": "DOW",
-      "valor": "51.260",
-      "var": 0.64
+      "valor": "50.812",
+      "var": -0.87
     },
     {
       "nome": "VIX",
-      "valor": "19,7",
-      "var": 2.28
+      "valor": "20,2",
+      "var": 9.88
     },
     {
       "nome": "BRENT",
-      "valor": "96,20",
-      "var": 1.49
+      "valor": "93,74",
+      "var": -1.67
     },
     {
       "nome": "OURO",
-      "valor": "3.676",
-      "var": 1.33
+      "valor": "3.767",
+      "var": 2.38
     },
     {
       "nome": "BTC",
-      "valor": "56.000",
-      "var": -1.78
+      "valor": "51.061",
+      "var": -14.72
     },
     {
       "nome": "ETH",
-      "valor": "1.500",
-      "var": -1.1
+      "valor": "1.515",
+      "var": -8.6
     }
   ],
   "valor_justo": [
@@ -162,18 +162,18 @@
   "alertas": [
     {
       "nivel": "urgente",
-      "titulo": "Bitcoin despenca abaixo de US$ 53 mil, menor nível desde 2024",
-      "texto": "O bitcoin caiu cerca de 10% nesta quinta (03/12) e rompeu os US$ 53 mil, o menor nível desde 2024; ETH e XRP também recuam forte. Gatilhos citados: alerta do governo dos EUA/NSA para acelerar a migração para criptografia resistente a computador quântico e a volta da conversa de alta de 0,5 ponto nos juros do Fed (CoinDesk, Khaleej Times). A cotação oscila rápido; ainda não há quebra do protocolo, só o temor."
+      "titulo": "Bitcoin desaba ~15%, para US$ 51 mil, menor nível desde 2024",
+      "texto": "O bitcoin chegou a US$ 51.061 (−14,7% em 24h) às 10h24 ET e o ether a US$ 1.515 (−8,6%) (The Coin Republic), depois que a NSA mandou operadores de sistemas de segurança nacional migrarem já para criptografia pós-quântica e o CEO da Cloudflare disse para tratar RSA e curvas elípticas como afetados. Cerca de US$ 1,8 bi em alavancadas foram liquidados e o índice de medo caiu a 7 (CoinDesk). NSA, CISA e Casa Branca dizem que não há ameaça imediata; não há quebra do protocolo."
     },
     {
       "nivel": "atencao",
-      "titulo": "PIB cai 0,4% no 3º tri, 1ª queda desde 2021",
-      "texto": "O IBGE informou recuo de 0,4% do PIB no 3º trimestre ante o 2º, pior que o consenso de −0,3% (Reuters) e a primeira queda desde o 2º tri de 2021. Serviços caíram 0,4% (comércio −1,3%), consumo das famílias −0,1% e investimentos −0,7%. O Ibovespa fechou em queda de 1,15%, a 172,6 mil pts, e os DIs recuaram (IBGE, InfoMoney, BPMoney)."
+      "titulo": "Ajuste fiscal de R$ 70–80 bi em negociação; indústria cai 0,2%",
+      "texto": "Lula se reúne hoje com Alcolumbre, Motta e o futuro ministro Trabuco para fechar um pacote fiscal estimado em R$ 70–80 bi, possivelmente via PEC (InfoMoney, Jornal do Comércio). A produção industrial caiu 0,2% em outubro (esperado +0,5%), 3º mês seguido de queda, e −2,8% no ano (IBGE). Dólar a R$ 5,62 e DIs em alta em toda a curva."
     },
     {
       "nivel": "atencao",
-      "titulo": "Binance: pane de 72 min nos saques (terça)",
-      "texto": "Na terça (01/12), a Binance suspendeu os saques por problema técnico das 11h27 às 12h39 (Brasília) e depois disse que toda a fila havia sido processada, sem informar a causa (Yahoo Finance, CoinCentral). Nesta quarta, sem nova falha; o co-CEO Richard Teng pediu desculpas pelo ataque de US$ 6,3 bi de outubro e disse que o fundo SAFU está em US$ 500 mi, metade da meta, sem prazo para recompor (CoinDesk). Alguns networks seguem em manutenção."
+      "titulo": "Binance: sem nova falha; co-CEO minimiza risco quântico",
+      "texto": "Depois da pane de 72 min nos saques na terça (01/12), não há relato de nova falha na Binance nesta quinta. Em meio ao tombo do bitcoin, o co-CEO disse que os avanços recentes não são ameaça imediata às grandes redes (CoinDesk) e a Binance pediu uma coalizão do setor para preparar a criptografia contra computação quântica e IA. O fundo SAFU segue em US$ 500 mi, metade da meta, após o ataque de US$ 6,3 bi de outubro."
     }
   ],
   "indicadores": [
@@ -203,10 +203,10 @@
       "id": "curva",
       "grupo": "Brasil",
       "nome": "DI janeiro/2031",
-      "valor": "13,85%",
-      "estado": "neutro",
-      "selo": "jan/35 −11 pb no dia",
-      "agora": "Jan/31 a 13,850% (−4 pb) às 9h11 (InfoMoney), último dado do vértice. No fechamento, jan/28 a 13,605% (−3 pb) e jan/35 a 14,075% (−11 pb), com o PIB negativo e o início da transição na Fazenda (Durigan e Trabuco almoçaram em Brasília).",
+      "valor": "13,98%",
+      "estado": "neg",
+      "selo": "+9 pb hoje",
+      "agora": "Jan/31 a 13,975% (+9 pb) e jan/35 a 14,20% (+10 pb) às 9h11 (InfoMoney). Os DIs sobem em toda a curva à espera do pacote fiscal de R$ 70–80 bi, mesmo com a produção industrial em queda (Jornal do Comércio).",
       "o_que_e": "A taxa de juros que o mercado cobra para emprestar ao governo até 2031. Mede o prêmio de risco de longo prazo.",
       "como_ler": "DI longo subindo encarece o valuation das ações, principalmente de empresas de crescimento e ligadas ao consumo. Queda costuma anteceder alta da bolsa."
     },
@@ -214,10 +214,10 @@
       "id": "cambio",
       "grupo": "Brasil",
       "nome": "Dólar comercial",
-      "valor": "R$ 5,59",
+      "valor": "R$ 5,62",
       "estado": "neg",
-      "selo": "estável no dia",
-      "agora": "Fechou a R$ 5,587 (+0,01%) (BPMoney), após tocar R$ 5,59 com o PIB. O BC fez leilões de venda de até US$ 2 bi. Focus de 30/11 projeta R$ 5,60 no fim de 2026.",
+      "selo": "+0,6% hoje",
+      "agora": "R$ 5,620 (+0,62%) às 9h48 (Portal do Agronegócio), com aversão global ao risco e espera pelas medidas fiscais. Focus de 30/11 projeta R$ 5,60 no fim de 2026.",
       "o_que_e": "A cotação do dólar no mercado à vista.",
       "como_ler": "Dólar subindo favorece exportadoras (Suzano, Embraer, petroleiras) e pressiona a inflação e as empresas endividadas em moeda estrangeira."
     },
@@ -238,8 +238,8 @@
       "nome": "Fed Funds",
       "valor": "3,75–4,00%",
       "estado": "neg",
-      "selo": "98% de alta em dez.",
-      "agora": "Pesquisa Reuters com 93 economistas aponta alta de 0,25 p.p. em 9/12, para 4,00–4,25%; o CME FedWatch mostra a alta quase integralmente precificada. O ADP de novembro veio em 76 mil vagas, abaixo das 80 mil esperadas; payroll sai na sexta.",
+      "selo": "~92% de alta em dez.",
+      "agora": "Os futuros indicam cerca de 92% de chance de alta de 0,25 p.p. em 9/12, para 4,00–4,25% (InfoMoney, 8h03); pesquisa Reuters com 93 economistas aponta o mesmo. A Challenger registrou mais de 75 mil cortes de vagas anunciados em novembro (+6% a/a); payroll sai na sexta.",
       "o_que_e": "A taxa básica de juros dos EUA, definida pelo Fomc.",
       "como_ler": "Juros altos nos EUA atraem capital para lá e tendem a fortalecer o dólar contra moedas emergentes como o real."
     },
@@ -258,10 +258,10 @@
       "id": "treasury",
       "grupo": "EUA",
       "nome": "Treasury 10 anos",
-      "valor": "≈5,08%",
+      "valor": "≈5,05%",
       "estado": "neg",
-      "selo": "+2 pb às 16h40",
-      "agora": "O 10 anos subia 2 pb, a 5,076%, às 16h40 de Brasília (InfoMoney), acima de 5% pela 2ª sessão, com o mercado precificando quase integralmente a alta do Fed em 9/12.",
+      "selo": "−2 pb hoje",
+      "agora": "O 10 anos recuava 2 pb, a 5,05%, na manhã desta quinta (Yahoo Finance), ainda acima de 5% com a alta do Fed em 9/12 quase toda precificada.",
       "o_que_e": "O rendimento do título de 10 anos do governo americano, referência global de juros.",
       "como_ler": "Acima de 4,5% os juros pesam sobre as ações no mundo todo. Quedas costumam aliviar a bolsa brasileira e o real."
     },
@@ -269,10 +269,10 @@
       "id": "vix",
       "grupo": "Global",
       "nome": "VIX",
-      "valor": "19,7",
-      "estado": "neutro",
-      "selo": "+2,3% hoje",
-      "agora": "19,70 (+2,28%) às 12h03 ET (ad-hoc-news), depois de fechar terça a 19,26, menor nível desde 12/11. Segue abaixo de 20.",
+      "valor": "20,2",
+      "estado": "neg",
+      "selo": "+9,9% hoje",
+      "agora": "20,20 (+9,88%) na manhã desta quinta (Yahoo Finance), de volta acima de 20 com a queda de Nvidia, cripto e chips.",
       "o_que_e": "O índice de volatilidade implícita do S&P 500, conhecido como o índice do medo.",
       "como_ler": "Abaixo de 15 indica calma, entre 15 e 20 é normal, e acima de 20 o mercado está estressado. Picos costumam vir com fuga de emergentes."
     },
@@ -280,10 +280,10 @@
       "id": "brent",
       "grupo": "Global",
       "nome": "Petróleo Brent",
-      "valor": "US$ 96,20",
+      "valor": "US$ 93,74",
       "estado": "neutro",
-      "selo": "+1,5% hoje",
-      "agora": "Brent a US$ 96,20 (+1,49%) e WTI a US$ 87,96 (+1,79%) (FinScans), com o Irã relatando novos navios atingidos por minas em Ormuz.",
+      "selo": "−1,7% hoje",
+      "agora": "Brent a US$ 93,74 (−1,67%) e WTI a US$ 85,48 (−1,74%) às 9h38 de Brasília (Arbiterz).",
       "o_que_e": "A referência internacional de preço do petróleo.",
       "como_ler": "Brent alto favorece PETR4, PRIO3 e BRAV3, mas pressiona a inflação e os custos de aéreas e logística."
     },
@@ -291,10 +291,10 @@
       "id": "ouro",
       "grupo": "Global",
       "nome": "Ouro",
-      "valor": "≈US$ 3.676",
+      "valor": "≈US$ 3.767",
       "estado": "neutro",
-      "selo": "+1,3% hoje",
-      "agora": "Ouro a US$ 3.675,80 (+1,33%) às 9h41 ET (JournalArta).",
+      "selo": "+2,4% hoje",
+      "agora": "Ouro (futuro) a US$ 3.767 (+2,38%) na manhã desta quinta (Yahoo Finance), com busca por proteção.",
       "o_que_e": "O preço da onça-troy de ouro.",
       "como_ler": "Ouro subindo sinaliza busca por proteção. Quedas fortes junto com bolsas podem indicar venda forçada para cobrir perdas."
     }
@@ -303,15 +303,15 @@
     "itens": [
       {
         "nome": "BTC",
-        "valor": "US$ 56.000",
-        "var": -1.78,
-        "nota": "BTC perto de US$ 56 mil por volta das 8h de Brasília (queda de cerca de 5% desde ontem), com saídas de ETFs e medo de alta de juros (boletim das 8h)."
+        "valor": "US$ 51.061",
+        "var": -14.72,
+        "nota": "US$ 51.061 (−14,7% em 24h) às 10h24 ET (The Coin Republic); mínima do ano de US$ 52.033 na Coinbase mais cedo (Crypto Briefing). Gatilho: alerta da NSA/Cloudflare sobre criptografia; ETFs à vista tiveram entrada de US$ 190 mi na quarta, encerrando 10 sessões de saídas (CoinDesk)."
       },
       {
         "nome": "ETH",
-        "valor": "US$ 1.500",
-        "var": -1.1,
-        "nota": "ETH perto de US$ 1.500 por volta das 8h de Brasília (boletim das 8h)."
+        "valor": "US$ 1.515",
+        "var": -8.6,
+        "nota": "US$ 1.515 (−8,6% em 24h) às 10h24 ET (The Coin Republic)."
       }
     ]
   },
@@ -361,16 +361,10 @@
   },
   "agenda": [
     {
-      "data": "2026-12-02",
-      "hora": "após fechamento NY",
-      "evento": "Balanços de Salesforce e Snowflake (EUA)",
-      "peso": "medio"
-    },
-    {
       "data": "2026-12-03",
       "hora": "—",
-      "evento": "Jensen Huang (Nvidia) depõe no Comitê Bancário do Senado dos EUA",
-      "peso": "medio"
+      "evento": "Lula reúne Alcolumbre, Motta e Trabuco para fechar o ajuste fiscal",
+      "peso": "alto"
     },
     {
       "data": "2026-12-04",
@@ -557,47 +551,39 @@
   ],
   "fontes": [
     {
-      "nome": "IBGE — PIB varia −0,4% no 3º trimestre de 2026 (02/12)",
-      "url": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48823-pib-varia-0-4-no-terceiro-trimestre-de-2026"
+      "nome": "InfoMoney — Ibovespa hoje ao vivo (03/12)",
+      "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-03122026/"
     },
     {
-      "nome": "InfoMoney — Ibovespa hoje ao vivo (02/12)",
-      "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-02122026/"
+      "nome": "BPMoney — Ibovespa opera perto da estabilidade com exterior negativo (03/12)",
+      "url": "https://bpmoney.com.br/mercado/ibovespa-opera-perto-da-estabilidade-com-exterior-negativo/"
     },
     {
-      "nome": "Metrópoles — Ibovespa opera em queda com PIB abaixo do esperado (02/12)",
-      "url": "https://www.metropoles.com/brasil/ibovespa-hoje-02-12"
+      "nome": "Portal do Agronegócio — Ibovespa recua, dólar a R$ 5,62 e bitcoin cai mais de 14% (03/12)",
+      "url": "https://www.portaldoagronegocio.com.br/economia/mercado-financeiro/noticias/ibovespa-recua-na-abertura-dolar-sobe-a-r-5-62-e-bitcoin-cai-mais-de-14"
     },
     {
-      "nome": "BPMoney — Ibovespa oscila após queda de 0,4% do PIB (02/12)",
-      "url": "https://bpmoney.com.br/economia/ibovespa-oscila-apos-queda-de-04-do-pib-dolar-recua-a-r-558/"
+      "nome": "Jornal do Comércio — Juros sobem à espera de pacote fiscal (03/12)",
+      "url": "https://jornaldocomercio.com/economia/2026/12/1272684-taxas-de-juros-sobem-a-espera-de-pacote-fiscal-mesmo-apos-queda-da-producao-industrial.html"
     },
     {
-      "nome": "A Rede — Dólar chega a R$ 5,59 após queda do PIB (02/12)",
-      "url": "https://arede.info/cotidiano/696887/ibovespa-oscila-e-dolar-chega-a-r-559-apos-primeira-queda-do-pib-brasileiro-em-cinco-anos"
+      "nome": "Yahoo Finance — Stock market today (03/12)",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html"
     },
     {
-      "nome": "JournalArta — Nasdaq cai e Dow sobe na abertura (02/12)",
-      "url": "https://journalarta.com/en/2026/12/02/nasdaq-composite-falls-at-us-open-while-dow-jones-climbs/"
+      "nome": "CoinDesk — Bitcoin no menor nível desde 2024 (03/12)",
+      "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-sinks-to-lowest-since-2024-as-nsa-and-cloudflare-warnings-stoke-cryptography-fears"
     },
     {
-      "nome": "BNN Bloomberg — Nvidia e IA pesam em NY (02/12)",
-      "url": "https://www.bnnbloomberg.ca/markets/2026/12/02/us-futures-mixed-tech-sector-falls-ahead-of-appearance-by-nvidias-general-counsel-before-congress/"
+      "nome": "The Coin Republic — Bitcoin a US$ 51.061 (03/12)",
+      "url": "https://www.thecoinrepublic.com/2026/12/03/crypto-market-crash-sends-bitcoin-to-51061-after-us-warning/"
     },
     {
-      "nome": "Company Chronicle — Bitcoin a US$ 59.734 (02/12)",
-      "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-2-2026"
-    },
-    {
-      "nome": "Yahoo Finance — Binance resolve pane nos saques (01/12)",
-      "url": "https://finance.yahoo.com/markets/crypto/articles/binance-resolves-unexpected-withdrawal-disruption-175217437.html"
-    },
-    {
-      "nome": "TheStreet Pro — Stock market today (02/12)",
-      "url": "https://pro.thestreet.com/stock-market-today/2026-12-02"
+      "nome": "Arbiterz — Brent a US$ 93,74 (03/12)",
+      "url": "https://arbiterz.com/oil-prices-today-brent-drops-to-93-74-wti-slips-to-85-48"
     }
   ],
-  "notas": "Atualização intradiária de quarta, 02/12, às 12h40: Ibovespa às ~11h, dólar às 10h30, DIs às 9h11, NY às 9h41 ET, Brent às 8h12 ET e cripto às 8h06 ET (fontes listadas). VIX mantido do fechamento de terça por falta de cotação confiável de hoje. Informação para estudo, não recomendação de investimento.",
+  "notas": "Atualização intradiária de quinta, 03/12, às 12h45: Ibovespa às 10h22, dólar às 9h48, DIs às 9h11, NY, VIX, Treasury e ouro na manhã de NY (Yahoo Finance), Brent às 9h38 e cripto às 10h24 ET (fontes listadas). Cotações intradiárias podem ter mudado. Informação para estudo, não recomendação de investimento.",
   "config": {
     "brapi_token": "",
     "whatsapp": "",
@@ -628,40 +614,40 @@
       ],
       "focus_fonte": "Focus de 30/11 (fim de 2026 e fim de 2027)",
       "curva": {
-        "data": "30/11 às 9h29 (InfoMoney)",
+        "data": "03/12 às 9h11 (InfoMoney)",
         "pontos": [
           {
             "v": "jan/27",
-            "t": 13.665
+            "t": 13.68
           },
           {
             "v": "jan/29",
-            "t": 13.615
+            "t": 13.675
           },
           {
             "v": "jan/31",
-            "t": 13.82
+            "t": 13.975
           },
           {
             "v": "jan/33",
-            "t": 14.015
+            "t": 14.15
           },
           {
             "v": "jan/35",
-            "t": 14.08
+            "t": 14.2
           }
         ]
       },
-      "leitura": "Depois do tombo de sexta com a confirmação de Trabuco na Fazenda, os DIs recuam mais um pouco nesta segunda: jan/31 a 13,82% (−11 pb) às 9h29. O Focus de 30/11 manteve a Selic em 13,75% no fim de 2026 e 13% em 2027, mas elevou o IPCA de 2026 e 2027."
+      "leitura": "Os DIs sobem em toda a curva nesta quinta (jan/31 a 13,975%, +9 pb, às 9h11) à espera do pacote fiscal de R$ 70–80 bi, mesmo com a produção industrial em queda. O Focus de 30/11 manteve a Selic em 13,75% no fim de 2026 e 13% em 2027."
     },
     "eua": {
       "fed": "3,75–4,00%",
       "efetiva": 3.88,
       "fedwatch": {
         "reuniao": "dez/2026",
-        "alta": 98.0,
-        "manter": 2.0,
-        "fonte": "CME FedWatch via InfoMoney, 30/11: 98% de chance de alta em 9/12"
+        "alta": 92.0,
+        "manter": 8.0,
+        "fonte": "Futuros de juros via InfoMoney, 03/12 às 8h03: ~92% de chance de alta em 9/12"
       },
       "curva": {
         "data": "28/10",
@@ -688,7 +674,7 @@
           }
         ]
       },
-      "leitura": "O PCE de outubro subiu para 3,8% ao ano (núcleo 3,3%), acima do esperado no núcleo, e reforçou a alta do Fed em 9/12 (~97% no CME FedWatch em 24/11), com apostas em mais altas depois."
+      "leitura": "O mercado vê ~92% de chance de alta do Fed em 9/12; o 10 anos segue perto de 5,05%. O payroll de sexta é o último grande dado antes da decisão."
     },
     "credito_eua": {
       "hy_oas": 3.14,
