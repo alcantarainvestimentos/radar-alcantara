@@ -161,6 +161,11 @@
   ],
   "alertas": [
     {
+      "nivel": "urgente",
+      "titulo": "Bitcoin despenca abaixo de US$ 53 mil, menor nível desde 2024",
+      "texto": "O bitcoin caiu cerca de 10% nesta quinta (03/12) e rompeu os US$ 53 mil, o menor nível desde 2024; ETH e XRP também recuam forte. Gatilhos citados: alerta do governo dos EUA/NSA para acelerar a migração para criptografia resistente a computador quântico e a volta da conversa de alta de 0,5 ponto nos juros do Fed (CoinDesk, Khaleej Times). A cotação oscila rápido; ainda não há quebra do protocolo, só o temor."
+    },
+    {
       "nivel": "atencao",
       "titulo": "PIB cai 0,4% no 3º tri, 1ª queda desde 2021",
       "texto": "O IBGE informou recuo de 0,4% do PIB no 3º trimestre ante o 2º, pior que o consenso de −0,3% (Reuters) e a primeira queda desde o 2º tri de 2021. Serviços caíram 0,4% (comércio −1,3%), consumo das famílias −0,1% e investimentos −0,7%. O Ibovespa fechou em queda de 1,15%, a 172,6 mil pts, e os DIs recuaram (IBGE, InfoMoney, BPMoney)."
@@ -169,11 +174,6 @@
       "nivel": "atencao",
       "titulo": "Binance: pane de 72 min nos saques (terça)",
       "texto": "Na terça (01/12), a Binance suspendeu os saques por problema técnico das 11h27 às 12h39 (Brasília) e depois disse que toda a fila havia sido processada, sem informar a causa (Yahoo Finance, CoinCentral). Nesta quarta, sem nova falha; o co-CEO Richard Teng pediu desculpas pelo ataque de US$ 6,3 bi de outubro e disse que o fundo SAFU está em US$ 500 mi, metade da meta, sem prazo para recompor (CoinDesk). Alguns networks seguem em manutenção."
-    },
-    {
-      "nivel": "atencao",
-      "titulo": "Morre Warren Buffett, aos 96 anos",
-      "texto": "A Berkshire Hathaway anunciou nesta terça (01/12) que Warren Buffett, o 'Oráculo de Omaha', morreu tranquilamente aos 96 anos. Ele transformou uma têxtil em crise num conglomerado de mais de US$ 1 trilhão e presidiu a Berkshire de 1970 a setembro de 2026, quando passou a presidência do conselho ao filho Howard Buffett; Greg Abel é o CEO. As ações da Berkshire caíam cerca de 1% no pré-mercado desta quarta (BNN Bloomberg) (CNN Brasil, InfoMoney, Investing.com)."
     }
   ],
   "indicadores": [
@@ -1055,6 +1055,20 @@
     }
   ],
   "incidentes": [
+    {
+      "id": "btc-quantico-fed-2026-12-03",
+      "tipo": "anomalia",
+      "plataforma": "Bitcoin · Cripto",
+      "titulo": "Bitcoin cai ~10% e rompe US$ 53 mil, menor nível desde 2024, com alerta dos EUA sobre criptografia quântica e temor de alta dos juros",
+      "status": "aberto",
+      "t_detectado": "2026-12-03T09:40:00-03:00",
+      "t_atualizado": "2026-12-03T09:40:00-03:00",
+      "fontes": [
+        "https://www.coindesk.com/markets/2026/12/03/bitcoin-sinks-to-lowest-since-2024-as-nsa-and-cloudflare-warnings-stoke-cryptography-fears",
+        "https://www.khaleejtimes.com/business/bitcoin-plunges-10-as-quantum-security-fears-shake-crypto"
+      ],
+      "nota": "Confirmado: queda e nível da cotação (CoinDesk, Khaleej Times). Não confirmado: que computador quântico ameace de fato o bitcoin hoje; o gatilho é o alerta de governo para migração, não um ataque."
+    },
     {
       "id": "pf-black-token-2026-12-01",
       "tipo": "escandalo",
