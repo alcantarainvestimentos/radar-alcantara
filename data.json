@@ -818,11 +818,35 @@
   "noticias_radar": [
     {
       "cat": "acoes",
+      "title": "Wall Street fecha sem direção, mas Nvidia volta a pesar e derruba o Nasdaq em meio a intimação do Departamento de Justiça",
+      "link": "https://www.infomoney.com.br/mercados/wall-street-encerra-o-dia-sem-direcao-unica-nvidia-pesa-sobre-nasdaq/",
+      "src": "InfoMoney",
+      "t": "2026-12-02T18:10:00-03:00",
+      "score": 3
+    },
+    {
+      "cat": "acoes",
+      "title": "Ibovespa fecha em queda de 1,15% no dia do PIB negativo, pressionado por bancos; dólar sobe",
+      "link": "https://www.moneytimes.com.br/ibovespa-fecha-em-queda-de-115-com-pib-abaixo-das-expectativas-davs/",
+      "src": "Money Times",
+      "t": "2026-12-02T17:20:00-03:00",
+      "score": 3
+    },
+    {
+      "cat": "acoes",
       "title": "Departamento de Justiça dos EUA intima Nvidia em investigação de contrabando de chips para a China; ação cai cerca de 3% e arrasta setor de chips",
       "link": "https://finance.yahoo.com/technology/articles/nvidia-shares-fall-report-doj-111557195.html",
       "src": "Yahoo Finance",
       "t": "2026-12-02T13:00:00-03:00",
       "score": 4
+    },
+    {
+      "cat": "cripto",
+      "title": "Hedge funds desmontam apostas vendidas em bitcoin, mas CoinDesk alerta: isso não é necessariamente sinal de alta",
+      "link": "https://www.coindesk.com/markets/2026/12/02/hedge-funds-have-dumped-their-bitcoin-shorts-and-its-not-necessarily-bullish",
+      "src": "CoinDesk",
+      "t": "2026-12-02T15:00:00+00:00",
+      "score": 2
     },
     {
       "cat": "acoes",
@@ -1036,14 +1060,6 @@
       "src": "Saxo Bank",
       "t": "2026-11-30T06:58:00+01:00",
       "score": 3
-    },
-    {
-      "cat": "cripto",
-      "title": "Musk diz ter ouvido que um laboratório de IA quebrou o RSA de 2.048 bits (criptografia de bancos e e-mail) — sem prova: nenhum lab confirmou e o recorde com IA é de 896 bits",
-      "link": "https://tickernews.co/elon-musks-rumours-about-ai-lab-cracking-rsa-2048-remain-unproven/",
-      "src": "Ticker News / X (Elon Musk)",
-      "t": "2026-11-29T21:12:00-03:00",
-      "score": 4
     }
   ],
   "incidentes": [
