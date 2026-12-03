@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-12-02T18:40:00-03:00",
-  "referencia": "Fechamento de quarta-feira, 02/12/2026",
+  "atualizado_em": "2026-12-03T09:12:00-03:00",
+  "referencia": "Fechamento de quarta-feira, 02/12/2026 · pré-abertura quinta, 03/12",
   "postura": {
     "estado": "RISK-ON",
     "positivos": 5,
@@ -132,12 +132,12 @@
     },
     {
       "nome": "BTC",
-      "valor": "59.184",
+      "valor": "56.000",
       "var": -1.78
     },
     {
       "nome": "ETH",
-      "valor": "1.659",
+      "valor": "1.500",
       "var": -1.1
     }
   ],
@@ -303,15 +303,15 @@
     "itens": [
       {
         "nome": "BTC",
-        "valor": "US$ 59.184",
+        "valor": "US$ 56.000",
         "var": -1.78,
-        "nota": "US$ 59.184 (−1,8% em 24h) por volta das 13h ET (Bitcoin.com), abaixo de US$ 60 mil com a tensão em torno da Nvidia e o Treasury de 10 anos acima de 5%. ETFs à vista: 10º dia seguido de saídas (US$ 314 mi na terça, SoSoValue). Binance sem nova falha hoje."
+        "nota": "BTC perto de US$ 56 mil por volta das 8h de Brasília (queda de cerca de 5% desde ontem), com saídas de ETFs e medo de alta de juros (boletim das 8h)."
       },
       {
         "nome": "ETH",
-        "valor": "US$ 1.659",
+        "valor": "US$ 1.500",
         "var": -1.1,
-        "nota": "US$ 1.659 (−1,1% em 24h) por volta das 13h ET (Bitcoin.com). Em novembro, o ETH caiu 26%, com saídas de US$ 1,49 bi dos ETFs (crypto.news)."
+        "nota": "ETH perto de US$ 1.500 por volta das 8h de Brasília (boletim das 8h)."
       }
     ]
   },
