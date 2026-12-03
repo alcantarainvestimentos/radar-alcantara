@@ -804,6 +804,22 @@
   "noticias_radar": [
     {
       "cat": "cripto",
+      "title": "CZ e Saylor dizem 'sem pânico' após bitcoin desabar a US$ 51 mil com alerta quântico; CZ promete BNB Chain pós-quântica em 4 a 8 semanas",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-03-cz-saylor-crypto-leaders-push-back-post-quantum-fears-bitcoin-449700",
+      "src": "The Block",
+      "t": "2026-12-03T17:55:00+00:00",
+      "score": 4
+    },
+    {
+      "cat": "acoes",
+      "title": "Jensen Huang admite no Senado dos EUA que chips da Nvidia foram contrabandeados para a China; Warren diz que ele deve ser processado se houver crime",
+      "link": "https://www.wesh.com/article/huang-senate-testimony-nvidia-chips/74599838",
+      "src": "AP",
+      "t": "2026-12-03T13:20:00+00:00",
+      "score": 4
+    },
+    {
+      "cat": "cripto",
       "title": "Bitcoin desaba 15% e fura os US$ 51 mil, menor nível desde 2024, após NSA pedir pressa contra ameaça quântica; US$ 1 bi liquidado em 4 h",
       "link": "https://decrypt.co/384468/morning-minute-bitcoin-plummets-as-the-nsa-warns-post-quantum-crypto-needed-now",
       "src": "Decrypt",
@@ -1022,22 +1038,6 @@
       "src": "Exame",
       "t": "2026-11-30T17:45:00-03:00",
       "score": 2
-    },
-    {
-      "cat": "cripto",
-      "title": "URGENTE: Anthropic vai anunciar ataque ao ML-KEM, criptografia 'à prova de quântico' usada em navegadores — exige computador quântico que ainda não existe",
-      "link": "https://fourweekmba.com/ai-guardian-anthropics-result-affects-ml-kem-needs-quantum/",
-      "src": "The Guardian via FourWeekMBA",
-      "t": "2026-11-30T16:40:00-03:00",
-      "score": 5
-    },
-    {
-      "cat": "cripto",
-      "title": "Bitcoin cai a US$ 58,4 mil e fica de fora da recuperação das big techs; cripto não acompanha alta de Wall Street",
-      "link": "https://cointelegraph.com/markets/bitcoin-misses-tech-rally-anthropic-reclaims-100",
-      "src": "Cointelegraph",
-      "t": "2026-11-30T14:12:32-03:00",
-      "score": 3
     }
   ],
   "incidentes": [
