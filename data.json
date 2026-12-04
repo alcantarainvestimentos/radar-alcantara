@@ -1032,6 +1032,20 @@
   ],
   "incidentes": [
     {
+      "id": "openai-receita-nasdaq-2026-12-04",
+      "tipo": "breaking",
+      "plataforma": "OpenAI · Nasdaq · Nvidia",
+      "titulo": "WSJ: OpenAI fica ~20% abaixo da meta interna de receita; futuros do Nasdaq-100 caem até 2,6% antes do payroll",
+      "status": "aberto",
+      "t_detectado": "2026-12-04T07:40:00-03:00",
+      "t_atualizado": "2026-12-04T07:40:00-03:00",
+      "fontes": [
+        "https://www.cnbc.com/video/2026/12/04/nasdaq-futures-slide-on-report-openai-to-miss-internal-revenue-targets.html",
+        "https://premarketdaily.com/2026/12/04/openai-revenue-miss-drags-nasdaq-futures-down-2-6-while-jobs-data-looms/"
+      ],
+      "nota": "Confirmado: reportagem do WSJ (repercutida pela CNBC) e queda dos futuros. Não confirmado: efeito duradouro na bolsa; abertura e payroll (10h30) dirão."
+    },
+    {
       "id": "btc-quantico-fed-2026-12-03",
       "tipo": "anomalia",
       "plataforma": "Bitcoin · Cripto",
