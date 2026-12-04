@@ -1036,6 +1036,20 @@
   ],
   "incidentes": [
     {
+      "id": "btc-abaixo-50mil-2026-12-04",
+      "tipo": "anomalia",
+      "plataforma": "Bitcoin · Cripto",
+      "titulo": "Bitcoin cai abaixo de US$ 50 mil pela primeira vez desde 2024 e chega perto de US$ 49 mil; 9ª semana seguida de queda",
+      "status": "aberto",
+      "t_detectado": "2026-12-04T17:35:00-03:00",
+      "t_atualizado": "2026-12-04T17:35:00-03:00",
+      "fontes": [
+        "https://cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
+        "https://www.coindesk.com/markets/2026/12/04/bitcoin-adds-to-plunge-falling-under-usd50-000-for-first-time-in-nearly-three-years"
+      ],
+      "nota": "Confirmado: rompimento dos US$ 50 mil e queda semanal (CNBC, CoinDesk). Não confirmado: que a criptografia do bitcoin esteja de fato ameaçada hoje; o temor com IA/quântica é o gatilho citado, junto da venda de tecnologia."
+    },
+    {
       "id": "openai-receita-nasdaq-2026-12-04",
       "tipo": "breaking",
       "plataforma": "OpenAI · Nasdaq · Nvidia",
