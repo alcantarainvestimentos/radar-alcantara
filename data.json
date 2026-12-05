@@ -1026,6 +1026,20 @@
   ],
   "incidentes": [
     {
+      "id": "btc-41mil-2026-12-05",
+      "tipo": "anomalia",
+      "plataforma": "Bitcoin · Cripto",
+      "titulo": "Bitcoin desaba a US$ 41,7 mil, menor nível desde jan/2024, com queda de 14% em 24 h",
+      "status": "aberto",
+      "t_detectado": "2026-12-05T17:40:00-03:00",
+      "t_atualizado": "2026-12-05T17:40:00-03:00",
+      "fontes": [
+        "https://www.infomoney.com.br/mercados/slug-bitcoin-cai-14-por-cento-24-horas-maxima-historica/",
+        "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed"
+      ],
+      "nota": "Confirmado: queda de 14% em 24 h, índice de medo em 'medo extremo', resgates de US$ 715 mi nos ETFs (InfoMoney, CoinDesk). Não confirmado: boato de que a IA quebrou a criptografia; a OpenAI negou."
+    },
+    {
       "id": "btc-abaixo-50mil-2026-12-04",
       "tipo": "anomalia",
       "plataforma": "Bitcoin · Cripto",
