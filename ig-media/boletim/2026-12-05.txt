@@ -4,13 +4,13 @@
 Ibovespa 170.284 pts (−0,25%; −3,56% na semana) · Dólar R$ 5,708 (+0,39%; +3,5% na semana)
 S&P 500 7.297 (−1,47%) · Nasdaq 24.187 (−2,37%) · Dow 50.761 (−0,77%)
 VIX 20,6 (+11,7%) · Brent US$ 91,63 (−1,4%) · Ouro ≈US$ 3.783 (+0,3%)
-₿ BTC ≈US$ 48,2 mil na sexta à noite (−8,6%) · ETH ≈US$ 1.510 (−7,4%)
+₿ BTC tocou US$ 41.679 na sexta à noite (Coinbase) · ETH ≈US$ 1.510 (−7,4%)
 
 *O que move o mercado*
 • Ibovespa caiu pelo 4º pregão seguido; o dólar subiu 3,5% na semana à espera da 2ª fase do pacote fiscal (R$ 70–80 bi por ano), que Trabuco discute com a equipe econômica neste fim de semana
 • Payroll de novembro veio com −6 mil vagas (esperado +90 mil) e desemprego de 4,0%; mesmo assim, o mercado ainda vê alta de juros do Fed em 09/12
 • Nasdaq −2,37% com Nvidia e AMD caindo mais de 7%, após relatos de receita da OpenAI abaixo da meta e atraso no balanço da Nvidia
-• Bitcoin segue em queda neste sábado e chegou perto de US$ 44 mil, após furar os US$ 49 mil na sexta pela primeira vez desde fev/2024
+• Bitcoin caiu 12% em uma hora na sexta à noite, de ~US$ 48,5 mil para US$ 41.679 (Coinbase), menor preço desde o início de 2024
 
 *Agenda*
 • Seg 07/12 – 8h25 Boletim Focus (BC)
