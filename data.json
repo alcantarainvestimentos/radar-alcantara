@@ -820,6 +820,15 @@
   "noticias_radar": [
     {
       "cat": "acoes",
+      "title": "Nvidia adia balanço à SEC e admite 'fraquezas materiais' nos controles internos; investigação sobre Jensen Huang atinge ex-chefe de vendas",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-to-delay-sec-report-in-wake-of-jensen-huang-scandal",
+      "src": "Bloomberg",
+      "t": "2026-12-04T17:27:00-05:00",
+      "score": 5,
+      "viral": true
+    },
+    {
+      "cat": "acoes",
       "title": "Wall Street fecha em forte queda com medo sobre a IA e payroll fraco; Nvidia lidera o tombo das techs",
       "link": "https://nasdaq.com/articles/stocks-end-sharply-lower-tech-worries-and-weak-us-payrolls",
       "src": "Nasdaq (Barchart)",
@@ -842,6 +851,14 @@
       "t": "2026-12-04T15:04:00-05:00",
       "score": 5,
       "viral": true
+    },
+    {
+      "cat": "cripto",
+      "title": "Tombo do bitcoin força Trump Media a cobrir chamada de margem de US$ 25 mi em empréstimo de US$ 200 mi garantido por BTC",
+      "link": "https://www.coindesk.com/markets/2026/12/04/trump-media-hit-reportedly-hit-by-margin-call-on-bitcoin-backed-usd200-million-loan",
+      "src": "CoinDesk",
+      "t": "2026-12-04T15:00:00-05:00",
+      "score": 4
     },
     {
       "cat": "acoes",
@@ -884,6 +901,14 @@
       "src": "InfoMoney",
       "t": "2026-12-04T09:06:00-03:00",
       "score": 3
+    },
+    {
+      "cat": "cripto",
+      "title": "Standard Chartered corta pela metade previsões do bitcoin: alvo de 2030 cai de US$ 500 mil para US$ 250 mil e 2026 deve fechar em US$ 60 mil",
+      "link": "https://www.theblock.co/news/markets/2026-12-04-standard-chartered-bitcoin-price-targets-revised-ai-quantum-risks-450663",
+      "src": "The Block",
+      "t": "2026-12-04T07:00:00-05:00",
+      "score": 4
     },
     {
       "cat": "acoes",
@@ -932,8 +957,7 @@
       "link": "https://decrypt.co/384468/morning-minute-bitcoin-plummets-as-the-nsa-warns-post-quantum-crypto-needed-now",
       "src": "Decrypt",
       "t": "2026-12-03T13:19:00+00:00",
-      "score": 5,
-      "viral": true
+      "score": 5
     },
     {
       "cat": "acoes",
@@ -1022,22 +1046,6 @@
       "src": "CNBC",
       "t": "2026-12-02T08:00:00-03:00",
       "score": 5
-    },
-    {
-      "cat": "acoes",
-      "title": "OpenAI deve queimar US$ 45 bi em caixa em 2026, 80% acima do previsto; Nasdaq futuro cai 1% e juro de 10 anos dos EUA passa de 5%",
-      "link": "https://br.investing.com/news/economy-news/warren-buffett-morre-aos-96-anos-jensen-huang-no-congresso-americano-2142481",
-      "src": "Investing.com",
-      "t": "2026-12-02T06:04:00-03:00",
-      "score": 4
-    },
-    {
-      "cat": "cripto",
-      "title": "Bitcoin volta a perder os US$ 60 mil com Nvidia sob fogo no Congresso; ETFs de bitcoin somam 5 semanas seguidas de saques",
-      "link": "https://www.coindesk.com/markets/2026/12/02/bitcoin-whipsaws-around-usd60-000-as-nvidia-scrutiny-stalls-the-ai-rebound",
-      "src": "CoinDesk",
-      "t": "2026-12-02T04:49:00+00:00",
-      "score": 3
     }
   ],
   "incidentes": [
