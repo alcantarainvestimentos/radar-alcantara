@@ -819,6 +819,22 @@
   },
   "noticias_radar": [
     {
+      "cat": "acoes",
+      "title": "Wall Street fecha em forte queda com medo sobre a IA e payroll fraco; Nvidia lidera o tombo das techs",
+      "link": "https://nasdaq.com/articles/stocks-end-sharply-lower-tech-worries-and-weak-us-payrolls",
+      "src": "Nasdaq (Barchart)",
+      "t": "2026-12-04T16:30:00-05:00",
+      "score": 4
+    },
+    {
+      "cat": "acoes",
+      "title": "Ibovespa cai pela 4ª vez seguida e perde 3,56% na semana; dólar sobe a R$ 5,70 com pacote fiscal de Lula adiado",
+      "link": "https://timesbrasil.com.br/investimentos/bolsa/ibovespa-cai-025-com-indefinicao-fiscal-e-fecha-semana-com-perda-de-356/",
+      "src": "Times Brasil (CNBC)",
+      "t": "2026-12-04T17:40:00-03:00",
+      "score": 4
+    },
+    {
       "cat": "cripto",
       "title": "Bitcoin fura os US$ 49 mil e chega a US$ 48,5 mil; 9ª semana seguida de queda, tombo de 43% e 'sem fundo à vista', diz CoinDesk",
       "link": "https://www.coindesk.com/tech/2026/12/04/live-news-bitcoin-tests-usd50-000-as-openai-revenue-report-sparks-global-tech-selloff",
@@ -1021,22 +1037,6 @@
       "link": "https://www.coindesk.com/markets/2026/12/02/bitcoin-whipsaws-around-usd60-000-as-nvidia-scrutiny-stalls-the-ai-rebound",
       "src": "CoinDesk",
       "t": "2026-12-02T04:49:00+00:00",
-      "score": 3
-    },
-    {
-      "cat": "mercado",
-      "title": "Morre Warren Buffett, o investidor mais influente de todos os tempos, aos 96 anos",
-      "link": "https://www.infomoney.com.br/mercados/morre-warren-buffett-o-investidor-mais-influente-de-todos-os-tempos-aos-96-anos/",
-      "src": "InfoMoney",
-      "t": "2026-12-01T20:19:00-03:00",
-      "score": 5
-    },
-    {
-      "cat": "acoes",
-      "title": "Ibovespa desaba 2,08% e perde os 175 mil pontos no 1º pregão de dezembro; Localiza afunda quase 10% e dólar vai a R$ 5,58",
-      "link": "https://bpmoney.com.br/mercado/ibovespa-cai-dolar-sobe-mercado-espera-trabuco/",
-      "src": "BPMoney",
-      "t": "2026-12-01T18:20:00-03:00",
       "score": 3
     }
   ],
