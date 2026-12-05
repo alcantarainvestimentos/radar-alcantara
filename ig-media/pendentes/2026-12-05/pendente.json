@@ -1,7 +1,7 @@
 {
-  "tema": "Bitcoin desaba a US$ 41,7 mil",
+  "tema": "Bitcoin toca US$ 40,7 mil",
   "resumo": "BTC cai 14% em 24h, mínima desde jan/2024; medo extremo; resgates de US$ 715 mi nos ETFs; boato de quebra de criptografia por IA negado pela OpenAI.",
-  "legenda": "🚨 Radar · Alerta: Bitcoin desaba a US$ 41,7 mil, menor nível desde jan/2024 (−14% em 24 h). Boato de que a IA quebrou a criptografia foi negado pela OpenAI e não está confirmado. Sem histeria, como prevenção: acompanhe ao vivo no Radar, link na bio. @kaaka_alcantara\n\nInformativo, não é recomendação.",
+  "legenda": "🚨 Radar · Urgente: Bitcoin despenca e toca US$ 40,7 mil (−14% em 24 h), menor nível desde jan/2024. O ciclo acabou? Responde o story com A ou B. O boato de que a IA quebrou a criptografia foi negado pela OpenAI e não está confirmado. Acompanhe ao vivo no Radar, link na bio. @kaaka_alcantara\n\nInformativo, não é recomendação.",
   "fontes": [
     "https://www.infomoney.com.br/mercados/slug-bitcoin-cai-14-por-cento-24-horas-maxima-historica/",
     "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed"
@@ -10,5 +10,6 @@
   "type": "story",
   "tag": "kaaka_alcantara",
   "autopublicar": true,
-  "imagem": "story-alerta.png"
+  "imagem": "story-alerta.png",
+  "autorizado_kaynander": "2026-12-05"
 }
