@@ -820,6 +820,23 @@
   "noticias_radar": [
     {
       "cat": "cripto",
+      "title": "Bitcoin volta acima de US$ 46 mil no domingo após mínima abaixo de US$ 41 mil; ETFs à vista sangram US$ 1,8 bi na semana",
+      "link": "https://crypto.news/bitcoin-price-starknet-algorand-weekend-market-watch",
+      "src": "crypto.news",
+      "t": "2026-12-06T13:09:00+00:00",
+      "score": 3
+    },
+    {
+      "cat": "cripto",
+      "title": "Bitcoin perde metade do valor em um mês e chega a ficar abaixo de US$ 41 mil com medo de que a IA quebre a criptografia",
+      "link": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html",
+      "src": "CNBC",
+      "t": "2026-12-05T13:00:00-05:00",
+      "score": 5,
+      "viral": true
+    },
+    {
+      "cat": "cripto",
       "title": "Bitcoin perde 25% na semana e US$ 4,5 bi em apostas são liquidadas em 24 h; volta a US$ 44,6 mil após OpenAI e Anthropic negarem ameaça imediata",
       "link": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
       "src": "CoinDesk",
@@ -916,8 +933,7 @@
       "link": "https://sg.finance.yahoo.com/news/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html",
       "src": "Yahoo Finance",
       "t": "2026-12-04T13:30:00+00:00",
-      "score": 5,
-      "viral": true
+      "score": 5
     },
     {
       "cat": "cripto",
@@ -982,30 +998,6 @@
       "src": "The Block",
       "t": "2026-12-03T17:55:00+00:00",
       "score": 4
-    },
-    {
-      "cat": "acoes",
-      "title": "Jensen Huang admite no Senado dos EUA que chips da Nvidia foram contrabandeados para a China; Warren diz que ele deve ser processado se houver crime",
-      "link": "https://www.wesh.com/article/huang-senate-testimony-nvidia-chips/74599838",
-      "src": "AP",
-      "t": "2026-12-03T13:20:00+00:00",
-      "score": 4
-    },
-    {
-      "cat": "cripto",
-      "title": "Bitcoin desaba 15% e fura os US$ 51 mil, menor nível desde 2024, após NSA pedir pressa contra ameaça quântica; US$ 1 bi liquidado em 4 h",
-      "link": "https://decrypt.co/384468/morning-minute-bitcoin-plummets-as-the-nsa-warns-post-quantum-crypto-needed-now",
-      "src": "Decrypt",
-      "t": "2026-12-03T13:19:00+00:00",
-      "score": 5
-    },
-    {
-      "cat": "acoes",
-      "title": "Ibovespa perde os 172 mil pontos e dólar sobe a R$ 5,61 com indústria em 3ª queda seguida e Lula discutindo novo ajuste fiscal",
-      "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-03122026/",
-      "src": "InfoMoney",
-      "t": "2026-12-03T09:09:00-03:00",
-      "score": 3
     }
   ],
   "incidentes": [
