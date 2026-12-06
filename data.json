@@ -820,6 +820,14 @@
   "noticias_radar": [
     {
       "cat": "cripto",
+      "title": "Saylor diz no X que criptografia do bitcoin segue segura, rejeita congelar moedas e sinaliza nova compra da Strategy (não confirmada)",
+      "link": "https://news.bitcoin.com/pt/crypto-news/saylor-sinaliza-nova-compra-de-bitcoins-e-fala-sobre-congelamento-de-moedas",
+      "src": "X (Michael Saylor)",
+      "t": "2026-12-06T14:10:00-05:00",
+      "score": 3
+    },
+    {
+      "cat": "cripto",
       "title": "Bitcoin volta acima de US$ 46 mil no domingo após mínima abaixo de US$ 41 mil; ETFs à vista sangram US$ 1,8 bi na semana",
       "link": "https://crypto.news/bitcoin-price-starknet-algorand-weekend-market-watch",
       "src": "crypto.news",
@@ -989,14 +997,6 @@
       "link": "https://www.correiobraziliense.com.br/economia/2026/12/7548789-governo-prepara-anuncio-de-novo-pacote-de-ajuste-fiscal-nesta-sexta-feira.html",
       "src": "Correio Braziliense",
       "t": "2026-12-03T17:43:00-03:00",
-      "score": 4
-    },
-    {
-      "cat": "cripto",
-      "title": "CZ e Saylor dizem 'sem pânico' após bitcoin desabar a US$ 51 mil com alerta quântico; CZ promete BNB Chain pós-quântica em 4 a 8 semanas",
-      "link": "https://www.theblock.co/news/ecosystems/2026-12-03-cz-saylor-crypto-leaders-push-back-post-quantum-fears-bitcoin-449700",
-      "src": "The Block",
-      "t": "2026-12-03T17:55:00+00:00",
       "score": 4
     }
   ],
