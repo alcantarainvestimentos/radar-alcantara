@@ -819,6 +819,14 @@
   },
   "noticias_radar": [
     {
+      "cat": "cripto",
+      "title": "Bitcoin perde 25% na semana e US$ 4,5 bi em apostas são liquidadas em 24 h; volta a US$ 44,6 mil após OpenAI e Anthropic negarem ameaça imediata",
+      "link": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
+      "src": "CoinDesk",
+      "t": "2026-12-05T14:56:00-03:00",
+      "score": 4
+    },
+    {
       "cat": "acoes",
       "title": "Lula dá aval à PEC de ajuste fiscal que o mercado espera; texto será apresentado na segunda (7) após semana de dólar a R$ 5,70",
       "link": "https://www.oliberal.com/brasil/lula-aprova-pec-de-ajuste-fiscal-que-sera-apresentada-na-segunda-feira-7-1.1201718",
@@ -998,22 +1006,6 @@
       "src": "InfoMoney",
       "t": "2026-12-03T09:09:00-03:00",
       "score": 3
-    },
-    {
-      "cat": "cripto",
-      "title": "Bitcoin despenca abaixo de US$ 57 mil com mercado voltando a falar em alta de 0,5 ponto nos juros do Fed",
-      "link": "https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces",
-      "src": "CoinDesk",
-      "t": "2026-12-03T06:30:00-03:00",
-      "score": 5
-    },
-    {
-      "cat": "acoes",
-      "title": "Jensen Huang depõe hoje no Senado dos EUA e vai admitir que 'não viu com clareza' os riscos da China; futuros de Nova York caem",
-      "link": "https://knpr.org/npr/2026-12-03/nvidias-huang-to-tell-senate-he-did-not-see-clearly-chinas-geopolitical-risks",
-      "src": "NPR",
-      "t": "2026-12-03T05:00:00-03:00",
-      "score": 4
     }
   ],
   "incidentes": [
