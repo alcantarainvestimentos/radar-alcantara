@@ -820,6 +820,14 @@
   "noticias_radar": [
     {
       "cat": "acoes",
+      "title": "Lula dá aval à PEC de ajuste fiscal que o mercado espera; texto será apresentado na segunda (7) após semana de dólar a R$ 5,70",
+      "link": "https://www.oliberal.com/brasil/lula-aprova-pec-de-ajuste-fiscal-que-sera-apresentada-na-segunda-feira-7-1.1201718",
+      "src": "O Liberal",
+      "t": "2026-12-05T12:00:00-03:00",
+      "score": 3
+    },
+    {
+      "cat": "acoes",
       "title": "Ibovespa cai 6,1% em dólar e tem a pior semana entre as bolsas globais; Natura e Localiza tombam 17,5%",
       "link": "https://www.seudinheiro.com/2026/bolsa-dolar/ibovespa-cai-6-em-dolar-na-semana-natura-tomba-17-e-lidera-perdas-mlim/",
       "src": "Seu Dinheiro",
@@ -1006,22 +1014,6 @@
       "src": "NPR",
       "t": "2026-12-03T05:00:00-03:00",
       "score": 4
-    },
-    {
-      "cat": "acoes",
-      "title": "Wall Street fecha sem direção, mas Nvidia volta a pesar e derruba o Nasdaq em meio a intimação do Departamento de Justiça",
-      "link": "https://www.infomoney.com.br/mercados/wall-street-encerra-o-dia-sem-direcao-unica-nvidia-pesa-sobre-nasdaq/",
-      "src": "InfoMoney",
-      "t": "2026-12-02T18:10:00-03:00",
-      "score": 3
-    },
-    {
-      "cat": "acoes",
-      "title": "Ibovespa fecha em queda de 1,15% no dia do PIB negativo, pressionado por bancos; dólar sobe",
-      "link": "https://www.moneytimes.com.br/ibovespa-fecha-em-queda-de-115-com-pib-abaixo-das-expectativas-davs/",
-      "src": "Money Times",
-      "t": "2026-12-02T17:20:00-03:00",
-      "score": 3
     }
   ],
   "incidentes": [
