@@ -1,0 +1,14 @@
+{
+  "tema": "Tesla despenca 11% após fim da fusão com a SpaceX",
+  "resumo": "CNBC: SpaceX e Tesla encerraram as negociações de fusão após impasse de valuation; Tesla chegou a cair 11% e o Nasdaq 100 recuou 1,7%.",
+  "legenda": "🚨 Tesla despenca 11% após acabar a conversa de fusão com a SpaceX. Responde com A ou B. Acompanhe ao vivo: https://radaralcantara.com.br",
+  "fontes": [
+    "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
+    "https://stockanalysis.com/news/nasdaq-100-falls-tesla-nvidia-ai-doubts/"
+  ],
+  "slot": "alerta2",
+  "type": "story",
+  "tag": "kaaka_alcantara",
+  "autopublicar": true,
+  "imagem": "story-alerta2.png"
+}
