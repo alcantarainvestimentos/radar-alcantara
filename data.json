@@ -1,30 +1,30 @@
 {
-  "atualizado_em": "2026-12-07T10:09:00-03:00",
-  "referencia": "Fechamento de sexta-feira, 04/12/2026 · pré-abertura de segunda, 07/12",
+  "atualizado_em": "2026-12-07T12:45:00-03:00",
+  "referencia": "Pregão de segunda-feira, 07/12/2026 (parcial às 12h45)",
   "postura": {
     "estado": "RISK-OFF",
     "positivos": 1,
     "total": 6,
     "desde": "2026-12-04",
     "conviccao": "ALTA",
-    "resumo": "Postura RISK-OFF, com só 1 de 6 sinais positivos e convicção ALTA (RISK-OFF desde hoje, 04/12; no meio do dia estava NEUTRO). Só o Ibovespa no mês segue positivo (+1,41%). O Ibovespa fechou em queda de 0,25%, a 170.284 pts, 4º pregão seguido de perdas e −3,56% na semana; o dólar subiu 0,39%, a R$ 5,7084 (+3,5% na semana), com o pacote fiscal no radar. Os DIs longos fecharam em alta (jan/35 a 14,465%, +33 pb na semana). Em NY, o S&P 500 caiu 1,47% e o Nasdaq 2,37% com Nvidia (−7%) e o relato sobre a receita da OpenAI; o VIX passou de 20. O bitcoin furou os US$ 49 mil e era negociado perto de US$ 48,2 mil à noite."
+    "resumo": "Postura RISK-OFF, com só 1 de 6 sinais positivos e convicção ALTA (RISK-OFF desde 04/12). No meio do pregão desta segunda, o Ibovespa sobe 1,17%, a 172.277 pts, e o dólar cai 1,28%, a R$ 5,64, com Felipe Salto confirmado na Fazenda de Trabuco e o pacote fiscal marcado para as 15h; mesmo assim, segue −3,4% em 5 pregões, e o dólar, +1,3%. Os DIs curtos caem (jan/28 a 13,655%), mas o longo ainda acumula alta na semana. Em NY, o Nasdaq cai 1,6% e o S&P 500 0,8%, com Tesla (−12%) e chips; o VIX segue acima de 20. O bitcoin volta a US$ 47,8 mil."
   },
   "sinais": [
     {
       "nome": "Ibovespa 5 pregões",
-      "valor": "−3,56%",
+      "valor": "−3,40%",
       "estado": "neg",
       "regra": "Positivo se o índice subiu nos últimos 5 pregões"
     },
     {
       "nome": "Ibovespa 1 mês",
-      "valor": "+1,41%",
+      "valor": "+2,59%",
       "estado": "pos",
       "regra": "Positivo se o índice está acima de 1 mês atrás"
     },
     {
       "nome": "Dólar 5 pregões",
-      "valor": "+3,50%",
+      "valor": "+1,29%",
       "estado": "neg",
       "regra": "Positivo se o dólar caiu na semana (real mais forte)"
     },
@@ -42,7 +42,7 @@
     },
     {
       "nome": "S&P 500 no dia",
-      "valor": "−1,47%",
+      "valor": "−0,83%",
       "estado": "neg",
       "regra": "Positivo se o S&P 500 subiu no último pregão"
     }
@@ -51,69 +51,69 @@
     {
       "codigo": "WIN",
       "nome": "Ibovespa",
-      "vies": "baixa",
-      "nivel": "170.284 pts",
-      "dia": -0.25,
-      "semana": -3.56,
-      "mes": 1.41,
-      "nota": "Fechou em queda de 0,25%, a 170.284 pts, 4º pregão seguido de perdas (Money Times). Vale (+1,13%) e Petrobras (PETR4 +0,94%) subiram, mas os bancos (IFNC −1,24%) pesaram; Marcopolo (−7,33%) e Brava (−4,16%) lideraram as quedas. O payroll fraco não compensou o risco fiscal e a queda de NY. Semana = vs 27/11 (176.573); mês = vs 30/10 (167.922)."
+      "vies": "alta",
+      "nivel": "172.277 pts",
+      "dia": 1.17,
+      "semana": -3.4,
+      "mes": 2.59,
+      "nota": "Bateu a máxima do dia a 172.277 pts (+1,17%) no fim da manhã (Money Times, 11h44), à espera do pacote fiscal, que o governo anuncia às 15h, e com a notícia de que Felipe Salto (ex-IFI) aceitou ir para a Fazenda com Trabuco em 2027. Semana = vs 30/11 (178.348, 5 pregões); mês = vs 30/10 (167.922). Parcial do meio do pregão."
     },
     {
       "codigo": "WDO",
       "nome": "Dólar comercial",
-      "vies": "alta",
-      "nivel": "R$ 5,71",
-      "dia": 0.39,
-      "semana": 3.5,
-      "mes": 4.86,
-      "nota": "Fechou a R$ 5,7084 (+0,39%), +3,5% na semana (Money Times, GPS Brasília), mesmo com o DXY em queda após o payroll. O mercado espera a 2ª fase do pacote fiscal (PEC e projeto, R$ 70–80 bi por ano), que Trabuco discute com a equipe econômica no fim de semana. Semana = vs 27/11 (R$ 5,5156); mês = vs 30/10 (R$ 5,444)."
+      "vies": "baixa",
+      "nivel": "R$ 5,64",
+      "dia": -1.28,
+      "semana": 1.29,
+      "mes": 3.6,
+      "nota": "Caiu de R$ 5,70 para a mínima de R$ 5,6351 (−1,28%) por volta das 11h20 (Money Times), com Salto confirmado na equipe de Trabuco; o DXY também recua. O Globo diz que o pacote pode subir a CSLL dos bancos de 20% para 25% e criar IR de 10% para produtores rurais com renda acima de R$ 600 mil. Semana = vs 30/11 (R$ 5,568); mês = vs 30/10 (R$ 5,444)."
     },
     {
       "codigo": "DI F31",
       "nome": "Juros longos",
-      "vies": "alta",
-      "nivel": "14,30%",
-      "dia": 0.15,
+      "vies": "baixa",
+      "nivel": "14,23%",
+      "dia": -0.1,
       "semana": 0.33,
       "mes": null,
-      "nota": "Taxas fecharam em alta, mas longe das máximas (InfoMoney, 17h39): jan/35 a 14,465% (+15 pb; máxima de 14,595% às 10h29) e jan/28 a 13,76% (+8 pb). Na semana, +33 pb no jan/35 e +9 pb no jan/28. O alívio veio com a notícia (G1) de que o pacote será discutido no fim de semana com Trabuco. Nível do jan/31 é o da abertura (14,30%); não achamos o fechamento desse vencimento. Dia e semana referem-se ao jan/35."
+      "nota": "Às 9h22 (InfoMoney) a curva abria em alta: jan/31 a 14,23% (+7 pb) e jan/35 a 14,465%. Com a notícia de Salto, os vencimentos curtos renovaram mínimas: jan/28 a 13,655% (−10 pb) no fim da manhã (Money Times). Não achamos taxa atualizada do jan/31 e do jan/35 depois das 10h11 (jan/35 a 14,46%). Dia = jan/28; semana = jan/35 vs 27/11."
     },
     {
       "codigo": "BTC",
       "nome": "Bitcoin",
       "vies": "baixa",
-      "nivel": "US$ 48.227",
-      "dia": -8.59,
-      "semana": -21.06,
+      "nivel": "US$ 47.759",
+      "dia": 6.28,
+      "semana": -18.06,
       "mes": null,
-      "nota": "Furou os US$ 49 mil pela primeira vez desde fev/2024 e era negociado perto de US$ 48,2 mil à noite (Bitcoin.com); é o pior tombo de dois dias (−17,7%) desde a FTX, em 2022 (Coinpaper). A Standard Chartered cortou a meta de fim de 2026 de US$ 100 mil para US$ 60 mil. ETFs à vista tiveram saída de US$ 716 mi na quinta (Farside). Dia = vs fechamento de quinta (US$ 52.761); semana = vs 27/11 (US$ 61.095)."
+      "nota": "Recupera perto de US$ 47,8 mil (+6,3% em 24h, Yahoo Finance) depois de tocar US$ 40,8 mil no sábado, com o comunicado conjunto de OpenAI e Anthropic de que as falhas de criptografia não são ameaça imediata. ETFs à vista tiveram saída de US$ 536 mi na sexta e ~US$ 1,8 bi na semana (CryptoTicker). Dia = 24h; semana = vs 30/11 (US$ 58.284)."
     }
   ],
   "fita": [
     {
       "nome": "IBOV",
-      "valor": "170.284",
-      "var": -0.25
+      "valor": "172.277",
+      "var": 1.17
     },
     {
       "nome": "USD/BRL",
-      "valor": "5,71",
-      "var": 0.39
+      "valor": "5,64",
+      "var": -1.28
     },
     {
       "nome": "S&P 500",
-      "valor": "7.297",
-      "var": -1.47
+      "valor": "7.236",
+      "var": -0.83
     },
     {
       "nome": "NASDAQ",
-      "valor": "24.187",
-      "var": -2.37
+      "valor": "23.795",
+      "var": -1.62
     },
     {
       "nome": "DOW",
-      "valor": "50.761",
-      "var": -0.77
+      "valor": "50.791",
+      "var": 0.06
     },
     {
       "nome": "VIX",
@@ -122,23 +122,23 @@
     },
     {
       "nome": "BRENT",
-      "valor": "91,63",
-      "var": -1.41
+      "valor": "92,90",
+      "var": 1.4
     },
     {
       "nome": "OURO",
-      "valor": "3.783",
-      "var": 0.33
+      "valor": "3.794",
+      "var": 0.27
     },
     {
       "nome": "BTC",
-      "valor": "48.227",
-      "var": -8.59
+      "valor": "47.759",
+      "var": 6.28
     },
     {
       "nome": "ETH",
-      "valor": "1.510",
-      "var": -7.44
+      "valor": "1.466",
+      "var": 4.9
     }
   ],
   "valor_justo": [
@@ -161,19 +161,19 @@
   ],
   "alertas": [
     {
+      "nivel": "urgente",
+      "titulo": "Pacote fiscal sai às 15h; Salto na Fazenda derruba dólar a R$ 5,64",
+      "texto": "Planejamento anuncia as medidas às 15h (Moretti, Durigan e Trabuco). O Globo fala em CSLL dos bancos de 20% para 25%, IR de 10% para produtores rurais com renda acima de R$ 600 mil e teto de 2% ao ano de alta real dos gastos. Felipe Salto aceitou ir para a Fazenda em 2027: o dólar foi a R$ 5,6351 (−1,28%) e o Ibovespa a 172.277 pts (+1,17%)."
+    },
+    {
+      "nivel": "alerta",
+      "titulo": "Nasdaq cai 1,6% com Tesla −12% e chips; Fed decide na quarta",
+      "texto": "A Tesla encerrou a conversa de fusão com a SpaceX e despenca ~12%; a Nvidia segue pressionada pelo atraso no balanço e pela revisão de embarques a Taiwan (TSMC −5,3%). O S&P 500 cai 0,83% e o Dow fica estável (+0,06%). O mercado espera alta de 0,25 p.p. do Fed em 9/12 e o CPI na quinta."
+    },
+    {
       "nivel": "alerta",
       "titulo": "LG Energy Solution para fábricas no mundo após ciberataque",
       "texto": "Metropoles e Korea Times informam que a fabricante sul-coreana de baterias suspendeu a produção globalmente; a polícia investiga. Causa e prazo de retomada ainda não confirmados; é um teste para a cadeia de baterias de carros elétricos."
-    },
-    {
-      "nivel": "urgente",
-      "titulo": "Nasdaq cai 2,4% com Nvidia e OpenAI; payroll mostra perda de 6 mil vagas",
-      "texto": "O S&P 500 fechou em queda de 1,47%, a 7.297 pts, o Nasdaq caiu 2,37% e o Dow 0,77%. Nvidia e AMD caíram mais de 7%, após o WSJ dizer que a OpenAI está ~20% abaixo da meta de receita e a Semafor relatar atraso no balanço trimestral da Nvidia. O payroll de novembro mostrou −6 mil vagas (esperado +90 mil) e desemprego a 4,0%; o 10 anos caiu a 5,02%, mas o mercado ainda vê alta do Fed em 9/12. O VIX passou de 20."
-    },
-    {
-      "nivel": "urgente",
-      "titulo": "Ibovespa cai pelo 4º dia e dólar fecha a R$ 5,71 com pacote fiscal",
-      "texto": "O Ibovespa fechou a 170.284 pts (−0,25%; −3,56% na semana) e o dólar a R$ 5,7084 (+0,39%; +3,5% na semana). O DI jan/35 fechou a 14,465% (+15 pb), longe da máxima de 14,595%, após a notícia de que Trabuco discute a 2ª fase do pacote (PEC e projeto, R$ 70–80 bi/ano) no fim de semana; as medidas devem ir a Lula no início da semana."
     }
   ],
   "indicadores": [
@@ -184,7 +184,7 @@
       "valor": "13,75%",
       "estado": "neutro",
       "selo": "próx. Copom 9/12",
-      "agora": "Mantida em 13,75% em 4/11; o mercado espera manutenção em 9/12. Focus de 30/11: 13,75% no fim de 2026 e 13% no fim de 2027, sem mudança. Trabuco assume a Fazenda em 2027, e os DIs longos seguem perto da Selic.",
+      "agora": "Mantida em 13,75% em 4/11; o mercado espera manutenção em 9/12. Focus de 07/12: 13,75% no fim de 2026 e 13% no fim de 2027, sem mudança; 2028 caiu para 11%. Trabuco assume a Fazenda em 2027, com Felipe Salto na equipe.",
       "o_que_e": "A taxa básica de juros definida pelo Copom a cada 45 dias. Serve de base para o CDI e para o custo do crédito no país.",
       "como_ler": "Selic em queda tende a favorecer bolsa, varejo e construção. Uma pausa ou alta pressiona esses setores e fortalece a renda fixa."
     },
@@ -192,10 +192,10 @@
       "id": "ipca",
       "grupo": "Brasil",
       "nome": "IPCA 2026 (Focus)",
-      "valor": "5,17%",
+      "valor": "5,18%",
       "estado": "neg",
-      "selo": "Focus 30/11",
-      "agora": "Focus de 30/11: IPCA de 2026 sobe para 5,17% (de 5,15%) e o de 2027 para 5,19% (de 5,12%). IPCA-15 de novembro: 0,22% e 4,64% em 12 meses (IBGE). IGP-M de novembro: 1,24% (FGV).",
+      "selo": "Focus 07/12",
+      "agora": "Focus de 07/12: IPCA de 2026 sobe para 5,18% (de 5,17%) e o de 2027 para 5,32% (de 5,19%), 4ª semana de alta. IPCA-15 de novembro: 0,22% e 4,64% em 12 meses (IBGE).",
       "o_que_e": "A inflação oficial do Brasil, aqui pela mediana das projeções do Boletim Focus para o ano.",
       "como_ler": "Projeções subindo reduzem o espaço para cortes da Selic. Acima de 4,5% o Banco Central está fora da meta."
     },
@@ -203,10 +203,10 @@
       "id": "curva",
       "grupo": "Brasil",
       "nome": "DI janeiro/2031",
-      "valor": "14,30%",
+      "valor": "14,23%",
       "estado": "neg",
-      "selo": "jan/35 14,47%",
-      "agora": "Fechamento (InfoMoney, 17h39): jan/35 a 14,465% (+15 pb; máxima de 14,595%) e jan/28 a 13,76% (+8 pb); na semana, +33 pb no jan/35. O jan/31 abriu a 14,30% e não achamos o fechamento dele. O alívio da tarde veio com a notícia de que o pacote fiscal será discutido com Trabuco no fim de semana.",
+      "selo": "jan/28 13,66%",
+      "agora": "Às 9h22 (InfoMoney) o jan/31 abria a 14,23% (+7 pb) e o jan/35 a 14,465%. No fim da manhã, com Salto confirmado na Fazenda, os curtos renovaram mínimas: jan/28 a 13,655% (−10 pb, Money Times). Taxa atualizada do jan/31 não encontrada; o pacote fiscal sai às 15h.",
       "o_que_e": "A taxa de juros que o mercado cobra para emprestar ao governo até 2031. Mede o prêmio de risco de longo prazo.",
       "como_ler": "DI longo subindo encarece o valuation das ações, principalmente de empresas de crescimento e ligadas ao consumo. Queda costuma anteceder alta da bolsa."
     },
@@ -214,10 +214,10 @@
       "id": "cambio",
       "grupo": "Brasil",
       "nome": "Dólar comercial",
-      "valor": "R$ 5,71",
+      "valor": "R$ 5,64",
       "estado": "neg",
-      "selo": "+0,4% hoje",
-      "agora": "Fechou a R$ 5,7084 (+0,39%), +3,5% na semana e +4% no ano (Money Times, GPS Brasília), mesmo com o DXY em queda após o payroll. Focus de 30/11 projeta R$ 5,60 no fim de 2026.",
+      "selo": "−1,3% hoje",
+      "agora": "Mínima de R$ 5,6351 (−1,28%) por volta das 11h20 (Money Times), com Salto na Fazenda e o DXY em queda; ainda +1,3% em 5 pregões. Focus de 07/12 mantém R$ 5,60 no fim de 2026 e R$ 5,50 em 2027.",
       "o_que_e": "A cotação do dólar no mercado à vista.",
       "como_ler": "Dólar subindo favorece exportadoras (Suzano, Embraer, petroleiras) e pressiona a inflação e as empresas endividadas em moeda estrangeira."
     },
@@ -239,7 +239,7 @@
       "valor": "3,75–4,00%",
       "estado": "neg",
       "selo": "~93% de alta em dez.",
-      "agora": "Payroll de novembro: −6 mil vagas (previsão +90 mil) e desemprego a 4,0%. O mercado ainda vê alta de 0,25 p.p. em 9/12, para 4,00–4,25% (Polymarket: 93% antes do dado); economistas dizem que o dado fraco não deve impedir a alta (Yahoo Finance).",
+      "agora": "O mercado espera alta de 0,25 p.p. em 9/12, para 4,00–4,25%; a dúvida é se o Fed sinaliza mais altas em 2027. Payroll de novembro: −6 mil vagas e desemprego a 4,0%. CPI de novembro sai na quinta (10/12).",
       "o_que_e": "A taxa básica de juros dos EUA, definida pelo Fomc.",
       "como_ler": "Juros altos nos EUA atraem capital para lá e tendem a fortalecer o dólar contra moedas emergentes como o real."
     },
@@ -260,8 +260,8 @@
       "nome": "Treasury 10 anos",
       "valor": "≈5,02%",
       "estado": "neg",
-      "selo": "−5 pb hoje",
-      "agora": "O 10 anos caiu a 5,024% e o 2 anos a 4,804% às 16h37 de Brasília (InfoMoney), depois do payroll fraco; antes do dado o 10 anos estava em 5,07%.",
+      "selo": "−5 pb",
+      "agora": "O 10 anos estava em 5,02% (−5 pb) na manhã de segunda (Yahoo Finance, 8h13 de Brasília), perto do fechamento de sexta após o payroll fraco.",
       "o_que_e": "O rendimento do título de 10 anos do governo americano, referência global de juros.",
       "como_ler": "Acima de 4,5% os juros pesam sobre as ações no mundo todo. Quedas costumam aliviar a bolsa brasileira e o real."
     },
@@ -272,7 +272,7 @@
       "valor": "20,6",
       "estado": "neg",
       "selo": "acima de 20",
-      "agora": "20,61 (+11,65%) às 12h37 de NY, com faixa do dia entre 18,98 e 21,60 (ad-hoc-news); na quinta fechou a 18,46. Não achamos o fechamento oficial; o S&P 500 acentuou a queda à tarde (−1,47%).",
+      "agora": "Fechou a semana passada perto de 20,6; os índices de NY voltam a cair nesta segunda com Tesla e chips (Nasdaq −1,6%). Não achamos cotação confiável do VIX à vista hoje; mantido o dado anterior.",
       "o_que_e": "O índice de volatilidade implícita do S&P 500, conhecido como o índice do medo.",
       "como_ler": "Abaixo de 15 indica calma, entre 15 e 20 é normal, e acima de 20 o mercado está estressado. Picos costumam vir com fuga de emergentes."
     },
@@ -280,10 +280,10 @@
       "id": "brent",
       "grupo": "Global",
       "nome": "Petróleo Brent",
-      "valor": "US$ 91,63",
+      "valor": "US$ 92,90",
       "estado": "neutro",
-      "selo": "−1,4% hoje",
-      "agora": "Brent (fev.) fechou a US$ 91,63 (−1,41%) e o WTI (jan.) a US$ 83,15 (−1,43%), com expectativa de mais oferta e estoques maiores nos EUA; minas atingiram três petroleiros no Estreito de Ormuz, o que limitou a queda (O Povo/Estadão).",
+      "selo": "+1,4% hoje",
+      "agora": "Brent perto de US$ 92,9 (+1,4%) e WTI a US$ 84,3 (HDFC Sky), com ataques a petroleiros nos Emirados compensando o temor de excesso de oferta; o Irã encurtou de 7 para 2 dias o prazo proposto para reabrir Ormuz.",
       "o_que_e": "A referência internacional de preço do petróleo.",
       "como_ler": "Brent alto favorece PETR4, PRIO3 e BRAV3, mas pressiona a inflação e os custos de aéreas e logística."
     },
@@ -291,10 +291,10 @@
       "id": "ouro",
       "grupo": "Global",
       "nome": "Ouro",
-      "valor": "≈US$ 3.783",
+      "valor": "≈US$ 3.794",
       "estado": "neutro",
       "selo": "+0,3% hoje",
-      "agora": "Ouro (Comex, fev.) fechou a US$ 3.783,30 (+0,33%), +3,13% na semana, com a queda dos Treasuries e do dólar após o payroll (Jornal de Brasília).",
+      "agora": "Ouro a US$ 3.793,70 (+0,27%) na manhã de segunda (Yahoo Finance), à espera do Fed na quarta.",
       "o_que_e": "O preço da onça-troy de ouro.",
       "como_ler": "Ouro subindo sinaliza busca por proteção. Quedas fortes junto com bolsas podem indicar venda forçada para cobrir perdas."
     }
@@ -303,15 +303,15 @@
     "itens": [
       {
         "nome": "BTC",
-        "valor": "US$ 48.227",
-        "var": -8.59,
-        "nota": "Abaixo de US$ 49 mil pela primeira vez desde fev/2024; ~US$ 48,2 mil à noite (Bitcoin.com). Var. vs fechamento de quinta (US$ 52.761). Pior queda de dois dias (−17,7%) desde nov/2022 (Coinpaper). Standard Chartered cortou a meta de 2026 para US$ 60 mil e a de 2027 para US$ 100 mil."
+        "valor": "US$ 47.759",
+        "var": 6.28,
+        "nota": "Perto de US$ 47,8 mil (+6,3% em 24h, Yahoo Finance), após mínima de US$ 40,8 mil no sábado. O comunicado de OpenAI e Anthropic (05/12) de que as falhas em criptografia não são ameaça imediata ajudou a recuperação. ETFs à vista: −US$ 536 mi na sexta. Sem relato de nova falha na Binance hoje."
       },
       {
         "nome": "ETH",
-        "valor": "US$ 1.510",
-        "var": -7.44,
-        "nota": "Perto de US$ 1.510 à noite (−7,4% em 24h, cotação do Bitcoin.com), depois de ter subido a US$ 1.575 de manhã. BNB a ~US$ 506 (−9,3% em 24h) e Solana perto de US$ 64 (Coinpaper)."
+        "valor": "US$ 1.466",
+        "var": 4.9,
+        "nota": "Perto de US$ 1.466 (+4,9% em 24h, CoinGecko via CryptoTicker, madrugada de segunda). Var. em 24h."
       }
     ]
   },
@@ -362,14 +362,20 @@
   "agenda": [
     {
       "data": "2026-12-07",
-      "hora": "—",
-      "evento": "Prazo para o governo enviar o pacote fiscal (PEC, projeto, decreto e MP) ao Congresso",
+      "hora": "15:00",
+      "evento": "Governo anuncia o pacote fiscal (Moretti, Durigan e Trabuco)",
       "peso": "alto"
     },
     {
       "data": "2026-12-09",
       "hora": "—",
       "evento": "Decisões de juros do Fed e do Copom",
+      "peso": "alto"
+    },
+    {
+      "data": "2026-12-10",
+      "hora": "10:30",
+      "evento": "CPI de novembro (EUA)",
       "peso": "alto"
     },
     {
@@ -563,48 +569,39 @@
   ],
   "fontes": [
     {
-      "nome": "Bom Dia Mercado — Giro das 12h (04/12)",
-      "url": "https://www.bomdiamercado.com.br/mercado-financeiro/giro-dos-mercados/giro-das-12h-payroll-da-sustentacao-ao-ibovespa-mas-risco-fiscal-limita-alivio-nos-juros-e-no-cambio/"
+      "nome": "Money Times — Dólar cai com Salto na Fazenda (07/12)",
+      "url": "https://www.moneytimes.com.br/dolar-intradia-7-12-26-lils/"
     },
     {
-      "nome": "InfoMoney — Ibovespa hoje ao vivo (04/12)",
-      "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-04122026/"
+      "nome": "InfoMoney — Ibovespa hoje ao vivo (07/12)",
+      "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-07122026/"
     },
     {
-      "nome": "IstoÉ Dinheiro — Juros futuros hoje (04/12)",
-      "url": "https://istoedinheiro.com.br/juros-futuros-hoje-taxas-di-04-12-2026"
+      "nome": "Terra/Estadão — Taxas dos DIs (07/12)",
+      "url": "https://www.terra.com.br/economia/taxas-dos-dis-tem-oscilacoes-modestas-enquanto-mercado-aguarda-pacote-fiscal,d3547e5b9f97ea6587c91b93d1acf0742gk06yqx.html"
     },
     {
-      "nome": "Tribuna do Sertão / O Globo — Pacote fiscal com vetos de Lula (04/12)",
-      "url": "https://www.tribunadosertao.com.br/financas/2026/12/04/1036987-com-vetos-de-lula-novo-pacote-fiscal-desagrada-ao-mercado-antes-mesmo-de-ser-apresentado"
+      "nome": "El Fondo — S&P 500 cai 0,83% (07/12)",
+      "url": "https://www.el-fondo.com/en/news/sp-500-falls-083-amid-tech-drag-and-fed-rate-expectations"
     },
     {
-      "nome": "WTVB/Reuters — Payroll fraco complica a conta do Fed (04/12)",
-      "url": "https://wtvbam.com/2026/12/04/soft-november-jobs-report-complicates-fed-math/"
+      "nome": "Local10/AP — Tesla cai 12% (07/12)",
+      "url": "https://www.local10.com/news/2026/12/07/early-markets-are-mixed-tesla-and-spacex-call-off-merger-talks/"
     },
     {
-      "nome": "Unusual Whales — Payroll de novembro e Polymarket (04/12)",
-      "url": "https://unusualwhales.com/news/jobs-report-live-updates-november-2026"
+      "nome": "Yahoo Finance — Stock market today (07/12)",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-092820982.html"
     },
     {
-      "nome": "CoinDesk — Bitcoin perto das mínimas (04/12)",
-      "url": "https://www.coindesk.com/tech/2026/12/04/live-news-bitcoin-tests-usd50-000-as-openai-revenue-report-sparks-global-tech-selloff"
+      "nome": "CryptoTicker — Crypto market (07/12)",
+      "url": "https://cryptoticker.io/en/crypto-market-december-7-2026/"
     },
     {
-      "nome": "FinanceFeeds — Bitcoin a US$ 52.274 (04/12)",
-      "url": "https://financefeeds.com/bitcoin-price-52274-friday-rebounds-from-2024-low-after-quantum-sell-off-bull-58868-bear-50000/"
-    },
-    {
-      "nome": "TokenPost — Bitcoin após o payroll (04/12)",
-      "url": "https://www.tokenpost.com/news/investing/68583"
+      "nome": "HDFC Sky — Brent hoje (07/12)",
+      "url": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-7-2026-brent-rises-1-4percent-to-92-9-wti-at-84-3-supply-concerns-us-economic-outlook-in-focus"
     }
   ],
-  "notas": "Atualização intradiária de sexta, 04/12, às 12h45: Ibovespa, dólar, NY, Brent e Treasuries no giro do meio-dia (Bom Dia Mercado); DIs às 9h12/9h50; cripto na manhã de sexta. VIX e ouro mantidos do dado anterior por falta de cotação confiável de hoje; níveis de S&P, Nasdaq e Dow calculados pela variação sobre o fechamento de quinta. Cotações intradiárias podem ter mudado. Informação para estudo, não recomendação de investimento.",
-  "config": {
-    "brapi_token": "",
-    "whatsapp": "",
-    "instagram": "alcantarainvestimentos"
-  },
+  "notas": "Atualização intradiária de segunda, 07/12, às 12h45: Ibovespa, dólar e DI jan/28 no fim da manhã (Money Times, ~11h40); jan/31 e jan/35 da manhã (InfoMoney 9h22, Terra 10h11); NY pela variação do dia (El Fondo, 12h29 de Brasília) aplicada ao fechamento de sexta; Brent, ouro, Treasury e cripto da manhã. VIX mantido do dado anterior por falta de cotação confiável de hoje. Cotações intradiárias podem ter mudado. Informação para estudo, não recomendação de investimento.",
   "juros_liquidez": {
     "brasil": {
       "selic": "13,75%",
@@ -628,7 +625,7 @@
           "selic": 13.0
         }
       ],
-      "focus_fonte": "Focus de 30/11 (fim de 2026 e fim de 2027)",
+      "focus_fonte": "Focus de 07/12 (fim de 2026 e fim de 2027)",
       "curva": {
         "data": "04/12 (jan/27–jan/33 às 9h12; jan/35 no fechamento)",
         "pontos": [
@@ -654,7 +651,7 @@
           }
         ]
       },
-      "leitura": "Os DIs fecharam em alta, mas longe das máximas: jan/35 a 14,465% (+15 pb; máxima de 14,595%) e jan/28 a 13,76% (+8 pb); na semana, +33 pb no jan/35. A alta perdeu força com a notícia de que Trabuco discute a 2ª fase do pacote fiscal no fim de semana. O mercado espera a Selic mantida em 13,75% em 9/12; Focus de 30/11: 13,75% no fim de 2026 e 13% em 2027."
+      "leitura": "Os DIs abriram em alta, mas os curtos viraram para queda no fim da manhã com Felipe Salto confirmado na Fazenda: jan/28 a 13,655% (−10 pb). O jan/35 estava em 14,46% às 10h11, +33 pb na semana passada. Pacote fiscal sai às 15h. Focus de 07/12: Selic de 13,75% no fim de 2026 e 13% em 2027; IPCA de 2027 sobe a 5,32%."
     },
     "eua": {
       "fed": "3,75–4,00%",
@@ -730,6 +727,11 @@
       "fed_fonte": "Federal Reserve, H.4.1 de 28/10",
       "leitura": "Liquidez global em recorde costuma sustentar ativos de risco e cripto com defasagem. No curto prazo, o TGA acima de US$ 1 tri drena reservas do sistema nos EUA."
     }
+  },
+  "config": {
+    "brapi_token": "",
+    "whatsapp": "",
+    "instagram": "alcantarainvestimentos"
   },
   "cursos": {
     "titulo": "Cursos e e-books",
