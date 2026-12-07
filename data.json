@@ -819,6 +819,22 @@
   },
   "noticias_radar": [
     {
+      "cat": "acoes",
+      "title": "Governo deve detalhar hoje pacote fiscal de até R$ 80 bi; Lula avisa que não corta saúde, educação nem benefícios; Ibovespa vem de 4 quedas seguidas",
+      "link": "https://www.spacemoney.com.br/economia/macroeconomia/agenda-pacote-fiscal-focus-pib-zona-do-euro",
+      "src": "SpaceMoney",
+      "t": "2026-12-07T06:20:00-03:00",
+      "score": 3
+    },
+    {
+      "cat": "acoes",
+      "title": "Nvidia tem até quarta para entregar balanço travado e Jensen Huang depõe na quinta; Kospi cai 1,4% e Fed deve subir juros nesta semana",
+      "link": "https://www.thestar.com.my/business/business-news/2026/12/07/asia-shares-edge-down-with-wary-eye-on-nvidia",
+      "src": "Reuters",
+      "t": "2026-12-07T09:57:00+08:00",
+      "score": 4
+    },
+    {
       "cat": "cripto",
       "title": "Saylor diz no X que criptografia do bitcoin segue segura, rejeita congelar moedas e sinaliza nova compra da Strategy (não confirmada)",
       "link": "https://news.bitcoin.com/pt/crypto-news/saylor-sinaliza-nova-compra-de-bitcoins-e-fala-sobre-congelamento-de-moedas",
@@ -974,14 +990,6 @@
       "src": "The Block",
       "t": "2026-12-04T07:00:00-05:00",
       "score": 4
-    },
-    {
-      "cat": "acoes",
-      "title": "Nasdaq futuro despenca 2,6% após WSJ revelar que OpenAI ficou 20% abaixo da meta de receita; Nvidia cai quase 3% e mercado já aposta em alta do Fed",
-      "link": "https://in.investing.com/news/stock-market-news/us-stock-futures-flat-amid-cybersecurity-rate-hike-risks-payrolls-awaited-5739242",
-      "src": "Investing.com",
-      "t": "2026-12-04T06:18:00+00:00",
-      "score": 5
     }
   ],
   "incidentes": [
