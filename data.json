@@ -820,6 +820,31 @@
   "noticias_radar": [
     {
       "cat": "acoes",
+      "title": "Ibovespa sobe 1% e volta aos 171 mil à espera do pacote fiscal das 15h; impacto pode chegar a R$ 80 bi por ano e taxação de bancos preocupa",
+      "link": "https://www.infomoney.com.br/mercados/ibovespa-07122026-mercado-atento-medidas-novo-pacote-fiscal/",
+      "src": "InfoMoney",
+      "t": "2026-12-07T11:50:00-03:00",
+      "score": 3
+    },
+    {
+      "cat": "cripto",
+      "title": "Bitcoin tenta se segurar em US$ 46 mil após tombo de 30% em 3 dias; ETFs perdem US$ 535 mi em um dia e índice de medo marca 3, 'pânico'",
+      "link": "https://exame.com/future-of-money/bitcoin-busca-sustentacao-nos-us-46-mil-apos-cair-30-em-3-dias/",
+      "src": "Exame",
+      "t": "2026-12-07T10:40:00-03:00",
+      "score": 3
+    },
+    {
+      "cat": "cripto",
+      "title": "Regulador de Abu Dhabi revisa governança da Binance após tentativa de roubo de US$ 6,3 bi; só US$ 2,85 bi foram congelados",
+      "link": "https://www.investing.com/news/economy-news/binances-chief-regulator-says-it-is-reviewing-exchangesgovernance-and-outsourcing-after-hack-5071337",
+      "src": "Reuters",
+      "t": "2026-12-07T09:56:00+00:00",
+      "score": 5,
+      "viral": true
+    },
+    {
+      "cat": "acoes",
       "title": "Governo deve detalhar hoje pacote fiscal de até R$ 80 bi; Lula avisa que não corta saúde, educação nem benefícios; Ibovespa vem de 4 quedas seguidas",
       "link": "https://www.spacemoney.com.br/economia/macroeconomia/agenda-pacote-fiscal-focus-pib-zona-do-euro",
       "src": "SpaceMoney",
@@ -948,48 +973,7 @@
       "link": "https://www.tradingview.com/news/cointelegraph:de73e3d12094b:0-bitcoin-defends-50k-as-stocks-ignore-us-jobs-miss-over-nvidia-woes/",
       "src": "Cointelegraph",
       "t": "2026-12-04T15:30:00+00:00",
-      "score": 5,
-      "viral": true
-    },
-    {
-      "cat": "acoes",
-      "title": "EUA perdem 6 mil vagas em novembro, contra 90 mil esperadas; Nasdaq futuro afunda quase 2% e Nvidia cai mais de 3% no pré-mercado",
-      "link": "https://sg.finance.yahoo.com/news/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html",
-      "src": "Yahoo Finance",
-      "t": "2026-12-04T13:30:00+00:00",
       "score": 5
-    },
-    {
-      "cat": "cripto",
-      "title": "Bitcoin encosta nos US$ 50 mil, menor nível em mais de 2 anos; Metaplanet abre porta para vender 15% do caixa e liquidações passam de US$ 3 bi",
-      "link": "https://www.tradingview.com/news/stocktwits:8d71174c6094b:0-bitcoin-nears-50k-hits-over-2-year-low-as-quantum-fears-metaplanet-sale-plan-trigger-3b-in-liquidations/",
-      "src": "Stocktwits",
-      "t": "2026-12-04T13:00:00+00:00",
-      "score": 3
-    },
-    {
-      "cat": "cripto",
-      "title": "Musk diz no X que não há 'risco imediato' para conta bancária ou cripto com a ameaça quântica; Saylor chama o alarme de 'marketing de guerrilha' da Anthropic e Cloudflare",
-      "link": "https://finance.yahoo.com/markets/crypto/articles/elon-musk-says-no-immediate-124144432.html",
-      "src": "X (Elon Musk)",
-      "t": "2026-12-04T12:41:00+00:00",
-      "score": 3
-    },
-    {
-      "cat": "acoes",
-      "title": "Pacote fiscal de Lula desagrada o mercado antes mesmo de ser apresentado; dólar segue em R$ 5,69 e Ibovespa futuro cai",
-      "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-04122026/",
-      "src": "InfoMoney",
-      "t": "2026-12-04T09:06:00-03:00",
-      "score": 3
-    },
-    {
-      "cat": "cripto",
-      "title": "Standard Chartered corta pela metade previsões do bitcoin: alvo de 2030 cai de US$ 500 mil para US$ 250 mil e 2026 deve fechar em US$ 60 mil",
-      "link": "https://www.theblock.co/news/markets/2026-12-04-standard-chartered-bitcoin-price-targets-revised-ai-quantum-risks-450663",
-      "src": "The Block",
-      "t": "2026-12-04T07:00:00-05:00",
-      "score": 4
     }
   ],
   "incidentes": [
