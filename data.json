@@ -161,6 +161,11 @@
   ],
   "alertas": [
     {
+      "nivel": "alerta",
+      "titulo": "LG Energy Solution para fábricas no mundo após ciberataque",
+      "texto": "Metropoles e Korea Times informam que a fabricante sul-coreana de baterias suspendeu a produção globalmente; a polícia investiga. Causa e prazo de retomada ainda não confirmados; é um teste para a cadeia de baterias de carros elétricos."
+    },
+    {
       "nivel": "urgente",
       "titulo": "Nasdaq cai 2,4% com Nvidia e OpenAI; payroll mostra perda de 6 mil vagas",
       "texto": "O S&P 500 fechou em queda de 1,47%, a 7.297 pts, o Nasdaq caiu 2,37% e o Dow 0,77%. Nvidia e AMD caíram mais de 7%, após o WSJ dizer que a OpenAI está ~20% abaixo da meta de receita e a Semafor relatar atraso no balanço trimestral da Nvidia. O payroll de novembro mostrou −6 mil vagas (esperado +90 mil) e desemprego a 4,0%; o 10 anos caiu a 5,02%, mas o mercado ainda vê alta do Fed em 9/12. O VIX passou de 20."
@@ -169,11 +174,6 @@
       "nivel": "urgente",
       "titulo": "Ibovespa cai pelo 4º dia e dólar fecha a R$ 5,71 com pacote fiscal",
       "texto": "O Ibovespa fechou a 170.284 pts (−0,25%; −3,56% na semana) e o dólar a R$ 5,7084 (+0,39%; +3,5% na semana). O DI jan/35 fechou a 14,465% (+15 pb), longe da máxima de 14,595%, após a notícia de que Trabuco discute a 2ª fase do pacote (PEC e projeto, R$ 70–80 bi/ano) no fim de semana; as medidas devem ir a Lula no início da semana."
-    },
-    {
-      "nivel": "atencao",
-      "titulo": "Bitcoin fura US$ 49 mil; sem nova falha na Binance",
-      "texto": "O bitcoin caiu abaixo de US$ 49 mil pela primeira vez desde fev/2024 e era negociado perto de US$ 48,2 mil à noite, no pior tombo de dois dias desde a FTX; ETH perto de US$ 1.510 e BNB a ~US$ 506 (−9%). A Standard Chartered cortou a meta de fim de 2026 para US$ 60 mil. Não há relato de nova falha na Binance desde a pane de 72 min nos saques de 01/12; o fundo SAFU segue em US$ 500 mi, metade da meta, após o ataque de US$ 6,3 bi de outubro."
     }
   ],
   "indicadores": [
@@ -993,6 +993,20 @@
     }
   ],
   "incidentes": [
+    {
+      "id": "lges-ciberataque-2026-12-07",
+      "tipo": "anomalia",
+      "plataforma": "LG Energy Solution · Baterias",
+      "titulo": "LG Energy Solution suspende produção em fábricas no mundo após ciberataque",
+      "status": "aberto",
+      "t_detectado": "2026-12-07T09:45:00-03:00",
+      "t_atualizado": "2026-12-07T09:45:00-03:00",
+      "fontes": [
+        "https://metropoles.com/mundo/ataque-hacker-paralisa-producao-da-lg-e-afeta-empresas-pelo-mundo",
+        "https://www.koreatimes.co.kr/business/companies/20261207/battery-maker-lg-energy-solution-suspends-plants-globally-over-cyberattack"
+      ],
+      "nota": "Confirmado por Metropoles e Korea Times: a fabricante sul-coreana de baterias suspendeu a produção em unidades globais após ciberataque (suspeita de ransomware); a polícia abriu investigação. Autoria, dados vazados e prazo de retomada não confirmados. Sem relato de impacto em clientes finais no Brasil."
+    },
     {
       "id": "btc-41mil-2026-12-05",
       "tipo": "anomalia",
