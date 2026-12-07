@@ -986,12 +986,13 @@
       "titulo": "LG Energy Solution suspende produção em fábricas no mundo após ciberataque",
       "status": "aberto",
       "t_detectado": "2026-12-07T09:45:00-03:00",
-      "t_atualizado": "2026-12-07T09:45:00-03:00",
+      "t_atualizado": "2026-12-07T13:35:00-03:00",
       "fontes": [
         "https://metropoles.com/mundo/ataque-hacker-paralisa-producao-da-lg-e-afeta-empresas-pelo-mundo",
-        "https://www.koreatimes.co.kr/business/companies/20261207/battery-maker-lg-energy-solution-suspends-plants-globally-over-cyberattack"
+        "https://www.koreatimes.co.kr/business/companies/20261207/battery-maker-lg-energy-solution-suspends-plants-globally-over-cyberattack",
+        "https://tecnoblog.net/noticias/lg-retoma-producao-de-baterias-apos-ataque-hacker/"
       ],
-      "nota": "Confirmado por Metropoles e Korea Times: a fabricante sul-coreana de baterias suspendeu a produção em unidades globais após ciberataque (suspeita de ransomware); a polícia abriu investigação. Autoria, dados vazados e prazo de retomada não confirmados. Sem relato de impacto em clientes finais no Brasil."
+      "nota": "Confirmado por Metropoles e Korea Times: a fabricante sul-coreana de baterias suspendeu a produção em unidades globais após ciberataque (suspeita de ransomware); a polícia abriu investigação. Autoria, dados vazados e prazo de retomada não confirmados. Sem relato de impacto em clientes finais no Brasil. Atualização 13h35: o Tecnoblog informa que a LG retomou a produção de baterias após o ataque; alcance da retomada, autoria e dados afetados seguem sem confirmação completa."
     },
     {
       "id": "btc-41mil-2026-12-05",
