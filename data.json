@@ -1,49 +1,49 @@
 {
-  "atualizado_em": "2026-12-08T09:08:00-03:00",
-  "referencia": "Fechamento de segunda-feira, 07/12/2026 · pré-abertura de terça, 08/12",
+  "atualizado_em": "2026-12-08T12:50:00-03:00",
+  "referencia": "Pregão de terça-feira, 08/12/2026 (parcial às 12h50)",
   "postura": {
     "estado": "RISK-OFF",
     "positivos": 1,
     "total": 6,
     "desde": "2026-12-04",
     "conviccao": "ALTA",
-    "resumo": "Postura RISK-OFF, com só 1 de 6 sinais positivos e convicção ALTA (RISK-OFF desde 04/12). O pacote fiscal das 15h frustrou: o Ibovespa virou de +1,2% para −0,83%, a 168.867 pts (−5,3% em 5 pregões), o dólar fechou a R$ 5,69 (−0,3%, mas +2,2% na semana) e os DIs reverteram a queda da manhã (jan/35 a 14,47%). Em NY, o S&P 500 caiu 1,0% e o Nasdaq 1,5%, com Tesla (−10%) e Nvidia (−6%) antes do Fed de quarta. O bitcoin fica perto de US$ 47,6 mil."
+    "resumo": "Postura RISK-OFF, com só 1 de 6 sinais positivos e convicção ALTA (RISK-OFF desde 04/12). O mercado segue punindo o pacote fiscal: o Ibovespa cai 1,1%, a 166.919 pts às 11h30 (mínima de 166.411), o dólar sobe 1,5%, a R$ 5,78, e os DIs abriram em alta em toda a curva (jan/35 a 14,55%). O teto de gasto de 1,8%, acima dos 1,5% esperados, e dúvidas no Congresso pesam. Em NY, as bolsas abriram em alta com a recuperação dos chips (S&P +0,4%), e o bitcoin fica perto de US$ 47,5 mil antes de Fed e Copom na quarta."
   },
   "sinais": [
     {
       "nome": "Ibovespa 5 pregões",
-      "valor": "−5,32%",
+      "valor": "−4,42%",
       "estado": "neg",
       "regra": "Positivo se o índice subiu nos últimos 5 pregões"
     },
     {
       "nome": "Ibovespa 1 mês",
-      "valor": "+0,56%",
-      "estado": "pos",
+      "valor": "−0,88%",
+      "estado": "neg",
       "regra": "Positivo se o índice está acima de 1 mês atrás"
     },
     {
       "nome": "Dólar 5 pregões",
-      "valor": "+2,21%",
+      "valor": "+3,44%",
       "estado": "neg",
       "regra": "Positivo se o dólar caiu na semana (real mais forte)"
     },
     {
       "nome": "DI longo na semana",
-      "valor": "+0,34 p.p.",
+      "valor": "+0,42 p.p.",
       "estado": "neg",
       "regra": "Positivo se a taxa do DI longo caiu na semana"
     },
     {
       "nome": "VIX",
-      "valor": "20,6",
+      "valor": "22,5",
       "estado": "neg",
       "regra": "Positivo se o VIX está abaixo de 20"
     },
     {
       "nome": "S&P 500 no dia",
-      "valor": "−1,02%",
-      "estado": "neg",
+      "valor": "+0,40%",
+      "estado": "pos",
       "regra": "Positivo se o S&P 500 subiu no último pregão"
     }
   ],
@@ -52,93 +52,93 @@
       "codigo": "WIN",
       "nome": "Ibovespa",
       "vies": "baixa",
-      "nivel": "168.867 pts",
-      "dia": -0.83,
-      "semana": -5.32,
-      "mes": 0.56,
-      "nota": "Fechou a 168.866,78 pts (−0,83%), depois de bater a máxima de 172.277 pela manhã: o pacote fiscal anunciado às 15h decepcionou (cortes de gasto menores que o esperado e mais aumento de impostos). Magalu −11,6%; Petrobras +4% e Natura +6,2% (BPMoney). Volume de R$ 26,3 bi. Semana = vs 30/11 (178.348, 5 pregões); mês = vs 30/10 (167.922)."
+      "nivel": "166.919 pts",
+      "dia": -1.13,
+      "semana": -4.42,
+      "mes": -0.88,
+      "nota": "Às 11h30, 166.919 pts (−1,13%), com mínima de 166.411 e máxima de 168.824 (Jornal do Comércio, SBT News). O mercado reage mal ao pacote fiscal: teto de alta real do gasto em 1,8% (esperava-se 1,5%) e dúvida sobre aprovação no Congresso; a alta da CSLL pode tirar até R$ 8,3 bi dos lucros dos bancos em 2027 (Goldman). Varejo de outubro +0,1% no mês, acima do esperado. Semana = vs 01/12 (174.631, 5 pregões); mês = vs 06/11 (168.405)."
     },
     {
       "codigo": "WDO",
       "nome": "Dólar comercial",
       "vies": "alta",
-      "nivel": "R$ 5,69",
-      "dia": -0.3,
-      "semana": 2.21,
-      "mes": 4.54,
-      "nota": "Fechou a R$ 5,691 (−0,30%), interrompendo cinco altas seguidas, mas devolveu boa parte da queda da manhã (mínima de R$ 5,6351 com Felipe Salto confirmado na Fazenda) depois do pacote fiscal. Semana = vs 30/11 (R$ 5,568); mês = vs 30/10 (R$ 5,444)."
+      "nivel": "R$ 5,78",
+      "dia": 1.54,
+      "semana": 3.44,
+      "mes": 4.92,
+      "nota": "Às 11h30, R$ 5,779 (+1,54%), perto de R$ 5,80, com desconfiança no pacote fiscal e dólar forte lá fora antes da alta esperada do Fed (SBT News, IstoÉ Dinheiro). O BC faz leilão de linha de até US$ 2 bi hoje. Segunda fechou a R$ 5,694. Semana = vs 01/12 (R$ 5,587); mês = vs 06/11 (R$ 5,508)."
     },
     {
       "codigo": "DI F31",
       "nome": "Juros longos",
       "vies": "alta",
-      "nivel": "14,23%",
-      "dia": 0.04,
-      "semana": 0.34,
+      "nivel": "14,34%",
+      "dia": 0.18,
+      "semana": 0.42,
       "mes": null,
-      "nota": "Os DIs caíram mais de 25 pb pela manhã com o vazamento das medidas, mas reverteram com o pacote: no fechamento, jan/28 a 13,805% (+4 pb) e jan/35 a 14,47% (+2 pb), após máxima de 14,54% durante a entrevista (SpaceMoney). Taxa do jan/31 no fechamento não encontrada; mantido 14,23% (abertura). Dia = jan/28; semana = jan/35 vs 27/11."
+      "nota": "Às 9h13, alta em toda a curva: jan/28 a 13,865% (+15 pb), jan/31 a 14,34% (+17,5 pb) e jan/35 a 14,55% (+15,5 pb) (InfoMoney). Não achamos taxas mais recentes confiáveis. Dia = jan/31; semana = jan/35 vs 27/11 (≈14,13%)."
     },
     {
       "codigo": "BTC",
       "nome": "Bitcoin",
       "vies": "baixa",
-      "nivel": "US$ 47.577",
-      "dia": 2.22,
-      "semana": -18.37,
+      "nivel": "US$ 47.533",
+      "dia": 2.0,
+      "semana": -20.96,
       "mes": null,
-      "nota": "Perto de US$ 47,6 mil (+2,2% em 24h, Binance às 18h17), com faixa de US$ 45,6 mil a US$ 48,7 mil no dia, depois da mínima de US$ 40,9 mil no sábado. O alívio veio do comunicado de OpenAI e Anthropic de que as falhas de criptografia não são ameaça imediata; ETFs à vista seguem com saídas. Dia = 24h; semana = vs 30/11 (US$ 58.284)."
+      "nota": "Perto de US$ 47,5 mil (+2,0% em 24h, Coinbase às 10h06 de Brasília). ETFs à vista tiveram entrada líquida de US$ 214 mi na segunda, a primeira desde quarta; 94,9% de chance de alta do Fed (CME). Dia = 24h; semana = vs 01/12 (US$ 60.138)."
     }
   ],
   "fita": [
     {
       "nome": "IBOV",
-      "valor": "168.867",
-      "var": -0.83
+      "valor": "166.919",
+      "var": -1.13
     },
     {
       "nome": "USD/BRL",
-      "valor": "5,69",
-      "var": -0.3
+      "valor": "5,78",
+      "var": 1.54
     },
     {
       "nome": "S&P 500",
-      "valor": "7.222",
-      "var": -1.02
+      "valor": "7.251",
+      "var": 0.4
     },
     {
       "nome": "NASDAQ",
-      "valor": "23.826",
-      "var": -1.49
+      "valor": "23.977",
+      "var": 0.63
     },
     {
       "nome": "DOW",
-      "valor": "50.420",
-      "var": -0.67
+      "valor": "50.555",
+      "var": 0.27
     },
     {
       "nome": "VIX",
-      "valor": "20,6",
-      "var": 11.65
+      "valor": "22,5",
+      "var": -3.26
     },
     {
       "nome": "BRENT",
-      "valor": "89,89",
-      "var": -1.9
+      "valor": "90,59",
+      "var": 0.78
     },
     {
       "nome": "OURO",
-      "valor": "3.785",
-      "var": 0.04
+      "valor": "3.802",
+      "var": 0.45
     },
     {
       "nome": "BTC",
-      "valor": "47.577",
-      "var": 2.22
+      "valor": "47.533",
+      "var": 2.0
     },
     {
       "nome": "ETH",
-      "valor": "1.461",
-      "var": 1.41
+      "valor": "1.447",
+      "var": -0.5
     }
   ],
   "valor_justo": [
@@ -162,13 +162,13 @@
   "alertas": [
     {
       "nivel": "urgente",
-      "titulo": "Pacote fiscal frustra: Ibovespa vira e fecha −0,83%; DIs sobem",
-      "texto": "O governo anunciou R$ 297,8 bi em cortes de gasto e R$ 93,1 bi em receitas de 2027 a 2030: teto de alta real abaixo de 1,8% quando a dívida sobe, gatilhos de corte de 30% em custeio e emendas, CSLL dos bancos de 20% para 25%, IR sobre renda rural alta e Cide sobre big techs. O mercado esperava mais corte: Ibovespa a 168.867 pts, dólar a R$ 5,69 e jan/35 a 14,47% (+2 pb)."
+      "titulo": "Pacote fiscal segue pesando: Ibovespa cai 1,1% e dólar sobe 1,5%, a R$ 5,78",
+      "texto": "O mercado vê o teto de alta real do gasto de 1,8% (esperava-se 1,5%) como frouxo e duvida da aprovação no Congresso, com resistência do Centrão e da bancada do agro. O impacto estimado é de R$ 100,4 bi em 2027. Ibovespa a 166.919 pts às 11h30 e DIs em alta em toda a curva (jan/35 a 14,55% na abertura). Citi cortou o PIB de 2027 de 1,4% para 0,8%."
     },
     {
       "nivel": "alerta",
-      "titulo": "Nasdaq cai 1,5% com Tesla −10% e Nvidia −6%; Fed decide na quarta",
-      "texto": "Tesla despencou após SpaceX e Tesla encerrarem a conversa de fusão; a Nvidia seguiu pressionada. O S&P 500 fechou a 7.222 (−1,02%) e o Dow a 50.420 (−0,67%); o Treasury de 10 anos ficou em 5,02%. O mercado espera alta de 0,25 p.p. do Fed em 9/12 e o CPI na quinta."
+      "titulo": "Fed e Copom decidem amanhã; NY abre em alta com chips",
+      "texto": "Fed começou a reunião de dois dias: o CME vê ~94% de chance de alta de 0,25 p.p. em 9/12. O Copom também começou e deve manter a Selic em 13,75%. Em NY, S&P 500 +0,4% e Nasdaq +0,6% na abertura, com recuperação dos chips; Tesla ainda cai. Treasury de 10 anos perto de 4,99%. CPI na quinta."
     },
     {
       "nivel": "alerta",
@@ -183,8 +183,8 @@
       "nome": "Selic",
       "valor": "13,75%",
       "estado": "neutro",
-      "selo": "próx. Copom 9/12",
-      "agora": "Mantida em 13,75% em 4/11; o mercado espera manutenção em 9/12. Focus de 07/12: 13,75% no fim de 2026 e 13% no fim de 2027, sem mudança; 2028 caiu para 11%. Trabuco assume a Fazenda em 2027, com Felipe Salto na equipe.",
+      "selo": "Copom começa hoje",
+      "agora": "Mantida em 13,75% em 4/11. O Copom começou hoje a última reunião do ano e o mercado precifica quase 100% de manutenção em 9/12. Focus de 07/12: 13,75% no fim de 2026 e 13% no fim de 2027.",
       "o_que_e": "A taxa básica de juros definida pelo Copom a cada 45 dias. Serve de base para o CDI e para o custo do crédito no país.",
       "como_ler": "Selic em queda tende a favorecer bolsa, varejo e construção. Uma pausa ou alta pressiona esses setores e fortalece a renda fixa."
     },
@@ -203,10 +203,10 @@
       "id": "curva",
       "grupo": "Brasil",
       "nome": "DI janeiro/2031",
-      "valor": "14,23%",
+      "valor": "14,34%",
       "estado": "neg",
-      "selo": "jan/35 14,47%",
-      "agora": "Os DIs caíram mais de 25 pb pela manhã, mas reverteram com o pacote fiscal: jan/28 fechou a 13,805% (+4 pb) e jan/35 a 14,47% (+2 pb), após máxima de 14,54% durante a entrevista (SpaceMoney). Taxa do jan/31 no fechamento não encontrada; mantido o dado da abertura (14,23%).",
+      "selo": "jan/35 14,55%",
+      "agora": "Os DIs abriram em alta em toda a curva com a frustração com o pacote fiscal: às 9h13, jan/28 a 13,865% (+15 pb), jan/31 a 14,34% (+17,5 pb) e jan/35 a 14,55% (+15,5 pb) (InfoMoney). Não achamos taxas mais recentes confiáveis.",
       "o_que_e": "A taxa de juros que o mercado cobra para emprestar ao governo até 2031. Mede o prêmio de risco de longo prazo.",
       "como_ler": "DI longo subindo encarece o valuation das ações, principalmente de empresas de crescimento e ligadas ao consumo. Queda costuma anteceder alta da bolsa."
     },
@@ -214,10 +214,10 @@
       "id": "cambio",
       "grupo": "Brasil",
       "nome": "Dólar comercial",
-      "valor": "R$ 5,69",
+      "valor": "R$ 5,78",
       "estado": "neg",
-      "selo": "−0,3% hoje",
-      "agora": "Fechou a R$ 5,691 (−0,30%), longe da mínima de R$ 5,6351 da manhã: o pacote fiscal devolveu parte do alívio trazido por Felipe Salto. Ainda +2,2% em 5 pregões. Focus de 07/12 mantém R$ 5,60 no fim de 2026 e R$ 5,50 em 2027.",
+      "selo": "+1,5% hoje",
+      "agora": "R$ 5,779 (+1,54%) às 11h30, perto de R$ 5,80, com a desconfiança no pacote fiscal e o dólar forte lá fora antes do Fed (SBT News). Segunda fechou a R$ 5,694. +3,4% em 5 pregões. Focus de 07/12 mantém R$ 5,60 no fim de 2026.",
       "o_que_e": "A cotação do dólar no mercado à vista.",
       "como_ler": "Dólar subindo favorece exportadoras (Suzano, Embraer, petroleiras) e pressiona a inflação e as empresas endividadas em moeda estrangeira."
     },
@@ -238,8 +238,8 @@
       "nome": "Fed Funds",
       "valor": "3,75–4,00%",
       "estado": "neg",
-      "selo": "~93% de alta em dez.",
-      "agora": "O mercado espera alta de 0,25 p.p. em 9/12, para 4,00–4,25%; a dúvida é se o Fed sinaliza mais altas em 2027. Payroll de novembro: −6 mil vagas e desemprego a 4,0%. CPI de novembro sai na quinta (10/12).",
+      "selo": "~94% de alta em dez.",
+      "agora": "O Fed começou hoje a reunião de dois dias; o CME FedWatch aponta ~94% de chance de alta de 0,25 p.p. em 9/12, para 4,00–4,25%. A dúvida é se o Fed sinaliza mais altas em 2027. Payroll de novembro: −6 mil vagas. CPI de novembro sai na quinta (10/12).",
       "o_que_e": "A taxa básica de juros dos EUA, definida pelo Fomc.",
       "como_ler": "Juros altos nos EUA atraem capital para lá e tendem a fortalecer o dólar contra moedas emergentes como o real."
     },
@@ -258,10 +258,10 @@
       "id": "treasury",
       "grupo": "EUA",
       "nome": "Treasury 10 anos",
-      "valor": "≈5,02%",
+      "valor": "≈4,99%",
       "estado": "neg",
-      "selo": "estável hoje",
-      "agora": "O 10 anos fechou em 5,02%, estável no dia (Investrade), perto do nível pós-payroll fraco, à espera do Fed (9/12) e do CPI (10/12).",
+      "selo": "leve queda hoje",
+      "agora": "O 10 anos operava perto de 4,99% (−1 pb) antes da abertura em NY (Schwab, Yahoo Finance), à espera do Fed (9/12) e do CPI (10/12).",
       "o_que_e": "O rendimento do título de 10 anos do governo americano, referência global de juros.",
       "como_ler": "Acima de 4,5% os juros pesam sobre as ações no mundo todo. Quedas costumam aliviar a bolsa brasileira e o real."
     },
@@ -269,10 +269,10 @@
       "id": "vix",
       "grupo": "Global",
       "nome": "VIX",
-      "valor": "20,6",
+      "valor": "22,5",
       "estado": "neg",
       "selo": "acima de 20",
-      "agora": "Não achamos fechamento confiável do VIX à vista hoje; mantido 20,6. O dia foi de aversão a risco em NY: S&P 500 −1,0% e Nasdaq −1,5%, com Tesla e Nvidia.",
+      "agora": "VIX perto de 22,5 (−3,3%) no início do pregão em NY (Yahoo Finance; 22,61 às 10h50 de Brasília, Schwab), com as bolsas tentando recuperar após dois dias de venda em tecnologia. Segue acima de 20, em zona de estresse.",
       "o_que_e": "O índice de volatilidade implícita do S&P 500, conhecido como o índice do medo.",
       "como_ler": "Abaixo de 15 indica calma, entre 15 e 20 é normal, e acima de 20 o mercado está estressado. Picos costumam vir com fuga de emergentes."
     },
@@ -280,10 +280,10 @@
       "id": "brent",
       "grupo": "Global",
       "nome": "Petróleo Brent",
-      "valor": "US$ 89,89",
+      "valor": "US$ 90,59",
       "estado": "neutro",
-      "selo": "−1,9% hoje",
-      "agora": "Brent fechou a US$ 89,89 (−1,9%) e o WTI a US$ 81,59 (−1,9%) (Investrade), devolvendo a alta da manhã com o temor de excesso de oferta e o dia de aversão a risco.",
+      "selo": "+0,8% hoje",
+      "agora": "Brent a US$ 90,59 (+0,78%) e WTI a US$ 82,38 às 8h12 (InfoMoney), recuperando parte das quatro quedas seguidas; perto da abertura em NY o WTI voltou a US$ 81,5.",
       "o_que_e": "A referência internacional de preço do petróleo.",
       "como_ler": "Brent alto favorece PETR4, PRIO3 e BRAV3, mas pressiona a inflação e os custos de aéreas e logística."
     },
@@ -291,10 +291,10 @@
       "id": "ouro",
       "grupo": "Global",
       "nome": "Ouro",
-      "valor": "≈US$ 3.785",
+      "valor": "≈US$ 3.802",
       "estado": "neutro",
-      "selo": "estável hoje",
-      "agora": "Ouro a US$ 3.784,80 (+US$ 1,50) no fechamento (Investrade), à espera do Fed na quarta.",
+      "selo": "+0,5% hoje",
+      "agora": "Ouro perto de US$ 3.802 (+0,45%) na manhã (Yahoo Finance), à espera do Fed na quarta.",
       "o_que_e": "O preço da onça-troy de ouro.",
       "como_ler": "Ouro subindo sinaliza busca por proteção. Quedas fortes junto com bolsas podem indicar venda forçada para cobrir perdas."
     }
@@ -303,15 +303,15 @@
     "itens": [
       {
         "nome": "BTC",
-        "valor": "US$ 47.577",
-        "var": 2.22,
-        "nota": "Perto de US$ 47,6 mil (+2,2% em 24h, Binance às 18h17), faixa do dia de US$ 45,6 mil a US$ 48,7 mil, após mínima de US$ 40,9 mil no sábado. O comunicado de OpenAI e Anthropic (05/12) de que as falhas em criptografia não são ameaça imediata ajudou a recuperação; ETFs à vista seguem com saídas. Sem relato de nova falha na Binance hoje."
+        "valor": "US$ 47.533",
+        "var": 2.0,
+        "nota": "Perto de US$ 47,5 mil (+2,0% em 24h, Coinbase às 10h06 de Brasília). ETFs à vista voltaram a ter entrada líquida (US$ 214 mi na segunda) depois de saída de US$ 1,8 bi na semana passada; a Strategy comprou 500 BTC. A Binance anunciou que vai mover suas reservas de bitcoin para novas carteiras frias por precaução contra a ameaça quântica; não há relato de falha, saque travado ou interrupção para clientes."
       },
       {
         "nome": "ETH",
-        "valor": "US$ 1.461",
-        "var": 1.41,
-        "nota": "Perto de US$ 1.461 (+1,4% em 24h, Binance às 9h54); não achamos cotação mais recente confiável. Var. em 24h."
+        "valor": "US$ 1.447",
+        "var": -0.5,
+        "nota": "Perto de US$ 1.447 (−0,5% em 24h, Coinbase às 10h06 de Brasília). RSI diário em sobrevenda, perto de 29 (TokenPost)."
       }
     ]
   },
@@ -361,18 +361,6 @@
   },
   "agenda": [
     {
-      "data": "2026-12-08",
-      "hora": "09:00",
-      "evento": "IBGE: vendas no varejo",
-      "peso": "medio"
-    },
-    {
-      "data": "2026-12-08",
-      "hora": "—",
-      "evento": "Início da reunião do Copom",
-      "peso": "medio"
-    },
-    {
       "data": "2026-12-09",
       "hora": "—",
       "evento": "Decisões de juros do Fed e do Copom",
@@ -383,6 +371,12 @@
       "hora": "10:30",
       "evento": "CPI de novembro (EUA)",
       "peso": "alto"
+    },
+    {
+      "data": "2026-12-11",
+      "hora": "—",
+      "evento": "Prazo para evitar paralisação do governo dos EUA",
+      "peso": "medio"
     },
     {
       "data": "2026-12-17",
@@ -581,39 +575,43 @@
   ],
   "fontes": [
     {
-      "nome": "Money Times — Dólar cai com Salto na Fazenda (07/12)",
-      "url": "https://www.moneytimes.com.br/dolar-intradia-7-12-26-lils/"
+      "nome": "InfoMoney — Ibovespa hoje ao vivo (08/12)",
+      "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-08122026/"
     },
     {
-      "nome": "InfoMoney — Ibovespa hoje ao vivo (07/12)",
-      "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-07122026/"
+      "nome": "InfoMoney — Ibovespa cai com frustração fiscal (08/12)",
+      "url": "https://infomoney.com.br/mercados/ibovespa-081226-frustracao-com-novo-pacote-fiscal-queda-forte"
     },
     {
-      "nome": "Terra/Estadão — Taxas dos DIs (07/12)",
-      "url": "https://www.terra.com.br/economia/taxas-dos-dis-tem-oscilacoes-modestas-enquanto-mercado-aguarda-pacote-fiscal,d3547e5b9f97ea6587c91b93d1acf0742gk06yqx.html"
+      "nome": "Jornal do Comércio — Ibovespa cai mais de 1% (08/12)",
+      "url": "https://www.jornaldocomercio.com/economia/2026/12/1273203-ibovespa-cai-mais-de-1-com-repercussao-do-pacote-fiscal-e-aguarda-decisao-do-copom.html"
     },
     {
-      "nome": "El Fondo — S&P 500 cai 0,83% (07/12)",
-      "url": "https://www.el-fondo.com/en/news/sp-500-falls-083-amid-tech-drag-and-fed-rate-expectations"
+      "nome": "SBT News — Dólar se aproxima de R$ 5,80 (08/12)",
+      "url": "https://sbtnews.sbt.com.br/noticia/economia/dolar-sobe-mais-e-se-aproxima-de-5-80-reais"
     },
     {
-      "nome": "Local10/AP — Tesla cai 12% (07/12)",
-      "url": "https://www.local10.com/news/2026/12/07/early-markets-are-mixed-tesla-and-spacex-call-off-merger-talks/"
+      "nome": "IstoÉ Dinheiro — Dólar hoje (08/12)",
+      "url": "https://istoedinheiro.com.br/dolar-hoje-08-12-2026-pacote-fiscal-fed-copom"
     },
     {
-      "nome": "Yahoo Finance — Stock market today (07/12)",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-092820982.html"
+      "nome": "JBizNews — Stocks open higher (08/12)",
+      "url": "https://jbiznews.com/stocks-open-higher-as-fed-meeting-gets-underway/"
     },
     {
-      "nome": "CryptoTicker — Crypto market (07/12)",
-      "url": "https://cryptoticker.io/en/crypto-market-december-7-2026/"
+      "nome": "Yahoo Finance — Stock market today (08/12)",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
     },
     {
-      "nome": "HDFC Sky — Brent hoje (07/12)",
-      "url": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-7-2026-brent-rises-1-4percent-to-92-9-wti-at-84-3-supply-concerns-us-economic-outlook-in-focus"
+      "nome": "Schwab — Market update (08/12)",
+      "url": "https://www.schwab.com/learn/story/stock-market-update-open"
+    },
+    {
+      "nome": "The Company Chronicle — Crypto prices (08/12)",
+      "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-8-2026"
     }
   ],
-  "notas": "Atualização de terça, 08/12 (pré-abertura): números de fechamento de 07/12 mantidos; agenda e contexto do boletim das 8h (Ásia em alta: Hang Seng +1,16%, Kospi perto de +2%). Cotações intradiárias podem ter mudado. Informação para estudo, não recomendação de investimento.",
+  "notas": "Atualização intradiária de terça, 08/12, às 12h50: Ibovespa e dólar das 11h30 (SBT News, Jornal do Comércio); DIs da abertura (InfoMoney 9h13); NY logo após a abertura (JBizNews, 11h41 de Brasília); VIX, ouro e Treasury da manhã (Yahoo Finance, Schwab); Brent das 8h12; cripto das 10h06 (Coinbase). Cotações intradiárias podem ter mudado. Informação para estudo, não recomendação de investimento.",
   "juros_liquidez": {
     "brasil": {
       "selic": "13,75%",
@@ -663,16 +661,16 @@
           }
         ]
       },
-      "leitura": "Os DIs caíram mais de 25 pb pela manhã com Felipe Salto na Fazenda e o vazamento das medidas, mas reverteram após o pacote fiscal: jan/28 a 13,805% (+4 pb) e jan/35 a 14,47% (+2 pb) no fechamento. O mercado achou os cortes de gasto tímidos. Focus de 07/12: Selic de 13,75% no fim de 2026 e 13% em 2027; IPCA de 2027 sobe a 5,32%. Copom e Fed decidem na quarta."
+      "leitura": "Os DIs abriram em alta de 15 a 17 pb em toda a curva com a frustração com o pacote fiscal (jan/31 a 14,34% e jan/35 a 14,55% às 9h13). O teto de gasto de 1,8% foi visto como frouxo. O Copom começou hoje e deve manter a Selic em 13,75% amanhã; Focus de 07/12: 13% no fim de 2027."
     },
     "eua": {
       "fed": "3,75–4,00%",
       "efetiva": 3.88,
       "fedwatch": {
         "reuniao": "dez/2026",
-        "alta": 93.0,
+        "alta": 94.0,
         "manter": 1.0,
-        "fonte": "Polymarket, 04/12 antes do payroll: 93% de alta de 0,25 p.p. em 9/12, 5% de alta de 0,50 p.p. e 1% de manutenção"
+        "fonte": "CME FedWatch, 08/12 (InfoMoney, The Company Chronicle): ~94% de chance de alta de 0,25 p.p. em 9/12"
       },
       "curva": {
         "data": "28/10",
