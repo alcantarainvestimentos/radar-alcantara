@@ -833,6 +833,14 @@
   },
   "noticias_radar": [
     {
+      "cat": "acoes",
+      "title": "Pacote fiscal frustra e Ibovespa cai 1,4%, a 166,5 mil pontos, na 6ª queda seguida; dólar sobe quase 1% e passa de R$ 5,74",
+      "link": "https://www.infomoney.com.br/mercados/ibovespa-081226-frustracao-com-novo-pacote-fiscal-queda-forte/",
+      "src": "InfoMoney",
+      "t": "2026-12-08T11:00:00-03:00",
+      "score": 4
+    },
+    {
       "cat": "cripto",
       "title": "Binance já moveu US$ 15 bi em bitcoin e minerador antigo transfere US$ 714 mi às pressas com medo de computador quântico",
       "link": "https://www.cnbc.com/2026/12/08/binance-bitcoin-quantum-fears.html",
@@ -972,30 +980,6 @@
       "src": "CoinDesk",
       "t": "2026-12-05T14:56:00-03:00",
       "score": 4
-    },
-    {
-      "cat": "acoes",
-      "title": "Lula dá aval à PEC de ajuste fiscal que o mercado espera; texto será apresentado na segunda (7) após semana de dólar a R$ 5,70",
-      "link": "https://www.oliberal.com/brasil/lula-aprova-pec-de-ajuste-fiscal-que-sera-apresentada-na-segunda-feira-7-1.1201718",
-      "src": "O Liberal",
-      "t": "2026-12-05T12:00:00-03:00",
-      "score": 3
-    },
-    {
-      "cat": "acoes",
-      "title": "Ibovespa cai 6,1% em dólar e tem a pior semana entre as bolsas globais; Natura e Localiza tombam 17,5%",
-      "link": "https://www.seudinheiro.com/2026/bolsa-dolar/ibovespa-cai-6-em-dolar-na-semana-natura-tomba-17-e-lidera-perdas-mlim/",
-      "src": "Seu Dinheiro",
-      "t": "2026-12-05T10:56:00-03:00",
-      "score": 4
-    },
-    {
-      "cat": "cripto",
-      "title": "Bitcoin desaba 14% em 24 h e flerta com US$ 40 mil; índice de medo cai a 2, 'medo extremo', e ETFs têm resgate de US$ 715 mi",
-      "link": "https://www.infomoney.com.br/mercados/slug-bitcoin-cai-14-por-cento-24-horas-maxima-historica/",
-      "src": "InfoMoney",
-      "t": "2026-12-05T09:58:00-03:00",
-      "score": 5
     }
   ],
   "incidentes": [
