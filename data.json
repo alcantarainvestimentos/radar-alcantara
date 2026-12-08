@@ -982,6 +982,20 @@
   ],
   "incidentes": [
     {
+      "id": "binance-btc-quantico-2026-12-08",
+      "tipo": "anomalia",
+      "plataforma": "Binance · Bitcoin",
+      "titulo": "Binance já moveu US$ 15 bi em bitcoin para novas carteiras e minerador antigo transfere US$ 714 mi, em meio ao temor de computação quântica",
+      "status": "aberto",
+      "t_detectado": "2026-12-08T07:00:00-03:00",
+      "t_atualizado": "2026-12-08T13:35:00-03:00",
+      "fontes": [
+        "https://www.cnbc.com/2026/12/08/binance-bitcoin-quantum-fears.html",
+        "https://cointelegraph.com/news/bitcoin-regains-ground-investors-weigh-quantum-risks-fed-decision"
+      ],
+      "nota": "Reportado pela CNBC: movimentação de carteiras da Binance e de um minerador antigo. A ligação com o risco quântico é a leitura do mercado e não foi confirmada pelas empresas. Sem saque suspenso nem perda de fundos reportada. Bitcoin perto de US$ 47 mil, com Fed na quarta."
+    },
+    {
       "id": "tesla-spacex-fusao-2026-12-07",
       "tipo": "breaking",
       "plataforma": "Tesla · SpaceX",
