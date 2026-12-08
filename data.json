@@ -821,6 +821,23 @@
   },
   "noticias_radar": [
     {
+      "cat": "cripto",
+      "title": "Binance já moveu US$ 15 bi em bitcoin e minerador antigo transfere US$ 714 mi às pressas com medo de computador quântico",
+      "link": "https://www.cnbc.com/2026/12/08/binance-bitcoin-quantum-fears.html",
+      "src": "CNBC",
+      "t": "2026-12-08T05:00:00-05:00",
+      "score": 5,
+      "viral": true
+    },
+    {
+      "cat": "acoes",
+      "title": "Ibovespa acumula 5 quedas seguidas e perde mais de 5%; Copom começa hoje com Selic a 13,75% e decisão sai na Superquarta junto com o Fed",
+      "link": "https://exame.com/invest/mercados/ibovespa-hoje-08-12-2026/",
+      "src": "Exame",
+      "t": "2026-12-08T05:06:00-03:00",
+      "score": 3
+    },
+    {
       "cat": "acoes",
       "title": "Ibovespa vira e fecha em queda de 0,83%, a 168,8 mil pontos, após pacote fiscal; BTG cai 3% e Itaú 2,5% com alta da CSLL",
       "link": "https://infomoney.com.br/mercados/ibovespa-07122026-mercado-atento-medidas-novo-pacote-fiscal",
@@ -843,6 +860,14 @@
       "link": "https://investnews.com.br/investimentos/dolar-interrompe-cinco-altas-e-cai-com-novo-pacote-fiscal-ibovespa-vira-para-queda/",
       "src": "InvestNews",
       "t": "2026-12-07T16:43:00-03:00",
+      "score": 4
+    },
+    {
+      "cat": "cripto",
+      "title": "BlackRock, Fidelity e Coinbase estariam em consórcio contra ameaça quântica ao bitcoin (não confirmado pelas empresas); BTC sobe 3% após cair 37% no mês",
+      "link": "https://fortune.com/2026/12/07/bitcoin-report-push-quantum-concerns-blackrock-fidelity",
+      "src": "Fortune",
+      "t": "2026-12-07T12:55:00-05:00",
       "score": 4
     },
     {
@@ -893,8 +918,7 @@
       "link": "https://www.coindesk.com/markets/2026/12/07/binance-moves-248-600-bitcoin-worth-usd11-billion-to-new-wallets-after-ai-warnings",
       "src": "CoinDesk",
       "t": "2026-12-06T23:39:00-05:00",
-      "score": 5,
-      "viral": true
+      "score": 5
     },
     {
       "cat": "acoes",
@@ -959,14 +983,6 @@
       "link": "https://www.infomoney.com.br/mercados/slug-bitcoin-cai-14-por-cento-24-horas-maxima-historica/",
       "src": "InfoMoney",
       "t": "2026-12-05T09:58:00-03:00",
-      "score": 5
-    },
-    {
-      "cat": "cripto",
-      "title": "Bitcoin desaba a US$ 41,7 mil, menor nível desde jan/2024, com boato (negado pela OpenAI) de que IA quebrou a criptografia; US$ 8,3 bi em futuros vendidos",
-      "link": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed",
-      "src": "CoinDesk",
-      "t": "2026-12-04T21:11:00-05:00",
       "score": 5
     }
   ],
