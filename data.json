@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-12-07T18:45:00-03:00",
-  "referencia": "Fechamento de segunda-feira, 07/12/2026",
+  "atualizado_em": "2026-12-08T09:08:00-03:00",
+  "referencia": "Fechamento de segunda-feira, 07/12/2026 · pré-abertura de terça, 08/12",
   "postura": {
     "estado": "RISK-OFF",
     "positivos": 1,
@@ -361,6 +361,18 @@
   },
   "agenda": [
     {
+      "data": "2026-12-08",
+      "hora": "09:00",
+      "evento": "IBGE: vendas no varejo",
+      "peso": "medio"
+    },
+    {
+      "data": "2026-12-08",
+      "hora": "—",
+      "evento": "Início da reunião do Copom",
+      "peso": "medio"
+    },
+    {
       "data": "2026-12-09",
       "hora": "—",
       "evento": "Decisões de juros do Fed e do Copom",
@@ -601,7 +613,7 @@
       "url": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-7-2026-brent-rises-1-4percent-to-92-9-wti-at-84-3-supply-concerns-us-economic-outlook-in-focus"
     }
   ],
-  "notas": "Atualização intradiária de segunda, 07/12, às 12h45: Ibovespa, dólar e DI jan/28 no fim da manhã (Money Times, ~11h40); jan/31 e jan/35 da manhã (InfoMoney 9h22, Terra 10h11); NY pela variação do dia (El Fondo, 12h29 de Brasília) aplicada ao fechamento de sexta; Brent, ouro, Treasury e cripto da manhã. VIX mantido do dado anterior por falta de cotação confiável de hoje. Cotações intradiárias podem ter mudado. Informação para estudo, não recomendação de investimento.",
+  "notas": "Atualização de terça, 08/12 (pré-abertura): números de fechamento de 07/12 mantidos; agenda e contexto do boletim das 8h (Ásia em alta: Hang Seng +1,16%, Kospi perto de +2%). Cotações intradiárias podem ter mudado. Informação para estudo, não recomendação de investimento.",
   "juros_liquidez": {
     "brasil": {
       "selic": "13,75%",
