@@ -162,6 +162,11 @@
   "alertas": [
     {
       "nivel": "urgente",
+      "titulo": "Fed sobe os juros para 4,00%–4,25%; Copom decide às 18h30",
+      "texto": "O Fed elevou a taxa em 0,25 p.p. e as bolsas de Nova York recuaram durante a coletiva de Kevin Warsh. O bitcoin oscila perto de US$ 50 mil. No Brasil, o Copom anuncia a Selic às 18h30; a expectativa é de manutenção em 13,75%. CPI dos EUA amanhã às 10h30."
+    },
+    {
+      "nivel": "urgente",
       "titulo": "Super Quarta: Fed decide às 16h e Copom às 18h30",
       "texto": "O mercado precifica ~95% de chance de alta de 0,25 p.p. do Fed, para 4,00–4,25%, com foco no dot plot de 2027 e na entrevista de Kevin Warsh; Trump voltou a pressionar por juros menores. O Copom deve manter a Selic em 13,75%. Ibovespa sobe 0,3% (168.255 pts) e dólar recua para perto de R$ 5,70 antes das decisões. CPI dos EUA amanhã às 10h30."
     },
@@ -169,11 +174,6 @@
       "nivel": "alerta",
       "titulo": "Pacote fiscal: urgência aprovada, mas corte de emendas encolhe",
       "texto": "A Câmara aprovou a urgência do PL 6155/2026 por 318 a 153 e pode votar o texto ainda hoje, com conclusão possível até sexta. O acordo com o Congresso reduziu o corte de emendas de R$ 17,2 bi para R$ 10,8 bi, o que reforça o receio de um ajuste desidratado. DI jan/31 recua a 14,20% pela manhã."
-    },
-    {
-      "nivel": "alerta",
-      "titulo": "Bitcoin volta a US$ 50 mil; Binance segue no radar do risco quântico",
-      "texto": "O BTC sobe ~9% em 24h, para perto de US$ 50,5 mil, e o ether ~9%, a US$ 1.539 (CoinDesk), com recompra de vendidos e ETFs com entrada de US$ 418 mi na terça. A movimentação de reservas de BTC da Binance para novos endereços, por precaução contra a ameaça quântica, segue sem relato de falha, saque travado ou interrupção para clientes. A Binance anunciou a retirada de quatro tokens pequenos (GLMR, GNS, HEI, MOVR)."
     }
   ],
   "indicadores": [
@@ -1019,6 +1019,20 @@
     }
   ],
   "incidentes": [
+    {
+      "id": "fed-alta-juros-2026-12-09",
+      "tipo": "breaking",
+      "plataforma": "Fed · Wall Street · Bitcoin",
+      "titulo": "Fed SOBE os juros em 0,25 ponto, para 4,00%–4,25%; Wall Street recua e bitcoin oscila perto de US$ 50 mil",
+      "status": "aberto",
+      "t_detectado": "2026-12-09T17:35:00-03:00",
+      "t_atualizado": "2026-12-09T17:35:00-03:00",
+      "fontes": [
+        "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html",
+        "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
+      ],
+      "nota": "Confirmado (CNBC, Yahoo Finance): o Fed elevou a taxa em 0,25 p.p. e Dow, S&P 500 e Nasdaq recuaram durante a fala de Kevin Warsh. Bitcoin oscila na faixa de US$ 50 mil (fontes divergem sobre perder ou recuperar o nível). Copom decide às 18h30; a expectativa é de manutenção da Selic em 13,75%."
+    },
     {
       "id": "binance-btc-quantico-2026-12-08",
       "tipo": "anomalia",
