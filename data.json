@@ -1,30 +1,30 @@
 {
-  "atualizado_em": "2026-12-09T12:50:00-03:00",
-  "referencia": "Pregão de quarta-feira, 09/12/2026 (parcial às 12h50)",
+  "atualizado_em": "2026-12-09T18:45:00-03:00",
+  "referencia": "Fechamento de quarta-feira, 09/12/2026",
   "postura": {
     "estado": "RISK-OFF",
     "positivos": 1,
     "total": 6,
     "desde": "2026-12-04",
     "conviccao": "ALTA",
-    "resumo": "Postura RISK-OFF, com só 1 de 6 sinais positivos e convicção ALTA (RISK-OFF desde 04/12). Na Super Quarta, o Ibovespa ensaia alívio depois de seis quedas seguidas (+0,32%, a 168.255 pts, por volta de 11h30) e o dólar recua para perto de R$ 5,70, com DIs longos em queda. A Câmara aprovou a urgência do pacote fiscal, mas o corte de emendas encolheu de R$ 17,2 bi para R$ 10,8 bi. Em NY as bolsas sobem levemente (S&P +0,3%) antes do Fed (16h), que deve subir os juros em 0,25 p.p.; o Copom sai às 18h30 e deve manter a Selic em 13,75%. O bitcoin dispara para perto de US$ 50 mil."
+    "resumo": "Postura RISK-OFF, com só 1 de 6 sinais positivos e convicção ALTA (RISK-OFF desde 04/12). Na Super Quarta, o Ibovespa interrompeu seis quedas seguidas e fechou em leve alta de 0,16%, a 167.989 pts, longe da máxima de 169.548, e o dólar caiu 0,66%, a R$ 5,686. O Fed subiu os juros em 0,25 p.p., para 4,00–4,25%, por unanimidade, e sinalizou mais duas altas em 2027; Nova York fechou estável (S&P +0,01%). O Copom anunciava a Selic às 18h30, com expectativa de manutenção em 13,75%. O bitcoin devolveu parte da alta e voltou para perto de US$ 49,6 mil."
   },
   "sinais": [
     {
       "nome": "Ibovespa 5 pregões",
-      "valor": "−2,53%",
+      "valor": "−2,69%",
       "estado": "neg",
       "regra": "Positivo se o índice subiu nos últimos 5 pregões"
     },
     {
       "nome": "Ibovespa 1 mês",
-      "valor": "−2,12%",
+      "valor": "−2,28%",
       "estado": "neg",
       "regra": "Positivo se o índice está acima de 1 mês atrás"
     },
     {
       "nome": "Dólar 5 pregões",
-      "valor": "+1,95%",
+      "valor": "+1,77%",
       "estado": "neg",
       "regra": "Positivo se o dólar caiu na semana (real mais forte)"
     },
@@ -36,13 +36,13 @@
     },
     {
       "nome": "VIX",
-      "valor": "21,0",
+      "valor": "21,5",
       "estado": "neg",
       "regra": "Positivo se o VIX está abaixo de 20"
     },
     {
       "nome": "S&P 500 no dia",
-      "valor": "+0,34%",
+      "valor": "+0,01%",
       "estado": "pos",
       "regra": "Positivo se o S&P 500 subiu no último pregão"
     }
@@ -52,21 +52,21 @@
       "codigo": "WIN",
       "nome": "Ibovespa",
       "vies": "baixa",
-      "nivel": "168.255 pts",
-      "dia": 0.32,
-      "semana": -2.53,
-      "mes": -2.12,
-      "nota": "Subia 0,32%, a 168.254 pts, por volta de 11h30, renovando a máxima do dia na faixa dos 168 mil, depois de seis quedas seguidas (InfoMoney). A Câmara aprovou a urgência do pacote fiscal (318 a 153), mas o corte de emendas caiu de R$ 17,2 bi para R$ 10,8 bi. Cosan (−4,9%) vendeu 10% da Rumo à Cofco por R$ 3,42 bi; Vibra (+4,3%) e Ultrapar (+3,7%) sobem. Semana = vs 02/12 (172.625, 5 pregões); mês = vs 09/11 (171.907). Parcial."
+      "nivel": "167.989 pts",
+      "dia": 0.16,
+      "semana": -2.69,
+      "mes": -2.28,
+      "nota": "Fechou em alta de 0,16%, a 167.989 pts (mín. 167.039, máx. 169.548), interrompendo seis quedas seguidas, mas devolveu ganhos após o Fed sinalizar mais altas em 2027 (SpaceMoney). Vibra (+6,0%), MRV (+4,5%) e Cyrela (+4,0%) lideraram; Cosan (−5,2%), após vender 10% da Rumo à Cofco, e Banco do Brasil (−3,1%) caíram. Semana = vs 02/12 (172.625, 5 pregões); mês = vs 09/11 (171.907)."
     },
     {
       "codigo": "WDO",
       "nome": "Dólar comercial",
       "vies": "alta",
-      "nivel": "R$ 5,70",
-      "dia": -0.49,
-      "semana": 1.95,
-      "mes": 3.45,
-      "nota": "PTAX parcial de 10h07 a R$ 5,696 (Times Brasil); o à vista abriu em queda e chegou a R$ 5,69 (−0,54%), à espera de Fed e Copom. Ontem fechou a R$ 5,724. Semana = vs 02/12 (R$ 5,587); mês = vs 09/11 (R$ 5,506). Parcial."
+      "nivel": "R$ 5,69",
+      "dia": -0.66,
+      "semana": 1.77,
+      "mes": 3.27,
+      "nota": "Fechou em queda de 0,66%, a R$ 5,686 (mín. R$ 5,673, máx. R$ 5,717), com alívio no fiscal e à espera do Copom (BPMoney). Ontem: R$ 5,724. Semana = vs 02/12 (R$ 5,587); mês = vs 09/11 (R$ 5,506)."
     },
     {
       "codigo": "DI F31",
@@ -76,69 +76,69 @@
       "dia": -0.1,
       "semana": 0.31,
       "mes": null,
-      "nota": "Às 9h24, jan/31 a 14,20% (de 14,30% no ajuste de terça), jan/28 a 13,735% e jan/29 a 13,88% (Times Brasil); às 9h16, jan/35 a 14,435% (−6,5 pb, InfoMoney). DIs recuam com o dólar e os Treasuries antes de Fed e Copom. Semana = jan/35 vs 27/11 (≈14,13%). Parcial."
+      "nota": "Sem taxa de fechamento confiável publicada até esta atualização; mantido o último dado: às 9h24, jan/31 a 14,20% (de 14,30%); por volta de 11h50, jan/35 a 14,345% (−19 pb, CNN Brasil). DIs recuaram com dólar e Treasuries antes de Fed e Copom (BPMoney). Semana = jan/35 vs 27/11 (≈14,13%)."
     },
     {
       "codigo": "BTC",
       "nome": "Bitcoin",
       "vies": "alta",
-      "nivel": "US$ 50.456",
-      "dia": 8.89,
-      "semana": -14.7,
+      "nivel": "US$ 49.606",
+      "dia": 4.3,
+      "semana": -16.18,
       "mes": null,
-      "nota": "Perto de US$ 50,5 mil no fim da manhã (+8,9% em 24h, Yahoo Finance), voltando a testar os US$ 50 mil pela primeira vez desde sexta, com recompra de vendidos e estudo do Google sobre risco quântico no radar. ETFs à vista tiveram entrada de US$ 418 mi na terça (Farside). Dia = 24h; semana = vs 02/12 (US$ 59.184). Parcial."
+      "nota": "A US$ 49.606 às 16h36 (Brasília), com a alta em 24h reduzida a 4,3% depois de o Fed subir os juros e sinalizar mais altas em 2027 (Bitcoin.com). Liquidações de US$ 471 mi no mercado cripto em 24h, US$ 318 mi de vendidos (Coinglass). Dia = 24h; semana = vs 02/12 (US$ 59.184)."
     }
   ],
   "fita": [
     {
       "nome": "IBOV",
-      "valor": "168.255",
-      "var": 0.32
+      "valor": "167.989",
+      "var": 0.16
     },
     {
       "nome": "USD/BRL",
-      "valor": "5,70",
-      "var": -0.49
+      "valor": "5,69",
+      "var": -0.66
     },
     {
       "nome": "S&P 500",
-      "valor": "7.282",
-      "var": 0.34
+      "valor": "7.258",
+      "var": 0.01
     },
     {
       "nome": "NASDAQ",
-      "valor": "24.122",
-      "var": 0.4
+      "valor": "24.063",
+      "var": 0.16
     },
     {
       "nome": "DOW",
-      "valor": "50.906",
-      "var": 0.33
+      "valor": "50.735",
+      "var": -0.01
     },
     {
       "nome": "VIX",
-      "valor": "21,0",
-      "var": -3.61
+      "valor": "21,5",
+      "var": -1.69
     },
     {
       "nome": "BRENT",
-      "valor": "91,09",
-      "var": 0.37
+      "valor": "89,70",
+      "var": -1.16
     },
     {
       "nome": "OURO",
       "valor": "3.807",
-      "var": 1.28
+      "var": 0.26
     },
     {
       "nome": "BTC",
-      "valor": "50.456",
-      "var": 8.89
+      "valor": "49.606",
+      "var": 4.3
     },
     {
       "nome": "ETH",
-      "valor": "1.539",
-      "var": 8.96
+      "valor": "1.511",
+      "var": 5.4
     }
   ],
   "valor_justo": [
@@ -162,18 +162,18 @@
   "alertas": [
     {
       "nivel": "urgente",
-      "titulo": "Fed sobe os juros para 4,00%–4,25%; Copom decide às 18h30",
-      "texto": "O Fed elevou a taxa em 0,25 p.p. e as bolsas de Nova York recuaram durante a coletiva de Kevin Warsh. O bitcoin oscila perto de US$ 50 mil. No Brasil, o Copom anuncia a Selic às 18h30; a expectativa é de manutenção em 13,75%. CPI dos EUA amanhã às 10h30."
-    },
-    {
-      "nivel": "urgente",
-      "titulo": "Super Quarta: Fed decide às 16h e Copom às 18h30",
-      "texto": "O mercado precifica ~95% de chance de alta de 0,25 p.p. do Fed, para 4,00–4,25%, com foco no dot plot de 2027 e na entrevista de Kevin Warsh; Trump voltou a pressionar por juros menores. O Copom deve manter a Selic em 13,75%. Ibovespa sobe 0,3% (168.255 pts) e dólar recua para perto de R$ 5,70 antes das decisões. CPI dos EUA amanhã às 10h30."
+      "titulo": "Fed sobe os juros para 4,00%–4,25% e sinaliza mais duas altas em 2027",
+      "texto": "O Fed elevou a taxa em 0,25 p.p. por 12 a 0, a terceira alta após um mês de perda de vagas desde 1982, e o dot plot passou a mostrar mais duas altas em 2027. Kevin Warsh reforçou o compromisso com a estabilidade de preços; Trump voltou a pressionar por cortes. NY fechou estável (S&P +0,01%, Nasdaq +0,16%, Dow −0,01%). CPI de novembro sai amanhã às 10h30."
     },
     {
       "nivel": "alerta",
-      "titulo": "Pacote fiscal: urgência aprovada, mas corte de emendas encolhe",
-      "texto": "A Câmara aprovou a urgência do PL 6155/2026 por 318 a 153 e pode votar o texto ainda hoje, com conclusão possível até sexta. O acordo com o Congresso reduziu o corte de emendas de R$ 17,2 bi para R$ 10,8 bi, o que reforça o receio de um ajuste desidratado. DI jan/31 recua a 14,20% pela manhã."
+      "titulo": "Copom: decisão da Selic sai após o fechamento",
+      "texto": "O Copom anunciava às 18h30 a última decisão do ano; a expectativa unânime era de manutenção da Selic em 13,75%, com foco nas projeções e na sinalização para 2027. O Ibovespa fechou em leve alta (+0,16%, 167.989 pts) e o dólar caiu a R$ 5,686, com alívio no pacote fiscal, cujo corte de emendas encolheu de R$ 17,2 bi para R$ 10,8 bi."
+    },
+    {
+      "nivel": "alerta",
+      "titulo": "Bitcoin devolve parte da alta; Binance segue no radar do risco quântico",
+      "texto": "O BTC recuou para perto de US$ 49,6 mil após o Fed (+4,3% em 24h) e o ether ficou perto de US$ 1.511, com US$ 471 mi em liquidações no mercado. A movimentação de reservas de BTC da Binance para novos endereços, por precaução contra a ameaça quântica, segue sem relato de falha, saque travado ou interrupção para clientes nesta quarta."
     }
   ],
   "indicadores": [
@@ -183,8 +183,8 @@
       "nome": "Selic",
       "valor": "13,75%",
       "estado": "neutro",
-      "selo": "decisão hoje 18h30",
-      "agora": "Mantida em 13,75% em 4/11. O Copom anuncia hoje (9/12), às 18h30, a última decisão do ano; o mercado espera manutenção, e o Daycoval vê cortes só ao longo de 2027. Focus de 07/12: 13,75% no fim de 2026 e 13% no fim de 2027.",
+      "selo": "decisão 18h30",
+      "agora": "13,75% desde a pausa de 4/11. O Copom anunciava às 18h30 desta quarta (9/12) a última decisão do ano; o mercado esperava, por unanimidade, a manutenção, com divergência sobre 2027. Focus de 07/12: 13,75% no fim de 2026 e 13% no fim de 2027.",
       "o_que_e": "A taxa básica de juros definida pelo Copom a cada 45 dias. Serve de base para o CDI e para o custo do crédito no país.",
       "como_ler": "Selic em queda tende a favorecer bolsa, varejo e construção. Uma pausa ou alta pressiona esses setores e fortalece a renda fixa."
     },
@@ -214,10 +214,10 @@
       "id": "cambio",
       "grupo": "Brasil",
       "nome": "Dólar comercial",
-      "valor": "R$ 5,70",
+      "valor": "R$ 5,69",
       "estado": "neutro",
-      "selo": "−0,5% hoje",
-      "agora": "PTAX parcial de 10h07 a R$ 5,696; o à vista chegou a R$ 5,69 (−0,54%) pela manhã, devolvendo parte da alta de ontem (R$ 5,724), à espera de Fed e Copom. +1,9% em 5 pregões. Focus de 07/12 mantém R$ 5,60 no fim de 2026.",
+      "selo": "−0,7% hoje",
+      "agora": "Fechou a R$ 5,686 (−0,66%), devolvendo a alta de ontem (R$ 5,724), com alívio no fiscal antes do Copom (BPMoney). +1,8% em 5 pregões. Focus de 07/12 mantém R$ 5,60 no fim de 2026.",
       "o_que_e": "A cotação do dólar no mercado à vista.",
       "como_ler": "Dólar subindo favorece exportadoras (Suzano, Embraer, petroleiras) e pressiona a inflação e as empresas endividadas em moeda estrangeira."
     },
@@ -236,10 +236,10 @@
       "id": "fed",
       "grupo": "EUA",
       "nome": "Fed Funds",
-      "valor": "3,75–4,00%",
+      "valor": "4,00–4,25%",
       "estado": "neg",
-      "selo": "decisão hoje 16h",
-      "agora": "O Fed decide hoje às 16h (Brasília); o mercado precifica ~95% de chance de alta de 0,25 p.p., para 4,00–4,25%, e o foco está no dot plot de 2027 e na entrevista de Kevin Warsh. Os futuros embutem mais duas altas em 2027. Payroll de novembro: −6 mil vagas. CPI de novembro sai amanhã (10/12).",
+      "selo": "+0,25 p.p. hoje",
+      "agora": "O Fed subiu os juros em 0,25 p.p., para 4,00–4,25%, por 12 a 0, o maior nível desde set/2025, e o dot plot passou a indicar mais duas altas em 2027 (oito membros veem três). Warsh: o comitê 'vai entregar estabilidade de preços'. Payroll de novembro: −6 mil vagas. CPI de novembro sai amanhã (10/12).",
       "o_que_e": "A taxa básica de juros dos EUA, definida pelo Fomc.",
       "como_ler": "Juros altos nos EUA atraem capital para lá e tendem a fortalecer o dólar contra moedas emergentes como o real."
     },
@@ -260,8 +260,8 @@
       "nome": "Treasury 10 anos",
       "valor": "≈4,98%",
       "estado": "neg",
-      "selo": "−2,5 pb hoje",
-      "agora": "O 10 anos recuava para 4,979% (−2,5 pb) no fim da manhã (Yahoo Finance), à espera do Fed hoje e do CPI amanhã.",
+      "selo": "−2,9 pb hoje",
+      "agora": "O 10 anos estava a 4,975% (−2,9 pb) no meio da tarde, após o Fed (Yahoo Finance), à espera do CPI amanhã.",
       "o_que_e": "O rendimento do título de 10 anos do governo americano, referência global de juros.",
       "como_ler": "Acima de 4,5% os juros pesam sobre as ações no mundo todo. Quedas costumam aliviar a bolsa brasileira e o real."
     },
@@ -269,10 +269,10 @@
       "id": "vix",
       "grupo": "Global",
       "nome": "VIX",
-      "valor": "21,0",
+      "valor": "21,5",
       "estado": "neg",
       "selo": "acima de 20",
-      "agora": "VIX a 21,04 (−3,6%) no fim da manhã (Yahoo Finance), com as bolsas de NY em leve alta antes do Fed. Segue acima de 20, em zona de estresse.",
+      "agora": "VIX a 21,46 (−1,7%) no meio da tarde (Yahoo Finance), após o Fed sinalizar mais altas em 2027. Segue acima de 20, em zona de estresse.",
       "o_que_e": "O índice de volatilidade implícita do S&P 500, conhecido como o índice do medo.",
       "como_ler": "Abaixo de 15 indica calma, entre 15 e 20 é normal, e acima de 20 o mercado está estressado. Picos costumam vir com fuga de emergentes."
     },
@@ -280,10 +280,10 @@
       "id": "brent",
       "grupo": "Global",
       "nome": "Petróleo Brent",
-      "valor": "US$ 91,09",
+      "valor": "US$ 89,70",
       "estado": "neutro",
-      "selo": "+0,4% hoje",
-      "agora": "Brent perto de US$ 91,09 (+0,37%) e WTI a ~US$ 83 (+0,9%) no fim da manhã (Trading Economics, Yahoo Finance), com ameaças à oferta no Oriente Médio (ataque houthi em Riade, novas sanções dos EUA ao petróleo iraniano) compensando a alta dos estoques americanos.",
+      "selo": "−1,2% hoje",
+      "agora": "Brent fechou a US$ 89,70 (−1,16%) e o WTI a US$ 82,01 (−0,34%) (BPMoney), devolvendo a alta da manhã depois que o Fed subiu os juros.",
       "o_que_e": "A referência internacional de preço do petróleo.",
       "como_ler": "Brent alto favorece PETR4, PRIO3 e BRAV3, mas pressiona a inflação e os custos de aéreas e logística."
     },
@@ -293,8 +293,8 @@
       "nome": "Ouro",
       "valor": "≈US$ 3.807",
       "estado": "neutro",
-      "selo": "+1,3% hoje",
-      "agora": "Ouro à vista perto de US$ 3.807 (+1,28%) no fim da manhã (Trading Economics); o contrato futuro a US$ 3.820 (+0,6%, Yahoo Finance), com o dólar global mais fraco antes do Fed.",
+      "selo": "+0,3% hoje",
+      "agora": "Ouro perto de US$ 3.807 (+0,26%) no meio da tarde (Yahoo Finance), com a alta do Fed já precificada.",
       "o_que_e": "O preço da onça-troy de ouro.",
       "como_ler": "Ouro subindo sinaliza busca por proteção. Quedas fortes junto com bolsas podem indicar venda forçada para cobrir perdas."
     }
@@ -303,15 +303,15 @@
     "itens": [
       {
         "nome": "BTC",
-        "valor": "US$ 50.456",
-        "var": 8.89,
-        "nota": "Perto de US$ 50,5 mil no fim da manhã (+8,9% em 24h, Yahoo Finance), testando os US$ 50 mil pela primeira vez desde sexta. Parte da alta veio da recompra de vendidos alavancados; ETFs à vista com entrada de US$ 418 mi na terça (2º dia seguido, Farside). A K33 vê possível fundo de ciclo. A Binance moveu reservas de BTC para novos endereços por precaução contra a ameaça quântica; sem relato de falha, saque travado ou interrupção para clientes."
+        "valor": "US$ 49.606",
+        "var": 4.3,
+        "nota": "A US$ 49.606 às 16h36 (Brasília), +4,3% em 24h, depois de passar de US$ 50,7 mil no meio do dia; a alta do Fed e a sinalização de mais duas altas em 2027 tiraram fôlego (Bitcoin.com). Liquidações de US$ 271 mi em BTC em 24h, US$ 214 mi de vendidos (Coinglass). A Binance moveu reservas de BTC para novos endereços por precaução contra a ameaça quântica; sem relato de falha, saque travado ou interrupção para clientes."
       },
       {
         "nome": "ETH",
-        "valor": "US$ 1.539",
-        "var": 8.96,
-        "nota": "Perto de US$ 1.539 (+9,0%, CoinDesk) no fim da manhã, acompanhando o bitcoin. ETFs de ether tiveram saída líquida de US$ 10,3 mi na terça."
+        "valor": "US$ 1.511",
+        "var": 5.4,
+        "nota": "Perto de US$ 1.511 (+5,4%, CoinDesk) no fim da tarde, devolvendo parte da alta da manhã após o Fed. ETFs de ether tiveram saída líquida de US$ 10,3 mi na terça."
       }
     ]
   },
@@ -360,18 +360,6 @@
     "leitura": "Fechamento (Misto Brasil): varejo, construção e saúde, sensíveis a juros, dispararam com a queda dos DIs; bancos (BTG +4,45%, BB +3,39%) também subiram. Petrobras caiu com a compra de participação em bloco na Bacia de Campos e o Brent em baixa; Vale e Suzano sofreram com o real forte (BPMoney)."
   },
   "agenda": [
-    {
-      "data": "2026-12-09",
-      "hora": "16:00",
-      "evento": "Decisão de juros do Fed (entrevista de Kevin Warsh às 16h30)",
-      "peso": "alto"
-    },
-    {
-      "data": "2026-12-09",
-      "hora": "18:30",
-      "evento": "Decisão do Copom (Selic em 13,75%)",
-      "peso": "alto"
-    },
     {
       "data": "2026-12-10",
       "hora": "10:30",
@@ -589,51 +577,53 @@
       "ibov": 167726.17,
       "dolar": 5.724,
       "btc": 47500
+    },
+    {
+      "data": "2026-12-09",
+      "ibov": 167989.0,
+      "dolar": 5.686,
+      "btc": 49606
     }
   ],
   "fontes": [
     {
-      "nome": "InfoMoney — Ibovespa hoje ao vivo (09/12)",
-      "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-09122026/"
+      "nome": "SpaceMoney — Ibovespa fecha aos 167.989 pontos (09/12)",
+      "url": "https://www.spacemoney.com.br/investimentos/acoes/ibovespa-hoje-fechamento-09-12-2026"
     },
     {
-      "nome": "InfoMoney — Ibovespa tem leve alta (09/12)",
-      "url": "https://www.infomoney.com.br/mercados/ibovespa-desempenho-09122026-decisoes-fomc-antes-copom-radar/"
+      "nome": "BPMoney — Ibovespa fecha em alta e dólar recua a R$ 5,68 (09/12)",
+      "url": "https://bpmoney.com.br/mercado/ibovespa-sobe-alivio-fiscal-dolar-cai-5-68"
     },
     {
-      "nome": "Times Brasil — Superquarta: Ibovespa, dólar e juros (09/12)",
-      "url": "https://timesbrasil.com.br/investimentos/bolsa/ibovespa-juros-futuros-dolar-copom-fed/"
-    },
-    {
-      "nome": "Jornal do Comércio — Ibovespa perto da estabilidade (09/12)",
-      "url": "https://www.jornaldocomercio.com/economia/2026/12/1273392-ibovespa-opera-perto-da-estabilidade-com-fiscal-e-superquarta-no-foco.html"
-    },
-    {
-      "nome": "Portal do Agronegócio — Ibovespa sobe e dólar cai a R$ 5,69 (09/12)",
-      "url": "https://www.portaldoagronegocio.com.br/economia/mercado-financeiro/noticias/ibovespa-sobe-e-dolar-cai-a-r-5-69-na-superquarta-de-copom-e-fed"
+      "nome": "TipRanks — U.S. stocks end mixed after Fed (09/12)",
+      "url": "https://www.tipranks.com/news/u-s-stocks-end-mixed-after-fed-signals-more-rate-hikes-are-coming-in-2027"
     },
     {
       "nome": "Yahoo Finance — Stock market today (09/12)",
       "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
     },
     {
-      "nome": "Trading Economics — Brent",
-      "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
+      "nome": "Eurasia Business News — Fed raises rates to 4.00%–4.25% (09/12)",
+      "url": "https://eurasiabusinessnews.com/2026/12/09/stock-market-today-december-9-2026-fed-raises-rates-to-4-00-4-25-and-stocks-slip-as-warsh-speaks/"
     },
     {
-      "nome": "CoinDesk — Bitcoin acima de US$ 50 mil (09/12)",
+      "nome": "CNN Brasil — Juros futuros recuam (09/12)",
+      "url": "https://www.cnnbrasil.com.br/economia/money/mercado/juros-futuros-9-dezembro-2026/"
+    },
+    {
+      "nome": "Bitcoin.com — Bitcoin abaixo de US$ 50 mil após o Fed (09/12)",
+      "url": "https://news.bitcoin.com/market-updates/bitcoin-price-slips-below-50k-after-fed-rate-hike-crypto-liquidations-471m/"
+    },
+    {
+      "nome": "CoinDesk — Bitcoin após o Fed (09/12)",
       "url": "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike"
     },
     {
-      "nome": "IstoÉ Dinheiro — Bitcoin hoje (09/12)",
-      "url": "https://istoedinheiro.com.br/bitcoin-hoje-09-12-2026-google-risco-quantico-fed"
-    },
-    {
-      "nome": "BeInCrypto — Binance retira quatro tokens",
-      "url": "https://beincrypto.com/binance-delisting-four-altcoins-december/"
+      "nome": "Mix Vale — Copom anuncia decisão às 18h30 (09/12)",
+      "url": "https://www.mixvale.com.br/2026/12/09/selic-em-1375-copom-anuncia-decisao-as-18h30-desta-quarta/"
     }
   ],
-  "notas": "Atualização intradiária de quarta, 09/12, às 12h50: Ibovespa das 11h30 (InfoMoney); dólar pela PTAX parcial de 10h07 e o à vista da manhã (Times Brasil, Portal do Agronegócio); DIs das 9h16–9h24; NY, VIX, ouro e Treasury do fim da manhã (Yahoo Finance, Trading Economics); cripto do fim da manhã (Yahoo Finance, CoinDesk). Cotações intradiárias podem ter mudado. Informação para estudo, não recomendação de investimento.",
+  "notas": "Atualização de fechamento de quarta, 09/12, às 18h45: Ibovespa (SpaceMoney; a BPMoney registrou 168.112 pts, +0,23%, na prévia) e dólar (BPMoney) de fechamento; NY no fechamento (TipRanks, BPMoney); VIX, Treasury e ouro do meio da tarde (Yahoo Finance); cripto das 16h36 (Bitcoin.com, CoinDesk). DIs sem taxa de fechamento publicada: mantidos os últimos dados. Decisão do Copom ainda não confirmada nas fontes no momento desta atualização. Informação para estudo, não recomendação de investimento.",
   "juros_liquidez": {
     "brasil": {
       "selic": "13,75%",
@@ -683,16 +673,16 @@
           }
         ]
       },
-      "leitura": "DIs recuam pela manhã (jan/31 a 14,20%, jan/35 a 14,435%) com dólar e Treasuries em queda antes de Fed e Copom. A Câmara aprovou a urgência do pacote fiscal, mas o corte de emendas caiu para R$ 10,8 bi. O Copom anuncia hoje às 18h30 e deve manter a Selic em 13,75%; Focus de 07/12: 13% no fim de 2027."
+      "leitura": "DIs recuaram ao longo do dia com dólar e Treasuries em queda (jan/35 a 14,345% no fim da manhã). O dólar fechou a R$ 5,686. O Copom anunciava às 18h30 a decisão da Selic, com expectativa de manutenção em 13,75%; Focus de 07/12: 13% no fim de 2027."
     },
     "eua": {
-      "fed": "3,75–4,00%",
+      "fed": "4,00–4,25%",
       "efetiva": 3.88,
       "fedwatch": {
         "reuniao": "dez/2026",
         "alta": 95.0,
         "manter": 1.0,
-        "fonte": "CME FedWatch, 09/12 (InfoMoney): ~95% de chance de alta de 0,25 p.p. hoje"
+        "fonte": "CME FedWatch, 09/12 (InfoMoney): ~95% de chance de alta de 0,25 p.p.; confirmada às 16h"
       },
       "curva": {
         "data": "28/10",
@@ -719,7 +709,7 @@
           }
         ]
       },
-      "leitura": "O 10 anos recua para 4,98% antes do Fed, que decide hoje às 16h; o mercado vê ~95% de chance de alta de 0,25 p.p., para 4,00–4,25%, e os futuros embutem mais duas altas em 2027. Payroll de novembro veio negativo (−6 mil vagas); CPI sai amanhã."
+      "leitura": "O Fed subiu os juros em 0,25 p.p., para 4,00–4,25%, por unanimidade, e o dot plot indica mais duas altas em 2027. O 10 anos estava a 4,975% após a decisão. Payroll de novembro veio negativo (−6 mil vagas); CPI sai amanhã."
     },
     "credito_eua": {
       "hy_oas": 3.14,
