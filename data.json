@@ -838,6 +838,24 @@
   "noticias_radar": [
     {
       "cat": "acoes",
+      "title": "Superquarta: Fed deve SUBIR os juros nos EUA e Copom manter a Selic em 13,75%; juros futuros e dólar recuam à espera",
+      "link": "https://www.cnnbrasil.com.br/economia/money/mercado/juros-futuros-9-dezembro-2026/",
+      "src": "CNN Brasil",
+      "t": "2026-12-09T10:00:00-03:00",
+      "score": 4,
+      "viral": true
+    },
+    {
+      "cat": "cripto",
+      "title": "Bitcoin dispara quase 5% e mira US$ 48 mil após Google dizer que quebrar sua criptografia exigiria 13 computadores quânticos em série",
+      "link": "https://exame.com/future-of-money/bitcoin-hoje-09-12-2026/",
+      "src": "Exame",
+      "t": "2026-12-09T09:00:00-03:00",
+      "score": 5,
+      "viral": true
+    },
+    {
+      "cat": "acoes",
       "title": "Dólar chega a R$ 5,80 no pior momento com pacote fiscal que não convence; Ibovespa cai a 167,7 mil na véspera de Copom e Fed",
       "link": "https://investnews.com.br/geral/dolar-salta-17-e-vai-a-r-579-apos-ajuste/",
       "src": "InvestNews",
@@ -909,8 +927,7 @@
       "link": "https://www.bnnbloomberg.ca/markets/dow-jones/2026/12/07/global-shares-mostly-decline-as-caution-sets-in-over-ai-related-shares/",
       "src": "AP/BNN Bloomberg",
       "t": "2026-12-07T10:15:00-05:00",
-      "score": 5,
-      "viral": true
+      "score": 5
     },
     {
       "cat": "acoes",
@@ -934,8 +951,7 @@
       "link": "https://www.investing.com/news/economy-news/binances-chief-regulator-says-it-is-reviewing-exchangesgovernance-and-outsourcing-after-hack-5071337",
       "src": "Reuters",
       "t": "2026-12-07T09:56:00+00:00",
-      "score": 5,
-      "viral": true
+      "score": 5
     },
     {
       "cat": "acoes",
