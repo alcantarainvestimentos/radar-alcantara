@@ -853,13 +853,38 @@
   },
   "noticias_radar": [
     {
+      "cat": "cripto",
+      "title": "Bitcoin perde os US$ 50 mil logo após o Fed subir os juros e sinalizar novas altas",
+      "link": "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike",
+      "src": "CoinDesk",
+      "t": "2026-12-09T14:30:00-05:00",
+      "score": 5,
+      "viral": true
+    },
+    {
+      "cat": "acoes",
+      "title": "Superquarta: Ibovespa vira para queda com a alta de juros do Fed; dólar, que caiu a R$ 5,69, reage antes do Copom",
+      "link": "https://infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-09122026",
+      "src": "InfoMoney",
+      "t": "2026-12-09T16:10:00-03:00",
+      "score": 4
+    },
+    {
+      "cat": "acoes",
+      "title": "Fed SOBE os juros dos EUA em 0,25 ponto, para 4%–4,25%, e projeta mais altas em 2027; Wall Street vira para queda",
+      "link": "https://www.foxbusiness.com/economy/federal-reserve-interest-rate-decision-december-9-2026",
+      "src": "Fox Business",
+      "t": "2026-12-09T14:00:00-05:00",
+      "score": 5,
+      "viral": true
+    },
+    {
       "cat": "acoes",
       "title": "Superquarta: Fed deve SUBIR os juros nos EUA e Copom manter a Selic em 13,75%; juros futuros e dólar recuam à espera",
       "link": "https://www.cnnbrasil.com.br/economia/money/mercado/juros-futuros-9-dezembro-2026/",
       "src": "CNN Brasil",
       "t": "2026-12-09T10:00:00-03:00",
-      "score": 4,
-      "viral": true
+      "score": 4
     },
     {
       "cat": "cripto",
@@ -918,8 +943,7 @@
       "link": "https://cointelegraph.com/news/bitcoin-regains-ground-investors-weigh-quantum-risks-fed-decision",
       "src": "Cointelegraph",
       "t": "2026-12-07T21:21:00+00:00",
-      "score": 5,
-      "viral": true
+      "score": 5
     },
     {
       "cat": "acoes",
@@ -991,22 +1015,6 @@
       "link": "https://www.thestar.com.my/business/business-news/2026/12/07/asia-shares-edge-down-with-wary-eye-on-nvidia",
       "src": "Reuters",
       "t": "2026-12-07T09:57:00+08:00",
-      "score": 4
-    },
-    {
-      "cat": "cripto",
-      "title": "Saylor diz no X que criptografia do bitcoin segue segura, rejeita congelar moedas e sinaliza nova compra da Strategy (não confirmada)",
-      "link": "https://news.bitcoin.com/pt/crypto-news/saylor-sinaliza-nova-compra-de-bitcoins-e-fala-sobre-congelamento-de-moedas",
-      "src": "X (Michael Saylor)",
-      "t": "2026-12-06T14:10:00-05:00",
-      "score": 3
-    },
-    {
-      "cat": "cripto",
-      "title": "Bitcoin dispara 8% no domingo e volta a US$ 47 mil após tombo de quase 30% em quatro dias; OpenAI e Anthropic aceleram migração pós-quântica",
-      "link": "https://www.infomoney.com.br/onde-investir/bitcoin-hoje-alta-recuperacao-riscos-ia-criptografia-06122026/",
-      "src": "InfoMoney",
-      "t": "2026-12-06T14:03:00-03:00",
       "score": 4
     }
   ],
