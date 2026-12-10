@@ -844,6 +844,31 @@
   "noticias_radar": [
     {
       "cat": "acoes",
+      "title": "Jensen Huang depõe hoje a portas fechadas na comissão de Inteligência da Câmara dos EUA sobre risco de espionagem chinesa; Nvidia sob pressão",
+      "link": "https://www.investing.com/analysis/nvidia-investors-brace-for-volatility-ahead-of-huangs-december-10-testimony-200693149",
+      "src": "Investing.com",
+      "t": "2026-12-10T06:00:00-05:00",
+      "score": 3
+    },
+    {
+      "cat": "cripto",
+      "title": "GameStop joga a toalha e vende TODOS os seus bitcoins (US$ 328,7 mi) com prejuízo, em meio ao medo de hacks por IA",
+      "link": "https://finance.yahoo.com/markets/crypto/articles/gamestop-exits-bitcoin-position-328-000452251.html",
+      "src": "Yahoo Finance",
+      "t": "2026-12-09T21:00:00-03:00",
+      "score": 5,
+      "viral": true
+    },
+    {
+      "cat": "acoes",
+      "title": "Senado aprova CBS de 10,5% para 2027 e texto vai à promulgação: novo imposto da reforma tributária já tem alíquota",
+      "link": "https://www.cnnbrasil.com.br/politica/senado-aprova-aliquota-de-105-para-cbs-em-2027-texto-vai-a-promulgacao/",
+      "src": "CNN Brasil",
+      "t": "2026-12-09T20:30:00-03:00",
+      "score": 4
+    },
+    {
+      "cat": "acoes",
       "title": "Copom mantém Selic em 13,75% por unanimidade, sem sinal de corte: inflação segue acima do teto e BC alerta para o fiscal",
       "link": "https://www.moneytimes.com.br/selic-4-pontos-copom-dezembro-26-lils/",
       "src": "Money Times",
@@ -924,8 +949,7 @@
       "link": "https://www.cnbc.com/2026/12/08/binance-bitcoin-quantum-fears.html",
       "src": "CNBC",
       "t": "2026-12-08T05:00:00-05:00",
-      "score": 5,
-      "viral": true
+      "score": 5
     },
     {
       "cat": "acoes",
@@ -998,38 +1022,6 @@
       "src": "Exame",
       "t": "2026-12-07T10:40:00-03:00",
       "score": 3
-    },
-    {
-      "cat": "cripto",
-      "title": "Regulador de Abu Dhabi revisa governança da Binance após tentativa de roubo de US$ 6,3 bi; só US$ 2,85 bi foram congelados",
-      "link": "https://www.investing.com/news/economy-news/binances-chief-regulator-says-it-is-reviewing-exchangesgovernance-and-outsourcing-after-hack-5071337",
-      "src": "Reuters",
-      "t": "2026-12-07T09:56:00+00:00",
-      "score": 5
-    },
-    {
-      "cat": "acoes",
-      "title": "Governo deve detalhar hoje pacote fiscal de até R$ 80 bi; Lula avisa que não corta saúde, educação nem benefícios; Ibovespa vem de 4 quedas seguidas",
-      "link": "https://www.spacemoney.com.br/economia/macroeconomia/agenda-pacote-fiscal-focus-pib-zona-do-euro",
-      "src": "SpaceMoney",
-      "t": "2026-12-07T06:20:00-03:00",
-      "score": 3
-    },
-    {
-      "cat": "cripto",
-      "title": "Binance esvazia carteira com 248,6 mil BTC (US$ 11,7 bi) e troca moedas de endereço por medo de computador quântico",
-      "link": "https://www.coindesk.com/markets/2026/12/07/binance-moves-248-600-bitcoin-worth-usd11-billion-to-new-wallets-after-ai-warnings",
-      "src": "CoinDesk",
-      "t": "2026-12-06T23:39:00-05:00",
-      "score": 5
-    },
-    {
-      "cat": "acoes",
-      "title": "Nvidia tem até quarta para entregar balanço travado e Jensen Huang depõe na quinta; Kospi cai 1,4% e Fed deve subir juros nesta semana",
-      "link": "https://www.thestar.com.my/business/business-news/2026/12/07/asia-shares-edge-down-with-wary-eye-on-nvidia",
-      "src": "Reuters",
-      "t": "2026-12-07T09:57:00+08:00",
-      "score": 4
     }
   ],
   "incidentes": [
