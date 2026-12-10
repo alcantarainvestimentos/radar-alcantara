@@ -844,6 +844,30 @@
   "noticias_radar": [
     {
       "cat": "acoes",
+      "title": "Wall Street abre em queda: inflação dos EUA reforça apostas de NOVA alta de juros e alerta da Nvidia pesa",
+      "link": "https://www.investing.com/news/economy-news/wall-st-opens-lower-after-inflation-data-fuels-ratehike-bets-5079736",
+      "src": "Reuters",
+      "t": "2026-12-10T09:45:00-05:00",
+      "score": 4
+    },
+    {
+      "cat": "acoes",
+      "title": "Ressaca da Superquarta: dólar sobe a R$ 5,71 e Ibovespa cai após Fed subir juros e Copom manter Selic em 13,75%",
+      "link": "https://istoe.com.br/dolar-sobe-ibovespa-cai-copom-fed-10-dezembro-2026",
+      "src": "ISTOÉ",
+      "t": "2026-12-10T11:00:00-03:00",
+      "score": 4
+    },
+    {
+      "cat": "cripto",
+      "title": "Bitcoin volta a cair abaixo de US$ 48 mil, pressionado pela alta de juros do Fed e pela inflação dos EUA",
+      "link": "https://exame.com/future-of-money/bitcoin-hoje-10-12-2026/",
+      "src": "Exame",
+      "t": "2026-12-10T09:00:00-03:00",
+      "score": 4
+    },
+    {
+      "cat": "acoes",
       "title": "Jensen Huang depõe hoje a portas fechadas na comissão de Inteligência da Câmara dos EUA sobre risco de espionagem chinesa; Nvidia sob pressão",
       "link": "https://www.investing.com/analysis/nvidia-investors-brace-for-volatility-ahead-of-huangs-december-10-testimony-200693149",
       "src": "Investing.com",
@@ -998,30 +1022,6 @@
       "src": "Fortune",
       "t": "2026-12-07T12:55:00-05:00",
       "score": 4
-    },
-    {
-      "cat": "acoes",
-      "title": "Tesla despenca 11% após encerrar negociação de fusão com a SpaceX; Nvidia cai 7% e Nasdaq afunda com nova onda de medo na IA",
-      "link": "https://www.bnnbloomberg.ca/markets/dow-jones/2026/12/07/global-shares-mostly-decline-as-caution-sets-in-over-ai-related-shares/",
-      "src": "AP/BNN Bloomberg",
-      "t": "2026-12-07T10:15:00-05:00",
-      "score": 5
-    },
-    {
-      "cat": "acoes",
-      "title": "Ibovespa sobe 1% e volta aos 171 mil à espera do pacote fiscal das 15h; impacto pode chegar a R$ 80 bi por ano e taxação de bancos preocupa",
-      "link": "https://www.infomoney.com.br/mercados/ibovespa-07122026-mercado-atento-medidas-novo-pacote-fiscal/",
-      "src": "InfoMoney",
-      "t": "2026-12-07T11:50:00-03:00",
-      "score": 3
-    },
-    {
-      "cat": "cripto",
-      "title": "Bitcoin tenta se segurar em US$ 46 mil após tombo de 30% em 3 dias; ETFs perdem US$ 535 mi em um dia e índice de medo marca 3, 'pânico'",
-      "link": "https://exame.com/future-of-money/bitcoin-busca-sustentacao-nos-us-46-mil-apos-cair-30-em-3-dias/",
-      "src": "Exame",
-      "t": "2026-12-07T10:40:00-03:00",
-      "score": 3
     }
   ],
   "incidentes": [
