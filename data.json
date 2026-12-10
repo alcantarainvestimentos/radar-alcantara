@@ -1,30 +1,30 @@
 {
- "atualizado_em": "2026-12-10T12:45:00-03:00",
- "referencia": "Pregão de quinta-feira, 10/12/2026 (parcial às 12h45)",
+ "atualizado_em": "2026-12-10T18:45:00-03:00",
+ "referencia": "Fechamento de quinta-feira, 10/12/2026",
  "postura": {
   "estado": "RISK-OFF",
   "positivos": 0,
   "total": 6,
   "desde": "2026-12-04",
   "conviccao": "ALTA",
-  "resumo": "Postura RISK-OFF, com 0 de 6 sinais positivos e convicção ALTA (RISK-OFF desde 04/12). No meio do pregão, o Ibovespa cai perto de 1% e o dólar sobe a R$ 5,71, digerindo o Fed mais duro, a Selic mantida em 13,75% e o impasse da PEC de gastos no Senado; em NY, o CPI de novembro veio em linha (3,7% a/a; núcleo 2,9%), mas o Dow cai 1,7% com a pausa de um projeto de data center ligado à Nvidia."
+  "resumo": "Postura RISK-OFF, com 0 de 6 sinais positivos e convicção ALTA (RISK-OFF desde 04/12). O Ibovespa fechou em queda de 1,51%, a 165.566 pts, e o dólar subiu 1,69%, a R$ 5,78, contaminados pelo tombo de Wall Street (Dow −3,1%, S&P 500 −2,9%) com o temor sobre o financiamento da IA e o Fed sinalizando mais altas. O Senado aprovou a PEC do ajuste fiscal (68 a 7 e 66 a 8), que segue para a Câmara."
  },
  "sinais": [
   {
    "nome": "Ibovespa 5 pregões",
-   "valor": "−2,45%",
+   "valor": "−3,01%",
    "estado": "neg",
    "regra": "Positivo se o índice subiu nos últimos 5 pregões"
   },
   {
    "nome": "Ibovespa 1 mês",
-   "valor": "−2,51%",
+   "valor": "−3,07%",
    "estado": "neg",
    "regra": "Positivo se o índice está acima de 1 mês atrás"
   },
   {
    "nome": "Dólar 5 pregões",
-   "valor": "+0,55%",
+   "valor": "+1,81%",
    "estado": "neg",
    "regra": "Positivo se o dólar caiu na semana (real mais forte)"
   },
@@ -36,13 +36,13 @@
   },
   {
    "nome": "VIX",
-   "valor": "21,9",
+   "valor": "25,4",
    "estado": "neg",
    "regra": "Positivo se o VIX está abaixo de 20"
   },
   {
    "nome": "S&P 500 no dia",
-   "valor": "−1,12%",
+   "valor": "−2,91%",
    "estado": "neg",
    "regra": "Positivo se o S&P 500 subiu no último pregão"
   }
@@ -52,21 +52,21 @@
    "codigo": "WIN",
    "nome": "Ibovespa",
    "vies": "baixa",
-   "nivel": "166.527 pts",
-   "dia": -0.94,
-   "semana": -2.45,
-   "mes": -2.51,
-   "nota": "Parcial: às 10h10 caía 0,94%, a 166.527 pts (Money Times, via IstoÉ); abriu em queda de 1,00% (166.431) e às 9h14 marcava 166.727 (−0,82%). Pesam o Fed sinalizando mais altas em 2027, a Selic mantida sem sinal de corte e a PEC de contenção de gastos travada no Senado. Semana = vs 03/12 (170.703, 5 pregões); mês = vs 10/11 (170.809)."
+   "nivel": "165.566 pts",
+   "dia": -1.51,
+   "semana": -3.01,
+   "mes": -3.07,
+   "nota": "Fechou em queda de 1,51%, a 165.566 pts (mín. 164.871), com volume de R$ 26,5 bi (BPMoney); 69 das 76 ações caíram (SpaceMoney). Pesaram o tombo de NY com o medo sobre o financiamento da IA, o Fed duro e o fiscal; o Senado aprovou a PEC do ajuste, que vai à Câmara. Semana = vs 03/12 (170.703, 5 pregões); mês = vs 10/11 (170.809)."
   },
   {
    "codigo": "WDO",
    "nome": "Dólar comercial",
    "vies": "alta",
-   "nivel": "R$ 5,71",
-   "dia": 0.42,
-   "semana": 0.55,
-   "mes": 2.22,
-   "nota": "Parcial: perto de R$ 5,71 (+0,4%) às 9h14 (IstoÉ); abriu a R$ 5,7177 (+0,59%, CNN Brasil), com cautela externa após o Fed e desidratação da PEC fiscal. Ontem: R$ 5,686. Semana = vs 03/12 (R$ 5,679); mês = vs 10/11 (R$ 5,586)."
+   "nivel": "R$ 5,78",
+   "dia": 1.69,
+   "semana": 1.81,
+   "mes": 3.51,
+   "nota": "Fechou a R$ 5,782 (+1,69%) (BPMoney; Jovem Pan/Reuters: R$ 5,7796), com o DXY +1% a 105,70 após o Fed sinalizar mais duas altas em 2027 e a aversão a risco em NY. Ontem: R$ 5,686. Semana = vs 03/12 (R$ 5,679); mês = vs 10/11 (R$ 5,586)."
   },
   {
    "codigo": "DI F31",
@@ -76,69 +76,69 @@
    "dia": -0.1,
    "semana": 0.31,
    "mes": null,
-   "nota": "Sem taxa intradiária confiável de hoje até esta atualização; mantido o último dado (jan/31 a 14,20% às 9h24 de 09/12). Copom manteve a Selic em 13,75% sem indicar próximos passos; o impasse da PEC de gastos segue como risco para a ponta longa."
+   "nota": "Sem taxa de fechamento confiável de hoje até esta atualização; mantido o último dado (jan/31 a 14,20% às 9h24 de 09/12). O Senado aprovou a PEC do ajuste fiscal (vai à Câmara), mas o dólar a R$ 5,78 e os Treasuries perto de 5% seguem pressionando a ponta longa."
   },
   {
    "codigo": "BTC",
    "nome": "Bitcoin",
    "vies": "alta",
-   "nivel": "US$ 47.676",
-   "dia": -5.71,
-   "semana": -8.14,
+   "nivel": "US$ 47.265",
+   "dia": -5.72,
+   "semana": -8.93,
    "mes": null,
-   "nota": "Perto de US$ 47.676 (−5,7% em 24h) por volta de 12h20 (Yahoo Finance); às 8h50 (Brasília) era US$ 48.180 na Binance (Invezz). Recua após a alta do Fed, apesar de ETFs à vista terem captado US$ 809 mi em três dias. Semana = vs 03/12 (US$ 51.900)."
+   "nota": "Perto de US$ 47.265 (−5,7%) no fim da tarde (Yahoo Finance), após perder US$ 48 mil com o CPI, o Fed duro e a liquidação em NY; o mercado cripto perdeu ~US$ 67 bi no dia. ETFs à vista captaram US$ 809 mi em três dias (Invezz). Semana = vs 03/12 (US$ 51.900)."
   }
  ],
  "fita": [
   {
    "nome": "IBOV",
-   "valor": "166.527",
-   "var": -0.94
+   "valor": "165.566",
+   "var": -1.51
   },
   {
    "nome": "USD/BRL",
-   "valor": "5,71",
-   "var": 0.42
+   "valor": "5,78",
+   "var": 1.69
   },
   {
    "nome": "S&P 500",
-   "valor": "7.177",
-   "var": -1.12
+   "valor": "7.047",
+   "var": -2.91
   },
   {
    "nome": "NASDAQ",
-   "valor": "23.861",
-   "var": -0.84
+   "valor": "23.334",
+   "var": -3.03
   },
   {
    "nome": "DOW",
-   "valor": "49.895",
-   "var": -1.66
+   "valor": "49.147",
+   "var": -3.13
   },
   {
    "nome": "VIX",
-   "valor": "21,9",
-   "var": 5.62
+   "valor": "25,4",
+   "var": 22.61
   },
   {
    "nome": "BRENT",
-   "valor": "89,60",
-   "var": -0.14
+   "valor": "90,18",
+   "var": 0.54
   },
   {
    "nome": "OURO",
-   "valor": "3.786",
-   "var": -0.43
+   "valor": "3.720",
+   "var": -2.16
   },
   {
    "nome": "BTC",
-   "valor": "47.676",
-   "var": -5.71
+   "valor": "47.265",
+   "var": -5.72
   },
   {
    "nome": "ETH",
-   "valor": "1.511",
-   "var": 5.4
+   "valor": "1.478",
+   "var": -2.18
   }
  ],
  "valor_justo": [
@@ -162,18 +162,18 @@
  "alertas": [
   {
    "nivel": "urgente",
-   "titulo": "NY em queda: CPI em linha, mas Dow cai 1,7% com Nvidia e financiamento de IA",
-   "texto": "O CPI de novembro veio em linha: −0,1% no mês e 3,7% em 12 meses; o núcleo subiu 0,2% (2,9% a/a). Mesmo assim, perto de 12h20 o Dow caía 1,66%, o S&P 500 1,12% e o Nasdaq 0,84%, com a Nvidia (−3%) pressionada pela pausa de um data center da Nscale por atraso de financiamento e pelo depoimento de Jensen Huang na Câmara às 16h. VIX sobe a 21,9; Broadcom +5%."
+   "titulo": "Wall Street despenca ~3% com medo do financiamento da IA e Fed duro",
+   "texto": "O Dow caiu 3,13%, o S&P 500 2,91% e o Nasdaq 3,03% (BPMoney). A Nvidia recuou cerca de 5% após alertar que parceiros de data centers têm dificuldade de obter financiamento, terreno e energia, e a Nscale pausou um projeto na Virgínia Ocidental. Com o CPI em 3,7% a/a e o Fed indicando mais duas altas em 2027, o VIX saltou a 25,4 e o Treasury de 10 anos ficou perto de 4,93%."
   },
   {
    "nivel": "alerta",
-   "titulo": "Ibovespa cai perto de 1% e dólar vai a R$ 5,71 após Copom e Fed",
-   "texto": "O Copom manteve a Selic em 13,75% por unanimidade, elevou a projeção de inflação e pediu 'serenidade e cautela', sem sinalizar cortes. O Ibovespa caía 0,94% às 10h10 (166.527 pts). A Câmara aprovou o projeto de arrecadação (taxação de big techs), mas a PEC de contenção de gastos travou no Senado e deve voltar à pauta hoje."
+   "titulo": "Ibovespa cai 1,51% e dólar sobe a R$ 5,78; Senado aprova PEC fiscal",
+   "texto": "O Ibovespa fechou a 165.566 pts (−1,51%) e o dólar a R$ 5,782 (+1,69%). Cosan, CSN, Brava, Hapvida e C&A caíram entre 6,6% e 7,9%; Marfrig e Petrobras subiram. O Senado aprovou a PEC 26/2026 do ajuste fiscal (68 a 7 e 66 a 8), com gatilhos de corte de despesas se a dívida/PIB subir; o texto vai à Câmara."
   },
   {
    "nivel": "alerta",
-   "titulo": "Bitcoin perde US$ 48 mil; Binance segue no radar do risco quântico",
-   "texto": "O BTC recua cerca de 5,7% em 24h, a US$ 47,7 mil, após a alta do Fed. A movimentação de reservas de BTC da Binance para novas carteiras (risco quântico) segue em aberto, sem relato hoje de falha, saque travado ou interrupção para clientes."
+   "titulo": "Binance corrige falha que expunha dados de clientes; BTC perde US$ 48 mil",
+   "texto": "A Binance corrigiu em 9/12 uma falha no sistema de notificações que permitia interceptar dados de ordens, posições, depósitos e saques de clientes; a corretora diz que nenhum fundo foi afetado (Bitcoin.com, 10/12). A movimentação de reservas por risco quântico segue em aberto. O BTC cai ~5,7%, a US$ 47,3 mil."
   }
  ],
  "indicadores": [
@@ -214,10 +214,10 @@
    "id": "cambio",
    "grupo": "Brasil",
    "nome": "Dólar comercial",
-   "valor": "R$ 5,71",
+   "valor": "R$ 5,78",
    "estado": "neg",
-   "selo": "+0,4% hoje",
-   "agora": "Perto de R$ 5,71 (+0,4%) pela manhã (IstoÉ), depois de abrir a R$ 5,7177; cautela externa após o Fed e desidratação da PEC fiscal no Senado. Ontem fechou a R$ 5,686. Focus de 07/12: R$ 5,60 no fim de 2026.",
+   "selo": "+1,7% hoje",
+   "agora": "Fechou a R$ 5,782 (+1,69%) (BPMoney), com o DXY +1% após o Fed sinalizar mais altas e a aversão a risco em NY; máxima de R$ 5,7831 (Jovem Pan). Focus de 07/12: R$ 5,60 no fim de 2026.",
    "o_que_e": "A cotação do dólar no mercado à vista.",
    "como_ler": "Dólar subindo favorece exportadoras (Suzano, Embraer, petroleiras) e pressiona a inflação e as empresas endividadas em moeda estrangeira."
   },
@@ -238,7 +238,7 @@
    "nome": "Fed Funds",
    "valor": "4,00–4,25%",
    "estado": "neg",
-   "selo": "CPI em linha",
+   "selo": "mais 2 altas em 2027",
    "agora": "O Fed subiu os juros em 0,25 p.p., para 4,00–4,25%, por 12 a 0, e o dot plot indica mais duas altas em 2027. CPI de novembro (10/12): −0,1% no mês e 3,7% em 12 meses, em linha; núcleo +0,2% e 2,9% a/a. Operadores aumentaram as apostas em nova alta já em janeiro (Yahoo Finance).",
    "o_que_e": "A taxa básica de juros dos EUA, definida pelo Fomc.",
    "como_ler": "Juros altos nos EUA atraem capital para lá e tendem a fortalecer o dólar contra moedas emergentes como o real."
@@ -258,10 +258,10 @@
    "id": "treasury",
    "grupo": "EUA",
    "nome": "Treasury 10 anos",
-   "valor": "≈4,96%",
+   "valor": "≈4,93%",
    "estado": "neg",
-   "selo": "+1,8 pb hoje",
-   "agora": "O 10 anos sobe a 4,955% (+1,8 pb) perto de 12h20 (Yahoo Finance), após o CPI em linha e com apostas em nova alta do Fed em janeiro.",
+   "selo": "perto de 5%",
+   "agora": "O 10 anos fechou perto de 4,93% (−0,8 pb) no fim da tarde (Yahoo Finance), depois de encostar em 5% durante o dia com o CPI e as apostas em mais altas do Fed.",
    "o_que_e": "O rendimento do título de 10 anos do governo americano, referência global de juros.",
    "como_ler": "Acima de 4,5% os juros pesam sobre as ações no mundo todo. Quedas costumam aliviar a bolsa brasileira e o real."
   },
@@ -269,10 +269,10 @@
    "id": "vix",
    "grupo": "Global",
    "nome": "VIX",
-   "valor": "21,9",
+   "valor": "25,4",
    "estado": "neg",
-   "selo": "acima de 20",
-   "agora": "VIX a 21,89 (+5,6%) perto de 12h20 (Yahoo Finance), com a queda de Wall Street após o CPI e a pressão sobre a Nvidia. Segue acima de 20, em zona de estresse.",
+   "selo": "+22,6% hoje",
+   "agora": "VIX a 25,4 (+22,6%) perto do fechamento (Yahoo Finance; ROIC: 25,45, máxima em duas semanas), com a liquidação de ~3% em Wall Street. Zona de estresse.",
    "o_que_e": "O índice de volatilidade implícita do S&P 500, conhecido como o índice do medo.",
    "como_ler": "Abaixo de 15 indica calma, entre 15 e 20 é normal, e acima de 20 o mercado está estressado. Picos costumam vir com fuga de emergentes."
   },
@@ -280,10 +280,10 @@
    "id": "brent",
    "grupo": "Global",
    "nome": "Petróleo Brent",
-   "valor": "US$ 89,60",
+   "valor": "US$ 90,18",
    "estado": "neutro",
-   "selo": "−0,1% hoje",
-   "agora": "Brent a US$ 89,60 (−0,14%) e WTI a US$ 81,80 pela manhã (HDFC Sky), com excesso de oferta à vista e dólar mais forte; perto de 12h20 o WTI de janeiro subia a US$ 82,40 (Yahoo Finance).",
+   "selo": "+0,5% hoje",
+   "agora": "Brent a US$ 90,18 (+0,54%) e WTI a US$ 81,91 (−0,12%) no fechamento (BPMoney).",
    "o_que_e": "A referência internacional de preço do petróleo.",
    "como_ler": "Brent alto favorece PETR4, PRIO3 e BRAV3, mas pressiona a inflação e os custos de aéreas e logística."
   },
@@ -291,10 +291,10 @@
    "id": "ouro",
    "grupo": "Global",
    "nome": "Ouro",
-   "valor": "≈US$ 3.786",
+   "valor": "≈US$ 3.720",
    "estado": "neutro",
-   "selo": "−0,4% hoje",
-   "agora": "Ouro perto de US$ 3.785 (−0,43%) por volta de 12h20 (Yahoo Finance), após o CPI em linha e com os juros americanos de 10 anos em alta.",
+   "selo": "−2,2% hoje",
+   "agora": "Ouro perto de US$ 3.720 (−2,16%) no fim da tarde (Yahoo Finance), pressionado pelo dólar forte e pelo Fed sinalizando mais altas em 2027.",
    "o_que_e": "O preço da onça-troy de ouro.",
    "como_ler": "Ouro subindo sinaliza busca por proteção. Quedas fortes junto com bolsas podem indicar venda forçada para cobrir perdas."
   }
@@ -303,75 +303,59 @@
   "itens": [
    {
     "nome": "BTC",
-    "valor": "US$ 47.676",
-    "var": -5.71,
-    "nota": "Perto de US$ 47.676 (−5,7% em 24h) por volta de 12h20 (Yahoo Finance); às 8h50 era US$ 48.180 na Binance (Invezz). ETFs à vista captaram US$ 809 mi entre segunda e quarta (Farside), mas a alta do Fed pesa. A Binance moveu reservas de BTC para novos endereços por precaução contra a ameaça quântica; sem relato hoje de falha, saque travado ou interrupção para clientes."
+    "valor": "US$ 47.265",
+    "var": -5.72,
+    "nota": "Perto de US$ 47.265 (−5,7%) no fim da tarde (Yahoo Finance), após o CPI de 3,7% a/a e a liquidação em Wall Street; o mercado cripto perdeu ~US$ 67 bi, a ~US$ 1,72 tri. A Binance corrigiu uma falha que expunha notificações de clientes (ordens, depósitos, saques), sem perda de fundos, segundo a corretora."
    },
    {
     "nome": "ETH",
-    "valor": "US$ 1.511",
-    "var": 5.4,
-    "nota": "Sem cotação confiável de hoje até esta atualização; mantido o último dado (US$ 1.511 no fim da tarde de 09/12, CoinDesk). O ether tende a acompanhar a queda do bitcoin após o Fed."
+    "valor": "US$ 1.478",
+    "var": -2.18,
+    "nota": "Perto de US$ 1.478 nesta quinta (The Company Chronicle), queda de ~2,2% ante os US$ 1.511 do fim da tarde de 09/12 (CoinDesk), acompanhando o bitcoin após o Fed."
    }
   ]
  },
  "setores": {
-  "periodo": "27/11/2026 (fechamento)",
+  "periodo": "10/12/2026 (fechamento)",
   "altas": [
    {
-    "ticker": "HAPV3",
-    "var": 12.0
-   },
-   {
-    "ticker": "MGLU3",
-    "var": 10.47
-   },
-   {
-    "ticker": "VAMO3",
-    "var": 10.36
-   },
-   {
-    "ticker": "MRVE3",
-    "var": 9.38
+    "ticker": "MBRF3",
+    "var": 4.58
    },
    {
     "ticker": "TEND3",
-    "var": 9.15
+    "var": 1.6
+   },
+   {
+    "ticker": "PETR4",
+    "var": 1.12
    }
   ],
   "baixas": [
    {
-    "ticker": "PETR3",
-    "var": -4.11
+    "ticker": "CSNA3",
+    "var": -7.91
    },
    {
-    "ticker": "PETR4",
-    "var": -3.17
+    "ticker": "CSAN3",
+    "var": -7.87
    },
    {
-    "ticker": "SUZB3",
-    "var": -2.57
+    "ticker": "BRAV3",
+    "var": -7.04
    },
    {
-    "ticker": "VALE3",
-    "var": -2.21
+    "ticker": "HAPV3",
+    "var": -6.7
+   },
+   {
+    "ticker": "CEAB3",
+    "var": -6.64
    }
   ],
-  "leitura": "Fechamento (Misto Brasil): varejo, construção e saúde, sensíveis a juros, dispararam com a queda dos DIs; bancos (BTG +4,45%, BB +3,39%) também subiram. Petrobras caiu com a compra de participação em bloco na Bacia de Campos e o Brent em baixa; Vale e Suzano sofreram com o real forte (BPMoney)."
+  "leitura": "Fechamento (BPMoney): Cosan caiu com o risco de aumento de impostos, Hapvida com resultado fraco e C&A com a pressão dos juros sobre margens; Marfrig e Petrobras (Brent em alta) foram exceções num dia em que 69 das 76 ações do índice caíram (SpaceMoney)."
  },
  "agenda": [
-  {
-   "data": "2026-12-10",
-   "hora": "16:00",
-   "evento": "Depoimento de Jensen Huang (Nvidia) na Câmara dos EUA",
-   "peso": "medio"
-  },
-  {
-   "data": "2026-12-10",
-   "hora": "—",
-   "evento": "Senado retoma votação da PEC de contenção de gastos",
-   "peso": "alto"
-  },
   {
    "data": "2026-12-11",
    "hora": "—",
@@ -589,55 +573,49 @@
    "ibov": 167989.0,
    "dolar": 5.686,
    "btc": 49606
+  },
+  {
+   "data": "2026-12-10",
+   "ibov": 165566.43,
+   "dolar": 5.782,
+   "btc": 47265
   }
  ],
  "fontes": [
   {
-   "nome": "IstoÉ — Dólar sobe a R$ 5,71 e Ibovespa cai após decisões de juros (10/12)",
-   "url": "https://istoe.com.br/dolar-sobe-ibovespa-cai-copom-fed-10-dezembro-2026"
+   "nome": "BPMoney — Ibovespa recua 1,51% aos 165,5 mil pontos (10/12)",
+   "url": "https://bpmoney.com.br/mercado/ibovespa-cai-151-dolar-sobe-169-quinta/"
   },
   {
-   "nome": "CNN Brasil — Ibovespa cai 1% após decisão de juros e pacote fiscal (10/12)",
-   "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/mercado-financeiro-ibovespa-dolar-10-dezembro-2026/"
+   "nome": "Jovem Pan — Dólar fecha em alta a R$ 5,7796 (10/12)",
+   "url": "https://jovempan.com.br/economia/dolar-fecha-10-12-2026"
   },
   {
-   "nome": "Jovem Pan — Ibovespa abre em queda de 1,00% (10/12)",
-   "url": "https://jovempan.com.br/economia/ibovespa-abre-10-12-2026"
+   "nome": "SpaceMoney — Ibovespa fecha em queda com dólar acima de R$ 5,77 (10/12)",
+   "url": "https://www.spacemoney.com.br/investimentos/acoes/ibovespa-hoje-fechamento-10-12-2026"
   },
   {
-   "nome": "DGABC — Dólar sobe com cautela externa e desidratação da PEC fiscal (10/12)",
-   "url": "https://www.dgabc.com.br/Noticia/4373492/dolar-sobe-com-cautela-externa-e-desidratacao-da-pec-fiscal"
+   "nome": "Senado Notícias — Senado aprova PEC do ajuste fiscal; texto vai à Câmara (10/12)",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/10/senado-aprova-pec-do-ajuste-fiscal-texto-vai-a-camara"
   },
   {
-   "nome": "Yahoo Finance — Stock market today: CPI, Dow sell-off, Jensen Huang (10/12)",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-10-dow-sp-500-nasdaq-cpi-report-jensen-huang-135446470.html"
+   "nome": "GV Wire/Reuters — Wall Street tumbles almost 3% as AI fears jolt tech (10/12)",
+   "url": "https://gvwire.com/2026/12/10/wall-street-tumbles-almost-3-as-ai-fears-jolt-tech-more-rate-hikes-seen/"
   },
   {
-   "nome": "Around Prague — Dow cai com Nvidia e pausa da Nscale (10/12)",
-   "url": "https://aroundprague.cz/en/news/us/stock-market-today-dow-drops-766-points-s-p-500-falls-0-85-as-nvidia-slides-on"
+   "nome": "Yahoo Finance — Stock market today: Dow falls 1,500 points (10/12)",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-cpi-report-weighs-on-dow-nasdaq-sinks-with-jensen-huangs-congressional-hearing-in-focus-161819073.html"
   },
   {
-   "nome": "Upstox — Ouro e CPI de novembro (10/12)",
-   "url": "https://upstox.com/news/market-news/commodities/gold-price-tracker-dec-10-mcx-gold-mcx-silver-in-focus-after-us-fed-rate-hike-comex-gold-silver-drops-check-jewellery-stocks-today/liveblog-204781/"
+   "nome": "Yahoo Finance — Bitcoin slides below $48K (10/12)",
+   "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-slides-below-48k-us-193800863.html"
   },
   {
-   "nome": "HDFC Sky — Brent a US$ 89,60 (10/12)",
-   "url": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-10-2026-brent-edges-down-0-14percent-to-89-60-as-supply-surplus-looms-stronger-dollar-weighs"
-  },
-  {
-   "nome": "Invezz — Bitcoin recua após o Fed; ETFs somam US$ 809 mi (10/12)",
-   "url": "https://invezz.com/news/2026/12/10/bitcoin-price-today-etfs-add-809m-in-three-days-as-btc-slides-after-fed/"
-  },
-  {
-   "nome": "SpaceMoney — SpaceNow ao vivo (10/12)",
-   "url": "https://www.spacemoney.com.br/spacenow/spacenow-ao-vivo-10-12-2026/"
-  },
-  {
-   "nome": "Suno — Copom mantém Selic em 13,75% (09/12)",
-   "url": "https://www.suno.com.br/noticias/copom-mantem-selic-dezembro-2026/"
+   "nome": "Bitcoin.com — Binance fixes vulnerability exposing private trading data (10/12)",
+   "url": "https://news.bitcoin.com/security/binance-fixes-vulnerability-exposing-private-trading-data-weeks-after-6-3b-hack/"
   }
  ],
- "notas": "Atualização intradiária de quinta, 10/12, às 12h45: Ibovespa e dólar com as últimas parciais publicadas pela manhã (IstoÉ/Money Times, CNN Brasil); NY, VIX, Treasury, ouro e bitcoin perto de 12h20 (Yahoo Finance); Brent da manhã. DI e ETH sem dado confiável de hoje: mantidos os últimos valores. Informação para estudo, não recomendação de investimento.",
+ "notas": "Fechamento de quinta, 10/12: Ibovespa, dólar, ações e Brent pelo BPMoney (dólar também Jovem Pan/Reuters); variações de NY pelo BPMoney, com os níveis calculados sobre o fechamento de 09/12; VIX, Treasury, ouro e bitcoin perto do fechamento (Yahoo Finance); ETH pela manhã. DI sem dado confiável de hoje: mantido o último valor. Informação para estudo, não recomendação de investimento.",
  "juros_liquidez": {
   "brasil": {
    "selic": "13,75%",
@@ -687,7 +665,7 @@
      }
     ]
    },
-   "leitura": "O Copom manteve a Selic em 13,75% por unanimidade e sem indicar próximos passos. Nesta quinta, o dólar sobe a R$ 5,71 e o Ibovespa cai perto de 1%, com o impasse da PEC de gastos no Senado; sem taxas de DI confiáveis de hoje até esta atualização. Focus de 07/12: 13% no fim de 2027."
+   "leitura": "O Copom manteve a Selic em 13,75% sem indicar próximos passos. Nesta quinta, o Senado aprovou a PEC do ajuste fiscal (vai à Câmara), mas o dólar fechou a R$ 5,78 e o Ibovespa caiu 1,51% com o tombo de NY; sem taxas de DI confiáveis de hoje. Focus de 07/12: 13% no fim de 2027."
   },
   "eua": {
    "fed": "4,00–4,25%",
@@ -723,7 +701,7 @@
      }
     ]
    },
-   "leitura": "O Fed subiu os juros em 0,25 p.p., para 4,00–4,25%, e indica mais duas altas em 2027. O CPI de novembro veio em linha (3,7% a/a; núcleo 2,9%), mas o 10 anos sobe a 4,955% e operadores aumentaram as apostas em nova alta em janeiro."
+   "leitura": "O Fed subiu os juros em 0,25 p.p., para 4,00–4,25%, e indica mais duas altas em 2027. O CPI de novembro veio em linha (3,7% a/a; núcleo 2,9%), mas o 10 anos encostou em 5% durante o dia e fechou perto de 4,93%; Wall Street caiu ~3%."
   },
   "credito_eua": {
    "hy_oas": 3.14,
