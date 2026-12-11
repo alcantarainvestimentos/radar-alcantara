@@ -1,0 +1,14 @@
+{
+  "tema": "Ásia desaba e bitcoin cai a US$ 46,7 mil",
+  "resumo": "Kospi e Taiex caem mais de 5% com medo do financiamento da IA e dos juros; bitcoin ~US$ 46,7 mil; ontem Wall Street -2,6%, Ibovespa -1,51%, dólar R$ 5,78.",
+  "legenda": "Enquanto você dormia: bolsas da Ásia desabam e o bitcoin cai a US$ 46,7 mil. Acompanhe ao vivo no Radar: https://radaralcantara.com.br\n\nInformativo, não é recomendação.",
+  "fontes": [
+    "https://www.aljazeera.com/economy/2026/12/11/asias-stock-markets-plunge-as-ai-interest-rate-fears-rattle-investors",
+    "https://www.coindesk.com/markets/2026/12/11/bitcoin-drops-nearly-5-to-usd46-700-as-ai-fears-hammer-asian-tech-stocks"
+  ],
+  "slot": "alerta",
+  "type": "story",
+  "tag": "kaaka_alcantara",
+  "autopublicar": true,
+  "imagem": "story-alerta.png"
+}
