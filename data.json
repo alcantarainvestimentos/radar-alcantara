@@ -836,6 +836,22 @@
   "noticias_radar": [
     {
       "cat": "acoes",
+      "title": "Inflação de novembro sobe 0,36%, puxada pela alta dos alimentos, e reforça Selic travada em 13,75%",
+      "link": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/economia/audio/2026-12/ipca-inflacao-de-novembro-fica-em-036-puxada-por-alta-de-alimentos",
+      "src": "Agência Brasil",
+      "t": "2026-12-11T09:00:00-03:00",
+      "score": 3
+    },
+    {
+      "cat": "acoes",
+      "title": "Depois do tombo de 2,6%, futuros de Wall Street tentam reagir com recuperação parcial das ações de IA",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-inch-lower-104628627.html",
+      "src": "Reuters",
+      "t": "2026-12-11T05:46:00-05:00",
+      "score": 2
+    },
+    {
+      "cat": "acoes",
       "title": "Depois de Ibovespa cair 1,5% e dólar ir a R$ 5,78, mercado encara hoje IPCA de novembro, prévia do PIB e discursos do Fed",
       "link": "https://exame.com/invest/mercados/ibovespa-hoje-11-12-2026/",
       "src": "Exame",
