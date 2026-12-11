@@ -836,6 +836,40 @@
  "noticias_radar": [
   {
    "cat": "acoes",
+   "title": "Depois de Ibovespa cair 1,5% e dólar ir a R$ 5,78, mercado encara hoje IPCA de novembro, prévia do PIB e discursos do Fed",
+   "link": "https://exame.com/invest/mercados/ibovespa-hoje-11-12-2026/",
+   "src": "Exame",
+   "t": "2026-12-11T07:00:00-03:00",
+   "score": 3
+  },
+  {
+   "cat": "cripto",
+   "title": "Bitcoin despenca quase 5% e cai a US$ 46,7 mil com medo da IA derrubando ações de tecnologia na Ásia",
+   "link": "https://www.coindesk.com/markets/2026/12/11/bitcoin-drops-nearly-5-to-usd46-700-as-ai-fears-hammer-asian-tech-stocks",
+   "src": "CoinDesk",
+   "t": "2026-12-11T03:00:00-05:00",
+   "score": 5,
+   "viral": true
+  },
+  {
+   "cat": "cripto",
+   "title": "Trump diz que o Fed está \"matando o mercado\" e bitcoin escorrega para a casa dos US$ 46 mil",
+   "link": "https://news.bitcoin.com/market-updates/bitcoin-price-46k-trump-fed-killing-the-market-dow-1587",
+   "src": "Bitcoin.com",
+   "t": "2026-12-11T02:30:00-05:00",
+   "score": 3
+  },
+  {
+   "cat": "acoes",
+   "title": "Bolsas da Ásia desabam com medo do financiamento da IA e dos juros: Kospi e Taiex caem mais de 5%; SK Hynix e Kioxia afundam",
+   "link": "https://www.aljazeera.com/economy/2026/12/11/asias-stock-markets-plunge-as-ai-interest-rate-fears-rattle-investors",
+   "src": "Al Jazeera",
+   "t": "2026-12-11T06:00:00+00:00",
+   "score": 5,
+   "viral": true
+  },
+  {
+   "cat": "acoes",
    "title": "Ibovespa despenca 1,51%, a 165,5 mil pontos, e dólar dispara a R$ 5,78; Senado aprova ajuste fiscal com menos economia",
    "link": "https://timesbrasil.com.br/investimentos/bolsa/bolsa-despenca-151-e-dolar-dispara-a-r-578-senado-aprova-ajuste-fiscal-com-menos-economia/",
    "src": "Times Brasil (CNBC)",
@@ -906,8 +940,7 @@
    "link": "https://finance.yahoo.com/markets/crypto/articles/gamestop-exits-bitcoin-position-328-000452251.html",
    "src": "Yahoo Finance",
    "t": "2026-12-09T21:00:00-03:00",
-   "score": 5,
-   "viral": true
+   "score": 5
   },
   {
    "cat": "acoes",
@@ -948,8 +981,7 @@
    "link": "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike",
    "src": "CoinDesk",
    "t": "2026-12-09T14:30:00-05:00",
-   "score": 5,
-   "viral": true
+   "score": 5
   },
   {
    "cat": "acoes",
@@ -989,30 +1021,6 @@
    "link": "https://investnews.com.br/geral/dolar-salta-17-e-vai-a-r-579-apos-ajuste/",
    "src": "InvestNews",
    "t": "2026-12-08T16:34:00-03:00",
-   "score": 4
-  },
-  {
-   "cat": "cripto",
-   "title": "Binance já moveu US$ 15 bi em bitcoin e minerador antigo transfere US$ 714 mi às pressas com medo de computador quântico",
-   "link": "https://www.cnbc.com/2026/12/08/binance-bitcoin-quantum-fears.html",
-   "src": "CNBC",
-   "t": "2026-12-08T05:00:00-05:00",
-   "score": 5
-  },
-  {
-   "cat": "acoes",
-   "title": "Ibovespa acumula 5 quedas seguidas e perde mais de 5%; Copom começa hoje com Selic a 13,75% e decisão sai na Superquarta junto com o Fed",
-   "link": "https://exame.com/invest/mercados/ibovespa-hoje-08-12-2026/",
-   "src": "Exame",
-   "t": "2026-12-08T05:06:00-03:00",
-   "score": 3
-  },
-  {
-   "cat": "cripto",
-   "title": "Medo de IA e computação quântica: 10 desenvolvedores propõem trocar a criptografia do bitcoin, com 'gatilho' que desliga a rede antiga se for quebrada",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today",
-   "src": "Cointelegraph",
-   "t": "2026-12-08T06:00:00+00:00",
    "score": 4
   }
  ],
