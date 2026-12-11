@@ -1,30 +1,30 @@
 {
- "atualizado_em": "2026-12-11T12:40:00-03:00",
- "referencia": "Pregão de sexta, 11/12/2026 (parcial às 12h40)",
+ "atualizado_em": "2026-12-11T18:40:00-03:00",
+ "referencia": "Fechamento de sexta, 11/12/2026",
  "postura": {
   "estado": "RISK-OFF",
-  "positivos": 1,
+  "positivos": 2,
   "total": 6,
   "desde": "2026-12-04",
-  "conviccao": "ALTA",
-  "resumo": "Postura RISK-OFF, com 1 de 6 sinais positivos e convicção ALTA (RISK-OFF desde 04/12). Na parcial desta sexta, o Ibovespa sobe 0,22%, a 165.924 pts (11h), e o dólar cai 0,61%, a R$ 5,75, com o IPCA de novembro em linha (0,36%; 4,82% em 12 meses), o tombo de ~6% do petróleo (Brent a US$ 84,85) e a Câmara votando a PEC do ajuste fiscal. Os DIs recuam (jan/31 a 14,125%), único sinal positivo; Wall Street fica de lado após o tombo de ~3% e o VIX segue acima de 25."
+  "conviccao": "MÉDIA",
+  "resumo": "Postura RISK-OFF, com 2 de 6 sinais positivos e convicção MÉDIA (RISK-OFF desde 04/12). Nesta sexta, o Ibovespa fechou em queda de 0,24%, a 165.174 pts, pressionado por Petrobras e Prio com o tombo de 6% do Brent (US$ 84,77), e acumulou −3,00% na semana; o dólar caiu 0,56%, a R$ 5,75, após o IPCA de novembro em linha (0,36%). Os DIs fecharam em baixa e o S&P 500 subiu 0,28% (Nasdaq +1,1%), os dois sinais positivos; o VIX recuou para ~23, ainda acima de 20."
  },
  "sinais": [
   {
    "nome": "Ibovespa 5 pregões",
-   "valor": "−2,56%",
+   "valor": "−3,00%",
    "estado": "neg",
    "regra": "Positivo se o índice subiu nos últimos 5 pregões"
   },
   {
    "nome": "Ibovespa 1 mês",
-   "valor": "−3,57%",
+   "valor": "−4,00%",
    "estado": "neg",
    "regra": "Positivo se o índice está acima de 1 mês atrás"
   },
   {
    "nome": "Dólar 5 pregões",
-   "valor": "+0,67%",
+   "valor": "+0,74%",
    "estado": "neg",
    "regra": "Positivo se o dólar caiu na semana (real mais forte)"
   },
@@ -36,14 +36,14 @@
   },
   {
    "nome": "VIX",
-   "valor": "25,5",
+   "valor": "23,3",
    "estado": "neg",
    "regra": "Positivo se o VIX está abaixo de 20"
   },
   {
    "nome": "S&P 500 no dia",
-   "valor": "−0,01%",
-   "estado": "neg",
+   "valor": "+0,28%",
+   "estado": "pos",
    "regra": "Positivo se o S&P 500 subiu no último pregão"
   }
  ],
@@ -52,21 +52,21 @@
    "codigo": "WIN",
    "nome": "Ibovespa",
    "vies": "baixa",
-   "nivel": "165.924 pts",
-   "dia": 0.22,
-   "semana": -2.56,
-   "mes": -3.57,
-   "nota": "Parcial: 165.924 pts (+0,22%) por volta das 11h (Times Brasil), depois de abrir em alta de 0,55% (166.484 às 10h11, BPMoney). Petrobras e Prio caem ~3% com o tombo do petróleo; Vamos, Cury, Localiza e Axia sobem. IPCA de nov. 0,36% (4,82% em 12 meses), IBC-Br de out. +0,1%; Câmara vota o 2º turno da PEC do ajuste. Semana = vs 04/12 (170.284, 5 pregões); mês = vs 11/11 (172.060)."
+   "nivel": "165.174 pts",
+   "dia": -0.24,
+   "semana": -3.0,
+   "mes": -4.0,
+   "nota": "Fechamento: 165.174,38 pts (−0,24%), com máxima de 166.709 e mínima de 164.996 (BPMoney). Petrobras (PETR4 −3,9%) e Prio (−6,5%) caíram com o Brent; Hapvida −10%. Yduqs (+5,5%), Cury, Axia e Tenda subiram. IPCA de nov. 0,36%; a Câmara mudou a PEC do ajuste e o governo reduziu a economia prevista para 2027 de R$ 100 bi para R$ 92 bi. Semana = vs 04/12 (170.284); mês = vs 11/11 (172.060)."
   },
   {
    "codigo": "WDO",
    "nome": "Dólar comercial",
    "vies": "alta",
    "nivel": "R$ 5,75",
-   "dia": -0.62,
-   "semana": 0.67,
-   "mes": 3.31,
-   "nota": "R$ 5,7461 (−0,61%) por volta das 11h (Times Brasil); dólar futuro de janeiro a R$ 5,765 (−0,59%). PTAX parcial R$ 5,7322 (BPMoney). Alívio com o IPCA em linha, a queda do petróleo e o avanço da PEC na Câmara. Ontem: R$ 5,782. Semana = vs 04/12 (R$ 5,708); mês = vs 11/11 (R$ 5,562)."
+   "dia": -0.56,
+   "semana": 0.74,
+   "mes": 3.38,
+   "nota": "Fechamento: R$ 5,750 (−0,56%) (BPMoney; SpaceMoney R$ 5,752), devolvendo parte da alta de 1,7% de quinta, com o IPCA em linha e o petróleo em queda. Semana = vs 04/12 (R$ 5,708); mês = vs 11/11 (R$ 5,562)."
   },
   {
    "codigo": "DI F31",
@@ -76,7 +76,7 @@
    "dia": -0.03,
    "semana": -0.18,
    "mes": null,
-   "nota": "Jan/31 a 14,125% às 9h14 (InfoMoney), de 14,152% no ajuste de 10/12 (CNN Brasil); jan/29 a 13,795% e jan/35 a 14,385%. Curva em queda após o IPCA em linha e o tombo do petróleo e do dólar. Semana = vs ~14,30% de 04/12."
+   "nota": "Curva fechou em baixa, influenciada pelo exterior: jan/28 a 13,70% (de 13,745%) e jan/35 a 14,355% (de 14,41%) (Terra/Estadão). Jan/31 a 14,125% pela manhã (InfoMoney); taxa de fechamento não localizada. Semana = vs ~14,30% de 04/12."
   },
   {
    "codigo": "BTC",
@@ -92,38 +92,38 @@
  "fita": [
   {
    "nome": "IBOV",
-   "valor": "165.924",
-   "var": 0.22
+   "valor": "165.174",
+   "var": -0.24
   },
   {
    "nome": "USD/BRL",
    "valor": "5,75",
-   "var": -0.61
+   "var": -0.56
   },
   {
    "nome": "S&P 500",
-   "valor": "7.047",
-   "var": 0.0
+   "valor": "7.066",
+   "var": 0.28
   },
   {
    "nome": "NASDAQ",
-   "valor": "23.375",
-   "var": 0.18
+   "valor": "23.588",
+   "var": 1.09
   },
   {
    "nome": "DOW",
-   "valor": "49.157",
-   "var": 0.02
+   "valor": "48.994",
+   "var": -0.31
   },
   {
    "nome": "VIX",
-   "valor": "25,5",
-   "var": -2.9
+   "valor": "23,3",
+   "var": -11.1
   },
   {
    "nome": "BRENT",
-   "valor": "84,85",
-   "var": -5.9
+   "valor": "84,77",
+   "var": -6.0
   },
   {
    "nome": "OURO",
@@ -162,13 +162,13 @@
  "alertas": [
   {
    "nivel": "alerta",
-   "titulo": "Petróleo despenca ~6%: Brent a US$ 84,85; Petrobras e Prio caem ~3%",
-   "texto": "O Brent cai ~5,9%, a US$ 84,85, e o WTI ~7%, a US$ 76, depois que a Câmara dos EUA aprovou (213 a 208) resolução para encerrar o envolvimento militar no conflito com o Irã sem autorização do Congresso; a AIE ainda prevê excedente de 2,5 mi bpd em 2027. PRIO3 recua 3,8% e Petrobras ~3% (Times Brasil, 11h); o alívio ajuda dólar e DIs."
+   "titulo": "Brent fecha em queda de 6%, a US$ 84,77; Prio −6,5% e Petrobras −3,9%",
+   "texto": "O Brent de fevereiro fechou a US$ 84,77 (−6,0%) e o WTI a US$ 77,20, depois que a Câmara dos EUA aprovou (213 a 208) resolução sobre o envolvimento militar no conflito com o Irã; não há cessar-fogo confirmado. PRIO3 caiu 6,5%, PETR3 4,3% e PETR4 3,9% (SpaceMoney); o alívio ajudou dólar e DIs."
   },
   {
    "nivel": "alerta",
-   "titulo": "IPCA de novembro sobe 0,36% e vai a 4,82% em 12 meses; Câmara vota a PEC do ajuste",
-   "texto": "O IPCA veio em 0,36% (esperado 0,35%–0,37%), acima do teto da meta em 12 meses (4,82%); o IBC-Br de outubro subiu 0,1% (esperado 0,2%). A Câmara aprovou o texto-base da PEC do ajuste fiscal em 1º turno e vota hoje destaques e o 2º turno; também concluiu o projeto que tributa big techs e eleva a carga dos bancos (vai à sanção)."
+   "titulo": "IPCA de novembro a 0,36% (4,82% em 12 meses); Câmara altera a PEC do ajuste",
+   "texto": "O IPCA veio em linha (0,36%), acima do teto da meta em 12 meses (4,82%); o IBC-Br de outubro subiu 0,12%. Na PEC do ajuste fiscal, os deputados incluíram a permissão de doações de empresas a campanhas e o governo reduziu a economia estimada para 2027 de R$ 100 bi para R$ 92 bi (BPMoney). A Câmara também aprovou o projeto que tributa big techs e eleva a carga dos bancos."
   },
   {
    "nivel": "alerta",
@@ -205,8 +205,8 @@
    "nome": "DI janeiro/2031",
    "valor": "14,13%",
    "estado": "neg",
-   "selo": "jan/35 14,385%",
-   "agora": "DIs em queda após o IPCA em linha e o tombo do petróleo e do dólar: às 9h14, jan/31 a 14,125% (de 14,152%), jan/28 a 13,715%, jan/29 a 13,795%, jan/33 a 14,315% e jan/35 a 14,385% (InfoMoney; CNN Brasil). A Câmara vota o 2º turno da PEC do ajuste fiscal.",
+   "selo": "jan/35 14,355%",
+   "agora": "DIs fecharam em baixa com o exterior, em dia de IPCA e IBC-Br: jan/28 a 13,70% (de 13,745%) e jan/35 a 14,355% (de 14,41%) (Terra/Estadão). Jan/31 a 14,125% pela manhã (InfoMoney). Na PEC do ajuste, o governo reduziu a economia prevista para 2027 para R$ 92 bi.",
    "o_que_e": "A taxa de juros que o mercado cobra para emprestar ao governo até 2031. Mede o prêmio de risco de longo prazo.",
    "como_ler": "DI longo subindo encarece o valuation das ações, principalmente de empresas de crescimento e ligadas ao consumo. Queda costuma anteceder alta da bolsa."
   },
@@ -216,8 +216,8 @@
    "nome": "Dólar comercial",
    "valor": "R$ 5,75",
    "estado": "neg",
-   "selo": "−0,6% hoje",
-   "agora": "R$ 5,7461 (−0,61%) por volta das 11h (Times Brasil), devolvendo parte da alta de 1,69% de ontem, com o IPCA em linha, o petróleo em queda e a PEC na Câmara. PTAX parcial R$ 5,7322. Focus de 07/12: R$ 5,60 no fim de 2026.",
+   "selo": "−0,56% hoje",
+   "agora": "Fechou a R$ 5,750 (−0,56%), devolvendo parte da alta de 1,7% de quinta, com o IPCA em linha e o petróleo em queda; chegou a R$ 5,78 no pregão. Na semana, +0,7%. Focus de 07/12: R$ 5,60 no fim de 2026.",
    "o_que_e": "A cotação do dólar no mercado à vista.",
    "como_ler": "Dólar subindo favorece exportadoras (Suzano, Embraer, petroleiras) e pressiona a inflação e as empresas endividadas em moeda estrangeira."
   },
@@ -260,8 +260,8 @@
    "nome": "Treasury 10 anos",
    "valor": "≈4,88%",
    "estado": "neg",
-   "selo": "recua de 4,93%",
-   "agora": "O 10 anos opera perto de 4,88% por volta do meio-dia (Brasília), abaixo dos ~4,93% de ontem, depois de encostar em 5% na quinta com o CPI e o Fed sinalizando mais altas.",
+   "selo": "−5 bp hoje",
+   "agora": "O 10 anos fechou perto de 4,88% (4,881% às 16h33 de Brasília, −5 bp), depois de encostar em 5% na quinta com o CPI e o Fed sinalizando mais altas.",
    "o_que_e": "O rendimento do título de 10 anos do governo americano, referência global de juros.",
    "como_ler": "Acima de 4,5% os juros pesam sobre as ações no mundo todo. Quedas costumam aliviar a bolsa brasileira e o real."
   },
@@ -269,10 +269,10 @@
    "id": "vix",
    "grupo": "Global",
    "nome": "VIX",
-   "valor": "25,5",
+   "valor": "23,3",
    "estado": "neg",
-   "selo": "−2,9% hoje",
-   "agora": "VIX a 25,47 (−2,9%) por volta do meio-dia (Brasília), com Wall Street de lado após o tombo de ~3% de quinta. Segue na zona de estresse.",
+   "selo": "−11% hoje",
+   "agora": "VIX a 23,32 (−11,1%) por volta das 14h de Brasília, de 26,23 na quinta, com Wall Street em recuperação (S&P +0,28%, Nasdaq +1,1%). Segue acima de 20, na zona de estresse.",
    "o_que_e": "O índice de volatilidade implícita do S&P 500, conhecido como o índice do medo.",
    "como_ler": "Abaixo de 15 indica calma, entre 15 e 20 é normal, e acima de 20 o mercado está estressado. Picos costumam vir com fuga de emergentes."
   },
@@ -280,10 +280,10 @@
    "id": "brent",
    "grupo": "Global",
    "nome": "Petróleo Brent",
-   "valor": "US$ 84,85",
+   "valor": "US$ 84,77",
    "estado": "neutro",
-   "selo": "−5,9% hoje",
-   "agora": "Brent a ~US$ 84,85 (−5,9%) e WTI a ~US$ 76 (−7%) perto do meio-dia, após a Câmara dos EUA aprovar resolução para encerrar o envolvimento militar no conflito com o Irã; a AIE prevê excedente de 2,5 mi bpd em 2027. Pesa sobre PETR4 e PRIO3.",
+   "selo": "−6,0% hoje",
+   "agora": "Brent de fevereiro fechou a US$ 84,77 (−6,0%, de US$ 90,18) e WTI a US$ 77,20, após a Câmara dos EUA aprovar resolução sobre o conflito com o Irã; a AIE prevê excedente de 2,5 mi bpd em 2027. Pesou sobre PRIO3 (−6,5%) e PETR4 (−3,9%).",
    "o_que_e": "A referência internacional de preço do petróleo.",
    "como_ler": "Brent alto favorece PETR4, PRIO3 e BRAV3, mas pressiona a inflação e os custos de aéreas e logística."
   },
@@ -316,44 +316,52 @@
   ]
  },
  "setores": {
-  "periodo": "10/12/2026 (fechamento)",
+  "periodo": "11/12/2026 (fechamento)",
   "altas": [
    {
-    "ticker": "MBRF3",
-    "var": 4.58
+    "ticker": "YDUQ3",
+    "var": 5.45
+   },
+   {
+    "ticker": "CURY3",
+    "var": 2.97
+   },
+   {
+    "ticker": "AXIA3",
+    "var": 2.37
+   },
+   {
+    "ticker": "AZZA3",
+    "var": 2.2
    },
    {
     "ticker": "TEND3",
-    "var": 1.6
-   },
-   {
-    "ticker": "PETR4",
-    "var": 1.12
+    "var": 2.13
    }
   ],
   "baixas": [
    {
-    "ticker": "CSNA3",
-    "var": -7.91
+    "ticker": "HAPV3",
+    "var": -10.09
    },
    {
-    "ticker": "CSAN3",
-    "var": -7.87
+    "ticker": "PRIO3",
+    "var": -6.5
+   },
+   {
+    "ticker": "PETR3",
+    "var": -4.31
+   },
+   {
+    "ticker": "PETR4",
+    "var": -3.91
    },
    {
     "ticker": "BRAV3",
-    "var": -7.04
-   },
-   {
-    "ticker": "HAPV3",
-    "var": -6.7
-   },
-   {
-    "ticker": "CEAB3",
-    "var": -6.64
+    "var": -2.86
    }
   ],
-  "leitura": "Fechamento (BPMoney): Cosan caiu com o risco de aumento de impostos, Hapvida com resultado fraco e C&A com a pressão dos juros sobre margens; Marfrig e Petrobras (Brent em alta) foram exceções num dia em que 69 das 76 ações do índice caíram (SpaceMoney)."
+  "leitura": "Fechamento (SpaceMoney): petroleiras lideraram as quedas com o tombo de 6% do Brent, e a Hapvida caiu 10%; educação, construção e energia elétrica subiram com o alívio nos juros. 43 ações subiram e 31 caíram."
  },
  "agenda": [
   {
@@ -585,43 +593,49 @@
    "ibov": 165566.43,
    "dolar": 5.782,
    "btc": 47265
+  },
+  {
+   "data": "2026-12-11",
+   "ibov": 165174.38,
+   "dolar": 5.75,
+   "btc": 45917
   }
  ],
  "fontes": [
   {
-   "nome": "Times Brasil — Ibovespa sobe após queda de 1,51% na véspera (11/12, 11h)",
-   "url": "https://timesbrasil.com.br/investimentos/bolsa/ibovespa-ensaia-recuperacao-apos-queda-de-151-na-vespera-prio-cai-mais-de-3/"
+   "nome": "BPMoney — Ibovespa fecha em queda com inflação e ajuste fiscal no radar (11/12)",
+   "url": "https://bpmoney.com.br/mercado/ibovespa-fecha-em-queda-com-inflacao-e-ajuste-fiscal-no-radar/"
   },
   {
-   "nome": "BPMoney — Ibovespa sobe com IPCA e avanço do ajuste fiscal; dólar cai a R$ 5,72 (11/12)",
-   "url": "https://bpmoney.com.br/noticias/ibovespa-sobe-com-ipca-e-avanco-do-ajuste-fiscal-dolar-cai-a-r-572/"
+   "nome": "SpaceMoney — Ibovespa hoje: fechamento de 11/12/2026",
+   "url": "https://spacemoney.com.br/investimentos/acoes/ibovespa-hoje-fechamento-11-12-2026"
   },
   {
-   "nome": "InfoMoney — Ibovespa Hoje Ao Vivo (11/12)",
-   "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-11122026/"
+   "nome": "Terra — Taxas dos DIs caem sob influência do exterior em dia de IPCA e IBC-Br (11/12)",
+   "url": "https://www.terra.com.br/economia/taxas-dos-dis-caem-sob-influencia-do-exterior-em-dia-de-ipca-e-ibc-br,fd2437f778f09bf10d5e202f95508f8c7mlz5qn5.html"
   },
   {
-   "nome": "CNN Brasil — Juros têm viés de baixa após IPCA (11/12)",
-   "url": "https://www.cnnbrasil.com.br/economia/money/mercado/taxas-de-juros-tem-vies-de-baixa-apos-ipca-em-meio-as-quedas-de-dolar-e-petroleo/"
+   "nome": "Yahoo Finance/AP — How major US stock indexes fared Friday 12/11/2026",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212529439.html"
   },
   {
-   "nome": "Trademap — Ibovespa abre em alta (11/12)",
-   "url": "https://trademap.com.br/noticias/news-8702969"
+   "nome": "StockTitan — Stock Market Today Live (11/12): petróleo despenca",
+   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-11-2026"
   },
   {
-   "nome": "Stock Market Today: Dow and S&P 500 flat after Thursday's rout as oil plunges (11/12)",
-   "url": "https://aroundprague.cz/en/news/us/stock-market-today-dow-and-s-p-500-flat-nasdaq-edges-up-after-thursday-s-rout"
+   "nome": "Ad-hoc News — VIX falls 11.09% to 23.32 (11/12)",
+   "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/vix-falls-11-09-prozent-to-23-32-as-u-s-stocks-rebound-friday/70666432"
   },
   {
-   "nome": "The Company Chronicle — Crypto prices today (11/12)",
-   "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-11-2026"
+   "nome": "FinScans — Bitcoin slips to $45,917 (11/12)",
+   "url": "https://finscans.com/news/2026/12/11/bitcoin-slips-to-45917-as-price-pulls-back-from-47130"
   },
   {
    "nome": "Bitcoin.com — Binance fixes vulnerability exposing private trading data (10/12)",
    "url": "https://news.bitcoin.com/security/binance-fixes-vulnerability-exposing-private-trading-data-weeks-after-6-3b-hack/"
   }
  ],
- "notas": "Parcial de sexta, 11/12: Ibovespa, dólar e ações por volta das 11h (Times Brasil; BPMoney); DIs às 9h14 (InfoMoney, CNN Brasil); NY, VIX, Brent, ouro, Treasury, BTC e ETH por volta do meio-dia de Brasília (resumo de mercado, Coinbase). Setores ainda do fechamento de 10/12. Informação para estudo, não recomendação de investimento.",
+ "notas": "Fechamento de sexta, 11/12: Ibovespa, dólar e ações no fechamento (BPMoney, SpaceMoney); DIs no fechamento para jan/28 e jan/35 (Terra/Estadão), jan/31 da manhã; NY e Brent no fechamento (AP, StockTitan); VIX às 14h e Treasury às 16h33 de Brasília; ouro, BTC e ETH mantidos da parcial (BTC US$ 45.917 às 14h25). Informação para estudo, não recomendação de investimento.",
  "juros_liquidez": {
   "brasil": {
    "selic": "13,75%",
@@ -671,7 +685,7 @@
      }
     ]
    },
-   "leitura": "O Copom manteve a Selic em 13,75% sem indicar próximos passos. Nesta sexta, o IPCA de novembro veio em linha (0,36%; 4,82% em 12 meses) e os DIs recuam com o dólar e o petróleo, enquanto a Câmara vota o 2º turno da PEC do ajuste fiscal. Focus de 07/12: 13% no fim de 2027."
+   "leitura": "O Copom manteve a Selic em 13,75% sem indicar próximos passos. Nesta sexta, o IPCA de novembro veio em linha (0,36%; 4,82% em 12 meses) e os DIs fecharam em baixa (jan/35 a 14,355%), com o dólar e o petróleo em queda; na PEC do ajuste, a economia prevista para 2027 caiu para R$ 92 bi. Focus de 07/12: 13% no fim de 2027."
   },
   "eua": {
    "fed": "4,00–4,25%",
@@ -707,7 +721,7 @@
      }
     ]
    },
-   "leitura": "O Fed subiu os juros em 0,25 p.p., para 4,00–4,25%, e indica mais duas altas em 2027. Nesta sexta, o 10 anos recua para perto de 4,88% (de ~4,93%) e Wall Street fica de lado após o tombo de ~3% de quinta; o Senado vota projeto para evitar a paralisação do governo."
+   "leitura": "O Fed subiu os juros em 0,25 p.p., para 4,00–4,25%, e indica mais duas altas em 2027. Nesta sexta, o 10 anos recuou para ~4,88% e o S&P 500 subiu 0,28% (Nasdaq +1,1%), mas fechou a semana em −3,2%; o financiamento do governo dos EUA vence à meia-noite."
   },
   "credito_eua": {
    "hy_oas": 3.14,
