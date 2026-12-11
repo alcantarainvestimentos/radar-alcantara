@@ -836,6 +836,15 @@
  "noticias_radar": [
   {
    "cat": "acoes",
+   "title": "Ibovespa despenca 1,51%, a 165,5 mil pontos, e dólar dispara a R$ 5,78; Senado aprova ajuste fiscal com menos economia",
+   "link": "https://timesbrasil.com.br/investimentos/bolsa/bolsa-despenca-151-e-dolar-dispara-a-r-578-senado-aprova-ajuste-fiscal-com-menos-economia/",
+   "src": "Times Brasil (CNBC)",
+   "t": "2026-12-10T17:30:00-03:00",
+   "score": 5,
+   "viral": true
+  },
+  {
+   "cat": "acoes",
    "title": "Wall Street derrete: S&P 500, Dow e Nasdaq caem cerca de 2,6% após Fed subir juros e Warsh dizer que não olha para a bolsa; dólar global no maior nível desde 2025",
    "link": "https://www.coindesk.com/business/2026/12/10/live-updates-bitcoin-slips-under-usd48-000-as-traders-brace-for-cpi-after-fed-hike",
    "src": "CoinDesk",
@@ -956,8 +965,7 @@
    "link": "https://www.foxbusiness.com/economy/federal-reserve-interest-rate-decision-december-9-2026",
    "src": "Fox Business",
    "t": "2026-12-09T14:00:00-05:00",
-   "score": 5,
-   "viral": true
+   "score": 5
   },
   {
    "cat": "acoes",
@@ -1006,22 +1014,6 @@
    "src": "Cointelegraph",
    "t": "2026-12-08T06:00:00+00:00",
    "score": 4
-  },
-  {
-   "cat": "acoes",
-   "title": "Ibovespa vira e fecha em queda de 0,83%, a 168,8 mil pontos, após pacote fiscal; BTG cai 3% e Itaú 2,5% com alta da CSLL",
-   "link": "https://infomoney.com.br/mercados/ibovespa-07122026-mercado-atento-medidas-novo-pacote-fiscal",
-   "src": "InfoMoney",
-   "t": "2026-12-07T18:23:00-03:00",
-   "score": 4
-  },
-  {
-   "cat": "cripto",
-   "title": "Bitcoin volta a US$ 47,6 mil, mas mercado vê 95% de chance de o Fed SUBIR os juros na quarta; índice de medo está em 3 de 100",
-   "link": "https://cointelegraph.com/news/bitcoin-regains-ground-investors-weigh-quantum-risks-fed-decision",
-   "src": "Cointelegraph",
-   "t": "2026-12-07T21:21:00+00:00",
-   "score": 5
   }
  ],
  "incidentes": [
