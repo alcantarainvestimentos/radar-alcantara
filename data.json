@@ -864,6 +864,15 @@
   },
   {
    "cat": "acoes",
+   "title": "Hackers teriam desviado R$ 140 mi da Caixa via Pix de uma conta interna; banco diz que clientes não perderam e cerca de 90% foi recuperado",
+   "link": "https://timesbrasil.com.br/brasil/hackers-invadem-sistemas-da-caixa-e-transferem-r-140-milhoes-por-meio-de-pix/",
+   "src": "Times Brasil (via UOL)",
+   "t": "2026-12-11T18:53:00-03:00",
+   "score": 5,
+   "viral": true
+  },
+  {
+   "cat": "acoes",
    "title": "Broadcom dispara quase 9% e Nasdaq repica na sexta, mas Dow volta a cair e Wall Street fecha semana de pânico no vermelho",
    "link": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-nearly-9-as-nasdaq-bounces-but-dow-slips/",
    "src": "Motley Fool",
@@ -960,8 +969,7 @@
    "link": "https://www.aljazeera.com/economy/2026/12/11/asias-stock-markets-plunge-as-ai-interest-rate-fears-rattle-investors",
    "src": "Al Jazeera",
    "t": "2026-12-11T06:00:00+00:00",
-   "score": 5,
-   "viral": true
+   "score": 5
   },
   {
    "cat": "acoes",
@@ -1089,22 +1097,6 @@
    "link": "https://www.foxbusiness.com/economy/federal-reserve-interest-rate-decision-december-9-2026",
    "src": "Fox Business",
    "t": "2026-12-09T14:00:00-05:00",
-   "score": 5
-  },
-  {
-   "cat": "acoes",
-   "title": "Superquarta: Fed deve SUBIR os juros nos EUA e Copom manter a Selic em 13,75%; juros futuros e dólar recuam à espera",
-   "link": "https://www.cnnbrasil.com.br/economia/money/mercado/juros-futuros-9-dezembro-2026/",
-   "src": "CNN Brasil",
-   "t": "2026-12-09T10:00:00-03:00",
-   "score": 4
-  },
-  {
-   "cat": "cripto",
-   "title": "Bitcoin dispara quase 5% e mira US$ 48 mil após Google dizer que quebrar sua criptografia exigiria 13 computadores quânticos em série",
-   "link": "https://exame.com/future-of-money/bitcoin-hoje-09-12-2026/",
-   "src": "Exame",
-   "t": "2026-12-09T09:00:00-03:00",
    "score": 5
   }
  ],
