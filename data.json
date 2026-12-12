@@ -855,6 +855,14 @@
  },
  "noticias_radar": [
   {
+   "cat": "cripto",
+   "title": "Bitcoin reage a US$ 47,7 mil e pode quebrar sequência de 9 semanas de queda: precisa fechar domingo acima de US$ 46.492; ETFs já sangram US$ 800 mi em dezembro",
+   "link": "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide",
+   "src": "CoinDesk",
+   "t": "2026-12-12T08:38:00-05:00",
+   "score": 4
+  },
+  {
    "cat": "acoes",
    "title": "Ibovespa perde 3% na semana e já devolve mais de 13 mil pontos em dezembro; Petrobras despenca 4% com o petróleo e dólar fecha a R$ 5,75",
    "link": "https://suno.com.br/noticias/ibovespa-hoje-11-dezembro-queda-semanal-petrobras",
@@ -973,6 +981,14 @@
   },
   {
    "cat": "acoes",
+   "title": "Semana de fogo: BCE, Banco da Inglaterra e Japão devem SUBIR juros; iene a 161 por dólar, perto do nível de intervenção, e governo Trump explica chips da Nvidia à China",
+   "link": "https://www.investing.com/news/economy-news/take-five-2026s-last-act-5081251",
+   "src": "Reuters (via Investing.com)",
+   "t": "2026-12-11T02:59:00+00:00",
+   "score": 3
+  },
+  {
+   "cat": "acoes",
    "title": "Ibovespa despenca 1,51%, a 165,5 mil pontos, e dólar dispara a R$ 5,78; Senado aprova ajuste fiscal com menos economia",
    "link": "https://timesbrasil.com.br/investimentos/bolsa/bolsa-despenca-151-e-dolar-dispara-a-r-578-senado-aprova-ajuste-fiscal-com-menos-economia/",
    "src": "Times Brasil (CNBC)",
@@ -1065,38 +1081,6 @@
    "link": "https://www.investing.com/news/stock-market-news/nvidia-files-delayed-10q-ceo-jensen-huangs-base-salary-reduced-to-1-5077580",
    "src": "Investing.com",
    "t": "2026-12-09T14:20:00-08:00",
-   "score": 5
-  },
-  {
-   "cat": "acoes",
-   "title": "Ibovespa tem a 1ª alta de dezembro e fecha a 168,1 mil após o Fed; dólar cai 0,7% e fecha a R$ 5,68",
-   "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-09122026/",
-   "src": "InfoMoney",
-   "t": "2026-12-09T17:20:00-03:00",
-   "score": 3
-  },
-  {
-   "cat": "cripto",
-   "title": "Bitcoin perde os US$ 50 mil logo após o Fed subir os juros e sinalizar novas altas",
-   "link": "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike",
-   "src": "CoinDesk",
-   "t": "2026-12-09T14:30:00-05:00",
-   "score": 5
-  },
-  {
-   "cat": "acoes",
-   "title": "Superquarta: Ibovespa vira para queda com a alta de juros do Fed; dólar, que caiu a R$ 5,69, reage antes do Copom",
-   "link": "https://infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-09122026",
-   "src": "InfoMoney",
-   "t": "2026-12-09T16:10:00-03:00",
-   "score": 4
-  },
-  {
-   "cat": "acoes",
-   "title": "Fed SOBE os juros dos EUA em 0,25 ponto, para 4%–4,25%, e projeta mais altas em 2027; Wall Street vira para queda",
-   "link": "https://www.foxbusiness.com/economy/federal-reserve-interest-rate-decision-december-9-2026",
-   "src": "Fox Business",
-   "t": "2026-12-09T14:00:00-05:00",
    "score": 5
   }
  ],
