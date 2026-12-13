@@ -856,6 +856,14 @@
  "noticias_radar": [
   {
    "cat": "cripto",
+   "title": "Bitcoins raros de colecionador ligados a transferências de US$ 30 milhões movimentam a rede em meio ao debate sobre risco quântico",
+   "link": "https://www.coindesk.com/tech/2026/12/13/rare-bitcoin-collectibles-linked-to-usd30-million-in-transfers-amid-quantum-debate",
+   "src": "CoinDesk",
+   "t": "2026-12-13T09:00:00-05:00",
+   "score": 3
+  },
+  {
+   "cat": "cripto",
    "title": "Hack na Hylo (Solana) apaga US$ 9,9 mi em depósitos; hacker leva US$ 5,2 mi e protocolo oferece 10% de recompensa para devolver o resto",
    "link": "https://www.coindesk.com/business/2026/12/12/defi-protocol-collected-usd2-68-million-in-fees-as-a-hack-wiped-out-usd9-9-million-in-its-deposits",
    "src": "CoinDesk",
@@ -1002,22 +1010,6 @@
    "src": "Times Brasil (CNBC)",
    "t": "2026-12-10T17:30:00-03:00",
    "score": 5
-  },
-  {
-   "cat": "acoes",
-   "title": "Wall Street derrete: S&P 500, Dow e Nasdaq caem cerca de 2,6% após Fed subir juros e Warsh dizer que não olha para a bolsa; dólar global no maior nível desde 2025",
-   "link": "https://www.coindesk.com/business/2026/12/10/live-updates-bitcoin-slips-under-usd48-000-as-traders-brace-for-cpi-after-fed-hike",
-   "src": "CoinDesk",
-   "t": "2026-12-10T14:41:00-05:00",
-   "score": 5
-  },
-  {
-   "cat": "acoes",
-   "title": "Trump ataca o Fed no Truth Social e diz que a alta dos juros \"derrubou\" a bolsa; presidente segue pedindo corte gigante",
-   "link": "https://www.cnbc.com/2026/12/10/trump-warsh-fed-board-interest-rates.html",
-   "src": "CNBC",
-   "t": "2026-12-10T14:30:00-05:00",
-   "score": 4
   }
  ],
  "incidentes": [
