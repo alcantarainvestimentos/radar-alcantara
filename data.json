@@ -855,11 +855,27 @@
  },
  "noticias_radar": [
   {
+   "cat": "acoes",
+   "title": "Bancos dos EUA entram em mercado de baixa após tombo de 6,2% na semana; Oracle já perde 72% do topo. Ásia e futuros tentam reagir nesta segunda",
+   "link": "https://www.fxstreet.com/news/equities-hawkish-fed-and-ai-fears-drove-broad-selloff-deutsche-bank-202612140742",
+   "src": "FXStreet (Deutsche Bank)",
+   "t": "2026-12-14T07:42:00+00:00",
+   "score": 3
+  },
+  {
    "cat": "cripto",
    "title": "Bitcoin fecha a semana em alta de 2,5%, a US$ 47,6 mil, e quebra sequência de 9 semanas de queda (-46%); analista avisa que fundo não está confirmado",
    "link": "https://www.spacemoney.com.br/investimentos/bitcoin-hoje/bitcoin-fecha-semana-alta-apos-nove-quedas",
    "src": "SpaceMoney",
    "t": "2026-12-13T21:56:00-03:00",
+   "score": 3
+  },
+  {
+   "cat": "cripto",
+   "title": "Falha na Ledger já esvaziou 521 carteiras Taproot (cerca de 8 BTC) e até 1.646 BTC seguem em risco, segundo a Bitquery",
+   "link": "https://bitquery.io/investigations/ledger-taproot-bitcoin-theft",
+   "src": "Bitquery",
+   "t": "2026-12-13T16:00:00+00:00",
    "score": 3
   },
   {
@@ -968,47 +984,6 @@
    "src": "Reuters",
    "t": "2026-12-11T05:46:00-05:00",
    "score": 2
-  },
-  {
-   "cat": "acoes",
-   "title": "Depois de Ibovespa cair 1,5% e dólar ir a R$ 5,78, mercado encara hoje IPCA de novembro, prévia do PIB e discursos do Fed",
-   "link": "https://exame.com/invest/mercados/ibovespa-hoje-11-12-2026/",
-   "src": "Exame",
-   "t": "2026-12-11T07:00:00-03:00",
-   "score": 3
-  },
-  {
-   "cat": "cripto",
-   "title": "Bitcoin despenca quase 5% e cai a US$ 46,7 mil com medo da IA derrubando ações de tecnologia na Ásia",
-   "link": "https://www.coindesk.com/markets/2026/12/11/bitcoin-drops-nearly-5-to-usd46-700-as-ai-fears-hammer-asian-tech-stocks",
-   "src": "CoinDesk",
-   "t": "2026-12-11T03:00:00-05:00",
-   "score": 5,
-   "viral": true
-  },
-  {
-   "cat": "cripto",
-   "title": "Trump diz que o Fed está \"matando o mercado\" e bitcoin escorrega para a casa dos US$ 46 mil",
-   "link": "https://news.bitcoin.com/market-updates/bitcoin-price-46k-trump-fed-killing-the-market-dow-1587",
-   "src": "Bitcoin.com",
-   "t": "2026-12-11T02:30:00-05:00",
-   "score": 3
-  },
-  {
-   "cat": "acoes",
-   "title": "Bolsas da Ásia desabam com medo do financiamento da IA e dos juros: Kospi e Taiex caem mais de 5%; SK Hynix e Kioxia afundam",
-   "link": "https://www.aljazeera.com/economy/2026/12/11/asias-stock-markets-plunge-as-ai-interest-rate-fears-rattle-investors",
-   "src": "Al Jazeera",
-   "t": "2026-12-11T06:00:00+00:00",
-   "score": 5
-  },
-  {
-   "cat": "acoes",
-   "title": "Semana de fogo: BCE, Banco da Inglaterra e Japão devem SUBIR juros; iene a 161 por dólar, perto do nível de intervenção, e governo Trump explica chips da Nvidia à China",
-   "link": "https://www.investing.com/news/economy-news/take-five-2026s-last-act-5081251",
-   "src": "Reuters (via Investing.com)",
-   "t": "2026-12-11T02:59:00+00:00",
-   "score": 3
   }
  ],
  "incidentes": [
