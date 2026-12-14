@@ -855,6 +855,14 @@
  },
  "noticias_radar": [
   {
+   "cat": "cripto",
+   "title": "Bitcoin volta a cair 3% e perde os US$ 47 mil logo após quebrar 9 semanas de queda; dezembro já acumula tombo de mais de 20%, o pior desde 2013",
+   "link": "https://bpmoney.com.br/mercado/cripto/bitcoin-hoje-btc-cai-abaixo-us-47-mil-primeira-alta-semanal/",
+   "src": "BPMoney",
+   "t": "2026-12-14T09:35:00-03:00",
+   "score": 3
+  },
+  {
    "cat": "acoes",
    "title": "Bancos dos EUA entram em mercado de baixa após tombo de 6,2% na semana; Oracle já perde 72% do topo. Ásia e futuros tentam reagir nesta segunda",
    "link": "https://www.fxstreet.com/news/equities-hawkish-fed-and-ai-fears-drove-broad-selloff-deutsche-bank-202612140742",
@@ -876,7 +884,8 @@
    "link": "https://bitquery.io/investigations/ledger-taproot-bitcoin-theft",
    "src": "Bitquery",
    "t": "2026-12-13T16:00:00+00:00",
-   "score": 3
+   "score": 3,
+   "viral": true
   },
   {
    "cat": "cripto",
@@ -892,7 +901,8 @@
    "link": "https://www.coindesk.com/business/2026/12/12/defi-protocol-collected-usd2-68-million-in-fees-as-a-hack-wiped-out-usd9-9-million-in-its-deposits",
    "src": "CoinDesk",
    "t": "2026-12-12T12:16:00-05:00",
-   "score": 4
+   "score": 4,
+   "viral": true
   },
   {
    "cat": "cripto",
@@ -908,7 +918,8 @@
    "link": "https://suno.com.br/noticias/ibovespa-hoje-11-dezembro-queda-semanal-petrobras",
    "src": "Suno",
    "t": "2026-12-11T18:59:00-03:00",
-   "score": 4
+   "score": 4,
+   "viral": true
   },
   {
    "cat": "acoes",
@@ -926,64 +937,6 @@
    "src": "Motley Fool",
    "t": "2026-12-11T16:30:00-05:00",
    "score": 3
-  },
-  {
-   "cat": "cripto",
-   "title": "Alerta da Ledger: quem usa o app Bitcoin anterior à versão 2.6.0 com endereços Taproot (bc1p) pode ter fundos roubados",
-   "link": "https://exame.com/future-of-money/bitcoin-hoje-11-12-2026/",
-   "src": "Exame",
-   "t": "2026-12-11T11:34:00-03:00",
-   "score": 5,
-   "viral": true
-  },
-  {
-   "cat": "cripto",
-   "title": "Índice de medo das criptos afunda a 4 de 100, pânico extremo; ETFs de bitcoin voltam a ter saída de US$ 40,8 mi",
-   "link": "https://exame.com/future-of-money/bitcoin-hoje-11-12-2026/#medo",
-   "src": "Exame",
-   "t": "2026-12-11T11:30:00-03:00",
-   "score": 4
-  },
-  {
-   "cat": "acoes",
-   "title": "Câmara aprova taxar big techs e subir imposto de bancos (R$ 18 bi em 2027); Petrobras cai 4% com petróleo desabando quase 6%",
-   "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-11122026/",
-   "src": "InfoMoney",
-   "t": "2026-12-11T09:41:00-03:00",
-   "score": 5,
-   "viral": true
-  },
-  {
-   "cat": "acoes",
-   "title": "Petróleo despenca 5% e Brent cai a US$ 85 após dia de pânico em Wall Street: Dow perdeu 1.586 pontos e 95% do S&P 500 caiu",
-   "link": "https://www.bnnbloomberg.ca/markets/2026/12/11/world-shares-sink-after-inflation-report-sends-us-stocks-tumbling-while-brent-crude-falls-5/",
-   "src": "AP",
-   "t": "2026-12-11T07:26:00-05:00",
-   "score": 4
-  },
-  {
-   "cat": "acoes",
-   "title": "Inflação de novembro sobe 0,36%, puxada pela alta dos alimentos, e reforça Selic travada em 13,75%",
-   "link": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/economia/audio/2026-12/ipca-inflacao-de-novembro-fica-em-036-puxada-por-alta-de-alimentos",
-   "src": "Agência Brasil",
-   "t": "2026-12-11T09:00:00-03:00",
-   "score": 3
-  },
-  {
-   "cat": "cripto",
-   "title": "Bitcoin à beira de recorde negativo: 9 semanas seguidas de queda (-46%); fechar domingo abaixo de US$ 46.492 quebra a pior sequência da história, de 2022",
-   "link": "https://www.coindesk.com/markets/2026/12/11/bitcoin-nears-record-losing-streak-as-quantum-computing-ai-selloff-weigh-on-crypto",
-   "src": "CoinDesk",
-   "t": "2026-12-11T06:02:00-05:00",
-   "score": 5
-  },
-  {
-   "cat": "acoes",
-   "title": "Depois do tombo de 2,6%, futuros de Wall Street tentam reagir com recuperação parcial das ações de IA",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-inch-lower-104628627.html",
-   "src": "Reuters",
-   "t": "2026-12-11T05:46:00-05:00",
-   "score": 2
   }
  ],
  "incidentes": [
