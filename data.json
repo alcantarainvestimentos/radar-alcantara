@@ -1,30 +1,30 @@
 {
-  "atualizado_em": "2026-12-14T12:45:00-03:00",
-  "referencia": "Pregão de segunda, 14/12/2026 (parcial às 12h45)",
+  "atualizado_em": "2026-12-14T18:37:00-03:00",
+  "referencia": "Fechamento de segunda, 14/12/2026",
   "postura": {
     "estado": "RISK-OFF",
-    "positivos": 2,
+    "positivos": 1,
     "total": 6,
     "desde": "2026-12-04",
-    "conviccao": "MÉDIA",
-    "resumo": "Postura RISK-OFF, com 2 de 6 sinais positivos e convicção MÉDIA (RISK-OFF desde 04/12). No meio do pregão desta segunda, o Ibovespa cai 0,67%, a 164.075 pts, com Vale pressionando e o Focus elevando o IPCA de 2026 a 5,20%; o dólar sobe 0,42%, a R$ 5,77, e os DIs têm viés de alta (jan/31 a 14,11%). Em Nova York, o S&P 500 sobe 0,63% e o Nasdaq 1%, puxados por IA e Oracle, e o VIX recua a 22,5, ainda acima de 20; o BTC cai 2,1%, a US$ 46,8 mil."
+    "conviccao": "ALTA",
+    "resumo": "Postura RISK-OFF, com 1 de 6 sinais positivos e convicção ALTA (RISK-OFF desde 04/12). O Ibovespa caiu 0,87% nesta segunda, a 163.743 pts (3ª queda seguida), com Vale (−4,2%) pressionada pelo minério e o Focus elevando o IPCA de 2026 a 5,20%; o dólar subiu 0,47%, a R$ 5,77. Em Nova York, o S&P 500 virou e caiu 1,2%, o Nasdaq 1,2% e o Dow 1%; o VIX segue acima de 20 e o BTC cai 2,8%, a US$ 46,6 mil."
   },
   "sinais": [
     {
       "nome": "Ibovespa 5 pregões",
-      "valor": "−2,84%",
+      "valor": "−3,03%",
       "estado": "neg",
       "regra": "Positivo se o índice subiu nos últimos 5 pregões"
     },
     {
       "nome": "Ibovespa 1 mês",
-      "valor": "−4,75%",
+      "valor": "−4,94%",
       "estado": "neg",
       "regra": "Positivo se o índice está acima de 1 mês atrás"
     },
     {
       "nome": "Dólar 5 pregões",
-      "valor": "+1,47%",
+      "valor": "+1,42%",
       "estado": "neg",
       "regra": "Positivo se o dólar caiu na semana (real mais forte)"
     },
@@ -36,14 +36,14 @@
     },
     {
       "nome": "VIX",
-      "valor": "22,5",
+      "valor": "23,0",
       "estado": "neg",
       "regra": "Positivo se o VIX está abaixo de 20"
     },
     {
       "nome": "S&P 500 no dia",
-      "valor": "+0,63%",
-      "estado": "pos",
+      "valor": "−1,15%",
+      "estado": "neg",
       "regra": "Positivo se o S&P 500 subiu no último pregão"
     }
   ],
@@ -52,21 +52,21 @@
       "codigo": "WIN",
       "nome": "Ibovespa",
       "vies": "baixa",
-      "nivel": "164.075 pts",
-      "dia": -0.67,
-      "semana": -2.84,
-      "mes": -4.75,
-      "nota": "Parcial: 164.075 pts (−0,67%) por volta das 11h30 (BPMoney), após mínima perto de 164.003 pts; Vale pesa na esteira do minério. Focus elevou o IPCA de 2026 a 5,20% e o mercado acompanha a cúpula do G20 em Miami (encontro Trump–Xi). Sexta fechou a 165.174 pts. Semana = vs 07/12 (168.867); mês = vs 13/11 (172.257)."
+      "nivel": "163.743 pts",
+      "dia": -0.87,
+      "semana": -3.03,
+      "mes": -4.94,
+      "nota": "Fechamento: 163.743 pts (−0,87%), 3ª queda seguida, com máxima de 165.145 e mínima de 163.294 (SpaceMoney). Vale (−4,22%), Bradespar (−4,38%) e CSN (−4,95%) caíram com o minério; Hapvida liderou as baixas (−8,91%). Semana = vs 07/12 (168.867); mês = vs 13/11 (172.257)."
     },
     {
       "codigo": "WDO",
       "nome": "Dólar comercial",
       "vies": "alta",
       "nivel": "R$ 5,77",
-      "dia": 0.42,
-      "semana": 1.47,
-      "mes": 2.11,
-      "nota": "Parcial: R$ 5,7744 (+0,42%) por volta das 11h30 (BPMoney), com máxima de R$ 5,7803 às 9h39 (Money Times); DXY em alta antes das decisões do BCE e do BoJ e Focus pior. Sexta fechou a R$ 5,750. Semana = vs 07/12 (R$ 5,691); mês = vs 13/11 (R$ 5,655)."
+      "dia": 0.47,
+      "semana": 1.42,
+      "mes": 2.07,
+      "nota": "Fechamento: R$ 5,772 (+0,47%) (SpaceMoney), com máxima de R$ 5,7803 às 9h39 (Money Times); DXY firme antes de BCE e BoJ, Focus pior e G20 no radar. Semana = vs 07/12 (R$ 5,691); mês = vs 13/11 (R$ 5,655)."
     },
     {
       "codigo": "DI F31",
@@ -76,64 +76,64 @@
       "dia": 0.02,
       "semana": -0.19,
       "mes": null,
-      "nota": "Parcial: jan/31 a 14,11% às 9h20 (de 14,088% no ajuste de sexta), jan/28 a 13,72% (de 13,688%) e jan/29 a 13,795% (de 13,75%), com viés de alta acompanhando o dólar após o Focus (Estadão Conteúdo/DGABC). Semana = vs ~14,30% de 04/12."
+      "nota": "Último dado: jan/31 a 14,11% às 9h20 (de 14,088% no ajuste de sexta), jan/28 a 13,72% e jan/29 a 13,795%, com viés de alta acompanhando o dólar após o Focus (Estadão Conteúdo). Taxas de fechamento ainda não publicadas. Semana = vs ~14,30% de 04/12."
     },
     {
       "codigo": "BTC",
       "nome": "Bitcoin",
-      "vies": "neutro",
-      "nivel": "US$ 46.827",
-      "dia": -2.1,
-      "semana": -1.58,
+      "vies": "baixa",
+      "nivel": "US$ 46.622",
+      "dia": -2.8,
+      "semana": -2.01,
       "mes": null,
-      "nota": "US$ 46.827 (−2,1% em 24h) no fim da manhã (Yahoo Finance, via Around Prague); na Binance, US$ 46.911 às 8h37 (Cryptonomist). Medo extremo e saída de US$ 197 mi dos ETFs à vista na sexta. Semana = vs 07/12 (US$ 47.577)."
+      "nota": "US$ 46.622 (−2,8%) no fim da tarde de 14/12 (DMarket Forces); mais cedo, US$ 46.886 às 7h45 (Fortune). Medo extremo; saída de US$ 197 mi dos ETFs à vista na sexta. Semana = vs 07/12 (US$ 47.577)."
     }
   ],
   "fita": [
     {
       "nome": "IBOV",
-      "valor": "164.075",
-      "var": -0.67
+      "valor": "163.743",
+      "var": -0.87
     },
     {
       "nome": "USD/BRL",
       "valor": "5,77",
-      "var": 0.42
+      "var": 0.47
     },
     {
       "nome": "S&P 500",
-      "valor": "7.111",
-      "var": 0.63
+      "valor": "6.985",
+      "var": -1.15
     },
     {
       "nome": "NASDAQ",
-      "valor": "23.831",
-      "var": 1.03
+      "valor": "23.309",
+      "var": -1.18
     },
     {
       "nome": "DOW",
-      "valor": "49.085",
-      "var": 0.19
+      "valor": "48.500",
+      "var": -1.01
     },
     {
       "nome": "VIX",
-      "valor": "22,5",
-      "var": -3.2
-    },
-    {
-      "nome": "BRENT",
-      "valor": "85,50",
-      "var": 0.8
-    },
-    {
-      "nome": "OURO",
-      "valor": "3.704",
+      "valor": "23,0",
       "var": -1.1
     },
     {
+      "nome": "BRENT",
+      "valor": "84,78",
+      "var": 0.01
+    },
+    {
+      "nome": "OURO",
+      "valor": "3.687",
+      "var": -1.5
+    },
+    {
       "nome": "BTC",
-      "valor": "46.827",
-      "var": -2.1
+      "valor": "46.622",
+      "var": -2.8
     },
     {
       "nome": "ETH",
@@ -162,8 +162,8 @@
   "alertas": [
     {
       "nivel": "alerta",
-      "titulo": "Ibovespa cai 0,7% e dólar vai a R$ 5,77 após Focus pior; G20 no radar",
-      "texto": "O Focus de 14/12 elevou o IPCA de 2026 de 5,18% para 5,20% (4ª alta) e cortou o PIB de 2027 para 0,70%. Por volta das 11h30, o Ibovespa marcava 164.075 pts (−0,67%) e o dólar R$ 5,7744 (+0,42%); os DIs têm viés de alta. A cúpula do G20 em Miami (14 e 15/12) traz o encontro Trump–Xi sobre a trégua comercial, que vence no início de janeiro (BPMoney, Metrópoles)."
+      "titulo": "Ibovespa cai 0,9% para 163,7 mil pts; dólar fecha a R$ 5,77 e NY vira para baixo",
+      "texto": "O Ibovespa fechou a 163.743 pts (−0,87%), 3ª queda seguida, com Vale, Bradespar e CSN pressionadas pelo minério; o dólar subiu 0,47%, a R$ 5,772. O Focus de 14/12 elevou o IPCA de 2026 a 5,20% (4ª alta). Em NY, o S&P 500 caiu 1,2% e o Nasdaq 1,2%, com tech em queda antes do balanço da Oracle. A cúpula do G20 em Miami (14 e 15/12) traz o encontro Trump–Xi sobre a trégua comercial (SpaceMoney, AP)."
     },
     {
       "nivel": "alerta",
@@ -172,8 +172,8 @@
     },
     {
       "nivel": "alerta",
-      "titulo": "Binance corrigiu falha que expunha dados de clientes; BTC cai a US$ 46,8 mil",
-      "texto": "A Binance corrigiu em 9/12 uma falha no sistema de notificações que permitia interceptar dados de ordens, posições, depósitos e saques de clientes; a corretora diz que nenhum fundo foi afetado (Bitcoin.com, 10/12). O fundo de emergência e a movimentação de reservas seguem em aberto após o ataque de US$ 6,3 bi. Sem novo incidente relatado até o meio-dia desta segunda; o BTC cai 2,1%, a US$ 46,8 mil."
+      "titulo": "Binance corrigiu falha que expunha dados de clientes; BTC cai a US$ 46,6 mil",
+      "texto": "A Binance corrigiu em 9/12 uma falha no sistema de notificações que permitia interceptar dados de ordens, posições, depósitos e saques de clientes; a corretora diz que nenhum fundo foi afetado (Bitcoin.com, 10/12). O fundo de emergência e a movimentação de reservas seguem em aberto após o ataque de US$ 6,3 bi. Sem novo incidente relatado nesta segunda; o BTC cai 2,8%, a US$ 46,6 mil."
     }
   ],
   "indicadores": [
@@ -205,8 +205,8 @@
       "nome": "DI janeiro/2031",
       "valor": "14,11%",
       "estado": "neg",
-      "selo": "+2 bp hoje",
-      "agora": "Nesta segunda, os DIs têm viés de alta com o dólar após o Focus: jan/31 a 14,11% às 9h20 (de 14,088%), jan/28 a 13,72% e jan/29 a 13,795% (Estadão Conteúdo/DGABC). Na sexta, fecharam em baixa com IPCA em linha e petróleo em queda.",
+      "selo": "+2 bp (9h20)",
+      "agora": "Nesta segunda, os DIs tiveram viés de alta com o dólar após o Focus: jan/31 a 14,11% às 9h20 (de 14,088%), jan/28 a 13,72% e jan/29 a 13,795% (Estadão Conteúdo). Taxas de fechamento do dia ainda não publicadas.",
       "o_que_e": "A taxa de juros que o mercado cobra para emprestar ao governo até 2031. Mede o prêmio de risco de longo prazo.",
       "como_ler": "DI longo subindo encarece o valuation das ações, principalmente de empresas de crescimento e ligadas ao consumo. Queda costuma anteceder alta da bolsa."
     },
@@ -216,8 +216,8 @@
       "nome": "Dólar comercial",
       "valor": "R$ 5,77",
       "estado": "neg",
-      "selo": "+0,42% hoje",
-      "agora": "R$ 5,7744 (+0,42%) por volta das 11h30 (BPMoney), com máxima de R$ 5,7803 às 9h39; DXY em alta antes de BCE e BoJ e Focus pior. Sexta fechou a R$ 5,750. Focus de 14/12: R$ 5,60 no fim de 2026.",
+      "selo": "+0,47% hoje",
+      "agora": "Fechou a R$ 5,772 (+0,47%) nesta segunda (SpaceMoney), com máxima de R$ 5,7803 às 9h39; DXY firme antes de BCE e BoJ, Focus pior e G20 no radar. Focus de 14/12: R$ 5,60 no fim de 2026.",
       "o_que_e": "A cotação do dólar no mercado à vista.",
       "como_ler": "Dólar subindo favorece exportadoras (Suzano, Embraer, petroleiras) e pressiona a inflação e as empresas endividadas em moeda estrangeira."
     },
@@ -258,10 +258,10 @@
       "id": "treasury",
       "grupo": "EUA",
       "nome": "Treasury 10 anos",
-      "valor": "≈4,90%",
+      "valor": "≈4,86%",
       "estado": "neg",
-      "selo": "+0,3% hoje",
-      "agora": "O 10 anos sobe para perto de 4,90% nesta segunda (Yahoo Finance), depois de fechar a sexta em ~4,88%; encostou em 5% na quinta com o CPI e o Fed sinalizando mais altas.",
+      "selo": "−0,5% hoje",
+      "agora": "O 10 anos recuou para perto de 4,86% por volta do meio-dia desta segunda (Yahoo Finance), depois de fechar a sexta em ~4,88%; encostou em 5% na quinta com o CPI e o Fed sinalizando mais altas.",
       "o_que_e": "O rendimento do título de 10 anos do governo americano, referência global de juros.",
       "como_ler": "Acima de 4,5% os juros pesam sobre as ações no mundo todo. Quedas costumam aliviar a bolsa brasileira e o real."
     },
@@ -269,10 +269,10 @@
       "id": "vix",
       "grupo": "Global",
       "nome": "VIX",
-      "valor": "22,5",
+      "valor": "23,0",
       "estado": "neg",
-      "selo": "−3,2% hoje",
-      "agora": "VIX a 22,51 (−3,2%) no fim da manhã desta segunda, com Nasdaq +1% puxado por IA e Oracle antes do balanço. Segue acima de 20, na zona de estresse.",
+      "selo": "−1,1% (meio-dia)",
+      "agora": "VIX a 23,00 (−1,1%) por volta do meio-dia desta segunda (Yahoo Finance); à tarde, o S&P 500 virou e fechou em queda de 1,2%. Segue acima de 20, na zona de estresse.",
       "o_que_e": "O índice de volatilidade implícita do S&P 500, conhecido como o índice do medo.",
       "como_ler": "Abaixo de 15 indica calma, entre 15 e 20 é normal, e acima de 20 o mercado está estressado. Picos costumam vir com fuga de emergentes."
     },
@@ -280,10 +280,10 @@
       "id": "brent",
       "grupo": "Global",
       "nome": "Petróleo Brent",
-      "valor": "US$ 85,50",
+      "valor": "US$ 84,78",
       "estado": "neutro",
-      "selo": "+0,8% hoje",
-      "agora": "Brent a US$ 85,50 (+0,8%) e WTI a US$ 77,70 nesta segunda, após a mínima de quatro meses, com temor de novos ataques houthis à Arábia Saudita; a AIE cortou em mais de um terço a previsão de excedente para 2027 (HDFC Sky). Sexta fechou a US$ 84,77 (−6%).",
+      "selo": "+0,01% hoje",
+      "agora": "Brent (fev.) fechou estável, a US$ 84,78 (+0,01%), e o WTI subiu 0,41%, a US$ 77,55, buscando recuperação após a mínima de quatro meses em meio a novas tensões no Oriente Médio (Jornal do Comércio).",
       "o_que_e": "A referência internacional de preço do petróleo.",
       "como_ler": "Brent alto favorece PETR4, PRIO3 e BRAV3, mas pressiona a inflação e os custos de aéreas e logística."
     },
@@ -291,10 +291,10 @@
       "id": "ouro",
       "grupo": "Global",
       "nome": "Ouro",
-      "valor": "≈US$ 3.704",
+      "valor": "≈US$ 3.687",
       "estado": "neutro",
-      "selo": "−1,1% hoje",
-      "agora": "Ouro futuro a US$ 3.704 (−1,1%) no fim da manhã desta segunda (Yahoo Finance), ainda pressionado pelo Fed sinalizando mais altas em 2027.",
+      "selo": "−1,5% hoje",
+      "agora": "Ouro a US$ 3.687 (−1,5%) por volta do meio-dia desta segunda (Yahoo Finance), ainda pressionado pelo Fed sinalizando mais altas em 2027.",
       "o_que_e": "O preço da onça-troy de ouro.",
       "como_ler": "Ouro subindo sinaliza busca por proteção. Quedas fortes junto com bolsas podem indicar venda forçada para cobrir perdas."
     }
@@ -303,73 +303,67 @@
     "itens": [
       {
         "nome": "BTC",
-        "valor": "US$ 46.827",
-        "var": -2.1,
-        "nota": "US$ 46.827 (−2,1% em 24h) no fim da manhã de 14/12 (Yahoo Finance, via Around Prague); na Binance, US$ 46.911 às 8h37 (Cryptonomist). Medo extremo e saída de US$ 197 mi dos ETFs à vista na sexta; a Strategy comprou mais 500 BTC."
+        "valor": "US$ 46.622",
+        "var": -2.8,
+        "nota": "US$ 46.622 (−2,8%) no fim da tarde de 14/12 (DMarket Forces); às 7h45, US$ 46.886 (Fortune). Medo extremo e saída de US$ 197 mi dos ETFs à vista na sexta; a Strategy comprou mais 500 BTC."
       },
       {
         "nome": "ETH",
         "valor": "US$ 1.456",
         "var": -1.5,
-        "nota": "US$ 1.456 (−1,5% em 24h) pela manhã de 14/12 (Cryptonomist); às 5h03 estava a US$ 1.485 (SpaceMoney). Abaixo das médias de 20, 50 e 200 dias, em tendência de baixa."
+        "nota": "US$ 1.456 (−1,5% em 24h) na manhã de 14/12 (Cryptonomist, Fortune). Abaixo das médias de 20, 50 e 200 dias, em tendência de baixa."
       }
     ]
   },
   "setores": {
-    "periodo": "11/12/2026 (fechamento)",
+    "periodo": "14/12/2026 (fechamento)",
     "altas": [
       {
-        "ticker": "YDUQ3",
-        "var": 5.45
+        "ticker": "MBRF3",
+        "var": 4.14
       },
       {
-        "ticker": "CURY3",
-        "var": 2.97
+        "ticker": "COGN3",
+        "var": 4.12
       },
       {
-        "ticker": "AXIA3",
-        "var": 2.37
+        "ticker": "BEEF3",
+        "var": 3.46
       },
       {
-        "ticker": "AZZA3",
-        "var": 2.2
+        "ticker": "CSMG3",
+        "var": 2.24
       },
       {
-        "ticker": "TEND3",
-        "var": 2.13
+        "ticker": "RENT3",
+        "var": 2.21
       }
     ],
     "baixas": [
       {
         "ticker": "HAPV3",
-        "var": -10.09
+        "var": -8.91
       },
       {
-        "ticker": "PRIO3",
-        "var": -6.5
-      },
-      {
-        "ticker": "PETR3",
-        "var": -4.31
-      },
-      {
-        "ticker": "PETR4",
-        "var": -3.91
+        "ticker": "CSNA3",
+        "var": -4.95
       },
       {
         "ticker": "BRAV3",
-        "var": -2.86
+        "var": -4.62
+      },
+      {
+        "ticker": "BRAP4",
+        "var": -4.38
+      },
+      {
+        "ticker": "VALE3",
+        "var": -4.22
       }
     ],
-    "leitura": "Fechamento (SpaceMoney): petroleiras lideraram as quedas com o tombo de 6% do Brent, e a Hapvida caiu 10%; educação, construção e energia elétrica subiram com o alívio nos juros. 43 ações subiram e 31 caíram."
+    "leitura": "Fechamento (SpaceMoney): mineração liderou as quedas com o minério em baixa na China (Vale, Bradespar, CSN), e a Hapvida voltou a cair forte (−8,9%); frigoríficos (Marfrig, Minerva) e educação subiram. 28 ações subiram e 45 caíram."
   },
   "agenda": [
-    {
-      "data": "2026-12-14",
-      "hora": "15:00",
-      "evento": "Balança comercial semanal (Secex)",
-      "peso": "baixo"
-    },
     {
       "data": "2026-12-15",
       "hora": "08:00",
@@ -611,47 +605,53 @@
       "ibov": 165174.38,
       "dolar": 5.75,
       "btc": 45917
+    },
+    {
+      "data": "2026-12-14",
+      "ibov": 163743.0,
+      "dolar": 5.772,
+      "btc": 46622
     }
   ],
   "fontes": [
     {
-      "nome": "BPMoney — Dólar sobe a R$ 5,77 e Ibovespa cai nesta segunda (14/12)",
-      "url": "https://bpmoney.com.br/economia/dolar-sobe-ibovespa-cai-g20-pacote-fiscal/"
+      "nome": "SpaceMoney — Ibovespa hoje: cai 0,87% aos 163.743 pontos; dólar a R$ 5,77 (14/12)",
+      "url": "https://www.spacemoney.com.br/investimentos/acoes/ibovespa-hoje-fechamento-14-12-2026"
     },
     {
-      "nome": "Money Times — Tempo real 14/12: Ibovespa cai; dólar sobe",
+      "nome": "Money Times — Tempo real 14/12: Ibovespa perde os 164 mil pontos; dólar fecha a R$ 5,77",
       "url": "https://www.moneytimes.com.br/tempo-real-14-12-26-lils-davs/"
     },
     {
-      "nome": "Metrópoles — Ibovespa abre em queda nesta segunda (14/12)",
-      "url": "https://www.metropoles.com/brasil/bolsa-nesta-segunda-14-12-26"
+      "nome": "AP via KRMG — How major US stock indexes fared Monday 12/14/2026",
+      "url": "https://krmg.com/2026/12/14/how-major-us-stock-indexes-fared-monday-12-14-2026/"
     },
     {
-      "nome": "DGABC/Estadão — Taxas de juros têm viés de alta com dólar (14/12)",
-      "url": "https://www.dgabc.com.br/Noticia/4374162/taxas-de-juros-tem-vies-de-alta-com-dolar-apos-queda-anterior"
+      "nome": "Yahoo Finance — Stock market today (14/12)",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html"
     },
     {
-      "nome": "Around Prague — Stock Market Today: Dow edges up, Nasdaq gains 1% as Oracle rallies (14/12)",
-      "url": "https://aroundprague.cz/en/news/us/stock-market-today-dow-edges-up-91-points-nasdaq-gains-1-as-oracle-rallies"
+      "nome": "Estadão Conteúdo — Taxas de juros têm viés de alta com dólar (14/12)",
+      "url": "https://www.tribunadosertao.com.br/geral/2026/12/14/1044023-taxas-de-juros-tem-vies-de-alta-com-dolar-apos-queda-anterior"
     },
     {
-      "nome": "HDFC Sky — Brent rises 0.8% to $85.5 (14/12)",
-      "url": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-14-2026-brent-rises-0-8percent-to-85-5-after-four-month-low-houthi-attacks-stoke-supply-concerns"
+      "nome": "Jornal do Comércio — Petróleo fecha em alta (14/12)",
+      "url": "https://jornaldocomercio.com/economia/2026/12/1274031-petroleo-fecha-em-alta-buscando-recuperacao-em-meio-a-novas-tensoes-no-oriente-medio.html"
     },
     {
-      "nome": "Cryptonomist — Bitcoin price (14/12)",
-      "url": "https://en.cryptonomist.ch/2026/12/14/bitcoin-price-s-rebound-faces-resistance-hourly-december-14-2026/"
+      "nome": "DMarket Forces — Bitcoin price drops to $46.6k (14/12)",
+      "url": "https://dmarketforces.com/bitcoin-price-drops-to-46-6k-as-crypto-sell-pressure-heats-up/"
     },
     {
-      "nome": "SpaceNow ao vivo (14/12)",
-      "url": "https://www.spacemoney.com.br/spacenow/spacenow-ao-vivo-14-12-2026"
+      "nome": "Fortune — Current price of Bitcoin for December 14, 2026",
+      "url": "https://fortune.com/article/price-of-bitcoin-12-14-2026/"
     },
     {
       "nome": "Bitcoin.com — Binance fixes vulnerability exposing private trading data (10/12)",
       "url": "https://news.bitcoin.com/security/binance-fixes-vulnerability-exposing-private-trading-data-weeks-after-6-3b-hack/"
     }
   ],
-  "notas": "Parcial de segunda, 14/12: Ibovespa e dólar por volta das 11h30 (BPMoney); DIs às 9h20 (Estadão Conteúdo/DGABC); NY, VIX, Treasury e ouro no fim da manhã (Yahoo Finance, via Around Prague); Brent pela manhã (HDFC Sky); BTC no fim da manhã e ETH pela manhã. Informação para estudo, não recomendação de investimento.",
+  "notas": "Fechamento de segunda, 14/12: Ibovespa e dólar (SpaceMoney); bolsas de NY (AP); Brent (Jornal do Comércio); BTC no fim da tarde (DMarket Forces). DIs às 9h20 (Estadão Conteúdo), VIX, Treasury e ouro por volta do meio-dia (Yahoo Finance) e ETH pela manhã, por falta de dado de fechamento confiável. Informação para estudo, não recomendação de investimento.",
   "juros_liquidez": {
     "brasil": {
       "selic": "13,75%",
@@ -737,7 +737,7 @@
           }
         ]
       },
-      "leitura": "O Fed subiu os juros em 0,25 p.p., para 4,00–4,25%, e indica mais duas altas em 2027. Nesta segunda, o 10 anos sobe para perto de 4,90% enquanto o S&P 500 avança 0,6% e o Nasdaq 1%, com a recuperação das ações de IA antes do balanço da Oracle."
+      "leitura": "O Fed subiu os juros em 0,25 p.p., para 4,00–4,25%, e indica mais duas altas em 2027. Nesta segunda, o 10 anos recuou para perto de 4,86%, mas as bolsas viraram e o S&P 500 fechou em queda de 1,2%, com tech pressionada antes do balanço da Oracle."
     },
     "credito_eua": {
       "hy_oas": 3.14,
