@@ -162,6 +162,11 @@
   "alertas": [
     {
       "nivel": "alerta",
+      "titulo": "Bitcoin despenca 5,7% e perde os US$ 44 mil; dólar global na máxima desde abril de 2025",
+      "texto": "O bitcoin caiu 5,7% e perdeu os US$ 44 mil, menor nível em mais de dois anos e 4º dia seguido de queda, segundo Bloomberg e DCI. O dólar global está no maior nível desde abril de 2025. Na Ásia, as bolsas da Coreia recuam com o medo dos gastos em IA. Informativo, sem recomendação."
+    },
+    {
+      "nivel": "alerta",
       "titulo": "Ibovespa cai 0,9% para 163,7 mil pts; dólar fecha a R$ 5,77 e NY vira para baixo",
       "texto": "O Ibovespa fechou a 163.743 pts (−0,87%), 3ª queda seguida, com Vale, Bradespar e CSN pressionadas pelo minério; o dólar subiu 0,47%, a R$ 5,772. O Focus de 14/12 elevou o IPCA de 2026 a 5,20% (4ª alta). Em NY, o S&P 500 caiu 1,2% e o Nasdaq 1,2%, com tech em queda antes do balanço da Oracle. A cúpula do G20 em Miami (14 e 15/12) traz o encontro Trump–Xi sobre a trégua comercial (SpaceMoney, AP)."
     },
@@ -169,11 +174,6 @@
       "nivel": "alerta",
       "titulo": "Semana de bancos centrais: ata do Copom (15/12) e BCE (17/12)",
       "texto": "A ata do Copom sai na terça às 8h, após a Selic mantida em 13,75%; o RPM sai na quinta. No exterior, o BCE deve subir os juros em 0,25 p.p. na quinta, e BoE e BoJ também decidem (Reuters, InfoMoney)."
-    },
-    {
-      "nivel": "alerta",
-      "titulo": "Binance corrigiu falha que expunha dados de clientes; BTC cai a US$ 46,6 mil",
-      "texto": "A Binance corrigiu em 9/12 uma falha no sistema de notificações que permitia interceptar dados de ordens, posições, depósitos e saques de clientes; a corretora diz que nenhum fundo foi afetado (Bitcoin.com, 10/12). O fundo de emergência e a movimentação de reservas seguem em aberto após o ataque de US$ 6,3 bi. Sem novo incidente relatado nesta segunda; o BTC cai 2,8%, a US$ 46,6 mil."
     }
   ],
   "indicadores": [
@@ -1005,6 +1005,20 @@
     }
   ],
   "incidentes": [
+    {
+      "id": "btc-44mil-2026-12-15",
+      "tipo": "anomalia",
+      "plataforma": "Bitcoin · Dólar global",
+      "titulo": "Bitcoin despenca 5,7% e perde os US$ 44 mil, menor nível em mais de 2 anos; dólar global vai à máxima desde abril de 2025",
+      "status": "aberto",
+      "t_detectado": "2026-12-15T09:45:00-03:00",
+      "t_atualizado": "2026-12-15T09:45:00-03:00",
+      "fontes": [
+        "https://www.swissinfo.ch/eng/us-futures-climb-after-oracle-beat,-bitcoin-slumps:-markets-wrap/92541958",
+        "https://www.dci.com.br/investimentos/criptomoedas/bitcoin-demonstra-fraqueza-e-preco-cai-pelo-4-dia-consecutivo/134142"
+      ],
+      "nota": "Confirmado (Bloomberg via Swissinfo; DCI: 4º dia seguido de queda). Continuação da queda iniciada em dezembro (US$ 53 mil em 03/12, US$ 41,7 mil em 05/12). Antes: Fed subiu juros e Ásia caiu com medo do financiamento da IA."
+    },
     {
       "id": "asia-ia-btc-2026-12-11",
       "tipo": "breaking",

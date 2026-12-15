@@ -1,0 +1,14 @@
+{
+  "tema": "Bitcoin perde US$ 44 mil",
+  "resumo": "Bitcoin despenca 5,7% e perde os US$ 44 mil, menor nível em mais de 2 anos (4º dia de queda); dólar global na máxima desde abr/2025. Fontes: Bloomberg, DCI.",
+  "legenda": "🚨 Bitcoin despenca 5,7% e perde os US$ 44 mil, menor nível em mais de 2 anos. Dólar global na máxima desde abril de 2025. Responde com A ou B 👇 Acompanhe ao vivo: radaralcantara.com.br\n\nInformativo, não é recomendação. @kaaka_alcantara",
+  "fontes": [
+    "https://www.swissinfo.ch/eng/us-futures-climb-after-oracle-beat,-bitcoin-slumps:-markets-wrap/92541958",
+    "https://www.dci.com.br/investimentos/criptomoedas/bitcoin-demonstra-fraqueza-e-preco-cai-pelo-4-dia-consecutivo/134142"
+  ],
+  "slot": "alerta",
+  "type": "story",
+  "tag": "kaaka_alcantara",
+  "autopublicar": true,
+  "imagem": "story-alerta.png"
+}
