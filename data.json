@@ -871,6 +871,40 @@
   },
   "noticias_radar": [
     {
+      "cat": "cripto",
+      "title": "Hackers já roubaram US$ 9,6 bi em cripto em 2026, recorde histórico e alta de 149%; só o ataque à Binance levou US$ 6,4 bi, diz CertiK",
+      "link": "https://cointelegraph.com/news/crypto-hackers-shatter-theft-records-with-96b-haul-in-2026-certik",
+      "src": "Cointelegraph",
+      "t": "2026-12-15T09:48:27+00:00",
+      "score": 5,
+      "viral": true
+    },
+    {
+      "cat": "acoes",
+      "title": "Nvidia cai 3,1%, fecha no menor nível desde maio de 2025 e apaga todo o ganho desde a volta de Jensen Huang ao comando",
+      "link": "https://stockanalysis.com/news/nvidia-closes-below-pre-huang-return-price/",
+      "src": "StockAnalysis",
+      "t": "2026-12-15T09:45:38+00:00",
+      "score": 3
+    },
+    {
+      "cat": "acoes",
+      "title": "Medo com gastos em IA derruba a Ásia: bolsa da Coreia do Sul cai 2,4%, SK Hynix perde 3% e Samsung, 2,2%",
+      "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-fall-ai-tech-093318621.html",
+      "src": "DPA (Yahoo Finance)",
+      "t": "2026-12-15T09:33:00+00:00",
+      "score": 3
+    },
+    {
+      "cat": "cripto",
+      "title": "Bitcoin despenca 5,7% e perde os US$ 44 mil; dólar global está no maior nível desde abril de 2025",
+      "link": "https://www.swissinfo.ch/eng/us-futures-climb-after-oracle-beat,-bitcoin-slumps:-markets-wrap/92541958",
+      "src": "Bloomberg (Swissinfo)",
+      "t": "2026-12-15T08:00:00+01:00",
+      "score": 5,
+      "viral": true
+    },
+    {
       "cat": "acoes",
       "title": "S&P 500 cai 1,5% e perde os 7 mil pontos; Fed de St. Louis defende \"mais algumas altas de juros\" e dólar vai à máxima em 21 meses",
       "link": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-14",
@@ -959,8 +993,7 @@
       "link": "https://www.coindesk.com/business/2026/12/12/defi-protocol-collected-usd2-68-million-in-fees-as-a-hack-wiped-out-usd9-9-million-in-its-deposits",
       "src": "CoinDesk",
       "t": "2026-12-12T12:16:00-05:00",
-      "score": 4,
-      "viral": true
+      "score": 4
     },
     {
       "cat": "cripto",
