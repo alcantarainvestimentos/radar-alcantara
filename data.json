@@ -1083,15 +1083,16 @@
       "id": "caixa-hacker-2026-12-11",
       "tipo": "anomalia",
       "plataforma": "Caixa Econômica Federal",
-      "titulo": "Relatos de ataque hacker na Caixa: sistemas internos desligados e possível exposição de dados (NÃO CONFIRMADO)",
-      "status": "aberto",
+      "titulo": "PF faz operação contra grupo suspeito de invadir sistemas da Caixa e fraudar correntistas; dados de 25.839 CPFs foram consultados",
+      "status": "PF confirma investigação (15/12); prejuízo e alcance ainda em apuração",
       "t_detectado": "2026-12-11T07:40:00-03:00",
-      "t_atualizado": "2026-12-11T07:40:00-03:00",
+      "t_atualizado": "2026-12-15T15:40:00-03:00",
       "fontes": [
+        "https://br.investing.com/news/economy-news/pf-faz-operacao-contra-grupo-acusado-de-fraudes-eletronicas-contra-a-caixa-2154163",
         "https://tvsimbrasil.com.br/brasil/tecnologia/noticia/2026/12/10/caixa-desliga-sistemas-ataque-hacker-mais-areas",
         "https://www.folhabv.com.br/colunas/ataque-hacker-teria-causado-prejuizo-de-r-140-milhoes-a-caixa-via-pix/"
       ],
-      "nota": "NÃO CONFIRMADO: a informação vem de colunas e sites menores, citando fontes; o prejuízo de R$ 140 mi via Pix também é relato. Ainda sem confirmação de veículo de peso nem da Caixa nesta varredura. Vale acompanhar os canais oficiais."
+      "nota": "CONFIRMADO (Reuters via Investing.com): a Polícia Federal fez operação contra grupo suspeito de invadir sistemas da Caixa e fraudar contas; dados de 25.839 CPFs foram consultados. NÃO CONFIRMADO: o prejuízo de R$ 140 mi via Pix e o desligamento de sistemas citados por sites menores. Vale acompanhar os canais oficiais da Caixa."
     },
     {
       "id": "fed-alta-juros-2026-12-09",
