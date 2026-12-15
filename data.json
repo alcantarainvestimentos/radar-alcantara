@@ -872,6 +872,14 @@
   "noticias_radar": [
     {
       "cat": "acoes",
+      "title": "S&P 500 cai 1,5% e perde os 7 mil pontos; Fed de St. Louis defende \"mais algumas altas de juros\" e dólar vai à máxima em 21 meses",
+      "link": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-14",
+      "src": "BabyPips",
+      "t": "2026-12-14T22:20:00+00:00",
+      "score": 3
+    },
+    {
+      "cat": "acoes",
       "title": "Ibovespa cai 0,9% e perde os 164 mil pontos; dólar sobe a R$ 5,77 e Focus corta PIB de 2027 pela 9ª vez seguida",
       "link": "https://spacemoney.com.br/spacenow/spacenow-ao-vivo-14-12-2026",
       "src": "SpaceMoney",
@@ -892,7 +900,8 @@
       "link": "https://spacemoney.com.br/spacenow/spacenow-ao-vivo-14-12-2026",
       "src": "SpaceMoney",
       "t": "2026-12-14T13:05:00-03:00",
-      "score": 3
+      "score": 3,
+      "viral": true
     },
     {
       "cat": "acoes",
@@ -916,7 +925,8 @@
       "link": "https://www.fxstreet.com/news/equities-hawkish-fed-and-ai-fears-drove-broad-selloff-deutsche-bank-202612140742",
       "src": "FXStreet (Deutsche Bank)",
       "t": "2026-12-14T07:42:00+00:00",
-      "score": 3
+      "score": 3,
+      "viral": true
     },
     {
       "cat": "cripto",
@@ -959,32 +969,6 @@
       "src": "CoinDesk",
       "t": "2026-12-12T08:38:00-05:00",
       "score": 4
-    },
-    {
-      "cat": "acoes",
-      "title": "Ibovespa perde 3% na semana e já devolve mais de 13 mil pontos em dezembro; Petrobras despenca 4% com o petróleo e dólar fecha a R$ 5,75",
-      "link": "https://suno.com.br/noticias/ibovespa-hoje-11-dezembro-queda-semanal-petrobras",
-      "src": "Suno",
-      "t": "2026-12-11T18:59:00-03:00",
-      "score": 4,
-      "viral": true
-    },
-    {
-      "cat": "acoes",
-      "title": "Hackers teriam desviado R$ 140 mi da Caixa via Pix de uma conta interna; banco diz que clientes não perderam e cerca de 90% foi recuperado",
-      "link": "https://timesbrasil.com.br/brasil/hackers-invadem-sistemas-da-caixa-e-transferem-r-140-milhoes-por-meio-de-pix/",
-      "src": "Times Brasil (via UOL)",
-      "t": "2026-12-11T18:53:00-03:00",
-      "score": 5,
-      "viral": true
-    },
-    {
-      "cat": "acoes",
-      "title": "Broadcom dispara quase 9% e Nasdaq repica na sexta, mas Dow volta a cair e Wall Street fecha semana de pânico no vermelho",
-      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-nearly-9-as-nasdaq-bounces-but-dow-slips/",
-      "src": "Motley Fool",
-      "t": "2026-12-11T16:30:00-05:00",
-      "score": 3
     }
   ],
   "incidentes": [
