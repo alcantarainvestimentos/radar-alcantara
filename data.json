@@ -886,10 +886,43 @@
   "noticias_radar": [
     {
       "cat": "acoes",
+      "title": "Dow Jones cai mais de 1% e Nvidia renova a mínima de 2026, perto de US$ 120; núcleo da inflação no atacado dos EUA sobe 4,9% em 12 meses",
+      "link": "https://www.nacionale.com/en/articles/why-is-the-stock-market-down-today-december-15-dow-ppi-nvidia-new-low",
+      "src": "Nacionale News",
+      "t": "2026-12-15T13:27:00-05:00",
+      "score": 3
+    },
+    {
+      "cat": "cripto",
+      "title": "Operação Speculum: PF mira rede suspeita de roubar bancos e corretoras de cripto em SP e RJ; um dos alvos movimentou mais de R$ 7,2 milhões",
+      "link": "https://livecoins.com.br/pf-mira-rede-focada-em-roubar-bancos-e-corretoras-de-criptomoedas-em-sp-e-rj-com-alvo-de-r-72-milhoes/",
+      "src": "Livecoins",
+      "t": "2026-12-15T14:06:00-03:00",
+      "score": 4,
+      "viral": true
+    },
+    {
+      "cat": "cripto",
+      "title": "Hacker da Binance vende mais US$ 38 milhões em Ethereum em 24 horas e ainda guarda cerca de US$ 219 milhões, diz Lookonchain",
+      "link": "https://crypto.news/crypto-hack-losses-binance-hacker-ethereum-selloff/",
+      "src": "crypto.news",
+      "t": "2026-12-15T16:30:00+00:00",
+      "score": 3
+    },
+    {
+      "cat": "acoes",
       "title": "Copom avisa que juro seguirá alto por mais tempo, com Selic em 13,75%; dólar vai a R$ 5,78 e já sobe 3,7% em dezembro",
       "link": "https://www.portaldoagronegocio.com.br/economia/mercado-financeiro/noticias/dolar-sobe-a-r-5-79-apos-ata-do-copom-e-ibovespa-oscila-perto-dos-163-mil-pontos",
       "src": "Portal do Agronegócio",
       "t": "2026-12-15T11:10:00-03:00",
+      "score": 3
+    },
+    {
+      "cat": "acoes",
+      "title": "Clientes devem US$ 81 bilhões à Nvidia e levam em média 64 dias para pagar, o ritmo mais lento desde 2022",
+      "link": "https://br.beincrypto.com/nvidia-clientes-prazos-pagamento-acao",
+      "src": "BeInCrypto",
+      "t": "2026-12-15T10:53:00-03:00",
       "score": 3
     },
     {
@@ -1014,8 +1047,7 @@
       "link": "https://www.fxstreet.com/news/equities-hawkish-fed-and-ai-fears-drove-broad-selloff-deutsche-bank-202612140742",
       "src": "FXStreet (Deutsche Bank)",
       "t": "2026-12-14T07:42:00+00:00",
-      "score": 3,
-      "viral": true
+      "score": 3
     },
     {
       "cat": "cripto",
@@ -1040,14 +1072,6 @@
       "src": "CoinDesk",
       "t": "2026-12-13T09:00:00-05:00",
       "score": 3
-    },
-    {
-      "cat": "cripto",
-      "title": "Hack na Hylo (Solana) apaga US$ 9,9 mi em depósitos; hacker leva US$ 5,2 mi e protocolo oferece 10% de recompensa para devolver o resto",
-      "link": "https://www.coindesk.com/business/2026/12/12/defi-protocol-collected-usd2-68-million-in-fees-as-a-hack-wiped-out-usd9-9-million-in-its-deposits",
-      "src": "CoinDesk",
-      "t": "2026-12-12T12:16:00-05:00",
-      "score": 4
     }
   ],
   "incidentes": [
