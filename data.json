@@ -871,6 +871,39 @@
   },
   "noticias_radar": [
     {
+      "cat": "acoes",
+      "title": "Copom avisa que juro seguirá alto por mais tempo, com Selic em 13,75%; dólar vai a R$ 5,78 e já sobe 3,7% em dezembro",
+      "link": "https://www.portaldoagronegocio.com.br/economia/mercado-financeiro/noticias/dolar-sobe-a-r-5-79-apos-ata-do-copom-e-ibovespa-oscila-perto-dos-163-mil-pontos",
+      "src": "Portal do Agronegócio",
+      "t": "2026-12-15T11:10:00-03:00",
+      "score": 3
+    },
+    {
+      "cat": "acoes",
+      "title": "PF mira grupo suspeito de invadir sistemas da Caixa e fraudar correntistas: dados de 25.839 CPFs foram consultados",
+      "link": "https://br.investing.com/news/economy-news/pf-faz-operacao-contra-grupo-acusado-de-fraudes-eletronicas-contra-a-caixa-2154163",
+      "src": "Reuters (Investing.com)",
+      "t": "2026-12-15T09:39:00-03:00",
+      "score": 4,
+      "viral": true
+    },
+    {
+      "cat": "acoes",
+      "title": "BRB pode ter rombo de até R$ 30 bilhões, segundo fontes do governo; Fazenda descarta compra do banco pela Caixa",
+      "link": "https://www.spacemoney.com.br/economia/brb-rombo-federalizacao",
+      "src": "SpaceMoney",
+      "t": "2026-12-15T09:38:00-03:00",
+      "score": 3
+    },
+    {
+      "cat": "cripto",
+      "title": "Sem computador quântico: pesquisadores recuperam 410 mil chaves privadas de cripto expostas por falha em carteiras; US$ 6,6 mi em risco",
+      "link": "https://beincrypto.com/researchers-recover-400000-crypto-private-keys/",
+      "src": "BeInCrypto",
+      "t": "2026-12-15T11:44:00+00:00",
+      "score": 3
+    },
+    {
       "cat": "cripto",
       "title": "Hackers já roubaram US$ 9,6 bi em cripto em 2026, recorde histórico e alta de 149%; só o ataque à Binance levou US$ 6,4 bi, diz CertiK",
       "link": "https://cointelegraph.com/news/crypto-hackers-shatter-theft-records-with-96b-haul-in-2026-certik",
@@ -893,6 +926,14 @@
       "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-fall-ai-tech-093318621.html",
       "src": "DPA (Yahoo Finance)",
       "t": "2026-12-15T09:33:00+00:00",
+      "score": 3
+    },
+    {
+      "cat": "acoes",
+      "title": "Caso Master: STF autoriza bloqueio de mais de R$ 15 bilhões em fundos ligados a investigados, a pedido da PGR",
+      "link": "https://www.spacemoney.com.br/politica/stf-bloqueio-fundos-banco-master",
+      "src": "SpaceMoney",
+      "t": "2026-12-15T06:25:00-03:00",
       "score": 3
     },
     {
@@ -976,8 +1017,7 @@
       "link": "https://bitquery.io/investigations/ledger-taproot-bitcoin-theft",
       "src": "Bitquery",
       "t": "2026-12-13T16:00:00+00:00",
-      "score": 3,
-      "viral": true
+      "score": 3
     },
     {
       "cat": "cripto",
@@ -993,14 +1033,6 @@
       "link": "https://www.coindesk.com/business/2026/12/12/defi-protocol-collected-usd2-68-million-in-fees-as-a-hack-wiped-out-usd9-9-million-in-its-deposits",
       "src": "CoinDesk",
       "t": "2026-12-12T12:16:00-05:00",
-      "score": 4
-    },
-    {
-      "cat": "cripto",
-      "title": "Bitcoin reage a US$ 47,7 mil e pode quebrar sequência de 9 semanas de queda: precisa fechar domingo acima de US$ 46.492; ETFs já sangram US$ 800 mi em dezembro",
-      "link": "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide",
-      "src": "CoinDesk",
-      "t": "2026-12-12T08:38:00-05:00",
       "score": 4
     }
   ],
