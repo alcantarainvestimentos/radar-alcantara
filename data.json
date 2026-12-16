@@ -1196,6 +1196,19 @@
   ],
   "incidentes": [
     {
+      "id": "lci-lca-ir-2026-12-16",
+      "tipo": "breaking",
+      "plataforma": "Governo · Bancos · LCI/LCA",
+      "titulo": "Governo sanciona lei: LCI, LCA, CRI e CRA emitidos a partir de 2027 pagam 5% de IR; CSLL dos bancos vai a 25% e big techs terão taxa de 5%",
+      "status": "aberto",
+      "t_detectado": "2026-12-16T13:45:00-03:00",
+      "t_atualizado": "2026-12-16T13:45:00-03:00",
+      "fontes": [
+        "https://www.terra.com.br/economia/alckmin-sanciona-integralmente-lei-que-taxa-big-techs-bancos-e-titulos-antes-isentos,3f7cfb70af57ff89860dfaa8aae04cae447qkcmq.html"
+      ],
+      "nota": "CONFIRMADO (Estadão via Terra): sanção integral pelo vice-presidente Alckmin. A Câmara havia concluído a votação em 11/12. Títulos já emitidos não foram detalhados na matéria consultada. Informativo, sem recomendação."
+    },
+    {
       "id": "btc-44mil-2026-12-15",
       "tipo": "anomalia",
       "plataforma": "Bitcoin · Dólar global",
