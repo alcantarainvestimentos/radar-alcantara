@@ -915,6 +915,22 @@
   },
   "noticias_radar": [
     {
+      "cat": "cripto",
+      "title": "Kraken investiga atrasos em depósitos e saques de Bitcoin, dólar e euro; corretora aplicou correção e segue monitorando",
+      "link": "https://forklog.com/en/kraken-warns-of-delays-in-deposits-and-withdrawals/",
+      "src": "ForkLog",
+      "t": "2026-12-16T11:30:00+03:00",
+      "score": 3
+    },
+    {
+      "cat": "acoes",
+      "title": "Bolsas da Ásia chegam a cair 2%, ao menor nível em mais de 8 meses, com medo de juros nos EUA e da IA; depois reduzem perdas",
+      "link": "https://www.swissinfo.ch/eng/asian-stocks-slide-to-8-month-low,-bitcoin-falls:-markets-wrap/92549032",
+      "src": "Bloomberg (Swissinfo)",
+      "t": "2026-12-16T03:24:00+01:00",
+      "score": 3
+    },
+    {
       "cat": "acoes",
       "title": "Ibovespa cai pelo 4º pregão seguido e fecha no menor nível em 11 meses, aos 162.465 pontos; dólar bate R$ 5,80 no dia e fecha a R$ 5,77",
       "link": "https://brasilemfolhas.com.br/2026/12/ibovespa-fecha-em-queda-e-atinge-menor-nivel-em-11-meses/",
@@ -932,12 +948,20 @@
     },
     {
       "cat": "acoes",
+      "title": "Trump diz que tratou com Xi do caso Jensen Huang, da Nvidia, e que a polêmica feriu a economia: \"não quero presidir uma depressão\"",
+      "link": "https://www.investing.com/news/stock-market-news/trump-says-he-spoke-to-chinas-xi-about-nvidias-huang-5088573",
+      "src": "Reuters (Investing.com)",
+      "t": "2026-12-15T18:16:00-05:00",
+      "score": 4,
+      "viral": true
+    },
+    {
+      "cat": "acoes",
       "title": "Nvidia cai 3,6% e fecha a US$ 119,18 em meio à notícia de que suspendeu o envio de vários chips de IA a clientes da China",
       "link": "https://nasdaq.com/articles/stock-market-today-dec-15-why-nvidia-stock-plunged-today-amd-and-broadcom-bucked",
       "src": "Nasdaq",
       "t": "2026-12-15T17:11:00-05:00",
-      "score": 4,
-      "viral": true
+      "score": 4
     },
     {
       "cat": "acoes",
