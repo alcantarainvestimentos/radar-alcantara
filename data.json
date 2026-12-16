@@ -1198,6 +1198,20 @@
   ],
   "incidentes": [
     {
+      "id": "estados-processam-ia-2026-12-16",
+      "tipo": "breaking",
+      "plataforma": "EUA · Big techs de IA",
+      "titulo": "4 estados dos EUA processam OpenAI, Google, Meta, Anthropic e SpaceX e pedem que a Justiça pare o lançamento de IAs de \"alto risco\"",
+      "status": "aberto",
+      "t_detectado": "2026-12-16T19:40:00-03:00",
+      "t_atualizado": "2026-12-16T19:40:00-03:00",
+      "fontes": [
+        "https://www.cbsnews.com/news/states-sue-ai-companies-high-risk-ai-openai-anthropic-google/",
+        "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html"
+      ],
+      "nota": "CONFIRMADO (CBS, CNBC, Fortune, The Hill): ação protocolada hoje. Ainda sem decisão judicial; efeito no mercado não medido. Informativo, sem recomendação."
+    },
+    {
       "id": "lci-lca-ir-2026-12-16",
       "tipo": "breaking",
       "plataforma": "Governo · Bancos · LCI/LCA",
