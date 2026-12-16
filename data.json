@@ -918,6 +918,31 @@
   "noticias_radar": [
     {
       "cat": "cripto",
+      "title": "Coreia do Norte roubou US$ 7,4 bilhões em cripto em 2026, 83% de tudo o que hackers levaram no mundo; 86% veio da Binance, diz TRM Labs",
+      "link": "https://www.newsbtc.com/crypto-news/north-korean-hackers-crypto-theft-2026/",
+      "src": "NewsBTC",
+      "t": "2026-12-16T16:32:00+00:00",
+      "score": 3
+    },
+    {
+      "cat": "acoes",
+      "title": "Quatro estados dos EUA processam OpenAI, Google, Meta, Anthropic e SpaceX e pedem à Justiça que pare o lançamento de IAs de \"alto risco\"",
+      "link": "https://www.cbsnews.com/news/states-sue-ai-companies-high-risk-ai-openai-anthropic-google/",
+      "src": "CBS News",
+      "t": "2026-12-16T11:11:00-05:00",
+      "viral": true,
+      "score": 5
+    },
+    {
+      "cat": "cripto",
+      "title": "Hacker leva US$ 3,5 milhões da rede Initia, no 3º ataque em menos de três meses; blockchain parou e Upbit e Bithumb suspenderam saques do token",
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-16-initia-hit-with-3-5-million-exploit-third-attack-in-less-two-months-455821",
+      "src": "The Block",
+      "t": "2026-12-16T16:06:00+00:00",
+      "score": 4
+    },
+    {
+      "cat": "cripto",
       "title": "Bitcoin cai 3,8% e volta a US$ 43,5 mil; ETFs dos EUA perdem US$ 778 milhões em poucos dias",
       "link": "https://theblock.co/news/markets/2026-12-16-bitcoin-stalls-below-44000-etf-outflows-raise-doubts-over-sustained-demand-455803",
       "src": "The Block",
@@ -1118,8 +1143,7 @@
       "link": "https://www.swissinfo.ch/eng/us-futures-climb-after-oracle-beat,-bitcoin-slumps:-markets-wrap/92541958",
       "src": "Bloomberg (Swissinfo)",
       "t": "2026-12-15T08:00:00+01:00",
-      "score": 5,
-      "viral": true
+      "score": 5
     },
     {
       "cat": "acoes",
@@ -1183,14 +1207,6 @@
       "link": "https://www.spacemoney.com.br/investimentos/bitcoin-hoje/bitcoin-fecha-semana-alta-apos-nove-quedas",
       "src": "SpaceMoney",
       "t": "2026-12-13T21:56:00-03:00",
-      "score": 3
-    },
-    {
-      "cat": "cripto",
-      "title": "Falha na Ledger já esvaziou 521 carteiras Taproot (cerca de 8 BTC) e até 1.646 BTC seguem em risco, segundo a Bitquery",
-      "link": "https://bitquery.io/investigations/ledger-taproot-bitcoin-theft",
-      "src": "Bitquery",
-      "t": "2026-12-13T16:00:00+00:00",
       "score": 3
     }
   ],
