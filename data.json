@@ -916,6 +916,31 @@
   "noticias_radar": [
     {
       "cat": "acoes",
+      "title": "Ibovespa cai pelo 4º pregão seguido e fecha no menor nível em 11 meses, aos 162.465 pontos; dólar bate R$ 5,80 no dia e fecha a R$ 5,77",
+      "link": "https://brasilemfolhas.com.br/2026/12/ibovespa-fecha-em-queda-e-atinge-menor-nivel-em-11-meses/",
+      "src": "Brasil em Folhas",
+      "t": "2026-12-15T21:26:00-03:00",
+      "score": 3
+    },
+    {
+      "cat": "acoes",
+      "title": "Dow Jones cai 786 pontos e apaga todo o ganho de 2026; S&P 500 recua 1,3% com medo de inflação e de novas altas de juros",
+      "link": "https://eurasiabusinessnews.com/2026/12/16/stock-market-today-december-15-2026-dow-erases-2026-gains-as-oracles-rally-fails-to-lift-wall-street-gold-at-3695/",
+      "src": "Eurasia Business News",
+      "t": "2026-12-15T23:30:12+00:00",
+      "score": 3
+    },
+    {
+      "cat": "acoes",
+      "title": "Nvidia cai 3,6% e fecha a US$ 119,18 em meio à notícia de que suspendeu o envio de vários chips de IA a clientes da China",
+      "link": "https://nasdaq.com/articles/stock-market-today-dec-15-why-nvidia-stock-plunged-today-amd-and-broadcom-bucked",
+      "src": "Nasdaq",
+      "t": "2026-12-15T17:11:00-05:00",
+      "score": 4,
+      "viral": true
+    },
+    {
+      "cat": "acoes",
       "title": "Dow Jones cai mais de 1% e Nvidia renova a mínima de 2026, perto de US$ 120; núcleo da inflação no atacado dos EUA sobe 4,9% em 12 meses",
       "link": "https://www.nacionale.com/en/articles/why-is-the-stock-market-down-today-december-15-dow-ppi-nvidia-new-low",
       "src": "Nacionale News",
@@ -953,6 +978,14 @@
       "link": "https://br.beincrypto.com/nvidia-clientes-prazos-pagamento-acao",
       "src": "BeInCrypto",
       "t": "2026-12-15T10:53:00-03:00",
+      "score": 3
+    },
+    {
+      "cat": "acoes",
+      "title": "Caso Master: PF faz buscas contra o ex-governador Ibaneis Rocha e mais 9 investigados, proibidos de deixar o país; defesa nega participação",
+      "link": "https://gazetamercantil.com/ibaneis-rocha-pf-banco-master-brb-operacao-compliance-zero",
+      "src": "Gazeta Mercantil",
+      "t": "2026-12-15T10:30:00-03:00",
       "score": 3
     },
     {
@@ -1052,8 +1085,7 @@
       "link": "https://spacemoney.com.br/spacenow/spacenow-ao-vivo-14-12-2026",
       "src": "SpaceMoney",
       "t": "2026-12-14T13:05:00-03:00",
-      "score": 3,
-      "viral": true
+      "score": 3
     },
     {
       "cat": "acoes",
