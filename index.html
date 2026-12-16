@@ -1,6 +1,13 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+<!-- Google tag (Analytics) -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-W62ZH76F"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Radar Alcantara</title>
@@ -974,6 +981,10 @@ footer li { break-inside: avoid; margin-bottom: 3px; }
       fetch("/api/hit", { method: "POST", body: body, headers: { "content-type": "application/json" }, keepalive: true });
   } catch (e) {}
 })();
+</script>
+<script>
+/* Conta cliques para seguir no Instagram (funil Google -> Radar -> Instagram) */
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="instagram.com"]');if(!a)return;try{gtag('event','seguir_instagram',{link_url:a.href,local:(a.closest('header')?'topo':a.closest('footer,#foot')?'rodape':'pagina')});}catch(_){}} ,true);
 </script>
 </body>
 </html>
