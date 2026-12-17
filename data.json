@@ -162,6 +162,11 @@
   "alertas": [
     {
       "nivel": "alerta",
+      "titulo": "BC liquida a BK Bank, fintech ligada ao PCC; clientes sem FGC",
+      "texto": "O Banco Central decretou hoje a liquidação da BK Bank, alvo da Carbono Oculto. A Receita a aponta como banco paralelo do PCC, com R$ 46 bi sem rastreio. Clientes não têm FGC nem prazo para receber. Informativo, sem recomendação."
+    },
+    {
+      "nivel": "alerta",
       "titulo": "Bitcoin encosta em US$ 46 mil; caso Binance segue em aberto",
       "texto": "O BTC sobe 4,3% em 24h, a US$ 45.838, e o ETH, 10,2%, a US$ 1.488 (fim da tarde, CoinDesk). O ataque de US$ 6,3 bi à Binance, em outubro, foi o maior de um ano com mais de US$ 10 bi em cripto roubados (Chainalysis). Não localizamos nova falha da Binance nesta quinta. Informativo, sem recomendação."
     },
@@ -169,11 +174,6 @@
       "nivel": "alerta",
       "titulo": "Dólar cai 1,72%, a R$ 5,68, e Ibovespa fecha acima de 165 mil",
       "texto": "O Ibovespa subiu 0,87%, a 165.026 pts, e os juros futuros caíram. O BC cortou a projeção do PIB de 2027 de 1,4% para 0,7%. A Comissão Mista aprovou o Orçamento de 2027 com R$ 68,7 bi em emendas e o texto foi ao plenário do Congresso; até o fechamento deste boletim, não confirmamos o resultado da votação final."
-    },
-    {
-      "nivel": "alerta",
-      "titulo": "Nasdaq salta 4,1%; Micron cai após o balanço e Brent vai a US$ 89,66",
-      "texto": "O S&P 500 subiu 3,19% e a Nvidia, 11,9%. Após o fechamento, a Micron superou as estimativas (receita de US$ 63,6 bi), mas caía 4,9% às 18h17 (CoinDesk), um risco para os chips na sexta. O Brent subiu 4,04% com ataques a petroleiros no Golfo. O BCE elevou os juros para 2,75%, e o Treasury de 10 anos foi a 4,98%."
     }
   ],
   "indicadores": [
@@ -1249,6 +1249,21 @@
     }
   ],
   "incidentes": [
+    {
+      "id": "bk-bank-liquidacao-2026-12-17",
+      "tipo": "anomalia",
+      "plataforma": "Banco Central · BK Bank · PCC",
+      "titulo": "Banco Central liquida a BK Bank, fintech que a Receita aponta como banco paralelo do PCC, com R$ 46 bi sem rastreio; clientes não têm FGC",
+      "status": "aberto",
+      "t_detectado": "2026-12-17T19:40:00-03:00",
+      "t_atualizado": "2026-12-17T19:40:00-03:00",
+      "fontes": [
+        "https://www.seudinheiro.com/2026/empresas/fintech-investigada-por-elo-com-pcc-e-liquidada-pelo-banco-central-saiba-o-que-fazer-se-voce-tem-dinheiro-na-bk/",
+        "https://sbtnews.sbt.com.br/noticia/brasil/bc-liquida-fintech-investigada-por-ligacao-com-o-crime-organizado",
+        "https://www.diariodepernambuco.com.br/brasil/2026/12/11731818-banco-central-decreta-liquidacao-do-bk-bank-investigado-por-lavagem-de-dinheiro-ligado-ao-pcc.html"
+      ],
+      "nota": "CONFIRMADO (Seu Dinheiro, SBT News, Diário de Pernambuco): liquidação decretada hoje pelo BC. Sem prazo para devolução a clientes e sem cobertura do FGC, segundo a reportagem. Informativo, sem recomendação."
+    },
     {
       "id": "estados-processam-ia-2026-12-16",
       "tipo": "breaking",
