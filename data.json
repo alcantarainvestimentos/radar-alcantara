@@ -904,6 +904,48 @@
   "noticias_radar": [
     {
       "cat": "cripto",
+      "title": "Roubo de cripto mais que dobra e bate recorde de US$ 10 bilhões em 2026: foram mais de 350 ataques, quase o triplo de 2025, diz Chainalysis",
+      "link": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis",
+      "src": "Cointelegraph",
+      "t": "2026-12-17T14:00:00+00:00",
+      "score": 5,
+      "viral": true
+    },
+    {
+      "cat": "acoes",
+      "title": "Ibovespa sobe mais de 1% e passa dos 165 mil pontos com Vale e bancos; dólar recua e chega a R$ 5,71 na mínima",
+      "link": "https://www.spacemoney.com.br/investimentos/acoes/ibovespa-alta-vale-bancos-dolar-recuo/",
+      "src": "SpaceMoney",
+      "t": "2026-12-17T10:43:00-03:00",
+      "score": 2
+    },
+    {
+      "cat": "acoes",
+      "title": "Banco Central corta pela metade a previsão de crescimento do Brasil em 2027: de 1,4% para 0,7%; a de 2026 cai para 1,7%",
+      "link": "https://istoedinheiro.com.br/ibovespa-futuro-hoje-17-de-dezembro-de-2026-2",
+      "src": "IstoÉ Dinheiro",
+      "t": "2026-12-17T10:11:00-03:00",
+      "score": 4
+    },
+    {
+      "cat": "acoes",
+      "title": "Pirâmide no RS: PF mira golpe de mais de R$ 4,6 milhões com ao menos 30 vítimas; uma delas denunciou investimento de mais de R$ 550 mil",
+      "link": "https://www.metropoles.com/colunas/mirelle-pinheiro/piramide-pf-mira-golpe-de-r-4-milhoes-que-prometia-lucros-a-investidores",
+      "src": "Metrópoles",
+      "t": "2026-12-17T09:55:00-03:00",
+      "score": 4
+    },
+    {
+      "cat": "cripto",
+      "title": "Operação Kryptonita: PF mira grupo que movimentou R$ 54 milhões com promessa de lucro alto em cripto; carteira só recebia dinheiro, sem sinal de investimento",
+      "link": "https://www.metropoles.com/colunas/mirelle-pinheiro/grupo-e-alvo-da-pf-por-movimentar-r-54-milhoes-em-esquema-de-criptoativos",
+      "src": "Metrópoles",
+      "t": "2026-12-17T09:50:00-03:00",
+      "score": 5,
+      "viral": true
+    },
+    {
+      "cat": "cripto",
       "title": "Operação Springfield: Justiça bloqueia bens de 76 alvos em SP por rede suspeita de girar R$ 261 milhões de golpes; parte do dinheiro ia para empresas de cripto",
       "link": "https://livecoins.com.br/operacao-springfield-bloqueia-bens-de-76-alvos-por-fraudes-de-r-261-milhoes-ligadas-a-criptomoedas/",
       "src": "Livecoins",
@@ -1127,8 +1169,7 @@
       "link": "https://br.investing.com/news/economy-news/pf-faz-operacao-contra-grupo-acusado-de-fraudes-eletronicas-contra-a-caixa-2154163",
       "src": "Reuters (Investing.com)",
       "t": "2026-12-15T09:39:00-03:00",
-      "score": 4,
-      "viral": true
+      "score": 4
     },
     {
       "cat": "acoes",
@@ -1152,8 +1193,7 @@
       "link": "https://cointelegraph.com/news/crypto-hackers-shatter-theft-records-with-96b-haul-in-2026-certik",
       "src": "Cointelegraph",
       "t": "2026-12-15T09:48:27+00:00",
-      "score": 5,
-      "viral": true
+      "score": 5
     },
     {
       "cat": "acoes",
@@ -1186,46 +1226,6 @@
       "src": "Bloomberg (Swissinfo)",
       "t": "2026-12-15T08:00:00+01:00",
       "score": 5
-    },
-    {
-      "cat": "acoes",
-      "title": "S&P 500 cai 1,5% e perde os 7 mil pontos; Fed de St. Louis defende \"mais algumas altas de juros\" e dólar vai à máxima em 21 meses",
-      "link": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-14",
-      "src": "BabyPips",
-      "t": "2026-12-14T22:20:00+00:00",
-      "score": 3
-    },
-    {
-      "cat": "acoes",
-      "title": "Ibovespa cai 0,9% e perde os 164 mil pontos; dólar sobe a R$ 5,77 e Focus corta PIB de 2027 pela 9ª vez seguida",
-      "link": "https://spacemoney.com.br/spacenow/spacenow-ao-vivo-14-12-2026",
-      "src": "SpaceMoney",
-      "t": "2026-12-14T16:33:00-03:00",
-      "score": 3
-    },
-    {
-      "cat": "acoes",
-      "title": "Raízen dispara mais de 20% na B3 após detalhar renegociação de R$ 61,4 bilhões em dívidas",
-      "link": "https://spacemoney.com.br/spacenow/spacenow-ao-vivo-14-12-2026",
-      "src": "SpaceMoney",
-      "t": "2026-12-14T13:37:00-03:00",
-      "score": 3
-    },
-    {
-      "cat": "cripto",
-      "title": "Vazamento na Trezor chega a 114 mil clientes expostos via parceira de entregas Skladon; risco de golpes de phishing",
-      "link": "https://spacemoney.com.br/spacenow/spacenow-ao-vivo-14-12-2026",
-      "src": "SpaceMoney",
-      "t": "2026-12-14T13:05:00-03:00",
-      "score": 3
-    },
-    {
-      "cat": "acoes",
-      "title": "Stellantis vai parar nove fábricas na América do Norte por até oito semanas",
-      "link": "https://spacemoney.com.br/spacenow/spacenow-ao-vivo-14-12-2026",
-      "src": "SpaceMoney",
-      "t": "2026-12-14T12:50:00-03:00",
-      "score": 3
     }
   ],
   "incidentes": [
