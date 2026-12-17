@@ -903,6 +903,31 @@
   },
   "noticias_radar": [
     {
+      "cat": "cripto",
+      "title": "Operação Springfield: Justiça bloqueia bens de 76 alvos em SP por rede suspeita de girar R$ 261 milhões de golpes; parte do dinheiro ia para empresas de cripto",
+      "link": "https://livecoins.com.br/operacao-springfield-bloqueia-bens-de-76-alvos-por-fraudes-de-r-261-milhoes-ligadas-a-criptomoedas/",
+      "src": "Livecoins",
+      "t": "2026-12-17T05:26:00-03:00",
+      "viral": true,
+      "score": 5
+    },
+    {
+      "cat": "cripto",
+      "title": "Bitcoin volta a US$ 45 mil após bater US$ 42,5 mil, mas mercado segue em \"medo extremo\": ETFs dos EUA perdem mais de US$ 1 bi em cinco sessões",
+      "link": "https://cointelegraph.com/markets/bitcoin-45k-tech-stocks-rally-us-china-chips",
+      "src": "Cointelegraph",
+      "t": "2026-12-17T08:17:35+00:00",
+      "score": 3
+    },
+    {
+      "cat": "cripto",
+      "title": "Pesquisador do Ethereum diz que ataque grave ao Tornado Cash é \"plausível\" e pede saques nos próximos dias; US$ 362 mi seguem lá. Alerta não tem prova pública",
+      "link": "https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days",
+      "src": "Cointelegraph",
+      "t": "2026-12-17T05:14:29+00:00",
+      "score": 4
+    },
+    {
       "cat": "acoes",
       "title": "Nvidia bate mínima de 52 semanas e vira: sobe 3,4% com chance de Trump ampliar venda de chips à China; Nasdaq avança 1,5%",
       "link": "https://fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-nvidia-rises-after-beijing-readout-on-expanded-chip-exports",
@@ -1038,8 +1063,7 @@
       "link": "https://www.investing.com/news/stock-market-news/trump-says-he-spoke-to-chinas-xi-about-nvidias-huang-5088573",
       "src": "Reuters (Investing.com)",
       "t": "2026-12-15T18:16:00-05:00",
-      "score": 4,
-      "viral": true
+      "score": 4
     },
     {
       "cat": "acoes",
@@ -1201,22 +1225,6 @@
       "link": "https://spacemoney.com.br/spacenow/spacenow-ao-vivo-14-12-2026",
       "src": "SpaceMoney",
       "t": "2026-12-14T12:50:00-03:00",
-      "score": 3
-    },
-    {
-      "cat": "cripto",
-      "title": "Bitcoin volta a cair 3% e perde os US$ 47 mil logo após quebrar 9 semanas de queda; dezembro já acumula tombo de mais de 20%, o pior desde 2013",
-      "link": "https://bpmoney.com.br/mercado/cripto/bitcoin-hoje-btc-cai-abaixo-us-47-mil-primeira-alta-semanal/",
-      "src": "BPMoney",
-      "t": "2026-12-14T09:35:00-03:00",
-      "score": 3
-    },
-    {
-      "cat": "acoes",
-      "title": "Bancos dos EUA entram em mercado de baixa após tombo de 6,2% na semana; Oracle já perde 72% do topo. Ásia e futuros tentam reagir nesta segunda",
-      "link": "https://www.fxstreet.com/news/equities-hawkish-fed-and-ai-fears-drove-broad-selloff-deutsche-bank-202612140742",
-      "src": "FXStreet (Deutsche Bank)",
-      "t": "2026-12-14T07:42:00+00:00",
       "score": 3
     }
   ],
