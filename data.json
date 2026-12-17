@@ -921,6 +921,31 @@
   },
   "noticias_radar": [
     {
+      "cat": "acoes",
+      "title": "Nvidia chega a disparar 12% e Nasdaq sobe quase 4% após depoimento de Lutnick no Senado; secretário admite que contrabando de chips é certo",
+      "link": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
+      "src": "Yahoo Finance",
+      "t": "2026-12-17T11:45:00-08:00",
+      "score": 4
+    },
+    {
+      "cat": "cripto",
+      "title": "Bitcoin sobe 8,5% em 24 horas, passa de US$ 46 mil e pega apostadores da queda: US$ 193 milhões em posições vendidas são liquidados",
+      "link": "https://www.cryptotimes.io/2026/12/18/bitcoin-price-jumps-8-5-to-46296-as-short-liquidations-top-193m/",
+      "src": "Crypto Times",
+      "t": "2026-12-18T00:33:55+05:30",
+      "score": 3
+    },
+    {
+      "cat": "acoes",
+      "title": "BC liquida a BK Bank, fintech que a Receita aponta como banco paralelo do PCC, com R$ 46 bi sem rastreio; clientes não têm FGC nem prazo para receber",
+      "link": "https://www.seudinheiro.com/2026/empresas/fintech-investigada-por-elo-com-pcc-e-liquidada-pelo-banco-central-saiba-o-que-fazer-se-voce-tem-dinheiro-na-bk/",
+      "src": "Seu Dinheiro",
+      "t": "2026-12-17T13:54:00-03:00",
+      "score": 5,
+      "viral": true
+    },
+    {
       "cat": "cripto",
       "title": "Roubo de cripto mais que dobra e bate recorde de US$ 10 bilhões em 2026: foram mais de 350 ataques, quase o triplo de 2025, diz Chainalysis",
       "link": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis",
@@ -1025,7 +1050,6 @@
       "link": "https://www.cbsnews.com/news/states-sue-ai-companies-high-risk-ai-openai-anthropic-google/",
       "src": "CBS News",
       "t": "2026-12-16T11:11:00-05:00",
-      "viral": true,
       "score": 5
     },
     {
@@ -1220,30 +1244,6 @@
       "src": "StockAnalysis",
       "t": "2026-12-15T09:45:38+00:00",
       "score": 3
-    },
-    {
-      "cat": "acoes",
-      "title": "Medo com gastos em IA derruba a Ásia: bolsa da Coreia do Sul cai 2,4%, SK Hynix perde 3% e Samsung, 2,2%",
-      "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-fall-ai-tech-093318621.html",
-      "src": "DPA (Yahoo Finance)",
-      "t": "2026-12-15T09:33:00+00:00",
-      "score": 3
-    },
-    {
-      "cat": "acoes",
-      "title": "Caso Master: STF autoriza bloqueio de mais de R$ 15 bilhões em fundos ligados a investigados, a pedido da PGR",
-      "link": "https://www.spacemoney.com.br/politica/stf-bloqueio-fundos-banco-master",
-      "src": "SpaceMoney",
-      "t": "2026-12-15T06:25:00-03:00",
-      "score": 3
-    },
-    {
-      "cat": "cripto",
-      "title": "Bitcoin despenca 5,7% e perde os US$ 44 mil; dólar global está no maior nível desde abril de 2025",
-      "link": "https://www.swissinfo.ch/eng/us-futures-climb-after-oracle-beat,-bitcoin-slumps:-markets-wrap/92541958",
-      "src": "Bloomberg (Swissinfo)",
-      "t": "2026-12-15T08:00:00+01:00",
-      "score": 5
     }
   ],
   "incidentes": [
