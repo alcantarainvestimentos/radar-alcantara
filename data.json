@@ -903,6 +903,30 @@
   },
   "noticias_radar": [
     {
+      "cat": "acoes",
+      "title": "Nvidia bate mínima de 52 semanas e vira: sobe 3,4% com chance de Trump ampliar venda de chips à China; Nasdaq avança 1,5%",
+      "link": "https://fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-nvidia-rises-after-beijing-readout-on-expanded-chip-exports",
+      "src": "Motley Fool",
+      "t": "2026-12-16T16:56:00-05:00",
+      "score": 3
+    },
+    {
+      "cat": "acoes",
+      "title": "Ibovespa sobe 0,7%, a 163.610 pontos, e interrompe sequência de quatro quedas; dólar fecha a R$ 5,768",
+      "link": "https://www.spacemoney.com.br/investimentos/acoes/ibovespa-hoje-fechamento-16-12-2026",
+      "src": "SpaceMoney",
+      "t": "2026-12-16T18:50:00-03:00",
+      "score": 2
+    },
+    {
+      "cat": "cripto",
+      "title": "Holanda aprova imposto de até 38,5% sobre lucro de cripto que o investidor nem vendeu; cobrança começa em 2029",
+      "link": "https://cointelegraph.com.br/news/dutch-senate-passes-tax-reform-keeps-crypto-subject-unrealized-gains-tax",
+      "src": "Cointelegraph",
+      "t": "2026-12-16T18:17:00+00:00",
+      "score": 4
+    },
+    {
       "cat": "cripto",
       "title": "Coreia do Norte roubou US$ 7,4 bilhões em cripto em 2026, 83% de tudo o que hackers levaram no mundo; 86% veio da Binance, diz TRM Labs",
       "link": "https://www.newsbtc.com/crypto-news/north-korean-hackers-crypto-theft-2026/",
@@ -933,6 +957,14 @@
       "link": "https://theblock.co/news/markets/2026-12-16-bitcoin-stalls-below-44000-etf-outflows-raise-doubts-over-sustained-demand-455803",
       "src": "The Block",
       "t": "2026-12-16T15:14:48+00:00",
+      "score": 4
+    },
+    {
+      "cat": "cripto",
+      "title": "Senado aprova lei que proíbe corretora de cripto de misturar dinheiro do cliente com o da empresa; texto vai à sanção de Lula",
+      "link": "https://exame.com/future-of-money/senado-aprova-lei-que-obriga-empresas-a-cripto-a-fazerem-segregacao-patrimonial/",
+      "src": "Exame",
+      "t": "2026-12-16T10:00:00-03:00",
       "score": 4
     },
     {
@@ -1185,14 +1217,6 @@
       "link": "https://www.fxstreet.com/news/equities-hawkish-fed-and-ai-fears-drove-broad-selloff-deutsche-bank-202612140742",
       "src": "FXStreet (Deutsche Bank)",
       "t": "2026-12-14T07:42:00+00:00",
-      "score": 3
-    },
-    {
-      "cat": "cripto",
-      "title": "Bitcoin fecha a semana em alta de 2,5%, a US$ 47,6 mil, e quebra sequência de 9 semanas de queda (-46%); analista avisa que fundo não está confirmado",
-      "link": "https://www.spacemoney.com.br/investimentos/bitcoin-hoje/bitcoin-fecha-semana-alta-apos-nove-quedas",
-      "src": "SpaceMoney",
-      "t": "2026-12-13T21:56:00-03:00",
       "score": 3
     }
   ],
