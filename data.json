@@ -1,48 +1,48 @@
 {
-  "atualizado_em": "2026-12-17T09:10:00-03:00",
-  "referencia": "Fechamento de quarta, 16/12/2026 · pré-abertura 9h (quinta, 17/12)",
+  "atualizado_em": "2026-12-17T12:46:00-03:00",
+  "referencia": "Pregão de quinta, 17/12/2026 (parcial às 12h46)",
   "postura": {
-    "estado": "RISK-OFF",
-    "positivos": 2,
+    "estado": "NEUTRO",
+    "positivos": 3,
     "total": 6,
-    "desde": "2026-12-04",
+    "desde": "2026-12-17",
     "conviccao": "MÉDIA",
-    "resumo": "Postura RISK-OFF, com 2 de 6 sinais positivos e convicção MÉDIA (RISK-OFF desde 04/12). Nesta quarta, o Ibovespa subiu 0,70%, a 163.610 pts, e interrompeu quatro quedas, e o dólar ficou quase estável, a R$ 5,776 (+0,08%). Em Nova York, o S&P 500 subiu 1,16%, puxado por chips, e o VIX caiu a 23,8, ainda acima de 20. O BTC recua 3,4% em 24h, a US$ 43,8 mil, depois de tocar US$ 42,5 mil."
+    "resumo": "Postura NEUTRA na parcial desta quinta, com 3 de 6 sinais positivos e convicção MÉDIA (era RISK-OFF desde 04/12). O sinal que virou foi o dólar, que cai a R$ 5,74 e passa a acumular queda em cinco pregões. O Ibovespa sobe 0,67%, a 164.707 pts (11h30), e o S&P 500 avança 2,1% com as ações de chips. O VIX recua a 21,2, ainda acima de 20, e o BTC volta a US$ 45,3 mil. Leitura intradiária: pode mudar até o fechamento."
   },
   "sinais": [
     {
       "nome": "Ibovespa 5 pregões",
-      "valor": "−2,61%",
+      "valor": "−0,52%",
       "estado": "neg",
       "regra": "Positivo se o índice subiu nos últimos 5 pregões"
     },
     {
       "nome": "Ibovespa 1 mês",
-      "valor": "−3,29%",
+      "valor": "−3,01%",
       "estado": "neg",
       "regra": "Positivo se o índice está acima de 1 mês atrás"
     },
     {
       "nome": "Dólar 5 pregões",
-      "valor": "+1,58%",
-      "estado": "neg",
+      "valor": "−0,73%",
+      "estado": "pos",
       "regra": "Positivo se o dólar caiu na semana (real mais forte)"
     },
     {
       "nome": "DI longo na semana",
-      "valor": "−0,34 p.p.",
+      "valor": "−0,30 p.p.",
       "estado": "pos",
       "regra": "Positivo se a taxa do DI longo caiu na semana"
     },
     {
       "nome": "VIX",
-      "valor": "23,8",
+      "valor": "21,2",
       "estado": "neg",
       "regra": "Positivo se o VIX está abaixo de 20"
     },
     {
       "nome": "S&P 500 no dia",
-      "valor": "+1,16%",
+      "valor": "+2,13%",
       "estado": "pos",
       "regra": "Positivo se o S&P 500 subiu no último pregão"
     }
@@ -52,93 +52,93 @@
       "codigo": "WIN",
       "nome": "Ibovespa",
       "vies": "baixa",
-      "nivel": "163.610 pts",
-      "dia": 0.7,
-      "semana": -2.61,
-      "mes": -3.29,
-      "nota": "Fechamento: 163.610 pts (+0,70%), entre 162.382 e 164.439, com giro de R$ 32,8 bi em dia de vencimento de opções e do índice futuro (BPMoney). Tenda (+11,3%) e Usiminas (+6,4%) lideraram; a Vale caiu 1,2% com o minério. Semana = vs 09/12 (167.989); mês = vs 16/11 (169.168)."
+      "nivel": "164.707 pts",
+      "dia": 0.67,
+      "semana": -0.52,
+      "mes": -3.01,
+      "nota": "Parcial: 164.707 pts (+0,67%) por volta das 11h30 (Investidor10), depois de 165.444 pts (+1,12%) às 10h19 (SpaceMoney). Vale e Petrobras sobem mais de 1% e o Bradesco, mais de 2%, após aprovar R$ 3,9 bi em JCP. Semana = vs 10/12 (165.566); mês = vs 17/11 (169.817)."
     },
     {
       "codigo": "WDO",
       "nome": "Dólar comercial",
-      "vies": "alta",
-      "nivel": "R$ 5,776",
-      "dia": 0.08,
-      "semana": 1.58,
-      "mes": -0.02,
-      "nota": "Fechamento: R$ 5,776 (+0,08%), entre R$ 5,749 e R$ 5,802 (BPMoney). O DXY subiu 0,85%, a 106,62 pontos, com a alta dos Treasuries. Semana = vs 09/12 (R$ 5,686); mês = vs 16/11 (R$ 5,777)."
+      "vies": "neutro",
+      "nivel": "R$ 5,74",
+      "dia": -0.52,
+      "semana": -0.73,
+      "mes": -0.73,
+      "nota": "Parcial: R$ 5,74 (−0,52%) por volta das 11h30, com mínima de R$ 5,71 (Investidor10). O DXY recuava 0,3%, a 106,30 pontos, às 9h16 (InfoMoney). Semana = vs 10/12 (R$ 5,782); mês = vs 17/11 (R$ 5,782)."
     },
     {
       "codigo": "DI F31",
       "nome": "Juros longos",
       "vies": "alta",
-      "nivel": "13,86%",
-      "dia": -0.02,
-      "semana": -0.34,
+      "nivel": "13,85%",
+      "dia": -0.01,
+      "semana": -0.3,
       "mes": null,
-      "nota": "Fechamento: jan/31 a 13,860% (de 13,875%), jan/28 a 13,605% (de 13,591%) e jan/35 a 14,115% (de 14,143%), em sessão de poucos negócios (Bom Dia Mercado). A curva se descolou da alta dos Treasuries. Semana = vs 14,20% de 09/12."
+      "nota": "Parcial: jan/31 a 13,850% às 9h22 (InfoMoney), de 13,860% no fechamento; jan/28 a 13,600% e jan/35 a 14,125%. As taxas cederam com o dólar e o Relatório de Política Monetária; Treasuries e petróleo em alta limitaram (O Povo). Semana = vs 14,15% no ajuste de 10/12."
     },
     {
       "codigo": "BTC",
       "nome": "Bitcoin",
       "vies": "baixa",
-      "nivel": "US$ 43.794",
-      "dia": -3.43,
-      "semana": -11.72,
+      "nivel": "US$ 45.251",
+      "dia": 5.74,
+      "semana": -4.26,
       "mes": null,
-      "nota": "US$ 43.794 (−3,4% em 24h) às 17h59 de 16/12 (MarketAlleys), depois da mínima de US$ 42.491 no dia (Bitcoin.com), com três sessões seguidas de saídas dos ETFs. Semana = vs 09/12 (US$ 49.606)."
+      "nota": "US$ 45.251 (+5,7%) por volta das 12h30 (Yahoo Finance), em recuperação com as ações de chips depois da mínima de US$ 42.451 na quarta (CryptoTicker). O índice de medo e ganância segue em 8, em medo extremo. Semana = vs 10/12 (US$ 47.265)."
     }
   ],
   "fita": [
     {
       "nome": "IBOV",
-      "valor": "163.610",
-      "var": 0.7
+      "valor": "164.707",
+      "var": 0.67
     },
     {
       "nome": "USD/BRL",
-      "valor": "5,776",
-      "var": 0.08
+      "valor": "5,74",
+      "var": -0.52
     },
     {
       "nome": "S&P 500",
-      "valor": "6.973",
-      "var": 1.16
+      "valor": "7.123",
+      "var": 2.13
     },
     {
       "nome": "NASDAQ",
-      "valor": "23.449",
-      "var": 1.48
+      "valor": "24.105",
+      "var": 2.8
     },
     {
       "nome": "DOW",
-      "valor": "47.916",
-      "var": 0.42
+      "valor": "48.569",
+      "var": 1.36
     },
     {
       "nome": "VIX",
-      "valor": "23,8",
-      "var": -6.42
+      "valor": "21,2",
+      "var": -10.69
     },
     {
       "nome": "BRENT",
-      "valor": "86,18",
-      "var": 3.62
+      "valor": "88,83",
+      "var": 3.1
     },
     {
       "nome": "OURO",
-      "valor": "3.640",
-      "var": -1.7
+      "valor": "3.689",
+      "var": 1.37
     },
     {
       "nome": "BTC",
-      "valor": "43.794",
-      "var": -3.43
+      "valor": "45.251",
+      "var": 5.74
     },
     {
       "nome": "ETH",
-      "valor": "1.353",
-      "var": -3.51
+      "valor": "1.444",
+      "var": 5.5
     }
   ],
   "valor_justo": [
@@ -162,18 +162,18 @@
   "alertas": [
     {
       "nivel": "alerta",
-      "titulo": "Bitcoin toca US$ 42,5 mil e volta a US$ 43,8 mil; caso Binance segue em aberto",
-      "texto": "O BTC recua 3,4% em 24h, a US$ 43.794, e o ETH, 3,5% (17h59). As liquidações em cripto passaram de US$ 485 mi em 24h (Bitcoin.com). O invasor da Binance trocou cerca de 32,6 mil ETH (US$ 45 mi) por BTC em 24h (PANews/Beosin). A Kraken investigava atrasos em depósitos e saques pela manhã (ForkLog). Informativo, sem recomendação."
+      "titulo": "Bitcoin volta a US$ 45 mil; caso Binance segue em aberto",
+      "texto": "O BTC sobe 5,7%, a US$ 45.251 (12h30), e o ETH, 5,5%, a US$ 1.444 (10h07), mas o sentimento segue em medo extremo (8 pontos). O roubo de cripto passou de US$ 10 bi em 2026, e o ataque de US$ 6,3 bi à Binance, em outubro, foi o maior (Chainalysis). O invasor vem vendendo ETH nos últimos dias. Não localizamos nova falha da Binance nesta quinta. Informativo, sem recomendação."
     },
     {
       "nivel": "alerta",
-      "titulo": "Chips puxam Nova York, mas juros dos EUA sobem com aposta em nova alta do Fed",
-      "texto": "O S&P 500 subiu 1,16% e a Nasdaq, 1,48%, com Micron (+8%) e AMD (+9%) (TipRanks). O Treasury de 10 anos foi a 4,91%: o grupo de controle do varejo subiu 0,7%, contra 0,4% projetado (Reuters), e o mercado vê cerca de 83% de chance de alta em janeiro. Os bancos americanos seguiram em queda."
+      "titulo": "BC corta PIB de 2027 pela metade; Ibovespa sobe e dólar recua",
+      "texto": "O Relatório de Política Monetária reduziu a projeção do PIB de 2027 de 1,4% para 0,7% e a de 2026 de 1,8% para 1,7% (InfoMoney). O Ibovespa sobe 0,67%, a 164.707 pts, e o dólar cai a R$ 5,74 (11h30). O Congresso marcou para as 12h a sessão da LDO e do Orçamento de 2027."
     },
     {
       "nivel": "alerta",
-      "titulo": "Ibovespa interrompe quatro quedas; quinta tem relatório do BC e BCE",
-      "texto": "O índice subiu 0,70%, a 163.610 pts, em dia de vencimento de opções e do índice futuro, mas ainda cai 2,6% em cinco pregões. Vale (−1,2%) limitou o ganho. Na quinta saem o Relatório de Política Monetária do BC (8h) e as decisões do Banco da Inglaterra (9h) e do BCE (10h15)."
+      "titulo": "Chips puxam Nova York; petróleo sobe com ataques a navios e BCE eleva juros",
+      "texto": "O S&P 500 sobe 2,1% e a Nasdaq, 2,8% (12h30), com a Nvidia à frente e o balanço da Micron após o fechamento. O Brent foi a US$ 88,83 (+3,1%) com ataques a petroleiros no Golfo. O BCE elevou os juros em 0,25 p.p., para 2,75%, e o Banco da Inglaterra manteve em 4%. O Treasury de 10 anos sobe a 4,97%."
     }
   ],
   "indicadores": [
@@ -183,8 +183,8 @@
       "nome": "Selic",
       "valor": "13,75%",
       "estado": "neutro",
-      "selo": "ata em 15/12",
-      "agora": "A ata do Copom (15/12) repetiu 'serenidade e cautela' e citou expectativas desancoradas, sem indicar próximos passos; para a Nomad e a ASA, o tom foi mais suave, e o Itaú BBA viu poucas novidades (InfoMoney). A Selic foi mantida em 13,75% em 9/12. Focus: 13,75% no fim de 2026 e 13% no fim de 2027.",
+      "selo": "RPM em 17/12",
+      "agora": "O Relatório de Política Monetária (17/12) cortou a projeção do PIB de 2027 de 1,4% para 0,7% e a de 2026 de 1,8% para 1,7% (InfoMoney), e considera a Selic em 13,75% até pelo menos agosto de 2027 (SpaceMoney). A taxa foi mantida em 13,75% em 9/12. Focus: 13,75% no fim de 2026 e 13% no fim de 2027.",
       "o_que_e": "A taxa básica de juros definida pelo Copom a cada 45 dias. Serve de base para o CDI e para o custo do crédito no país.",
       "como_ler": "Selic em queda tende a favorecer bolsa, varejo e construção. Uma pausa ou alta pressiona esses setores e fortalece a renda fixa."
     },
@@ -203,10 +203,10 @@
       "id": "curva",
       "grupo": "Brasil",
       "nome": "DI janeiro/2031",
-      "valor": "13,86%",
+      "valor": "13,85%",
       "estado": "neg",
-      "selo": "−1,5 bp em 16/12",
-      "agora": "Os DIs fecharam perto da estabilidade: jan/31 a 13,860% (de 13,875%), jan/28 a 13,605% (de 13,591%) e jan/35 a 14,115% (de 14,143%). A sessão teve poucos negócios e ficou descolada da alta dos Treasuries (Bom Dia Mercado).",
+      "selo": "−1 bp em 17/12 (9h22)",
+      "agora": "Na abertura, jan/31 a 13,850% (de 13,860%), jan/28 a 13,600% (de 13,605%) e jan/35 a 14,125% (de 14,115%) (InfoMoney, 9h22). A queda do dólar e o relatório do BC aliviaram as taxas; Treasuries e petróleo em alta pesaram no sentido contrário (O Povo).",
       "o_que_e": "A taxa de juros que o mercado cobra para emprestar ao governo até 2031. Mede o prêmio de risco de longo prazo.",
       "como_ler": "DI longo subindo encarece o valuation das ações, principalmente de empresas de crescimento e ligadas ao consumo. Queda costuma anteceder alta da bolsa."
     },
@@ -214,10 +214,10 @@
       "id": "cambio",
       "grupo": "Brasil",
       "nome": "Dólar comercial",
-      "valor": "R$ 5,776",
+      "valor": "R$ 5,74",
       "estado": "neg",
-      "selo": "+0,08% em 16/12",
-      "agora": "Fechou a R$ 5,776 (+0,08%), entre R$ 5,749 e R$ 5,802 (BPMoney). O DXY subiu 0,85%, a 106,62 pontos, com a alta dos Treasuries. Focus de 14/12: R$ 5,60 no fim de 2026.",
+      "selo": "−0,52% em 17/12 (parcial)",
+      "agora": "Cai 0,52%, a R$ 5,74, por volta das 11h30, com mínima de R$ 5,71 (Investidor10). O DXY recuava 0,3%, a 106,30 pontos, às 9h16 (InfoMoney). Focus de 14/12: R$ 5,60 no fim de 2026.",
       "o_que_e": "A cotação do dólar no mercado à vista.",
       "como_ler": "Dólar subindo favorece exportadoras (Suzano, Embraer, petroleiras) e pressiona a inflação e as empresas endividadas em moeda estrangeira."
     },
@@ -239,7 +239,7 @@
       "valor": "4,00–4,25%",
       "estado": "neg",
       "selo": "mais 2 altas em 2027",
-      "agora": "O Fed subiu os juros em 0,25 p.p., para 4,00–4,25%, por 12 a 0, e o dot plot indica mais duas altas em 2027. O mercado vê cerca de 83% de chance de nova alta em janeiro (Trading Economics, 16/12). O varejo de novembro ficou estável, mas o grupo de controle subiu 0,7%, acima dos 0,4% esperados (Reuters). CPI de novembro: 3,7% em 12 meses; núcleo 2,9%.",
+      "agora": "O Fed subiu os juros em 0,25 p.p., para 4,00–4,25%, por 12 a 0, e o dot plot indica mais duas altas em 2027. O mercado vê 82% de chance de nova alta em janeiro (CME FedWatch, 17/12). Os pedidos de seguro-desemprego caíram a 181 mil, abaixo dos 195 mil esperados (Yahoo Finance), e Hammack, do Fed, disse que os juros podem subir mais algumas vezes em 2027. CPI de novembro: 3,7% em 12 meses; núcleo 2,9%.",
       "o_que_e": "A taxa básica de juros dos EUA, definida pelo Fomc.",
       "como_ler": "Juros altos nos EUA atraem capital para lá e tendem a fortalecer o dólar contra moedas emergentes como o real."
     },
@@ -258,10 +258,10 @@
       "id": "treasury",
       "grupo": "EUA",
       "nome": "Treasury 10 anos",
-      "valor": "4,91%",
+      "valor": "4,97%",
       "estado": "neg",
-      "selo": "+7 bp em 16/12",
-      "agora": "O 10 anos subiu a 4,907%, de 4,839% na terça (Investrade), com a expectativa de nova alta do Fed e o petróleo mais caro. Segue abaixo dos 5,08% do início do mês.",
+      "selo": "+8 bp em 17/12 (parcial)",
+      "agora": "O 10 anos sobe a 4,97%, de 4,90% na véspera (Yahoo Finance, por volta das 12h30), com seguro-desemprego abaixo do esperado, petróleo mais caro e aposta em nova alta do Fed. Segue abaixo dos 5,08% do início do mês.",
       "o_que_e": "O rendimento do título de 10 anos do governo americano, referência global de juros.",
       "como_ler": "Acima de 4,5% os juros pesam sobre as ações no mundo todo. Quedas costumam aliviar a bolsa brasileira e o real."
     },
@@ -269,10 +269,10 @@
       "id": "vix",
       "grupo": "Global",
       "nome": "VIX",
-      "valor": "23,8",
+      "valor": "21,2",
       "estado": "neg",
-      "selo": "−6,4% em 16/12",
-      "agora": "VIX fechou a 23,77 (−6,4%) nesta quarta (Around Prague), com a recuperação das ações de chips. Segue acima de 20, na zona de estresse.",
+      "selo": "−10,7% em 17/12 (parcial)",
+      "agora": "VIX recua a 21,23 (−10,7%) por volta das 12h30 (Yahoo Finance), com o segundo dia de recuperação das ações de chips. Segue acima de 20, na zona de estresse.",
       "o_que_e": "O índice de volatilidade implícita do S&P 500, conhecido como o índice do medo.",
       "como_ler": "Abaixo de 15 indica calma, entre 15 e 20 é normal, e acima de 20 o mercado está estressado. Picos costumam vir com fuga de emergentes."
     },
@@ -280,10 +280,10 @@
       "id": "brent",
       "grupo": "Global",
       "nome": "Petróleo Brent",
-      "valor": "US$ 86,18",
+      "valor": "US$ 88,83",
       "estado": "neutro",
-      "selo": "+3,6% em 16/12",
-      "agora": "Brent fechou a US$ 86,18 (+3,62%), um dia após o menor fechamento desde agosto. Ajudaram a queda dos estoques de petróleo dos EUA (Investrade) e novos alertas de segurança americanos para Arábia Saudita, Bahrein e Kuwait (GlobalEye24).",
+      "selo": "+3,1% em 17/12 (parcial)",
+      "agora": "Brent a US$ 88,83 (+3,1%) às 10h14 (FinanceFeeds), com ataques a petroleiros perto do Estreito de Ormuz e do porto iraquiano de Basra e a queda de 2,1 milhões de barris nos estoques dos EUA (Quartz).",
       "o_que_e": "A referência internacional de preço do petróleo.",
       "como_ler": "Brent alto favorece PETR4, PRIO3 e BRAV3, mas pressiona a inflação e os custos de aéreas e logística."
     },
@@ -291,10 +291,10 @@
       "id": "ouro",
       "grupo": "Global",
       "nome": "Ouro",
-      "valor": "US$ 3.640",
+      "valor": "US$ 3.689",
       "estado": "neutro",
-      "selo": "−1,7% em 16/12",
-      "agora": "Ouro à vista a US$ 3.640 (−1,7%) durante o pregão de Nova York desta quarta (USAGold), pressionado pelo dólar na máxima de 21 meses e pela alta dos Treasuries.",
+      "selo": "+1,4% em 17/12 (parcial)",
+      "agora": "Ouro futuro a US$ 3.689 (+1,4%) por volta das 12h30 (Yahoo Finance), em recuperação com o dólar global mais fraco. O valor da véspera (US$ 3.640) era do mercado à vista.",
       "o_que_e": "O preço da onça-troy de ouro.",
       "como_ler": "Ouro subindo sinaliza busca por proteção. Quedas fortes junto com bolsas podem indicar venda forçada para cobrir perdas."
     }
@@ -303,15 +303,15 @@
     "itens": [
       {
         "nome": "BTC",
-        "valor": "US$ 43.794",
-        "var": -3.43,
-        "nota": "US$ 43.794 (−3,4% em 24h) às 17h59 de 16/12 (MarketAlleys), depois da mínima de US$ 42.491 no dia (Bitcoin.com), mesmo com a Nasdaq em alta."
+        "valor": "US$ 45.251",
+        "var": 5.74,
+        "nota": "US$ 45.251 (+5,7%) por volta das 12h30 (Yahoo Finance), depois da mínima de US$ 42.451 na quarta (CryptoTicker). Medo e ganância em 8, em medo extremo."
       },
       {
         "nome": "ETH",
-        "valor": "US$ 1.353",
-        "var": -3.51,
-        "nota": "US$ 1.353 (−3,5% em 24h) às 17h59 de 16/12 (MarketAlleys). O ether perdeu para o USDT o posto de segunda maior cripto em valor de mercado."
+        "valor": "US$ 1.444",
+        "var": 5.5,
+        "nota": "US$ 1.444 (+5,5% em 24h) às 10h07 (Company Chronicle/Coinbase), acompanhando a recuperação do bitcoin e das ações de tecnologia."
       }
     ]
   },
@@ -366,33 +366,39 @@
   "agenda": [
     {
       "data": "2026-12-17",
-      "hora": "08:00",
-      "evento": "Relatório de Política Monetária (BC)",
-      "peso": "alto"
-    },
-    {
-      "data": "2026-12-17",
-      "hora": "09:00",
-      "evento": "Decisão de juros do Banco da Inglaterra",
-      "peso": "medio"
-    },
-    {
-      "data": "2026-12-17",
-      "hora": "10:15",
-      "evento": "Decisão de juros do BCE",
+      "hora": "12:00",
+      "evento": "Congresso: sessão da LDO e do Orçamento de 2027",
       "peso": "medio"
     },
     {
       "data": "2026-12-17",
       "hora": "—",
-      "evento": "Prazo do Congresso para votar o Orçamento de 2027",
+      "evento": "Balanço da Micron (após o fechamento de NY)",
       "peso": "medio"
     },
     {
       "data": "2026-12-18",
-      "hora": "—",
+      "hora": "00:00",
       "evento": "Decisão de juros do Banco do Japão",
       "peso": "medio"
+    },
+    {
+      "data": "2026-12-18",
+      "hora": "12:00",
+      "evento": "EUA: confiança do consumidor de Michigan (final)",
+      "peso": "medio"
+    },
+    {
+      "data": "2026-12-23",
+      "hora": "—",
+      "evento": "IPCA-15 de dezembro (IBGE)",
+      "peso": "alto"
+    },
+    {
+      "data": "2026-12-23",
+      "hora": "10:30",
+      "evento": "EUA: PIB do 3º tri (final) e PCE",
+      "peso": "alto"
     }
   ],
   "historico": [
@@ -627,63 +633,75 @@
   ],
   "fontes": [
     {
-      "nome": "BPMoney — Ibovespa sobe 0,70% e fecha aos 163,6 mil pontos (16/12)",
-      "url": "https://bpmoney.com.br/mercado/ibovespa-sobe-070-fecha-163-mil-pontos-dolar-acompanha-exterior/"
+      "nome": "Investidor10 — Ibovespa busca recuperação (17/12, 11h50)",
+      "url": "https://investidor10.com.br/noticias/ibovespa-busca-recuperacao-com-apoio-de-petrobras-e-vale-124538/"
     },
     {
-      "nome": "Bom Dia Mercado — Juros futuros fecham perto da estabilidade (16/12)",
-      "url": "https://www.bomdiamercado.com.br/mercado-financeiro/juros/juros-futuros-fecham-perto-da-estabilidade-em-sessao-esvaziada/"
+      "nome": "SpaceMoney — Vale e bancos puxam Ibovespa (17/12)",
+      "url": "https://www.spacemoney.com.br/investimentos/acoes/ibovespa-alta-vale-bancos-dolar-recuo/"
     },
     {
-      "nome": "Investrade — Fechamento de NY, Treasury e Brent (16/12)",
-      "url": "https://investrade.com/market-review-december-16-2026/"
+      "nome": "InfoMoney — Ao vivo: DIs, DXY e relatório do BC (17/12)",
+      "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-17122026/"
     },
     {
-      "nome": "TipRanks — Bolsas de NY sobem com chips (16/12)",
-      "url": "https://www.tipranks.com/news/u-s-stock-market-closes-higher-for-the-first-time-in-nearly-two-weeks"
+      "nome": "O Povo — Taxas de juros têm viés de baixa após RPM (17/12)",
+      "url": "https://www.opovo.com.br/noticias/economia/2026/12/17/taxas-de-juros-tem-vies-de-baixa-com-dolar-e-apos-rpm-exterior-traz-pressao-contraria.html"
     },
     {
-      "nome": "Around Prague — Fechamento do VIX (16/12)",
-      "url": "https://aroundprague.cz/en/news/us/why-the-stock-market-rose-today-nasdaq-jumps-1-48-s-p-500-gains-1-17-as-chip"
+      "nome": "Yahoo Finance — Bolsas de NY, VIX, Treasury, ouro e BTC (17/12)",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
     },
     {
-      "nome": "GlobalEye24 — Brent sobe mais de 3% (16/12)",
-      "url": "https://globaleye24.com/news/oil-jumps-more-than-3-pct-with-brent-at-86-18-5723"
+      "nome": "FinanceFeeds — Brent a US$ 88,83 (17/12)",
+      "url": "https://financefeeds.com/oil-price-today-brent-89-thursday-tankers-hit-near-fujairah-basra-bull-93-bear-83/"
     },
     {
-      "nome": "USAGold — Ouro cai 1,7% (16/12)",
-      "url": "https://www.usagold.com/daily-precious-metals-market-report-december-16-2026/"
+      "nome": "Quartz — Petróleo sobe com ataques a petroleiros (17/12)",
+      "url": "https://qz.com/oil-prices-tanker-attacks-middle-east-supply-121726"
     },
     {
-      "nome": "MarketAlleys — BTC e ETH no fim da tarde (16/12)",
-      "url": "https://marketalleys.com/post/marketalleys-closing-tape-2026-12-16"
+      "nome": "Company Chronicle — BTC e ETH (17/12)",
+      "url": "https://thecompanychronicle.com/story/crypto-prices-today-december-17-2026"
     },
     {
-      "nome": "Bitcoin.com — Bitcoin vai à casa de US$ 42 mil; liquidações (16/12)",
-      "url": "https://news.bitcoin.com/market-updates/bitcoin-price-slides-toward-42k-485-million-crypto-bets-wiped-out/"
+      "nome": "CryptoTicker — Bitcoin volta a US$ 45,5 mil (17/12)",
+      "url": "https://cryptoticker.io/en/bitcoin-rally-crypto-news-45500-dollars/"
     },
     {
-      "nome": "Investing.com (Reuters) — Varejo dos EUA estável em novembro (16/12)",
-      "url": "https://www.investing.com/news/economic-indicators/us-retail-sales-unchanged-in-november-as-expected-5090182"
+      "nome": "Cointelegraph — Roubo de cripto passa de US$ 10 bi em 2026 (17/12)",
+      "url": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis"
     },
     {
-      "nome": "PANews — Hacker da Binance troca 32,6 mil ETH por BTC (16/12)",
-      "url": "https://panews.io/articles/01a27c66-14e5-71e4-92e1-d20476b72f3c"
-    },
-    {
-      "nome": "ForkLog — Kraken investiga atrasos (16/12)",
-      "url": "https://forklog.com/en/kraken-warns-of-delays-in-deposits-and-withdrawals/"
+      "nome": "Exame — Agenda do dia e Orçamento (17/12)",
+      "url": "https://exame.com/invest/mercados/ibovespa-hoje-17-12-2026/"
     },
     {
       "nome": "Boletim Nacional — Agenda de 14 a 18/12",
       "url": "https://boletimnacional.com.br/2026/12/13/a-agenda-economica-de-14-a-18-de-dezembro-de-2026/"
     },
     {
+      "nome": "LiteFinance — Agenda de 21 a 27/12",
+      "url": "https://www.litefinance.org/blog/analysts-opinions/weekly-economic-calendar-for-21122026-27122026/"
+    },
+    {
+      "nome": "Observatório de Taxas — Data do IPCA-15",
+      "url": "https://observatoriodetaxas.tec.br/calendario/"
+    },
+    {
+      "nome": "BPMoney — Ibovespa sobe 0,70% e fecha aos 163,6 mil pontos (16/12)",
+      "url": "https://bpmoney.com.br/mercado/ibovespa-sobe-070-fecha-163-mil-pontos-dolar-acompanha-exterior/"
+    },
+    {
+      "nome": "PANews — Hacker da Binance troca 32,6 mil ETH por BTC (16/12)",
+      "url": "https://panews.io/articles/01a27c66-14e5-71e4-92e1-d20476b72f3c"
+    },
+    {
       "nome": "Bitcoin.com — Binance fixes vulnerability exposing private trading data (10/12)",
       "url": "https://news.bitcoin.com/security/binance-fixes-vulnerability-exposing-private-trading-data-weeks-after-6-3b-hack/"
     }
   ],
-  "notas": "Fechamento de quarta, 16/12 (horários de Brasília): Ibovespa, dólar, DIs, bolsas de NY, VIX, Treasury e Brent no fechamento; ouro à vista durante a tarde, no pregão de NY; BTC e ETH às 17h59. O FedWatch é de 15/12. O histórico usa o BTC do fim da tarde. O fechamento oficial de 14/12 foi 163.550 pts; o histórico usa o preliminar de 163.743. Informação para estudo, não recomendação de investimento.",
+  "notas": "Parcial de quinta, 17/12 (horários de Brasília): Ibovespa e dólar por volta das 11h30; DIs às 9h22; bolsas de NY, VIX, Treasury, ouro futuro e BTC por volta das 12h30; Brent às 10h14; ETH às 10h07. Setores e valor justo são do fechamento de 16/12. O histórico usa o BTC do fim da tarde e só recebe o dia após o fechamento. O fechamento oficial de 14/12 foi 163.550 pts; o histórico usa o preliminar de 163.743. Informação para estudo, não recomendação de investimento.",
   "juros_liquidez": {
     "brasil": {
       "selic": "13,75%",
@@ -709,19 +727,19 @@
       ],
       "focus_fonte": "Focus de 14/12 (fim de 2026 e fim de 2027)",
       "curva": {
-        "data": "16/12, fechamento (Bom Dia Mercado)",
+        "data": "17/12, 9h22 (InfoMoney)",
         "pontos": [
           {
             "v": "jan/28",
-            "t": 13.605
+            "t": 13.6
           },
           {
             "v": "jan/29",
-            "t": 13.61
+            "t": 13.585
           },
           {
             "v": "jan/31",
-            "t": 13.86
+            "t": 13.85
           },
           {
             "v": "jan/33",
@@ -729,20 +747,20 @@
           },
           {
             "v": "jan/35",
-            "t": 14.115
+            "t": 14.125
           }
         ]
       },
-      "leitura": "A ata do Copom (15/12) manteve o tom de cautela, com a Selic em 13,75% e expectativas desancoradas. Em 16/12, a curva fechou perto da estabilidade, com leve queda nos longos: jan/31 a 13,860%, de 13,875%. Focus de 14/12: 13% no fim de 2027."
+      "leitura": "O Relatório de Política Monetária (17/12) cortou o PIB de 2027 de 1,4% para 0,7% e considera a Selic em 13,75% até pelo menos agosto de 2027. A curva abriu com leve queda até o jan/31, a 13,850%, de 13,860%. Focus de 14/12: 13% no fim de 2027."
     },
     "eua": {
       "fed": "4,00–4,25%",
       "efetiva": 3.88,
       "fedwatch": {
         "reuniao": "jan/2027",
-        "alta": 82.7,
-        "manter": 17.3,
-        "fonte": "CME FedWatch, 15/12 (BPMoney): 82,7% de chance de alta de 0,25 p.p.; manutenção calculada como o restante"
+        "alta": 82.0,
+        "manter": 18.0,
+        "fonte": "CME FedWatch, 17/12 (InfoMoney): 82% de chance de alta de 0,25 p.p.; manutenção calculada como o restante"
       },
       "curva": {
         "data": "28/10",
@@ -769,7 +787,7 @@
           }
         ]
       },
-      "leitura": "O Fed subiu os juros em 0,25 p.p., para 4,00–4,25%, e indica mais duas altas em 2027; o mercado vê cerca de 83% de chance de nova alta em janeiro. Em 16/12, o varejo de novembro veio estável, mas o grupo de controle subiu 0,7%, acima do esperado, e o 10 anos fechou a 4,91%."
+      "leitura": "O Fed subiu os juros em 0,25 p.p., para 4,00–4,25%, e indica mais duas altas em 2027; o mercado vê 82% de chance de nova alta em janeiro. Em 17/12, os pedidos de seguro-desemprego caíram a 181 mil, abaixo do esperado, e o 10 anos sobe a 4,97%."
     },
     "credito_eua": {
       "hy_oas": 3.14,
