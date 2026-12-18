@@ -923,6 +923,22 @@
   },
   "noticias_radar": [
     {
+      "cat": "cripto",
+      "title": "Ethereum dispara quase 10% e volta a US$ 1.489 após SEC dizer que empréstimo em DeFi com cripto não é valor mobiliário; bitcoin sobe 4,5%",
+      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/17/crypto-market-today-dec-17-crypto-rebounds-as-sec-clarifies-defi-lending-rules/",
+      "src": "Motley Fool",
+      "t": "2026-12-17T17:44:00-05:00",
+      "score": 3
+    },
+    {
+      "cat": "acoes",
+      "title": "Dólar despenca 1,59% e fecha a R$ 5,67; Ibovespa sobe 0,87%, a 165.026 pontos, puxado pela Petrobras (+3%)",
+      "link": "https://www.spacemoney.com.br/investimentos/acoes/ibovespa-hoje-fechamento-17-12-2026",
+      "src": "SpaceMoney",
+      "t": "2026-12-17T18:50:00-03:00",
+      "score": 3
+    },
+    {
       "cat": "acoes",
       "title": "Nvidia chega a disparar 12% e Nasdaq sobe quase 4% após depoimento de Lutnick no Senado; secretário admite que contrabando de chips é certo",
       "link": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
@@ -1229,22 +1245,6 @@
       "link": "https://beincrypto.com/researchers-recover-400000-crypto-private-keys/",
       "src": "BeInCrypto",
       "t": "2026-12-15T11:44:00+00:00",
-      "score": 3
-    },
-    {
-      "cat": "cripto",
-      "title": "Hackers já roubaram US$ 9,6 bi em cripto em 2026, recorde histórico e alta de 149%; só o ataque à Binance levou US$ 6,4 bi, diz CertiK",
-      "link": "https://cointelegraph.com/news/crypto-hackers-shatter-theft-records-with-96b-haul-in-2026-certik",
-      "src": "Cointelegraph",
-      "t": "2026-12-15T09:48:27+00:00",
-      "score": 5
-    },
-    {
-      "cat": "acoes",
-      "title": "Nvidia cai 3,1%, fecha no menor nível desde maio de 2025 e apaga todo o ganho desde a volta de Jensen Huang ao comando",
-      "link": "https://stockanalysis.com/news/nvidia-closes-below-pre-huang-return-price/",
-      "src": "StockAnalysis",
-      "t": "2026-12-15T09:45:38+00:00",
       "score": 3
     }
   ],
