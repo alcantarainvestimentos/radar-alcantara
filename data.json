@@ -923,6 +923,14 @@
   },
   "noticias_radar": [
     {
+      "cat": "acoes",
+      "title": "Japão sobe juro para 1,5%, o maior em 31 anos, e fecha o ano com mais altas desde 1989; fim do dinheiro barato pressiona bolsas e cripto",
+      "link": "https://www.bloomberg.com/news/live-blog/2026-12-18/bank-of-japan-monetary-policy-decision",
+      "src": "Bloomberg",
+      "t": "2026-12-18T12:10:00+09:00",
+      "score": 3
+    },
+    {
       "cat": "cripto",
       "title": "Ethereum dispara quase 10% e volta a US$ 1.489 após SEC dizer que empréstimo em DeFi com cripto não é valor mobiliário; bitcoin sobe 4,5%",
       "link": "https://www.fool.com/coverage/stock-market-today/2026/12/17/crypto-market-today-dec-17-crypto-rebounds-as-sec-clarifies-defi-lending-rules/",
@@ -1004,6 +1012,14 @@
       "t": "2026-12-17T09:50:00-03:00",
       "score": 5,
       "viral": true
+    },
+    {
+      "cat": "cripto",
+      "title": "Pesquisador da Ethereum Foundation diz ter achado ataque inédito à criptografia das carteiras e manda instituições moverem fundos; sem prova pública",
+      "link": "https://cryptobriefing.com/ethereum-foundation-drake-elliptic-curve-attack/",
+      "src": "Crypto Briefing",
+      "t": "2026-12-17T10:31:00+00:00",
+      "score": 3
     },
     {
       "cat": "cripto",
@@ -1230,22 +1246,6 @@
       "src": "Reuters (Investing.com)",
       "t": "2026-12-15T09:39:00-03:00",
       "score": 4
-    },
-    {
-      "cat": "acoes",
-      "title": "BRB pode ter rombo de até R$ 30 bilhões, segundo fontes do governo; Fazenda descarta compra do banco pela Caixa",
-      "link": "https://www.spacemoney.com.br/economia/brb-rombo-federalizacao",
-      "src": "SpaceMoney",
-      "t": "2026-12-15T09:38:00-03:00",
-      "score": 3
-    },
-    {
-      "cat": "cripto",
-      "title": "Sem computador quântico: pesquisadores recuperam 410 mil chaves privadas de cripto expostas por falha em carteiras; US$ 6,6 mi em risco",
-      "link": "https://beincrypto.com/researchers-recover-400000-crypto-private-keys/",
-      "src": "BeInCrypto",
-      "t": "2026-12-15T11:44:00+00:00",
-      "score": 3
     }
   ],
   "incidentes": [
