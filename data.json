@@ -924,6 +924,30 @@
   "noticias_radar": [
     {
       "cat": "acoes",
+      "title": "Bradesco vê Brasil crescendo só 0,4% em 2027, contra 1,5% em 2026, e inflação de 5,3%; Ibovespa futuro abre em queda",
+      "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-18122026/",
+      "src": "InfoMoney",
+      "t": "2026-12-18T09:37:00-03:00",
+      "score": 4
+    },
+    {
+      "cat": "cripto",
+      "title": "Chainflip só libera saques quase 4 semanas após hack de US$ 12,3 milhões; hackers levaram Ethereum e Bitcoin",
+      "link": "https://crypto.news/chainflip-restores-deposits-withdrawals-after-hack",
+      "src": "crypto.news",
+      "t": "2026-12-18T11:50:00+00:00",
+      "score": 3
+    },
+    {
+      "cat": "acoes",
+      "title": "Micron cresce 360% em receita e ainda assim cai 5%; Nasdaq futuro recua 0,6% e juro de 10 anos dos EUA vai a 4,97%",
+      "link": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-091524896.html",
+      "src": "Yahoo Finance",
+      "t": "2026-12-18T01:15:00-08:00",
+      "score": 3
+    },
+    {
+      "cat": "acoes",
       "title": "Japão sobe juro para 1,5%, o maior em 31 anos, e fecha o ano com mais altas desde 1989; fim do dinheiro barato pressiona bolsas e cripto",
       "link": "https://www.bloomberg.com/news/live-blog/2026-12-18/bank-of-japan-monetary-policy-decision",
       "src": "Bloomberg",
@@ -1214,38 +1238,6 @@
       "src": "crypto.news",
       "t": "2026-12-15T16:30:00+00:00",
       "score": 3
-    },
-    {
-      "cat": "acoes",
-      "title": "Copom avisa que juro seguirá alto por mais tempo, com Selic em 13,75%; dólar vai a R$ 5,78 e já sobe 3,7% em dezembro",
-      "link": "https://www.portaldoagronegocio.com.br/economia/mercado-financeiro/noticias/dolar-sobe-a-r-5-79-apos-ata-do-copom-e-ibovespa-oscila-perto-dos-163-mil-pontos",
-      "src": "Portal do Agronegócio",
-      "t": "2026-12-15T11:10:00-03:00",
-      "score": 3
-    },
-    {
-      "cat": "acoes",
-      "title": "Clientes devem US$ 81 bilhões à Nvidia e levam em média 64 dias para pagar, o ritmo mais lento desde 2022",
-      "link": "https://br.beincrypto.com/nvidia-clientes-prazos-pagamento-acao",
-      "src": "BeInCrypto",
-      "t": "2026-12-15T10:53:00-03:00",
-      "score": 3
-    },
-    {
-      "cat": "acoes",
-      "title": "Caso Master: PF faz buscas contra o ex-governador Ibaneis Rocha e mais 9 investigados, proibidos de deixar o país; defesa nega participação",
-      "link": "https://gazetamercantil.com/ibaneis-rocha-pf-banco-master-brb-operacao-compliance-zero",
-      "src": "Gazeta Mercantil",
-      "t": "2026-12-15T10:30:00-03:00",
-      "score": 3
-    },
-    {
-      "cat": "acoes",
-      "title": "PF mira grupo suspeito de invadir sistemas da Caixa e fraudar correntistas: dados de 25.839 CPFs foram consultados",
-      "link": "https://br.investing.com/news/economy-news/pf-faz-operacao-contra-grupo-acusado-de-fraudes-eletronicas-contra-a-caixa-2154163",
-      "src": "Reuters (Investing.com)",
-      "t": "2026-12-15T09:39:00-03:00",
-      "score": 4
     }
   ],
   "incidentes": [
