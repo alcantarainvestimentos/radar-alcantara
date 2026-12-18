@@ -362,6 +362,34 @@ footer li { break-inside: avoid; margin-bottom: 3px; }
   <div class="tape" aria-label="Cotações"><div class="tape-track" id="tape"></div></div>
 </header>
 
+<!-- Chamada para seguir no Instagram (funil Google -> Radar -> Instagram) -->
+<style>
+.ig-faixa{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;padding:10px 16px;background:linear-gradient(90deg,#1a1408,#2a2010,#1a1408);border-bottom:1px solid rgba(201,165,74,.35);font-size:14px;color:#ece4d2;text-align:center}
+.ig-faixa b{color:#c9a54a}
+.ig-faixa a.ig-btn,.ig-flut a.ig-btn{display:inline-flex;align-items:center;gap:6px;padding:7px 14px;border-radius:999px;background:#c9a54a;color:#0b0a08;font-weight:700;text-decoration:none;white-space:nowrap}
+.ig-faixa a.ig-btn:hover,.ig-flut a.ig-btn:hover{background:#e0c069}
+.ig-btn svg{width:16px;height:16px}
+.ig-flut{position:fixed;left:50%;bottom:16px;transform:translate(-50%,140%);z-index:60;display:flex;align-items:center;gap:10px;padding:8px 8px 8px 16px;border-radius:999px;background:#141109;border:1px solid rgba(201,165,74,.5);box-shadow:0 8px 28px rgba(0,0,0,.5);color:#ece4d2;font-size:13px;transition:transform .35s ease;max-width:calc(100% - 24px)}
+.ig-flut.on{transform:translate(-50%,0)}
+.ig-flut button{background:none;border:0;color:#8f8571;font-size:18px;cursor:pointer;padding:0 6px}
+.ig-flut .txt-m{display:none;white-space:nowrap}
+.ig-flut{white-space:nowrap}
+@media (max-width:560px){.ig-faixa{font-size:13px}.ig-flut span.txt{display:none}.ig-flut .txt-m{display:inline}}
+</style>
+<div class="ig-faixa" data-local="faixa">
+  <span>📲 <b>Notícia quente antes de todo mundo:</b> dólar, juros e cripto direto no seu feed.</span>
+  <a class="ig-btn" href="https://www.instagram.com/alcantarainvestimentos/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.3" fill="currentColor"/></svg>Seguir @alcantarainvestimentos</a>
+</div>
+<div class="ig-flut" id="igFlut" data-local="flutuante" role="complementary" aria-label="Seguir no Instagram">
+  <span class="txt">Gostou do Radar? As notícias saem primeiro no Insta.</span><span class="txt-m">📲 Notícia antes no Insta</span>
+  <a class="ig-btn" href="https://www.instagram.com/alcantarainvestimentos/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.3" fill="currentColor"/></svg>Seguir</a>
+  <button type="button" aria-label="Fechar" onclick="document.getElementById('igFlut').classList.remove('on');try{sessionStorage.setItem('igFlutOff','1')}catch(_){}">×</button>
+</div>
+<script>
+(function(){var f=document.getElementById('igFlut'),off=false;try{off=sessionStorage.getItem('igFlutOff')==='1'}catch(_){}
+addEventListener('scroll',function(){if(off)return;try{off=sessionStorage.getItem('igFlutOff')==='1'}catch(_){}if(off)return;var h=document.documentElement;f.classList.toggle('on',(h.scrollTop/(h.scrollHeight-h.clientHeight||1))>0.25)},{passive:true});})();
+</script>
+
 <main id="app">
   <p class="err" id="loading">Carregando os dados do terminal…</p>
 </main>
@@ -984,7 +1012,7 @@ footer li { break-inside: avoid; margin-bottom: 3px; }
 </script>
 <script>
 /* Conta cliques para seguir no Instagram (funil Google -> Radar -> Instagram) */
-document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="instagram.com"]');if(!a)return;try{gtag('event','seguir_instagram',{link_url:a.href,local:(a.closest('header')?'topo':a.closest('footer,#foot')?'rodape':'pagina')});}catch(_){}} ,true);
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="instagram.com"]');if(!a)return;try{gtag('event','seguir_instagram',{link_url:a.href,local:(a.closest('[data-local]')?a.closest('[data-local]').getAttribute('data-local'):a.closest('header')?'topo':a.closest('footer,#foot')?'rodape':'pagina')});}catch(_){}} ,true);
 </script>
 </body>
 </html>
