@@ -919,6 +919,15 @@
       "score": 2
     },
     {
+      "cat": "cripto",
+      "title": "FBI diz que falsa startup CITA Lab era fachada de hackers da Coreia do Norte; Bloomberg liga a empresa ao roubo recorde de US$ 6,3 bi na Binance",
+      "link": "https://crypto.news/binance-6-billion-hack-cita-lab-north-korean-hackers/",
+      "src": "crypto.news (via Bloomberg)",
+      "t": "2026-12-18T20:43:00+00:00",
+      "score": 4,
+      "viral": true
+    },
+    {
       "cat": "acoes",
       "title": "Bradesco vê Brasil crescendo só 0,4% em 2027, contra 1,5% em 2026, e inflação de 5,3%; Ibovespa futuro abre em queda",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-18122026/",
@@ -1047,7 +1056,6 @@
       "link": "https://livecoins.com.br/operacao-springfield-bloqueia-bens-de-76-alvos-por-fraudes-de-r-261-milhoes-ligadas-a-criptomoedas/",
       "src": "Livecoins",
       "t": "2026-12-17T05:26:00-03:00",
-      "viral": true,
       "score": 5
     },
     {
@@ -1152,32 +1160,7 @@
       "link": "https://www.terra.com.br/economia/alckmin-sanciona-integralmente-lei-que-taxa-big-techs-bancos-e-titulos-antes-isentos,3f7cfb70af57ff89860dfaa8aae04cae447qkcmq.html",
       "src": "Estadão (Terra)",
       "t": "2026-12-16T08:36:00-03:00",
-      "score": 5,
-      "viral": true
-    },
-    {
-      "cat": "cripto",
-      "title": "Kraken investiga atrasos em depósitos e saques de Bitcoin, dólar e euro; corretora aplicou correção e segue monitorando",
-      "link": "https://forklog.com/en/kraken-warns-of-delays-in-deposits-and-withdrawals/",
-      "src": "ForkLog",
-      "t": "2026-12-16T11:30:00+03:00",
-      "score": 3
-    },
-    {
-      "cat": "cripto",
-      "title": "60,7% dos bitcoins em circulação estão no prejuízo, o pior nível desde o ciclo de baixa de 2015, diz K33",
-      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-16-bitcoin-worst-bear-market-since-2015-senators-scrutinize-wlfis-bank-charter-more-crypto-news-455704",
-      "src": "The Block",
-      "t": "2026-12-16T05:40:00+00:00",
-      "score": 4
-    },
-    {
-      "cat": "acoes",
-      "title": "Bolsas da Ásia chegam a cair 2%, ao menor nível em mais de 8 meses, com medo de juros nos EUA e da IA; depois reduzem perdas",
-      "link": "https://www.swissinfo.ch/eng/asian-stocks-slide-to-8-month-low,-bitcoin-falls:-markets-wrap/92549032",
-      "src": "Bloomberg (Swissinfo)",
-      "t": "2026-12-16T03:24:00+01:00",
-      "score": 3
+      "score": 5
     }
   ],
   "incidentes": [
