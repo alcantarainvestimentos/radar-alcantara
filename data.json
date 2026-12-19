@@ -904,6 +904,14 @@
   "noticias_radar": [
     {
       "cat": "cripto",
+      "title": "Bitcoin salta 7% e volta a US$ 47 mil em pleno sábado de \"medo extremo\"; ether dispara 9% e passa de US$ 1.560",
+      "link": "https://financefeeds.com/bitcoin-price-47255-saturday-7-percent-jump-in-extreme-fear-bull-51000-bear-43600/",
+      "src": "FinanceFeeds",
+      "t": "2026-12-19T11:00:00-03:00",
+      "score": 3
+    },
+    {
+      "cat": "cripto",
       "title": "Apostas contra o ETF de bitcoin da BlackRock batem recorde de 4,2% das cotas; bitcoin cai 50% no ano, mas sobe 2,4% e ether dispara 6,6%",
       "link": "https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains",
       "src": "CoinDesk",
@@ -1121,46 +1129,6 @@
       "src": "The Block",
       "t": "2026-12-16T16:06:00+00:00",
       "score": 4
-    },
-    {
-      "cat": "cripto",
-      "title": "Bitcoin cai 3,8% e volta a US$ 43,5 mil; ETFs dos EUA perdem US$ 778 milhões em poucos dias",
-      "link": "https://theblock.co/news/markets/2026-12-16-bitcoin-stalls-below-44000-etf-outflows-raise-doubts-over-sustained-demand-455803",
-      "src": "The Block",
-      "t": "2026-12-16T15:14:48+00:00",
-      "score": 4
-    },
-    {
-      "cat": "cripto",
-      "title": "Senado aprova lei que proíbe corretora de cripto de misturar dinheiro do cliente com o da empresa; texto vai à sanção de Lula",
-      "link": "https://exame.com/future-of-money/senado-aprova-lei-que-obriga-empresas-a-cripto-a-fazerem-segregacao-patrimonial/",
-      "src": "Exame",
-      "t": "2026-12-16T10:00:00-03:00",
-      "score": 4
-    },
-    {
-      "cat": "cripto",
-      "title": "Ethereum perde o posto de 2ª maior cripto para o dólar digital USDT: US$ 167 bi contra US$ 172 bi em valor de mercado",
-      "link": "https://www.coindesk.com/daybook-us/2026/12/16/ether-s-slump-leaves-tether-s-usdt-as-crypto-s-second-largest-token",
-      "src": "CoinDesk",
-      "t": "2026-12-16T12:21:44+00:00",
-      "score": 4
-    },
-    {
-      "cat": "acoes",
-      "title": "Nem a Black Friday salvou: varejo cai 2,9% em novembro, a maior queda em quase dois anos; supermercados recuam 6,2%, diz Stone",
-      "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/varejo-sofre-em-novembro-maior-queda-mensal-de-vendas-desde-2024-diz-stone/",
-      "src": "CNN Brasil",
-      "t": "2026-12-16T09:19:00-03:00",
-      "score": 4
-    },
-    {
-      "cat": "acoes",
-      "title": "Governo sanciona lei: LCI, LCA, CRI e CRA emitidos a partir de 2027 pagam 5% de IR; CSLL dos bancos vai a 25% e big techs terão taxa de 5%",
-      "link": "https://www.terra.com.br/economia/alckmin-sanciona-integralmente-lei-que-taxa-big-techs-bancos-e-titulos-antes-isentos,3f7cfb70af57ff89860dfaa8aae04cae447qkcmq.html",
-      "src": "Estadão (Terra)",
-      "t": "2026-12-16T08:36:00-03:00",
-      "score": 5
     }
   ],
   "incidentes": [
