@@ -1033,31 +1033,6 @@
       "src": "SpaceMoney",
       "t": "2026-12-17T18:50:00-03:00",
       "score": 3
-    },
-    {
-      "cat": "acoes",
-      "title": "Nvidia chega a disparar 12% e Nasdaq sobe quase 4% após depoimento de Lutnick no Senado; secretário admite que contrabando de chips é certo",
-      "link": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html",
-      "src": "Yahoo Finance",
-      "t": "2026-12-17T11:45:00-08:00",
-      "score": 4
-    },
-    {
-      "cat": "cripto",
-      "title": "Bitcoin sobe 8,5% em 24 horas, passa de US$ 46 mil e pega apostadores da queda: US$ 193 milhões em posições vendidas são liquidados",
-      "link": "https://www.cryptotimes.io/2026/12/18/bitcoin-price-jumps-8-5-to-46296-as-short-liquidations-top-193m/",
-      "src": "Crypto Times",
-      "t": "2026-12-18T00:33:55+05:30",
-      "score": 3
-    },
-    {
-      "cat": "acoes",
-      "title": "BC liquida a BK Bank, fintech que a Receita aponta como banco paralelo do PCC, com R$ 46 bi sem rastreio; clientes não têm FGC nem prazo para receber",
-      "link": "https://www.seudinheiro.com/2026/empresas/fintech-investigada-por-elo-com-pcc-e-liquidada-pelo-banco-central-saiba-o-que-fazer-se-voce-tem-dinheiro-na-bk/",
-      "src": "Seu Dinheiro",
-      "t": "2026-12-17T13:54:00-03:00",
-      "score": 5,
-      "viral": true
     }
   ],
   "incidentes": [
