@@ -953,6 +953,14 @@
       "viral": true
     },
     {
+      "cat": "cripto",
+      "title": "Baleias acordam: quatro carteiras de bitcoin paradas há mais de 10 anos movem quase US$ 92 milhões de uma vez",
+      "link": "https://www.theblock.co/news/markets/2026-12-18-four-dormant-bitcoin-addresses-move-nearly-92-million-in-btc-for-the-first-time-in-over-a-decade-456093",
+      "src": "The Block",
+      "t": "2026-12-18T12:00:00-05:00",
+      "score": 3
+    },
+    {
       "cat": "acoes",
       "title": "Bradesco vê Brasil crescendo só 0,4% em 2027, contra 1,5% em 2026, e inflação de 5,3%; Ibovespa futuro abre em queda",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-18122026/",
@@ -1098,22 +1106,6 @@
       "src": "Cointelegraph",
       "t": "2026-12-17T05:14:29+00:00",
       "score": 4
-    },
-    {
-      "cat": "acoes",
-      "title": "Nvidia bate mínima de 52 semanas e vira: sobe 3,4% com chance de Trump ampliar venda de chips à China; Nasdaq avança 1,5%",
-      "link": "https://fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-nvidia-rises-after-beijing-readout-on-expanded-chip-exports",
-      "src": "Motley Fool",
-      "t": "2026-12-16T16:56:00-05:00",
-      "score": 3
-    },
-    {
-      "cat": "acoes",
-      "title": "Ibovespa sobe 0,7%, a 163.610 pontos, e interrompe sequência de quatro quedas; dólar fecha a R$ 5,768",
-      "link": "https://www.spacemoney.com.br/investimentos/acoes/ibovespa-hoje-fechamento-16-12-2026",
-      "src": "SpaceMoney",
-      "t": "2026-12-16T18:50:00-03:00",
-      "score": 2
     }
   ],
   "incidentes": [
