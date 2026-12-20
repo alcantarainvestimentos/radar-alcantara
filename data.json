@@ -904,6 +904,22 @@
   "noticias_radar": [
     {
       "cat": "acoes",
+      "title": "Ciberataque atinge ministério de Assuntos Internos da Austrália, responsável pela segurança nacional, em meio a onda de ataques no país",
+      "link": "https://news.sky.com/story/australias-department-for-national-security-hit-by-cyber-attack-13625974",
+      "src": "Sky News",
+      "t": "2026-12-20T06:00:00+00:00",
+      "score": 3
+    },
+    {
+      "cat": "cripto",
+      "title": "Mercado Bitcoin começa a cobrar hoje anuidade de R$ 46,80 de clientes antigos; corretora liga a taxa a exigências regulatórias após o hack",
+      "link": "https://www.criptonoticias.com/agenda/mercado-bitcoin-de-brasil-ejecuta-el-primer-cobro-de-anualidad-a-clientes-antiguos/",
+      "src": "CriptoNoticias",
+      "t": "2026-12-20T00:00:00-03:00",
+      "score": 3
+    },
+    {
+      "cat": "acoes",
       "title": "Governo cede e propõe adiar para 1º de março a cobrança de CBS, IBS e Imposto Seletivo; acordo ainda depende do STF",
       "link": "https://www.infomoney.com.br/economia/governo-anuncia-acordo-para-adiar-novos-impostos-da-reforma-tributaria-para-marco/",
       "src": "InfoMoney",
@@ -1082,30 +1098,6 @@
       "src": "Crypto Briefing",
       "t": "2026-12-17T10:31:00+00:00",
       "score": 3
-    },
-    {
-      "cat": "cripto",
-      "title": "Operação Springfield: Justiça bloqueia bens de 76 alvos em SP por rede suspeita de girar R$ 261 milhões de golpes; parte do dinheiro ia para empresas de cripto",
-      "link": "https://livecoins.com.br/operacao-springfield-bloqueia-bens-de-76-alvos-por-fraudes-de-r-261-milhoes-ligadas-a-criptomoedas/",
-      "src": "Livecoins",
-      "t": "2026-12-17T05:26:00-03:00",
-      "score": 5
-    },
-    {
-      "cat": "cripto",
-      "title": "Bitcoin volta a US$ 45 mil após bater US$ 42,5 mil, mas mercado segue em \"medo extremo\": ETFs dos EUA perdem mais de US$ 1 bi em cinco sessões",
-      "link": "https://cointelegraph.com/markets/bitcoin-45k-tech-stocks-rally-us-china-chips",
-      "src": "Cointelegraph",
-      "t": "2026-12-17T08:17:35+00:00",
-      "score": 3
-    },
-    {
-      "cat": "cripto",
-      "title": "Pesquisador do Ethereum diz que ataque grave ao Tornado Cash é \"plausível\" e pede saques nos próximos dias; US$ 362 mi seguem lá. Alerta não tem prova pública",
-      "link": "https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days",
-      "src": "Cointelegraph",
-      "t": "2026-12-17T05:14:29+00:00",
-      "score": 4
     }
   ],
   "incidentes": [
