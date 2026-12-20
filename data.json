@@ -903,6 +903,14 @@
   },
   "noticias_radar": [
     {
+      "cat": "cripto",
+      "title": "Bitcoin devolve a alta e volta a US$ 46 mil neste domingo com volume em queda; mercado segue em \"medo extremo\"",
+      "link": "https://www.tokenpost.com/news/investing/79085",
+      "src": "TokenPost",
+      "t": "2026-12-20T11:30:00-03:00",
+      "score": 2
+    },
+    {
       "cat": "acoes",
       "title": "Ciberataque atinge ministério de Assuntos Internos da Austrália, responsável pela segurança nacional, em meio a onda de ataques no país",
       "link": "https://news.sky.com/story/australias-department-for-national-security-hit-by-cyber-attack-13625974",
@@ -924,7 +932,8 @@
       "link": "https://www.infomoney.com.br/economia/governo-anuncia-acordo-para-adiar-novos-impostos-da-reforma-tributaria-para-marco/",
       "src": "InfoMoney",
       "t": "2026-12-19T16:07:00-03:00",
-      "score": 4
+      "score": 4,
+      "viral": true
     },
     {
       "cat": "cripto",
@@ -949,7 +958,8 @@
       "link": "https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains",
       "src": "CoinDesk",
       "t": "2026-12-18T17:36:00-05:00",
-      "score": 4
+      "score": 4,
+      "viral": true
     },
     {
       "cat": "acoes",
@@ -1048,56 +1058,6 @@
       "t": "2026-12-17T13:54:00-03:00",
       "score": 5,
       "viral": true
-    },
-    {
-      "cat": "cripto",
-      "title": "Roubo de cripto mais que dobra e bate recorde de US$ 10 bilhões em 2026: foram mais de 350 ataques, quase o triplo de 2025, diz Chainalysis",
-      "link": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis",
-      "src": "Cointelegraph",
-      "t": "2026-12-17T14:00:00+00:00",
-      "score": 5,
-      "viral": true
-    },
-    {
-      "cat": "acoes",
-      "title": "Ibovespa sobe mais de 1% e passa dos 165 mil pontos com Vale e bancos; dólar recua e chega a R$ 5,71 na mínima",
-      "link": "https://www.spacemoney.com.br/investimentos/acoes/ibovespa-alta-vale-bancos-dolar-recuo/",
-      "src": "SpaceMoney",
-      "t": "2026-12-17T10:43:00-03:00",
-      "score": 2
-    },
-    {
-      "cat": "acoes",
-      "title": "Banco Central corta pela metade a previsão de crescimento do Brasil em 2027: de 1,4% para 0,7%; a de 2026 cai para 1,7%",
-      "link": "https://istoedinheiro.com.br/ibovespa-futuro-hoje-17-de-dezembro-de-2026-2",
-      "src": "IstoÉ Dinheiro",
-      "t": "2026-12-17T10:11:00-03:00",
-      "score": 4
-    },
-    {
-      "cat": "acoes",
-      "title": "Pirâmide no RS: PF mira golpe de mais de R$ 4,6 milhões com ao menos 30 vítimas; uma delas denunciou investimento de mais de R$ 550 mil",
-      "link": "https://www.metropoles.com/colunas/mirelle-pinheiro/piramide-pf-mira-golpe-de-r-4-milhoes-que-prometia-lucros-a-investidores",
-      "src": "Metrópoles",
-      "t": "2026-12-17T09:55:00-03:00",
-      "score": 4
-    },
-    {
-      "cat": "cripto",
-      "title": "Operação Kryptonita: PF mira grupo que movimentou R$ 54 milhões com promessa de lucro alto em cripto; carteira só recebia dinheiro, sem sinal de investimento",
-      "link": "https://www.metropoles.com/colunas/mirelle-pinheiro/grupo-e-alvo-da-pf-por-movimentar-r-54-milhoes-em-esquema-de-criptoativos",
-      "src": "Metrópoles",
-      "t": "2026-12-17T09:50:00-03:00",
-      "score": 5,
-      "viral": true
-    },
-    {
-      "cat": "cripto",
-      "title": "Pesquisador da Ethereum Foundation diz ter achado ataque inédito à criptografia das carteiras e manda instituições moverem fundos; sem prova pública",
-      "link": "https://cryptobriefing.com/ethereum-foundation-drake-elliptic-curve-attack/",
-      "src": "Crypto Briefing",
-      "t": "2026-12-17T10:31:00+00:00",
-      "score": 3
     }
   ],
   "incidentes": [
