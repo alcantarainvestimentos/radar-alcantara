@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-12-18T18:37:00-03:00",
-  "referencia": "Fechamento de sexta, 18/12/2026",
+  "atualizado_em": "2026-12-21T09:07:36-03:00",
+  "referencia": "Fechamento de sexta, 18/12 · segunda, 21/12, antes da abertura",
   "postura": {
     "estado": "RISK-ON",
     "positivos": 4,
@@ -305,7 +305,7 @@
         "nome": "BTC",
         "valor": "US$ 45.500",
         "var": -0.9,
-        "nota": "Cerca de US$ 45.500 (−0,9% em 24h) no fim da tarde. O índice de medo e ganância estava em 8/100, \"medo extremo\" (CryptoTicker), com saídas seguidas dos ETFs."
+        "nota": "Na segunda (21/12) cedo, perto de US$ 45.900 (FinanceFeeds). Valor e variação acima são de sexta (18/12)."
       },
       {
         "nome": "ETH",
@@ -364,12 +364,6 @@
     "leitura": "Fechamento (Money Times, Brasil em Folhas): construtoras (Direcional, Tenda) subiram com a queda dos juros futuros, e petroleiras (Prio, Petrobras) e Ultrapar, com o Brent. Vivara liderou as baixas, com Copasa e Azzas. A Suzano caiu com o dólar mais fraco."
   },
   "agenda": [
-    {
-      "data": "2026-12-21",
-      "hora": "08:25",
-      "evento": "Brasil: Boletim Focus (BC)",
-      "peso": "medio"
-    },
     {
       "data": "2026-12-23",
       "hora": "—",
@@ -683,7 +677,7 @@
       "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-18122026/"
     }
   ],
-  "notas": "Fechamento de sexta, 18/12 (horários de Brasília): Ibovespa, dólar e bolsas de NY no fechamento; Brent e WTI no ajuste; ouro e BTC no fim da tarde; Treasury às 16h50. Sem taxa de fechamento confiável do DI jan/31 (mantido o nível das 9h17); ETH mantido da manhã. Setores seguem com o fechamento de quinta. Informação para estudo, não recomendação de investimento.",
+  "notas": "Atualização de segunda, 21/12, antes da abertura: cotações, sinais e postura são os do fechamento de sexta, 18/12. Fechamento de sexta, 18/12 (horários de Brasília): Ibovespa, dólar e bolsas de NY no fechamento; Brent e WTI no ajuste; ouro e BTC no fim da tarde; Treasury às 16h50. Sem taxa de fechamento confiável do DI jan/31 (mantido o nível das 9h17); ETH mantido da manhã. Setores seguem com o fechamento de quinta. Informação para estudo, não recomendação de investimento.",
   "juros_liquidez": {
     "brasil": {
       "selic": "13,75%",
