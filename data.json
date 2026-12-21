@@ -904,6 +904,22 @@
   "noticias_radar": [
     {
       "cat": "acoes",
+      "title": "Caixa socorre BRB com linha de liquidez de R$ 3 bilhões e 10 anos para pagar; salário mínimo sobe para R$ 1.743 em 2027",
+      "link": "https://www.infomoney.com.br/mercados/focus-confianca-consumidor-europa-agenda-21122026/",
+      "src": "InfoMoney",
+      "t": "2026-12-21T06:09:00-03:00",
+      "score": 4
+    },
+    {
+      "cat": "cripto",
+      "title": "Bitcoin cai abaixo de US$ 46 mil e caminha para o pior ano desde 2022, com queda de 48%; ETFs perderam US$ 902 milhões em uma semana",
+      "link": "https://financefeeds.com/bitcoin-price-45900-monday-worst-year-since-2022-etf-outflows-902-million-bull-51000-bear-42500/",
+      "src": "FinanceFeeds",
+      "t": "2026-12-21T06:50:00+00:00",
+      "score": 3
+    },
+    {
+      "cat": "acoes",
       "title": "Futuros de Wall Street abrem a semana do Natal em leve alta depois de semana de ganhos nas bolsas americanas",
       "link": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html",
       "src": "CNBC",
@@ -1008,22 +1024,6 @@
       "link": "https://crypto.news/chainflip-restores-deposits-withdrawals-after-hack",
       "src": "crypto.news",
       "t": "2026-12-18T11:50:00+00:00",
-      "score": 3
-    },
-    {
-      "cat": "acoes",
-      "title": "Micron cresce 360% em receita e ainda assim cai 5%; Nasdaq futuro recua 0,6% e juro de 10 anos dos EUA vai a 4,97%",
-      "link": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-091524896.html",
-      "src": "Yahoo Finance",
-      "t": "2026-12-18T01:15:00-08:00",
-      "score": 3
-    },
-    {
-      "cat": "acoes",
-      "title": "Japão sobe juro para 1,5%, o maior em 31 anos, e fecha o ano com mais altas desde 1989; fim do dinheiro barato pressiona bolsas e cripto",
-      "link": "https://www.bloomberg.com/news/live-blog/2026-12-18/bank-of-japan-monetary-policy-decision",
-      "src": "Bloomberg",
-      "t": "2026-12-18T12:10:00+09:00",
       "score": 3
     }
   ],
