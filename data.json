@@ -889,6 +889,22 @@
   },
   "noticias_radar": [
     {
+      "cat": "cripto",
+      "title": "Bitcoin afunda 3,3% e perde os US$ 45 mil nesta segunda; cripto renova mínimas em dezembro de \"medo extremo\"",
+      "link": "https://spacemoney.com.br/spacenow/spacenow-ao-vivo-21-12-2026",
+      "src": "SpaceMoney",
+      "t": "2026-12-21T15:03:00-03:00",
+      "score": 3
+    },
+    {
+      "cat": "acoes",
+      "title": "STF valida acordo e reforma tributária só começa em 1º de março de 2027; adiamento de CBS, IBS e Imposto Seletivo pode custar até R$ 11,3 bi",
+      "link": "https://spacemoney.com.br/spacenow/spacenow-ao-vivo-21-12-2026",
+      "src": "SpaceMoney",
+      "t": "2026-12-21T14:38:00-03:00",
+      "score": 3
+    },
+    {
       "cat": "acoes",
       "title": "Banco Central cria limite de R$ 7 mil para usar dinheiro recebido à noite, no fim de semana e em feriados",
       "link": "https://www.infomoney.com.br/brasil/bc-cria-limite-de-r-7-mil-para-uso-de-dinheiro-recebido-fora-do-horario-comercial/",
@@ -903,6 +919,14 @@
       "link": "https://www.bnnbloomberg.ca/markets/2026/12/21/wall-street-rises-toward-a-4th-straight-gain/",
       "src": "AP",
       "t": "2026-12-21T09:39:00-05:00",
+      "score": 2
+    },
+    {
+      "cat": "cripto",
+      "title": "Strategy, de Michael Saylor, compra mais 1.500 bitcoins por US$ 68,3 milhões mesmo com o BTC em queda e chega a 855 mil BTC",
+      "link": "https://spacemoney.com.br/spacenow/spacenow-ao-vivo-21-12-2026",
+      "src": "SpaceMoney",
+      "t": "2026-12-21T11:17:00-03:00",
       "score": 2
     },
     {
@@ -1012,14 +1036,6 @@
       "t": "2026-12-18T20:43:00+00:00",
       "score": 4,
       "viral": true
-    },
-    {
-      "cat": "cripto",
-      "title": "Baleias acordam: quatro carteiras de bitcoin paradas há mais de 10 anos movem quase US$ 92 milhões de uma vez",
-      "link": "https://www.theblock.co/news/markets/2026-12-18-four-dormant-bitcoin-addresses-move-nearly-92-million-in-btc-for-the-first-time-in-over-a-decade-456093",
-      "src": "The Block",
-      "t": "2026-12-18T12:00:00-05:00",
-      "score": 3
     }
   ],
   "incidentes": [
