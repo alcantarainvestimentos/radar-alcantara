@@ -162,6 +162,11 @@
   "alertas": [
     {
       "nivel": "alerta",
+      "titulo": "BRB: governo publica MP do socorro de R$ 3 bilhões",
+      "texto": "A medida provisória prevê empréstimo de R$ 3 bilhões ao Banco de Brasília e proteção aos depósitos judiciais, após acordo homologado no STF. O texto ainda passa pelo Congresso. Informativo, sem recomendação."
+    },
+    {
+      "nivel": "alerta",
       "titulo": "Governo propõe adiar novos impostos da reforma para março de 2027",
       "texto": "O governo propôs levar de janeiro para 1º de março de 2027 a cobrança de CBS, IBS e Imposto Seletivo. O acordo ainda depende do STF, então a data não é definitiva. Informativo, sem recomendação."
     },
@@ -169,11 +174,6 @@
       "nivel": "alerta",
       "titulo": "Bitcoin perto de US$ 45,5 mil em medo extremo; Binance fez manutenção na alavancagem",
       "texto": "O BTC fecha a sexta perto de US$ 45.500 (−0,9% em 24h), com saídas dos ETFs e o índice de medo e ganância em 8/100. A Binance fez manutenção do sistema de margem (Leverage) das 4h às 7h de Brasília, com possível cancelamento de ordens condicionais pendentes (stop, trailing, OCO); vale conferir as ordens. O caso do ataque de US$ 6,3 bi, de outubro, segue em aberto. Informativo, sem recomendação."
-    },
-    {
-      "nivel": "alerta",
-      "titulo": "Ibovespa fica estável; dólar cai a R$ 5,659 e acumula −1,6% na semana",
-      "texto": "O Ibovespa fechou a 165.061 pts (+0,02%), com Vale e bancos pesando e Petrobras ajudando na virada. Construtoras caíram forte (Tenda −7,4%, MRV −6,8%) e Assaí subiu 6,1%. O Tesouro divulgou o PAF de 2027 (dívida de R$ 10,9 a 11,5 tri) e os DIs longos recuaram com o Orçamento de 2027 aprovado."
     }
   ],
   "indicadores": [
@@ -1022,6 +1022,21 @@
     }
   ],
   "incidentes": [
+    {
+      "id": "brb-mp-2026-12-21",
+      "tipo": "crise",
+      "plataforma": "BRB · Banco de Brasília · Governo",
+      "titulo": "Governo publica MP do socorro ao BRB: empréstimo de R$ 3 bilhões e proteção a depósitos judiciais",
+      "status": "aberto",
+      "t_detectado": "2026-12-21T11:40:00-03:00",
+      "t_atualizado": "2026-12-21T11:40:00-03:00",
+      "fontes": [
+        "https://www.infomoney.com.br/mercados/lula-publica-mp-para-viabilizar-acordo-de-socorro-ao-brb-homologado-pelo-stf/",
+        "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-federal-edita-medida-provisoria-para-proteger-depositos-no-brb",
+        "https://www.camara.leg.br/noticias/1331796-medida-provisoria-preve-emprestimo-de-r-3-bilhoes-ao-banco-de-brasilia-e-protecao-a-depositos-judiciais"
+      ],
+      "nota": "Publicada após o acordo ser homologado no STF (InfoMoney, Metrópoles). Como é medida provisória, ainda passa pelo Congresso. A proteção citada nas manchetes é a dos depósitos judiciais. Informativo, sem recomendação."
+    },
     {
       "id": "cbs-ibs-adiamento-2026-12-19",
       "tipo": "breaking",
