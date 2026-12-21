@@ -1,0 +1,14 @@
+{
+  "tema": "Limite de R$ 7 mil para dinheiro recebido à noite",
+  "resumo": "Banco Central cria limite de R$ 7 mil para usar dinheiro recebido à noite, no fim de semana e em feriados",
+  "legenda": "🚨 Banco Central cria limite de R$ 7 mil para usar dinheiro recebido à noite, no fim de semana e em feriados. O objetivo é frear golpes. Começa em 2027.\n\nResponde o story com A ou B 👇\nAcompanhe ao vivo: radaralcantara.com.br\nInformativo, não é recomendação.",
+  "fontes": [
+    "https://www.infomoney.com.br/brasil/bc-cria-limite-de-r-7-mil-para-uso-de-dinheiro-recebido-fora-do-horario-comercial/",
+    "https://exame.com/invest/minhas-financas/seu-pix-caiu-a-noite-ou-no-fim-de-semana-entenda-quanto-do-dinheiro-pode-ficar-retido/",
+    "https://tecnoblog.net/noticias/bc-vai-limitar-transferencias-com-dinheiro-recebido-a-noite/"
+  ],
+  "slot": "alerta",
+  "type": "story",
+  "tag": "kaaka_alcantara",
+  "autopublicar": true
+}

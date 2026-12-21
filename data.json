@@ -162,6 +162,11 @@
   "alertas": [
     {
       "nivel": "alerta",
+      "titulo": "BC: limite de R$ 7 mil para dinheiro recebido à noite",
+      "texto": "O Banco Central criou um teto para usar dinheiro recebido à noite, no fim de semana e em feriados, para frear golpes. A regra passa a valer em 2027. Informativo, sem recomendação."
+    },
+    {
+      "nivel": "alerta",
       "titulo": "Bitcoin cai 4% para US$ 45 mil; Binance encerra redes de 5 tokens em 25/12",
       "texto": "O BTC recua para cerca de US$ 45.080 (−4,2% em 24h) e o ETH para US$ 1.488 (−4,8%). A Binance encerra depósitos e saques de EUL, HYPER, MAV, ZBT e ACE em seis redes a partir de 25/12, às 5h de Brasília; depósitos enviados por essas redes depois disso podem ser perdidos. O caso do ataque de US$ 6,3 bi, de outubro, segue em aberto. Informativo, sem recomendação."
     },
@@ -169,11 +174,6 @@
       "nivel": "alerta",
       "titulo": "BRB: governo publica MP do socorro de R$ 3 bilhões",
       "texto": "A medida provisória prevê empréstimo de R$ 3 bilhões ao Banco de Brasília e proteção aos depósitos judiciais, após acordo homologado no STF. O texto ainda passa pelo Congresso. Informativo, sem recomendação."
-    },
-    {
-      "nivel": "alerta",
-      "titulo": "Adiar novos impostos da reforma pode custar até R$ 11,3 bi",
-      "texto": "O governo propôs levar para 1º de março de 2027 a cobrança de CBS, IBS e Imposto Seletivo; o adiamento pode custar até R$ 11,3 bi em 2027 e ainda depende do STF. O tema pesa no dólar e nos juros futuros hoje. Informativo, sem recomendação."
     }
   ],
   "indicadores": [
@@ -890,6 +890,15 @@
   "noticias_radar": [
     {
       "cat": "acoes",
+      "title": "Banco Central cria limite de R$ 7 mil para usar dinheiro recebido à noite, no fim de semana e em feriados",
+      "link": "https://www.infomoney.com.br/brasil/bc-cria-limite-de-r-7-mil-para-uso-de-dinheiro-recebido-fora-do-horario-comercial/",
+      "src": "InfoMoney",
+      "t": "2026-12-21T13:40:00-03:00",
+      "score": 4,
+      "viral": true
+    },
+    {
+      "cat": "acoes",
       "title": "Ações de IA voltam a puxar Wall Street: S&P 500 sobe 0,8% e Nasdaq 1% rumo ao 4º ganho seguido; petróleo e juros também sobem",
       "link": "https://www.bnnbloomberg.ca/markets/2026/12/21/wall-street-rises-toward-a-4th-straight-gain/",
       "src": "AP",
@@ -1014,6 +1023,21 @@
     }
   ],
   "incidentes": [
+    {
+      "id": "bc-limite-7mil-2026-12-21",
+      "tipo": "breaking",
+      "plataforma": "Banco Central · Pix",
+      "titulo": "Banco Central cria limite de R$ 7 mil para usar dinheiro recebido à noite, no fim de semana e em feriados",
+      "status": "aprovado; vigência em 2027",
+      "t_detectado": "2026-12-21T13:40:00-03:00",
+      "t_atualizado": "2026-12-21T13:40:00-03:00",
+      "fontes": [
+        "https://www.infomoney.com.br/brasil/bc-cria-limite-de-r-7-mil-para-uso-de-dinheiro-recebido-fora-do-horario-comercial/",
+        "https://exame.com/invest/minhas-financas/seu-pix-caiu-a-noite-ou-no-fim-de-semana-entenda-quanto-do-dinheiro-pode-ficar-retido/",
+        "https://tecnoblog.net/noticias/bc-vai-limitar-transferencias-com-dinheiro-recebido-a-noite/"
+      ],
+      "nota": "Medida contra golpes (InfoMoney, Exame, Tecnoblog). A regra não vale hoje: a vigência é em 2027. Informativo, sem recomendação."
+    },
     {
       "id": "brb-mp-2026-12-21",
       "tipo": "crise",
