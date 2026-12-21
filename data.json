@@ -898,6 +898,22 @@
   "noticias_radar": [
     {
       "cat": "acoes",
+      "title": "Ações de IA voltam a puxar Wall Street: S&P 500 sobe 0,8% e Nasdaq 1% rumo ao 4º ganho seguido; petróleo e juros também sobem",
+      "link": "https://www.bnnbloomberg.ca/markets/2026/12/21/wall-street-rises-toward-a-4th-straight-gain/",
+      "src": "AP",
+      "t": "2026-12-21T09:39:00-05:00",
+      "score": 2
+    },
+    {
+      "cat": "cripto",
+      "title": "Bitcoin recua a US$ 45,2 mil e caminha para o 2º ano negativo seguido, algo inédito em 17 anos; ETFs perderam US$ 902 mi na semana",
+      "link": "https://bpmoney.com.br/mercado/cripto/bitcoin-hoje-btc-45-mil-ano-negativo-inedito-17-anos/",
+      "src": "BPMoney",
+      "t": "2026-12-21T09:45:00-03:00",
+      "score": 3
+    },
+    {
+      "cat": "acoes",
       "title": "Caixa socorre BRB com linha de liquidez de R$ 3 bilhões e 10 anos para pagar; salário mínimo sobe para R$ 1.743 em 2027",
       "link": "https://www.infomoney.com.br/mercados/focus-confianca-consumidor-europa-agenda-21122026/",
       "src": "InfoMoney",
@@ -1002,22 +1018,6 @@
       "link": "https://www.theblock.co/news/markets/2026-12-18-four-dormant-bitcoin-addresses-move-nearly-92-million-in-btc-for-the-first-time-in-over-a-decade-456093",
       "src": "The Block",
       "t": "2026-12-18T12:00:00-05:00",
-      "score": 3
-    },
-    {
-      "cat": "acoes",
-      "title": "Bradesco vê Brasil crescendo só 0,4% em 2027, contra 1,5% em 2026, e inflação de 5,3%; Ibovespa futuro abre em queda",
-      "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-18122026/",
-      "src": "InfoMoney",
-      "t": "2026-12-18T09:37:00-03:00",
-      "score": 4
-    },
-    {
-      "cat": "cripto",
-      "title": "Chainflip só libera saques quase 4 semanas após hack de US$ 12,3 milhões; hackers levaram Ethereum e Bitcoin",
-      "link": "https://crypto.news/chainflip-restores-deposits-withdrawals-after-hack",
-      "src": "crypto.news",
-      "t": "2026-12-18T11:50:00+00:00",
       "score": 3
     }
   ],
