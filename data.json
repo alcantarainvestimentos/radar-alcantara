@@ -900,6 +900,14 @@
   "noticias_radar": [
     {
       "cat": "acoes",
+      "title": "Ibovespa cai mais de 1% e ronda os 165 mil pontos: lei dos chips nos EUA aprovada por 331 a 0 reacende temor com IA e mercado vê alta de juros do Fed",
+      "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-22122026/",
+      "src": "InfoMoney",
+      "t": "2026-12-22T09:27:00-03:00",
+      "score": 3
+    },
+    {
+      "cat": "acoes",
       "title": "Rali dos chips pausa: futuros de S&P 500 e Nasdaq recuam, enquanto Dow sobe na semana do Natal",
       "link": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html",
       "src": "Yahoo Finance",
@@ -913,6 +921,15 @@
       "src": "InfoMoney",
       "t": "2026-12-22T06:00:00-03:00",
       "score": 2
+    },
+    {
+      "cat": "cripto",
+      "title": "Bloomberg revela empresa de fachada norte-coreana por trás do roubo recorde de US$ 6,3 bi na Binance; ataque levou menos de 1 hora",
+      "link": "https://www.claimsjournal.com/news/national/2026/12/22/341949.htm",
+      "src": "Bloomberg",
+      "t": "2026-12-22T06:00:00+00:00",
+      "score": 5,
+      "viral": true
     },
     {
       "cat": "cripto",
@@ -1052,14 +1069,6 @@
       "t": "2026-12-19T13:31:00-05:00",
       "score": 4,
       "viral": true
-    },
-    {
-      "cat": "cripto",
-      "title": "Bitcoin salta 7% e volta a US$ 47 mil em pleno sábado de \"medo extremo\"; ether dispara 9% e passa de US$ 1.560",
-      "link": "https://financefeeds.com/bitcoin-price-47255-saturday-7-percent-jump-in-extreme-fear-bull-51000-bear-43600/",
-      "src": "FinanceFeeds",
-      "t": "2026-12-19T11:00:00-03:00",
-      "score": 3
     }
   ],
   "incidentes": [
