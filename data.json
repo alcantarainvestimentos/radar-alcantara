@@ -900,6 +900,30 @@
   "noticias_radar": [
     {
       "cat": "acoes",
+      "title": "Rali dos chips pausa: futuros de S&P 500 e Nasdaq recuam, enquanto Dow sobe na semana do Natal",
+      "link": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html",
+      "src": "Yahoo Finance",
+      "t": "2026-12-22T05:00:00-05:00",
+      "score": 2
+    },
+    {
+      "cat": "acoes",
+      "title": "Day trade hoje: Ibovespa amplia recuperação e dólar futuro perde força, segundo analistas",
+      "link": "https://infomoney.com.br/mercados/mercados-day-trade-hoje-analistas-22122026",
+      "src": "InfoMoney",
+      "t": "2026-12-22T06:00:00-03:00",
+      "score": 2
+    },
+    {
+      "cat": "cripto",
+      "title": "Fim de semana de ataques: 12 projetos cripto são hackeados e perdem quase US$ 20 milhões; ano já tem roubo recorde",
+      "link": "https://en.cryptonomist.ch/2026/12/22/cryptocurrency-hack-weekend/",
+      "src": "The Cryptonomist",
+      "t": "2026-12-22T00:00:00+00:00",
+      "score": 3
+    },
+    {
+      "cat": "acoes",
       "title": "Ibovespa dispara 1,41% e fecha aos 167.388 pontos com adiamento da reforma tributária; dólar cai a R$ 5,65",
       "link": "https://www.spacemoney.com.br/investimentos/acoes/ibovespa-hoje-fechamento-21-12-2026/",
       "src": "SpaceMoney",
