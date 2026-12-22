@@ -899,6 +899,23 @@
   },
   "noticias_radar": [
     {
+      "cat": "cripto",
+      "title": "Bitcoin trava em US$ 45 mil com guerra dos chips; ETFs de bitcoin já perderam US$ 1,9 bi em dezembro e US$ 9,5 bi em opções vencem no Natal",
+      "link": "https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data",
+      "src": "Cointelegraph",
+      "t": "2026-12-22T17:15:00+00:00",
+      "score": 3
+    },
+    {
+      "cat": "acoes",
+      "title": "Lei anti-China derruba chips em Wall Street: AMD afunda 7%, Nvidia cai 4% e Nasdaq recua 1,1%; texto aprovado por 331 a 0 vai a Trump",
+      "link": "https://qz.com/nasdaq-chip-stocks-china-export-bill-122226",
+      "src": "Quartz",
+      "t": "2026-12-22T14:54:00+00:00",
+      "score": 5,
+      "viral": true
+    },
+    {
       "cat": "acoes",
       "title": "Ibovespa cai mais de 1% e ronda os 165 mil pontos: lei dos chips nos EUA aprovada por 331 a 0 reacende temor com IA e mercado vê alta de juros do Fed",
       "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-22122026/",
@@ -1051,24 +1068,6 @@
       "src": "CriptoNoticias",
       "t": "2026-12-20T00:00:00-03:00",
       "score": 3
-    },
-    {
-      "cat": "acoes",
-      "title": "Governo cede e propõe adiar para 1º de março a cobrança de CBS, IBS e Imposto Seletivo; acordo ainda depende do STF",
-      "link": "https://www.infomoney.com.br/economia/governo-anuncia-acordo-para-adiar-novos-impostos-da-reforma-tributaria-para-marco/",
-      "src": "InfoMoney",
-      "t": "2026-12-19T16:07:00-03:00",
-      "score": 4,
-      "viral": true
-    },
-    {
-      "cat": "cripto",
-      "title": "Hacker cria 188 bilhões de GALA do nada, leva US$ 4,5 milhões da Gala Games e token despenca 22% em minutos",
-      "link": "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215",
-      "src": "The Block",
-      "t": "2026-12-19T13:31:00-05:00",
-      "score": 4,
-      "viral": true
     }
   ],
   "incidentes": [
