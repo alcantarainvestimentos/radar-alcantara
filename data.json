@@ -1058,22 +1058,6 @@
       "src": "TokenPost",
       "t": "2026-12-20T11:30:00-03:00",
       "score": 2
-    },
-    {
-      "cat": "acoes",
-      "title": "Ciberataque atinge ministério de Assuntos Internos da Austrália, responsável pela segurança nacional, em meio a onda de ataques no país",
-      "link": "https://news.sky.com/story/australias-department-for-national-security-hit-by-cyber-attack-13625974",
-      "src": "Sky News",
-      "t": "2026-12-20T06:00:00+00:00",
-      "score": 3
-    },
-    {
-      "cat": "cripto",
-      "title": "Mercado Bitcoin começa a cobrar hoje anuidade de R$ 46,80 de clientes antigos; corretora liga a taxa a exigências regulatórias após o hack",
-      "link": "https://www.criptonoticias.com/agenda/mercado-bitcoin-de-brasil-ejecuta-el-primer-cobro-de-anualidad-a-clientes-antiguos/",
-      "src": "CriptoNoticias",
-      "t": "2026-12-20T00:00:00-03:00",
-      "score": 3
     }
   ],
   "incidentes": [
