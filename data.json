@@ -894,6 +894,31 @@
   "noticias_radar": [
     {
       "cat": "cripto",
+      "title": "Bitcoin encosta em US$ 49 mil e liquida US$ 161 mi em vendidos; ETFs seguem com saídas e índice de medo continua em 'pânico extremo'",
+      "link": "https://exame.com/future-of-money/bitcoin-hoje-23-12-2026/",
+      "src": "Exame",
+      "t": "2026-12-23T12:06:00-03:00",
+      "score": 4
+    },
+    {
+      "cat": "acoes",
+      "title": "Fed pode subir juros: mercado vê 83% de chance de alta em janeiro e Treasury de 10 anos passa de 5%; bancos dos EUA já caem mais de 20% desde agosto",
+      "link": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html",
+      "src": "Yahoo Finance",
+      "t": "2026-12-23T08:02:00-05:00",
+      "score": 4,
+      "viral": true
+    },
+    {
+      "cat": "acoes",
+      "title": "Ibovespa cai 0,86% e fecha aos 165.944 pontos com giro de só R$ 14 bi; bancos e Vale pesam, Petrobras segura queda",
+      "link": "https://www.dgabc.com.br/Noticia/4375939/com-giro-fraco-ibovespa-cai-com-exterior-a-espera-de-novos-nomes-no-governo",
+      "src": "Estadão Conteúdo",
+      "t": "2026-12-22T18:46:00-03:00",
+      "score": 3
+    },
+    {
+      "cat": "cripto",
       "title": "Bitcoin trava em US$ 45 mil com guerra dos chips; ETFs de bitcoin já perderam US$ 1,9 bi em dezembro e US$ 9,5 bi em opções vencem no Natal",
       "link": "https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data",
       "src": "Cointelegraph",
@@ -1038,33 +1063,23 @@
       "src": "CNBC",
       "t": "2026-12-20T18:00:00-05:00",
       "score": 2
-    },
-    {
-      "cat": "cripto",
-      "title": "Bitcoin devolve a alta e volta a US$ 46 mil neste domingo com volume em queda; mercado segue em \"medo extremo\"",
-      "link": "https://www.tokenpost.com/news/investing/79085",
-      "src": "TokenPost",
-      "t": "2026-12-20T11:30:00-03:00",
-      "score": 2
-    },
-    {
-      "cat": "acoes",
-      "title": "Ciberataque atinge ministério de Assuntos Internos da Austrália, responsável pela segurança nacional, em meio a onda de ataques no país",
-      "link": "https://news.sky.com/story/australias-department-for-national-security-hit-by-cyber-attack-13625974",
-      "src": "Sky News",
-      "t": "2026-12-20T06:00:00+00:00",
-      "score": 3
-    },
-    {
-      "cat": "cripto",
-      "title": "Mercado Bitcoin começa a cobrar hoje anuidade de R$ 46,80 de clientes antigos; corretora liga a taxa a exigências regulatórias após o hack",
-      "link": "https://www.criptonoticias.com/agenda/mercado-bitcoin-de-brasil-ejecuta-el-primer-cobro-de-anualidad-a-clientes-antiguos/",
-      "src": "CriptoNoticias",
-      "t": "2026-12-20T00:00:00-03:00",
-      "score": 3
     }
   ],
   "incidentes": [
+    {
+      "id": "neon-pix-471mil-2026-12-23",
+      "tipo": "anomalia",
+      "plataforma": "Neon · Banco Central · Pix",
+      "titulo": "Banco Central comunica exposição de dados de 471 mil chaves Pix de clientes da Neon; senhas, saldos e extratos não foram afetados",
+      "status": "confirmado pelo BC; sétimo incidente do Pix em 2026",
+      "t_detectado": "2026-12-23T11:40:00-03:00",
+      "t_atualizado": "2026-12-23T11:40:00-03:00",
+      "fontes": [
+        "https://olhardigital.com.br/2026/12/22/seguranca/vazamento-expoe-dados-de-471-mil-chaves-pix-de-clientes-da-neon",
+        "https://www.reporterpb.com.br/noticia/gerais/2026/12/23/banco-central-comunica-exposicao-de-471-mil-chaves-pix-de-clientes-da-neon-senhas-e-saldos-nao-foram-afetados/196145.html"
+      ],
+      "nota": "Incidente na Neon Pagamentos entre agosto e novembro, comunicado pelo BC. Segundo o BC, senhas, saldos e extratos não foram expostos; ficaram expostos dados cadastrais ligados às chaves (nome, CPF parcial e dados bancários). Cuidado com ligações e mensagens pedindo dados. Informativo, sem recomendação."
+    },
     {
       "id": "bc-limite-7mil-2026-12-21",
       "tipo": "breaking",
