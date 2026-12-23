@@ -897,6 +897,23 @@
   },
   "noticias_radar": [
     {
+      "cat": "cripto",
+      "title": "Bitcoin encosta em US$ 49 mil e liquida US$ 161 mi em vendidos; ETFs seguem com saídas e índice de medo continua em 'pânico extremo'",
+      "link": "https://exame.com/future-of-money/bitcoin-hoje-23-12-2026/",
+      "src": "Exame",
+      "t": "2026-12-23T12:06:00-03:00",
+      "score": 4
+    },
+    {
+      "cat": "acoes",
+      "title": "Fed pode subir juros: mercado vê 83% de chance de alta em janeiro e Treasury de 10 anos passa de 5%; bancos dos EUA já caem mais de 20% desde agosto",
+      "link": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html",
+      "src": "Yahoo Finance",
+      "t": "2026-12-23T08:02:00-05:00",
+      "score": 4,
+      "viral": true
+    },
+    {
       "cat": "acoes",
       "title": "Ibovespa cai 0,86% e fecha aos 165.944 pontos com giro de só R$ 14 bi; bancos e Vale pesam, Petrobras segura queda",
       "link": "https://www.dgabc.com.br/Noticia/4375939/com-giro-fraco-ibovespa-cai-com-exterior-a-espera-de-novos-nomes-no-governo",
@@ -1049,14 +1066,6 @@
       "link": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html",
       "src": "CNBC",
       "t": "2026-12-20T18:00:00-05:00",
-      "score": 2
-    },
-    {
-      "cat": "cripto",
-      "title": "Bitcoin devolve a alta e volta a US$ 46 mil neste domingo com volume em queda; mercado segue em \"medo extremo\"",
-      "link": "https://www.tokenpost.com/news/investing/79085",
-      "src": "TokenPost",
-      "t": "2026-12-20T11:30:00-03:00",
       "score": 2
     }
   ],
