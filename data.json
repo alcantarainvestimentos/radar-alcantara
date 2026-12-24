@@ -903,6 +903,30 @@
   },
   "noticias_radar": [
     {
+      "cat": "acoes",
+      "title": "Wall Street fecha véspera de Natal em alta: Dow sobe 433 pontos e vai a 50.539 com trégua EUA-China, mas Pequim avalia retaliar lei dos chips",
+      "link": "https://www.spokesman.com/stories/2026/dec/24/wall-street-ends-higher-on-christmas-eve-on-trade-/",
+      "src": "Reuters",
+      "t": "2026-12-24T13:50:00-05:00",
+      "score": 3
+    },
+    {
+      "cat": "cripto",
+      "title": "Ataque à Butter Network drena US$ 2,8 mi de 179 carteiras em 5 redes usando aprovações antigas; quem aprovou o contrato deve revogar",
+      "link": "https://www.cryptotimes.io/2026/12/24/butter-network-router-exploit-drains-2-8m-from-179-wallets-hits-tron/",
+      "src": "The Crypto Times",
+      "t": "2026-12-24T20:23:00+05:30",
+      "score": 3
+    },
+    {
+      "cat": "cripto",
+      "title": "Bitcoin salta 3,8% e volta a US$ 48,5 mil na véspera de Natal, mas índice de medo segue em \"medo extremo\"",
+      "link": "https://exame.com/future-of-money/bitcoin-hoje-24-12-2026/",
+      "src": "Exame",
+      "t": "2026-12-24T10:59:00-03:00",
+      "score": 3
+    },
+    {
       "cat": "cripto",
       "title": "Polêmica na Bitmine: Tom Lee leva pacote de US$ 188 mi enquanto aposta em ether teria perdido US$ 11 bi; bitcoin tenta voltar aos US$ 50 mil",
       "link": "https://www.coindesk.com/tech/2026/12/24/live-updates-bitcoin-makes-christmas-push-for-usd50-000",
@@ -1042,30 +1066,6 @@
       "src": "SpaceMoney",
       "t": "2026-12-21T17:40:00-03:00",
       "score": 3
-    },
-    {
-      "cat": "cripto",
-      "title": "Bitcoin afunda 3,3% e perde os US$ 45 mil nesta segunda; cripto renova mínimas em dezembro de \"medo extremo\"",
-      "link": "https://spacemoney.com.br/spacenow/spacenow-ao-vivo-21-12-2026",
-      "src": "SpaceMoney",
-      "t": "2026-12-21T15:03:00-03:00",
-      "score": 3
-    },
-    {
-      "cat": "acoes",
-      "title": "STF valida acordo e reforma tributária só começa em 1º de março de 2027; adiamento de CBS, IBS e Imposto Seletivo pode custar até R$ 11,3 bi",
-      "link": "https://spacemoney.com.br/spacenow/spacenow-ao-vivo-21-12-2026",
-      "src": "SpaceMoney",
-      "t": "2026-12-21T14:38:00-03:00",
-      "score": 3
-    },
-    {
-      "cat": "acoes",
-      "title": "Banco Central cria limite de R$ 7 mil para usar dinheiro recebido à noite, no fim de semana e em feriados",
-      "link": "https://www.infomoney.com.br/brasil/bc-cria-limite-de-r-7-mil-para-uso-de-dinheiro-recebido-fora-do-horario-comercial/",
-      "src": "InfoMoney",
-      "t": "2026-12-21T13:40:00-03:00",
-      "score": 4
     }
   ],
   "incidentes": [
