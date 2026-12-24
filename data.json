@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-24T09:09:00-03:00",
-  "referencia": "Fechamento de quarta, 23/12/2026 · quinta 24/12 sem pregão na B3 (véspera de Natal)",
+  "atualizado_em": "2026-12-24T12:45:00-03:00",
+  "referencia": "Pregão de quinta, 24/12/2026 (parcial às 12h37) · sem pregão na B3 (véspera de Natal); B3 com dados do fechamento de 23/12; NY fecha às 15h de Brasília",
   "postura": {
     "estado": "RISK-ON",
     "positivos": 6,
     "total": 6,
     "desde": "2026-12-18",
     "conviccao": "ALTA",
-    "resumo": "Postura RISK-ON no fechamento desta quarta, com 6 de 6 sinais positivos e convicção ALTA (RISK-ON desde 18/12). O Ibovespa virou e subiu 0,63%, a 166.987 pts, com Petrobras, Vale e bancos no azul e a boa recepção à equipe econômica de Trabuco; acumula +2,78% em 5 pregões e +1,33% em 1 mês. O dólar caiu 0,10%, a R$ 5,648. O IPCA-15 de dezembro veio em +0,67% (5,08% em 12 meses, acima do teto da meta), mas a curva de juros perdeu força ao longo do dia. Em NY, S&P 500 +0,82%, Nasdaq +1,14% e Dow +0,65% (acima de 50 mil); VIX a 15,8. O Brent caiu 3,46%, a US$ 90,65, depois de Trump descartar ataque imediato ao Irã. Sem pregão na B3 em 24 e 25/12; volta na segunda (28)."
+    "resumo": "Postura RISK-ON nesta quinta, com 6 de 6 sinais positivos e convicção ALTA (RISK-ON desde 18/12). Sem pregão na B3 na véspera de Natal: Ibovespa (166.987 pts, +0,63%) e dólar (R$ 5,648, −0,10%) seguem no fechamento de quarta, com +2,78% e −2,16% em 5 pregões. Em NY, sessão curta até 15h de Brasília: por volta das 12h, S&P 500 +0,64% (7.425), Nasdaq +0,77% e Dow +0,65% (50.434), com a extensão da trégua comercial entre EUA e China; VIX a 15,3. O Treasury de 10 anos está em 5,03%. Brent estável perto de US$ 90,6; ouro +1,0%. Bitcoin sobe cerca de 6%, a US$ 49,4 mil. B3 volta na segunda (28)."
   },
   "sinais": [
     {
@@ -36,13 +36,13 @@
     },
     {
       "nome": "VIX",
-      "valor": "15,8",
+      "valor": "15,3",
       "estado": "pos",
       "regra": "Positivo se o VIX está abaixo de 20"
     },
     {
       "nome": "S&P 500 no dia",
-      "valor": "+0,82%",
+      "valor": "+0,64%",
       "estado": "pos",
       "regra": "Positivo se o S&P 500 subiu no último pregão"
     }
@@ -56,7 +56,7 @@
       "dia": 0.63,
       "semana": 2.78,
       "mes": 1.33,
-      "nota": "Fechamento: 166.987,43 pts (+0,63%), máxima de 167.098 e mínima de 165.299; giro de R$ 14,75 bi (BPMoney). Petrobras se recuperou e virou o índice, com Vale e bancos (Itaú) em alta. Destaques: Embraer +3,62%, Klabin +3,47%; C&A −11,52%. Semana = vs 15/12 (162.466); mês = vs 23/11 (164.796)."
+      "nota": "Sem pregão na B3 em 24 e 25/12 (volta na segunda, 28); valores do fechamento de 23/12. Fechamento: 166.987,43 pts (+0,63%), máxima de 167.098 e mínima de 165.299; giro de R$ 14,75 bi (BPMoney). Petrobras se recuperou e virou o índice, com Vale e bancos (Itaú) em alta. Destaques: Embraer +3,62%, Klabin +3,47%; C&A −11,52%. Semana = vs 15/12 (162.466); mês = vs 23/11 (164.796)."
     },
     {
       "codigo": "WDO",
@@ -66,7 +66,7 @@
       "dia": -0.1,
       "semana": -2.16,
       "mes": -4.7,
-      "nota": "Fechamento: R$ 5,6476 (−0,10%), segundo a BPMoney, com a recepção à equipe de Trabuco na Fazenda (Samuel Pessôa, George Santoro, Felipe Salto e Laura Carvalho). Semana = vs 15/12 (R$ 5,772); mês = vs 23/11 (R$ 5,926)."
+      "nota": "Sem pregão na B3 em 24 e 25/12 (volta na segunda, 28); valores do fechamento de 23/12. Fechamento: R$ 5,6476 (−0,10%), segundo a BPMoney, com a recepção à equipe de Trabuco na Fazenda (Samuel Pessôa, George Santoro, Felipe Salto e Laura Carvalho). Semana = vs 15/12 (R$ 5,772); mês = vs 23/11 (R$ 5,926)."
     },
     {
       "codigo": "DI F31",
@@ -76,17 +76,17 @@
       "dia": 0.03,
       "semana": -0.58,
       "mes": null,
-      "nota": "Jan/31 a 13,57% às 9h20 (Valor, via Times Brasil), em alta após o IPCA-15 de 0,67%; segundo a BPMoney, a curva perdeu força ao longo do dia. Taxa de fechamento não localizada; mantida a leitura da manhã. Semana = vs 14,15% no ajuste de 10/12."
+      "nota": "Sem pregão na B3 em 24 e 25/12 (volta na segunda, 28); valores do fechamento de 23/12. Jan/31 a 13,57% às 9h20 (Valor, via Times Brasil), em alta após o IPCA-15 de 0,67%; segundo a BPMoney, a curva perdeu força ao longo do dia. Taxa de fechamento não localizada; mantida a leitura da manhã. Semana = vs 14,15% no ajuste de 10/12."
     },
     {
       "codigo": "BTC",
       "nome": "Bitcoin",
       "vies": "neutro",
-      "nivel": "US$ 46.973",
-      "dia": -2.1,
-      "semana": 3.8,
+      "nivel": "US$ 49.404",
+      "dia": 5.98,
+      "semana": 9.22,
       "mes": null,
-      "nota": "US$ 46.973 (−2,1% em 24h) no fechamento de NY, 19h de Brasília (Yahoo Finance), depois de tocar perto de US$ 49 mil pela manhã. Semana = vs 15/12 (US$ 45.234)."
+      "nota": "US$ 49.404 (+5,98% no dia) por volta das 12h de Brasília (Yahoo Finance); na Binance, US$ 49.037 às 11h57. Alta com o apetite a risco em NY e antes do vencimento de cerca de US$ 10,6 bi em opções de BTC e ETH na Deribit em 25/12. Semana = vs 15/12 (US$ 45.234)."
     }
   ],
   "fita": [
@@ -102,43 +102,43 @@
     },
     {
       "nome": "S&P 500",
-      "valor": "7.378",
-      "var": 0.82
+      "valor": "7.425",
+      "var": 0.64
     },
     {
       "nome": "NASDAQ",
-      "valor": "25.029",
-      "var": 1.14
+      "valor": "25.223",
+      "var": 0.77
     },
     {
       "nome": "DOW",
-      "valor": "50.106",
+      "valor": "50.434",
       "var": 0.65
     },
     {
       "nome": "VIX",
-      "valor": "15,8",
-      "var": -9.09
+      "valor": "15,3",
+      "var": -2.74
     },
     {
       "nome": "BRENT",
-      "valor": "90,65",
-      "var": -3.46
+      "valor": "90,61",
+      "var": -0.04
     },
     {
       "nome": "OURO",
-      "valor": "3.636",
-      "var": 0.79
+      "valor": "3.656",
+      "var": 1.03
     },
     {
       "nome": "BTC",
-      "valor": "46.973",
-      "var": -2.1
+      "valor": "49.404",
+      "var": 5.98
     },
     {
       "nome": "ETH",
-      "valor": "1.523",
-      "var": 3.9
+      "valor": "1.567",
+      "var": 3.2
     }
   ],
   "valor_justo": [
@@ -163,7 +163,7 @@
     {
       "nivel": "alerta",
       "titulo": "Binance encerra redes de 5 tokens em 25/12",
-      "texto": "A Binance encerra depósitos e saques de EUL, HYPER, MAV, ZBT e ACE em seis redes a partir de 25/12, às 5h de Brasília; depósitos enviados por essas redes depois disso podem ser perdidos. O caso do ataque de US$ 6,3 bi, de outubro, segue em aberto. O BTC opera perto de US$ 47 mil. Informativo, sem recomendação."
+      "texto": "A Binance encerra depósitos e saques de EUL, HYPER, MAV, ZBT e ACE em seis redes a partir de 25/12, às 5h de Brasília; depósitos enviados por essas redes depois disso podem ser perdidos. O caso do ataque de US$ 6,3 bi, de outubro, segue em aberto. O BTC sobe perto de 6% hoje, a cerca de US$ 49,4 mil, antes do vencimento de US$ 10,6 bi em opções na Deribit no Natal. Informativo, sem recomendação."
     },
     {
       "nivel": "alerta",
@@ -172,8 +172,8 @@
     },
     {
       "nivel": "alerta",
-      "titulo": "Petróleo cai 3,5% após Trump afastar ataque ao Irã",
-      "texto": "O Brent fechou em queda de 3,46%, a US$ 90,65, e o WTI caiu 3,62%, a US$ 81,29, depois de Trump dizer que não há plano imediato de atacar o Irã. Petrobras caiu de manhã, mas se recuperou e ajudou o Ibovespa a fechar em alta de 0,63%. Sem pregão na B3 em 24 e 25/12. Informativo, sem recomendação."
+      "titulo": "EUA e China estendem trégua comercial; NY sobe na sessão curta",
+      "texto": "Os EUA e a China concordaram em estender a trégua comercial (a China ainda não confirmou), e as bolsas de NY sobem na sessão de véspera de Natal, que fecha às 15h de Brasília: S&P 500 +0,64% e Dow +0,65% por volta das 12h. Ações de terras raras caem com a notícia. O Brent fica estável perto de US$ 90,6. Sem pregão na B3 em 24 e 25/12. Informativo, sem recomendação."
     }
   ],
   "indicadores": [
@@ -260,8 +260,8 @@
       "nome": "Treasury 10 anos",
       "valor": "5,03%",
       "estado": "neg",
-      "selo": "+2 bp no dia",
-      "agora": "O 10 anos fechou a 5,03% (+0,02 p.p.), segundo o Yahoo Finance, após o núcleo do PCE de 3,4%; vendas de casas novas caíram a 562 mil, menor nível desde set/2022.",
+      "selo": "parcial 24/12",
+      "agora": "O 10 anos opera a 5,03% (+0,38% no dia) por volta das 12h de Brasília (Yahoo Finance); o mercado de títulos fecha às 16h de Brasília. Na quarta, fechou a 5,03% após o núcleo do PCE de 3,4%.",
       "o_que_e": "O rendimento do título de 10 anos do governo americano, referência global de juros.",
       "como_ler": "Acima de 4,5% os juros pesam sobre as ações no mundo todo. Quedas costumam aliviar a bolsa brasileira e o real."
     },
@@ -269,10 +269,10 @@
       "id": "vix",
       "grupo": "Global",
       "nome": "VIX",
-      "valor": "15,8",
+      "valor": "15,3",
       "estado": "pos",
-      "selo": "−9,1% no dia",
-      "agora": "VIX a 15,77 (−9,09%) no fechamento (Yahoo Finance), com S&P 500 +0,82%, Nasdaq +1,14% e Dow +0,65%, puxados por tecnologia (Nvidia +4,4%). Segue abaixo de 20.",
+      "selo": "−2,7% no dia (parcial)",
+      "agora": "VIX a 15,25 (−2,74%) por volta das 12h de Brasília (Yahoo Finance), com S&P 500 +0,64%, Nasdaq +0,77% e Dow +0,65% na sessão curta de véspera de Natal, ajudados pela extensão da trégua comercial EUA–China. Segue abaixo de 20.",
       "o_que_e": "O índice de volatilidade implícita do S&P 500, conhecido como o índice do medo.",
       "como_ler": "Abaixo de 15 indica calma, entre 15 e 20 é normal, e acima de 20 o mercado está estressado. Picos costumam vir com fuga de emergentes."
     },
@@ -280,10 +280,10 @@
       "id": "brent",
       "grupo": "Global",
       "nome": "Petróleo Brent",
-      "valor": "US$ 90,65",
+      "valor": "US$ 90,61",
       "estado": "neutro",
-      "selo": "−3,5% no fechamento",
-      "agora": "Brent fechou a US$ 90,65 (−3,46%) e WTI a US$ 81,29 (−3,62%), depois de Trump dizer que não há plano imediato de atacar o Irã; o API apontou alta de 2,48 milhões de barris nos estoques dos EUA. A Guarda Revolucionária diz que três petroleiros atingiram minas em Hormuz, sem confirmação dos EUA.",
+      "selo": "estável (manhã)",
+      "agora": "Brent a US$ 90,61 (−0,04%) e WTI a US$ 81,12 (−0,21%) às 7h53 de Brasília (Reuters, via EnergyNow), estáveis depois da queda de 3,5% de quarta, quando Trump disse não haver plano imediato de atacar o Irã. Ataques a petroleiros no Oriente Médio sustentam os preços; os estoques de petróleo dos EUA subiram 828 mil barris (EIA), contra queda esperada.",
       "o_que_e": "A referência internacional de preço do petróleo.",
       "como_ler": "Brent alto favorece PETR4, PRIO3 e BRAV3, mas pressiona a inflação e os custos de aéreas e logística."
     },
@@ -291,10 +291,10 @@
       "id": "ouro",
       "grupo": "Global",
       "nome": "Ouro",
-      "valor": "US$ 3.636",
+      "valor": "US$ 3.656",
       "estado": "neutro",
-      "selo": "+0,8% no dia",
-      "agora": "Ouro a US$ 3.635,80 (+0,79%) no fechamento de NY (Yahoo Finance), recuperando-se da mínima em três semanas, mesmo com o Treasury de 10 anos acima de 5% e a aposta em nova alta do Fed.",
+      "selo": "+1,0% no dia (parcial)",
+      "agora": "Ouro a US$ 3.656 (+1,03%) por volta das 12h de Brasília (Yahoo Finance), em alta pelo segundo dia, mesmo com o Treasury de 10 anos acima de 5% e a aposta em nova alta do Fed.",
       "o_que_e": "O preço da onça-troy de ouro.",
       "como_ler": "Ouro subindo sinaliza busca por proteção. Quedas fortes junto com bolsas podem indicar venda forçada para cobrir perdas."
     }
@@ -303,15 +303,15 @@
     "itens": [
       {
         "nome": "BTC",
-        "valor": "US$ 46.973",
-        "var": -2.1,
-        "nota": "US$ 46.973 (−2,1% em 24h) no fechamento de NY, 19h de Brasília (Yahoo Finance); de manhã chegou perto de US$ 49 mil, com liquidação de US$ 161 mi em vendidos (Exame). Glassnode projeta faixa de US$ 41 mil a 51 mil no feriado; grande vencimento de opções em 25/12 (VuFine). A Binance moveu 506,4 mil BTC para novas carteiras frias em dezembro, entre as próprias carteiras (TokenPost)."
+        "valor": "US$ 49.404",
+        "var": 5.98,
+        "nota": "US$ 49.404 (+5,98% no dia) por volta das 12h de Brasília (Yahoo Finance); na Binance, US$ 49.037 às 11h57 (TokenPost). Vencimento de cerca de US$ 10,6 bi em opções de BTC e ETH na Deribit em 25/12, às 5h de Brasília (CoinAlertNews). O sentimento segue em medo extremo."
       },
       {
         "nome": "ETH",
-        "valor": "US$ 1.523",
-        "var": 3.9,
-        "nota": "US$ 1.522,66 (+3,9% em 24h) às 10h08 de Brasília (Coinbase, via The Company Chronicle)."
+        "valor": "US$ 1.567",
+        "var": 3.2,
+        "nota": "US$ 1.567 (+3,2% em 24h) por volta das 10h10 de Brasília (CoinAlertNews)."
       }
     ]
   },
@@ -367,13 +367,13 @@
     {
       "data": "2026-12-24",
       "hora": "—",
-      "evento": "Véspera de Natal: sem pregão na B3; NY fecha mais cedo",
+      "evento": "Véspera de Natal: sem pregão na B3; NY fecha às 15h de Brasília (títulos às 16h)",
       "peso": "medio"
     },
     {
       "data": "2026-12-25",
       "hora": "—",
-      "evento": "Natal: bolsas fechadas no Brasil e nos EUA; vencimento de opções de cripto",
+      "evento": "Natal: bolsas fechadas no Brasil e nos EUA; vencimento de ~US$ 10,6 bi em opções de BTC e ETH na Deribit (5h de Brasília)",
       "peso": "baixo"
     },
     {
@@ -769,7 +769,7 @@
           }
         ]
       },
-      "leitura": "O Fed subiu os juros para 4,00–4,25% e indica mais duas altas em 2027; o FedWatch vê 82,7% de chance de nova alta em janeiro. O PCE de novembro subiu 0,1% (3,8% em 12 meses) e o núcleo foi a 3,4%, acima do esperado; o 10 anos fechou a 5,03%."
+      "leitura": "O Fed subiu os juros para 4,00–4,25% e indica mais duas altas em 2027; o FedWatch vê 82,7% de chance de nova alta em janeiro. O PCE de novembro subiu 0,1% (3,8% em 12 meses) e o núcleo foi a 3,4%, acima do esperado; o 10 anos opera a 5,03% nesta quinta."
     },
     "credito_eua": {
       "hy_oas": 3.14,
