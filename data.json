@@ -904,6 +904,14 @@
   "noticias_radar": [
     {
       "cat": "acoes",
+      "title": "EUA e China prorrogam trégua comercial por 6 meses, diz Bessent; inflação americana bate maior nível em 3 anos e dólar vai à máxima em 21 meses",
+      "link": "https://www.investing.com/news/economy-news/us-china-trade-truce-lends-christmas-lift-to-stocks-5103603",
+      "src": "Reuters",
+      "t": "2026-12-23T20:58:00-05:00",
+      "score": 4
+    },
+    {
+      "cat": "acoes",
       "title": "Nvidia volta a subir 4% com chance de veto de Trump à lei dos chips e Dow retoma os 50 mil pontos, apesar da inflação persistente nos EUA",
       "link": "https://english.news.cn/20261224/33bf2be9c30b4333874538a5da31dfaf/c.html",
       "src": "Xinhua",
@@ -1081,22 +1089,6 @@
       "link": "https://coinspectator.com/cryptonews/2026/12/21/tac-offers-hacker-10-bounty-after-suspected-4-97-million-bridge-exploit/",
       "src": "CoinSpectator",
       "t": "2026-12-21T12:00:00+00:00",
-      "score": 3
-    },
-    {
-      "cat": "acoes",
-      "title": "Caixa socorre BRB com linha de liquidez de R$ 3 bilhões e 10 anos para pagar; salário mínimo sobe para R$ 1.743 em 2027",
-      "link": "https://www.infomoney.com.br/mercados/focus-confianca-consumidor-europa-agenda-21122026/",
-      "src": "InfoMoney",
-      "t": "2026-12-21T06:09:00-03:00",
-      "score": 4
-    },
-    {
-      "cat": "cripto",
-      "title": "Bitcoin cai abaixo de US$ 46 mil e caminha para o pior ano desde 2022, com queda de 48%; ETFs perderam US$ 902 milhões em uma semana",
-      "link": "https://financefeeds.com/bitcoin-price-45900-monday-worst-year-since-2022-etf-outflows-902-million-bull-51000-bear-42500/",
-      "src": "FinanceFeeds",
-      "t": "2026-12-21T06:50:00+00:00",
       "score": 3
     }
   ],
