@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-25T12:40:00-03:00",
-  "referencia": "Feriado de Natal, sexta, 25/12/2026 (parcial às 12h40) · sem pregão na B3 nem em NY; números do último fechamento (B3 23/12, NY 24/12) mantidos; cripto atualizado",
+  "atualizado_em": "2026-12-25T18:50:00-03:00",
+  "referencia": "Feriado de Natal, sexta, 25/12/2026 (noite, 18h50) · sem pregão na B3 nem em NY; números do último fechamento (B3 23/12, NY 24/12) mantidos; cripto atualizado",
   "postura": {
     "estado": "RISK-ON",
     "positivos": 6,
     "total": 6,
     "desde": "2026-12-18",
     "conviccao": "ALTA",
-    "resumo": "Postura RISK-ON nesta quinta, com 6 de 6 sinais positivos e convicção ALTA (RISK-ON desde 18/12). Sem pregão na B3 na véspera de Natal: Ibovespa (166.987 pts, +0,63%) e dólar (R$ 5,648, −0,10%) seguem no fechamento de quarta, com +2,78% e −2,16% em 5 pregões. Em NY, a sessão curta fechou em alta: S&P 500 +0,71% (7.431), Nasdaq +0,63% (25.187) e Dow +0,86% (50.539), com a China confirmando a trégua comercial com os EUA até 10/07/2027; VIX a 14,8, menor fechamento desde setembro. O Treasury de 10 anos ficou em 5,03%. Brent a US$ 90,80 (+0,17%); ouro +0,8%. No Natal, o Bitcoin passou de US$ 50 mil (cerca de US$ 50,3 mil, +4% em 24h) depois do vencimento de opções na Deribit. B3 volta na segunda (28)."
+    "resumo": "Postura RISK-ON nesta sexta de Natal, com 6 de 6 sinais positivos e convicção ALTA (RISK-ON desde 18/12). Sem pregão na B3 na véspera de Natal: Ibovespa (166.987 pts, +0,63%) e dólar (R$ 5,648, −0,10%) seguem no fechamento de quarta, com +2,78% e −2,16% em 5 pregões. Em NY, a sessão curta fechou em alta: S&P 500 +0,71% (7.431), Nasdaq +0,63% (25.187) e Dow +0,86% (50.539), com a China confirmando a trégua comercial com os EUA até 10/07/2027; VIX a 14,8, menor fechamento desde setembro. O Treasury de 10 anos ficou em 5,03%. Brent a US$ 90,80 (+0,17%); ouro +0,8%. No Natal, o Bitcoin passou de US$ 50 mil de manhã e estava perto de US$ 49,7 mil à noite (+2,7% em 24h); a Coinbase confirmou falha explorada que levou cerca de US$ 85 mi da empresa, sem afetar clientes. B3 volta na segunda (28)."
   },
   "sinais": [
     {
@@ -82,11 +82,11 @@
       "codigo": "BTC",
       "nome": "Bitcoin",
       "vies": "neutro",
-      "nivel": "US$ 50.270",
-      "dia": 4.1,
-      "semana": 11.13,
+      "nivel": "US$ 49.710",
+      "dia": 2.7,
+      "semana": 9.9,
       "mes": null,
-      "nota": "Cerca de US$ 50.270 (+4,1% em 24h) às 6h55 de Brasília (KuCoin News), depois de passar de US$ 50.300; perto de US$ 50,2 mil às 9h24 (FX Leaders). O vencimento de cerca de US$ 9–10 bi em opções na Deribit (5h de Brasília) passou sem estresse, com o BTC perto de US$ 49,9 mil após a liquidação. Semana = vs 15/12 (US$ 45.234)."
+      "nota": "Cerca de US$ 49.710 (+2,7% em 24h) no início da noite de Natal (Bitcoin.com News); de manhã passou de US$ 50 mil (US$ 50.342 às 8h26 de Brasília, CryptoTimes/CoinGecko). O vencimento de cerca de US$ 9–10 bi em opções na Deribit (5h de Brasília) passou sem estresse. Semana = vs 15/12 (US$ 45.234)."
     }
   ],
   "fita": [
@@ -132,13 +132,13 @@
     },
     {
       "nome": "BTC",
-      "valor": "50.270",
-      "var": 4.1
+      "valor": "49.710",
+      "var": 2.7
     },
     {
       "nome": "ETH",
-      "valor": "1.595",
-      "var": 1.4
+      "valor": "1.584",
+      "var": 2.5
     }
   ],
   "valor_justo": [
@@ -162,13 +162,13 @@
   "alertas": [
     {
       "nivel": "alerta",
-      "titulo": "Coinbase confirma falha explorada no Natal; diz que fundos de clientes estão seguros",
-      "texto": "A Coinbase confirmou que uma falha no processamento de depósitos foi explorada em 25/12 e levou dinheiro da própria empresa. Segundo ela, o dinheiro dos clientes não foi afetado. O valor não foi divulgado; um analista rastreia cerca de US$ 80 mi em saques (não confirmado). Informativo, sem recomendação."
+      "titulo": "Coinbase: falha explorada no Natal levou cerca de US$ 85 mi da empresa",
+      "texto": "A Coinbase confirmou que uma falha no processamento de depósitos foi explorada em 25/12, corrigiu o erro e diz que o dinheiro e as contas dos clientes não foram afetados; chamou a perda de \"pequena\" sem dar o valor. Rastreadores (Lookonchain e outros) estimam US$ 84,6–85,6 mi retirados em cbBTC e USDC e trocados por ETH e DAI. A empresa diz que tenta recuperar os fundos. Informativo, sem recomendação."
     },
     {
       "nivel": "alerta",
       "titulo": "Binance encerrou redes de 5 tokens hoje (25/12)",
-      "texto": "Desde as 5h de Brasília de 25/12, a Binance não aceita mais depósitos e saques de EUL, HYPER, MAV, ZBT e ACE em seis redes; depósitos enviados por essas redes agora podem ser perdidos. O caso do ataque de US$ 6,3 bi, de outubro, segue em aberto. O BTC passou de US$ 50 mil no Natal (cerca de US$ 50,3 mil, +4% em 24h) e o vencimento de opções na Deribit passou sem estresse. Informativo, sem recomendação."
+      "texto": "Desde as 5h de Brasília de 25/12, a Binance não aceita mais depósitos e saques de EUL, HYPER, MAV, ZBT e ACE em seis redes; depósitos enviados por essas redes agora podem ser perdidos. O caso do ataque de US$ 6,3 bi, de outubro, segue em aberto. Nada novo sobre a Binance desde a manhã. O BTC passou de US$ 50 mil na manhã de Natal e devolveu parte à noite (cerca de US$ 49,7 mil, +2,7% em 24h). Informativo, sem recomendação."
     },
     {
       "nivel": "alerta",
@@ -303,15 +303,15 @@
     "itens": [
       {
         "nome": "BTC",
-        "valor": "US$ 50.270",
-        "var": 4.1,
-        "nota": "Cerca de US$ 50.270 (+4,1% em 24h) às 6h55 de Brasília (KuCoin News), depois de passar de US$ 50.300 na manhã de Natal; perto de US$ 50,2 mil às 9h24 (FX Leaders). O vencimento de cerca de US$ 9–10 bi em opções de BTC na Deribit (5h de Brasília) passou sem estresse."
+        "valor": "US$ 49.710",
+        "var": 2.7,
+        "nota": "Cerca de US$ 49.710 (+2,7% em 24h) no início da noite de Natal (cotação da Bitcoin.com News, em página publicada às 18h de Brasília). De manhã passou de US$ 50 mil (US$ 50.342 às 8h26 de Brasília, CryptoTimes/CoinGecko), com cerca de US$ 343 mi em posições vendidas liquidadas; o vencimento de opções na Deribit passou sem estresse."
       },
       {
         "nome": "ETH",
-        "valor": "US$ 1.595",
-        "var": 1.4,
-        "nota": "US$ 1.595 (+1,4% em 24h) às 6h55 de Brasília (KuCoin News), logo abaixo da resistência de US$ 1.600."
+        "valor": "US$ 1.584",
+        "var": 2.5,
+        "nota": "Cerca de US$ 1.584 (+2,5% em 24h) no início da noite (Bitcoin.com News), de novo abaixo da resistência de US$ 1.600; de manhã chegou a US$ 1.595–1.598."
       }
     ]
   },
@@ -1027,14 +1027,16 @@
       "tipo": "anomalia",
       "plataforma": "Coinbase",
       "titulo": "Coinbase confirma que falha no processamento de depósitos foi explorada no Natal e levou dinheiro da própria empresa; diz que fundos de clientes estão seguros",
-      "status": "confirmado pela Coinbase; valor não divulgado",
+      "status": "confirmado pela Coinbase; falha corrigida; perda estimada em ~US$ 85 mi (não confirmada)",
       "t_detectado": "2026-12-25T13:50:00-03:00",
-      "t_atualizado": "2026-12-25T13:50:00-03:00",
+      "t_atualizado": "2026-12-25T18:50:00-03:00",
       "fontes": [
         "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe",
-        "https://www.tradingview.com/news/cointelegraph:67097f57a094b:0-coinbase-confirms-exploit-on-christmas-says-user-funds-safe/"
+        "https://www.tradingview.com/news/cointelegraph:67097f57a094b:0-coinbase-confirms-exploit-on-christmas-says-user-funds-safe/",
+        "https://cryptoslate.com/coinbase-suffers-85-million-christmas-day-exploit-as-crypto-thefts-approach-9-billion-in-2026/",
+        "https://news.bitcoin.com/security/coinbase-confirms-christmas-day-exploit-after-84-6m-drain/"
       ],
-      "nota": "A Coinbase afirma que o dinheiro dos clientes não foi afetado e não informou o valor levado. Um analista rastreia cerca de US$ 80 milhões em saques ligados ao ataque (não confirmado pela empresa). Quem mantém cripto em corretora pode ativar autenticação em duas etapas e conferir os saques da conta. Informativo, sem recomendação."
+      "nota": "A Coinbase diz que corrigiu a falha, que o dinheiro e as contas dos clientes não foram afetados e que tenta recuperar os fundos; não informou o valor. Rastreadores on-chain estimam cerca de US$ 85 milhões retirados (cbBTC e USDC), trocados depois por ETH e DAI. Quem mantém cripto em corretora pode ativar autenticação em duas etapas e conferir os saques da conta. Informativo, sem recomendação."
     },
     {
       "id": "neon-pix-471mil-2026-12-23",
