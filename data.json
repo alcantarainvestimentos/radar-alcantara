@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-25T09:09:00-03:00",
-  "referencia": "Feriado de Natal, sexta, 25/12/2026 · sem pregão na B3; números do último fechamento (23/12) mantidos",
+  "atualizado_em": "2026-12-25T12:40:00-03:00",
+  "referencia": "Feriado de Natal, sexta, 25/12/2026 (parcial às 12h40) · sem pregão na B3 nem em NY; números do último fechamento (B3 23/12, NY 24/12) mantidos; cripto atualizado",
   "postura": {
     "estado": "RISK-ON",
     "positivos": 6,
     "total": 6,
     "desde": "2026-12-18",
     "conviccao": "ALTA",
-    "resumo": "Postura RISK-ON nesta quinta, com 6 de 6 sinais positivos e convicção ALTA (RISK-ON desde 18/12). Sem pregão na B3 na véspera de Natal: Ibovespa (166.987 pts, +0,63%) e dólar (R$ 5,648, −0,10%) seguem no fechamento de quarta, com +2,78% e −2,16% em 5 pregões. Em NY, a sessão curta fechou em alta: S&P 500 +0,71% (7.431), Nasdaq +0,63% (25.187) e Dow +0,86% (50.539), com a China confirmando a trégua comercial com os EUA até 10/07/2027; VIX a 14,8, menor fechamento desde setembro. O Treasury de 10 anos ficou em 5,03%. Brent a US$ 90,80 (+0,17%); ouro +0,8%. Bitcoin sobe cerca de 6%, perto de US$ 49,8 mil, antes do vencimento de opções do Natal. B3 volta na segunda (28)."
+    "resumo": "Postura RISK-ON nesta quinta, com 6 de 6 sinais positivos e convicção ALTA (RISK-ON desde 18/12). Sem pregão na B3 na véspera de Natal: Ibovespa (166.987 pts, +0,63%) e dólar (R$ 5,648, −0,10%) seguem no fechamento de quarta, com +2,78% e −2,16% em 5 pregões. Em NY, a sessão curta fechou em alta: S&P 500 +0,71% (7.431), Nasdaq +0,63% (25.187) e Dow +0,86% (50.539), com a China confirmando a trégua comercial com os EUA até 10/07/2027; VIX a 14,8, menor fechamento desde setembro. O Treasury de 10 anos ficou em 5,03%. Brent a US$ 90,80 (+0,17%); ouro +0,8%. No Natal, o Bitcoin passou de US$ 50 mil (cerca de US$ 50,3 mil, +4% em 24h) depois do vencimento de opções na Deribit. B3 volta na segunda (28)."
   },
   "sinais": [
     {
@@ -82,11 +82,11 @@
       "codigo": "BTC",
       "nome": "Bitcoin",
       "vies": "neutro",
-      "nivel": "US$ 49.839",
-      "dia": 6.0,
-      "semana": 10.18,
+      "nivel": "US$ 50.270",
+      "dia": 4.1,
+      "semana": 11.13,
       "mes": null,
-      "nota": "Cerca de US$ 49.839 (+~6% no dia) no fim da tarde (KuCoin News, 24/12), após passar brevemente de US$ 50 mil; alta com cobertura de vendidos antes do vencimento de cerca de US$ 10,6 bi em opções de BTC e ETH na Deribit em 25/12. Segunda alta acima de 6% na semana. Semana = vs 15/12 (US$ 45.234)."
+      "nota": "Cerca de US$ 50.270 (+4,1% em 24h) às 6h55 de Brasília (KuCoin News), depois de passar de US$ 50.300; perto de US$ 50,2 mil às 9h24 (FX Leaders). O vencimento de cerca de US$ 9–10 bi em opções na Deribit (5h de Brasília) passou sem estresse, com o BTC perto de US$ 49,9 mil após a liquidação. Semana = vs 15/12 (US$ 45.234)."
     }
   ],
   "fita": [
@@ -132,13 +132,13 @@
     },
     {
       "nome": "BTC",
-      "valor": "49.839",
-      "var": 6.0
+      "valor": "50.270",
+      "var": 4.1
     },
     {
       "nome": "ETH",
-      "valor": "1.567",
-      "var": 3.2
+      "valor": "1.595",
+      "var": 1.4
     }
   ],
   "valor_justo": [
@@ -162,8 +162,8 @@
   "alertas": [
     {
       "nivel": "alerta",
-      "titulo": "Binance encerra redes de 5 tokens em 25/12",
-      "texto": "A Binance encerra depósitos e saques de EUL, HYPER, MAV, ZBT e ACE em seis redes a partir de 25/12, às 5h de Brasília; depósitos enviados por essas redes depois disso podem ser perdidos. O caso do ataque de US$ 6,3 bi, de outubro, segue em aberto. O BTC sobe perto de 6%, a cerca de US$ 49,8 mil, antes do vencimento de US$ 10,6 bi em opções na Deribit no Natal. Informativo, sem recomendação."
+      "titulo": "Binance encerrou redes de 5 tokens hoje (25/12)",
+      "texto": "Desde as 5h de Brasília de 25/12, a Binance não aceita mais depósitos e saques de EUL, HYPER, MAV, ZBT e ACE em seis redes; depósitos enviados por essas redes agora podem ser perdidos. O caso do ataque de US$ 6,3 bi, de outubro, segue em aberto. O BTC passou de US$ 50 mil no Natal (cerca de US$ 50,3 mil, +4% em 24h) e o vencimento de opções na Deribit passou sem estresse. Informativo, sem recomendação."
     },
     {
       "nivel": "alerta",
@@ -303,15 +303,15 @@
     "itens": [
       {
         "nome": "BTC",
-        "valor": "US$ 49.839",
-        "var": 6.0,
-        "nota": "Cerca de US$ 49.839 (+~6% no dia) no fim da tarde de 24/12 (KuCoin News), depois de passar brevemente de US$ 50 mil; futuros na CME a US$ 49.550 às 15h de Brasília (TheStreet). Vencimento de cerca de US$ 10,6 bi em opções de BTC e ETH na Deribit em 25/12, às 5h de Brasília. O sentimento segue em medo extremo."
+        "valor": "US$ 50.270",
+        "var": 4.1,
+        "nota": "Cerca de US$ 50.270 (+4,1% em 24h) às 6h55 de Brasília (KuCoin News), depois de passar de US$ 50.300 na manhã de Natal; perto de US$ 50,2 mil às 9h24 (FX Leaders). O vencimento de cerca de US$ 9–10 bi em opções de BTC na Deribit (5h de Brasília) passou sem estresse."
       },
       {
         "nome": "ETH",
-        "valor": "US$ 1.567",
-        "var": 3.2,
-        "nota": "US$ 1.567 (+3,2% em 24h) por volta das 10h10 de Brasília (CoinAlertNews)."
+        "valor": "US$ 1.595",
+        "var": 1.4,
+        "nota": "US$ 1.595 (+1,4% em 24h) às 6h55 de Brasília (KuCoin News), logo abaixo da resistência de US$ 1.600."
       }
     ]
   },
@@ -365,9 +365,9 @@
   },
   "agenda": [
     {
-      "data": "2026-12-25",
-      "hora": "—",
-      "evento": "Natal: bolsas fechadas no Brasil e nos EUA; vencimento de ~US$ 10,6 bi em opções de BTC e ETH na Deribit (5h de Brasília)",
+      "data": "2026-12-28",
+      "hora": "10h",
+      "evento": "B3 volta a operar depois do Natal",
       "peso": "baixo"
     },
     {
