@@ -1,0 +1,14 @@
+{
+  "tema": "Coinbase confirma falha explorada no Natal",
+  "resumo": "Coinbase confirma exploração de falha no processamento de depósitos; fundos de clientes seguros segundo a empresa; valor não divulgado",
+  "legenda": "🚨 Radar · Alerta\n\nA Coinbase confirmou que uma falha no processamento de depósitos foi explorada no Natal e levou dinheiro da própria empresa. Segundo ela, o dinheiro dos clientes está seguro. O valor não foi divulgado.\n\nE você, deixa cripto em corretora? Responde o story com A ou B.\n\nAcompanhe ao vivo no Radar: radaralcantara.com.br (link na bio)\n\nInformativo, não é recomendação.",
+  "fontes": [
+    "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe",
+    "https://www.tradingview.com/news/cointelegraph:67097f57a094b:0-coinbase-confirms-exploit-on-christmas-says-user-funds-safe/"
+  ],
+  "slot": "alerta",
+  "type": "story",
+  "tag": "kaaka_alcantara",
+  "autopublicar": true,
+  "imagem": "story-alerta-coinbase.png"
+}

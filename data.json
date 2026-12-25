@@ -162,6 +162,11 @@
   "alertas": [
     {
       "nivel": "alerta",
+      "titulo": "Coinbase confirma falha explorada no Natal; diz que fundos de clientes estão seguros",
+      "texto": "A Coinbase confirmou que uma falha no processamento de depósitos foi explorada em 25/12 e levou dinheiro da própria empresa. Segundo ela, o dinheiro dos clientes não foi afetado. O valor não foi divulgado; um analista rastreia cerca de US$ 80 mi em saques (não confirmado). Informativo, sem recomendação."
+    },
+    {
+      "nivel": "alerta",
       "titulo": "Binance encerrou redes de 5 tokens hoje (25/12)",
       "texto": "Desde as 5h de Brasília de 25/12, a Binance não aceita mais depósitos e saques de EUL, HYPER, MAV, ZBT e ACE em seis redes; depósitos enviados por essas redes agora podem ser perdidos. O caso do ataque de US$ 6,3 bi, de outubro, segue em aberto. O BTC passou de US$ 50 mil no Natal (cerca de US$ 50,3 mil, +4% em 24h) e o vencimento de opções na Deribit passou sem estresse. Informativo, sem recomendação."
     },
@@ -169,11 +174,6 @@
       "nivel": "alerta",
       "titulo": "IPCA-15 a 5,08% em 12 meses; núcleo do PCE vai a 3,4%",
       "texto": "O IPCA-15 de dezembro subiu 0,67% (esperado 0,66%) e levou a inflação em 12 meses a 5,08%, acima do teto da meta; os DIs abriram em alta, mas perderam força ao longo do dia. Nos EUA, o núcleo do PCE foi a 3,4%, acima dos 3,3% esperados, e o FedWatch vê 82,7% de chance de alta do Fed em janeiro; o Treasury de 10 anos fechou a 5,03%. Informativo, sem recomendação."
-    },
-    {
-      "nivel": "alerta",
-      "titulo": "China confirma trégua até julho; NY fecha em alta",
-      "texto": "A China confirmou que a trégua comercial com os EUA vai até 10/07/2027, e as bolsas de NY fecharam a sessão curta de véspera de Natal em alta: S&P 500 +0,71%, Nasdaq +0,63% e Dow +0,86%; o VIX caiu a 14,8. Trump disse que vai sancionar lei que proíbe a venda dos chips de IA mais potentes à China, que ameaça retaliar; o índice de semicondutores caiu 0,9%. Sem pregão na B3 em 24 e 25/12; NY fecha no Natal. Informativo, sem recomendação."
     }
   ],
   "indicadores": [
@@ -1030,6 +1030,20 @@
     }
   ],
   "incidentes": [
+    {
+      "id": "coinbase-exploit-2026-12-25",
+      "tipo": "anomalia",
+      "plataforma": "Coinbase",
+      "titulo": "Coinbase confirma que falha no processamento de depósitos foi explorada no Natal e levou dinheiro da própria empresa; diz que fundos de clientes estão seguros",
+      "status": "confirmado pela Coinbase; valor não divulgado",
+      "t_detectado": "2026-12-25T13:50:00-03:00",
+      "t_atualizado": "2026-12-25T13:50:00-03:00",
+      "fontes": [
+        "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe",
+        "https://www.tradingview.com/news/cointelegraph:67097f57a094b:0-coinbase-confirms-exploit-on-christmas-says-user-funds-safe/"
+      ],
+      "nota": "A Coinbase afirma que o dinheiro dos clientes não foi afetado e não informou o valor levado. Um analista rastreia cerca de US$ 80 milhões em saques ligados ao ataque (não confirmado pela empresa). Quem mantém cripto em corretora pode ativar autenticação em duas etapas e conferir os saques da conta. Informativo, sem recomendação."
+    },
     {
       "id": "neon-pix-471mil-2026-12-23",
       "tipo": "anomalia",
