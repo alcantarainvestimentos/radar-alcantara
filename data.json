@@ -897,6 +897,23 @@
   },
   "noticias_radar": [
     {
+      "cat": "cripto",
+      "title": "Coinbase é hackeada no Natal: falha em depósitos permitiu roubo de caixa da empresa; analista rastreia US$ 80 mi em saques",
+      "link": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe",
+      "src": "Cointelegraph",
+      "t": "2026-12-25T13:00:00+00:00",
+      "score": 5,
+      "viral": true
+    },
+    {
+      "cat": "cripto",
+      "title": "Bitcoin passa de US$ 50 mil no Natal, alta de 4%, com vencimento de US$ 9,6 bi em opções na Deribit",
+      "link": "https://www.kucoin.com/news/flash/bitcoin-surpasses-50-300-on-christmas-day-amid-9-6-billion-options-expiry",
+      "src": "KuCoin News",
+      "t": "2026-12-25T11:25:00+00:00",
+      "score": 3
+    },
+    {
       "cat": "acoes",
       "title": "Wall Street fecha véspera de Natal em alta: Dow sobe 433 pontos e vai a 50.539 com trégua EUA-China, mas Pequim avalia retaliar lei dos chips",
       "link": "https://www.spokesman.com/stories/2026/dec/24/wall-street-ends-higher-on-christmas-eve-on-trade-/",
@@ -1009,23 +1026,6 @@
       "link": "https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data",
       "src": "Cointelegraph",
       "t": "2026-12-22T17:15:00+00:00",
-      "score": 3
-    },
-    {
-      "cat": "acoes",
-      "title": "Lei anti-China derruba chips em Wall Street: AMD afunda 7%, Nvidia cai 4% e Nasdaq recua 1,1%; texto aprovado por 331 a 0 vai a Trump",
-      "link": "https://qz.com/nasdaq-chip-stocks-china-export-bill-122226",
-      "src": "Quartz",
-      "t": "2026-12-22T14:54:00+00:00",
-      "score": 5,
-      "viral": true
-    },
-    {
-      "cat": "acoes",
-      "title": "Ibovespa cai mais de 1% e ronda os 165 mil pontos: lei dos chips nos EUA aprovada por 331 a 0 reacende temor com IA e mercado vê alta de juros do Fed",
-      "link": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-22122026/",
-      "src": "InfoMoney",
-      "t": "2026-12-22T09:27:00-03:00",
       "score": 3
     }
   ],
