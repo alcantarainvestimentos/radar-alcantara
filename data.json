@@ -947,6 +947,14 @@
     },
     {
       "cat": "cripto",
+      "title": "PF indicia 15 por oferta ilegal de investimento em cripto sem aval da CVM e prevê 12 novos inquéritos na Operação Iznop",
+      "link": "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/pf-conclui-etapa-da-operacao-iznop-com-15-indiciamentos",
+      "src": "Polícia Federal",
+      "t": "2026-12-23T12:59:00-03:00",
+      "score": 3
+    },
+    {
+      "cat": "cripto",
       "title": "Bitcoin encosta em US$ 49 mil e liquida US$ 161 mi em vendidos; ETFs seguem com saídas e índice de medo continua em 'pânico extremo'",
       "link": "https://exame.com/future-of-money/bitcoin-hoje-23-12-2026/",
       "src": "Exame",
@@ -1019,31 +1027,6 @@
       "src": "InfoMoney",
       "t": "2026-12-22T09:27:00-03:00",
       "score": 3
-    },
-    {
-      "cat": "acoes",
-      "title": "Rali dos chips pausa: futuros de S&P 500 e Nasdaq recuam, enquanto Dow sobe na semana do Natal",
-      "link": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html",
-      "src": "Yahoo Finance",
-      "t": "2026-12-22T05:00:00-05:00",
-      "score": 2
-    },
-    {
-      "cat": "acoes",
-      "title": "Day trade hoje: Ibovespa amplia recuperação e dólar futuro perde força, segundo analistas",
-      "link": "https://infomoney.com.br/mercados/mercados-day-trade-hoje-analistas-22122026",
-      "src": "InfoMoney",
-      "t": "2026-12-22T06:00:00-03:00",
-      "score": 2
-    },
-    {
-      "cat": "cripto",
-      "title": "Bloomberg revela empresa de fachada norte-coreana por trás do roubo recorde de US$ 6,3 bi na Binance; ataque levou menos de 1 hora",
-      "link": "https://www.claimsjournal.com/news/national/2026/12/22/341949.htm",
-      "src": "Bloomberg",
-      "t": "2026-12-22T06:00:00+00:00",
-      "score": 5,
-      "viral": true
     }
   ],
   "incidentes": [
