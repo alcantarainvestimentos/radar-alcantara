@@ -991,6 +991,22 @@
   ],
   "incidentes": [
     {
+      "id": "europa-ciberataques-2026-12-22",
+      "tipo": "anomalia",
+      "plataforma": "Europa · Caixa Geral de Depósitos (PT) · Correio e bancos na França",
+      "titulo": "Onda de ciberataques na Europa antes do Natal atinge o maior banco de Portugal (CGD), o correio francês e bancos; serviços vêm sendo restabelecidos",
+      "status": "confirmado por veículos internacionais; serviços da CGD sendo normalizados em 24/12; autoria não confirmada",
+      "t_detectado": "2026-12-26T15:40:00-03:00",
+      "t_atualizado": "2026-12-26T15:40:00-03:00",
+      "fontes": [
+        "https://it.euronews.com/2026/12/24/ortogallo-la-banca-pubblica-cgd-ripristina-i-servizi-dopo-il-cyberattacco-clienti-ancora-i",
+        "https://gulfnews.com/amp/story/business%2Fbanking%2Fportugals-largest-bank-hit-by-cyberattack-disrupting-digital-banking-for-26-million-customers-1.500794616",
+        "https://www.yahoo.com/news/articles/cyberattack-disrupts-frances-postal-banking-131824957.html",
+        "https://www.opovo.com.br/noticias/mundo/2026/12/22/bce-recomenda-manter-dinheiro-vivo-em-casa-por-risco-de-ciberataques.html"
+      ],
+      "nota": "Entre 22 e 24/12, ataques cibernéticos derrubaram serviços digitais da Caixa Geral de Depósitos (cerca de 2,6 milhões de clientes), do correio francês e de bancos na França, com relatos de falhas em transporte na Espanha e na Polônia. Reportagens dizem que o BCE recomendou manter algum dinheiro vivo em casa. Quem tem conta na Europa deve conferir apenas pelos canais oficiais do banco. Autoria não confirmada. Informativo, sem recomendação."
+    },
+    {
       "id": "coinbase-exploit-2026-12-25",
       "tipo": "anomalia",
       "plataforma": "Coinbase",
