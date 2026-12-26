@@ -898,6 +898,14 @@
   "noticias_radar": [
     {
       "cat": "cripto",
+      "title": "Bitcoin perde os US$ 50 mil do Natal e cai 2% para US$ 48,9 mil; índice de medo segue em 15, 'medo extremo'",
+      "link": "https://financefeeds.com/bitcoin-price-48900-saturday-christmas-climb-above-50000-fades-bull-51000-bear-46100/",
+      "src": "FinanceFeeds",
+      "t": "2026-12-26T09:57:00+03:00",
+      "score": 3
+    },
+    {
+      "cat": "cripto",
       "title": "Coinbase é hackeada no Natal: falha em depósitos permitiu roubo de caixa da empresa; analista rastreia US$ 80 mi em saques",
       "link": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe",
       "src": "Cointelegraph",
@@ -912,6 +920,15 @@
       "src": "KuCoin News",
       "t": "2026-12-25T11:25:00+00:00",
       "score": 3
+    },
+    {
+      "cat": "acoes",
+      "title": "Trump vai assinar lei que fecha acesso da China a chips de IA; Pequim promete 'contramedidas resolutas' e estuda banir terras raras",
+      "link": "https://www.koreatimes.co.kr/world/20261225/trump-to-sign-bill-restricting-chinas-access-to-ai-chips-beijing-threatens-retaliation",
+      "src": "Reuters/Korea Times",
+      "t": "2026-12-24T23:31:00+00:00",
+      "score": 5,
+      "viral": true
     },
     {
       "cat": "acoes",
@@ -952,7 +969,8 @@
       "link": "https://www.investing.com/news/economy-news/us-china-trade-truce-lends-christmas-lift-to-stocks-5103603",
       "src": "Reuters",
       "t": "2026-12-23T20:58:00-05:00",
-      "score": 4
+      "score": 4,
+      "viral": true
     },
     {
       "cat": "acoes",
@@ -1001,8 +1019,7 @@
       "link": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html",
       "src": "Yahoo Finance",
       "t": "2026-12-23T08:02:00-05:00",
-      "score": 4,
-      "viral": true
+      "score": 4
     },
     {
       "cat": "acoes",
