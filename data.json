@@ -897,6 +897,14 @@
   },
   "noticias_radar": [
     {
+      "cat": "acoes",
+      "title": "Nova regra do BC trava Pix à noite e no fim de semana: quem receber mais de R$ 7 mil só usa o resto no dia útil seguinte",
+      "link": "https://portal6.com.br/2026/12/26/nova-regra-do-pix-comeca-a-valer-em-2027-e-quem-receber-r-10-mil-em-um-sabado-pode-ter-de-esperar-ate-segunda-feira-para-usar-r-3-mil/",
+      "src": "Portal 6",
+      "t": "2026-12-26T17:45:00-03:00",
+      "score": 3
+    },
+    {
       "cat": "cripto",
       "title": "Bitcoin perde os US$ 50 mil do Natal e cai 2% para US$ 48,9 mil; índice de medo segue em 15, 'medo extremo'",
       "link": "https://financefeeds.com/bitcoin-price-48900-saturday-christmas-climb-above-50000-fades-bull-51000-bear-46100/",
@@ -971,22 +979,6 @@
       "t": "2026-12-23T20:58:00-05:00",
       "score": 4,
       "viral": true
-    },
-    {
-      "cat": "acoes",
-      "title": "Nvidia volta a subir 4% com chance de veto de Trump à lei dos chips e Dow retoma os 50 mil pontos, apesar da inflação persistente nos EUA",
-      "link": "https://english.news.cn/20261224/33bf2be9c30b4333874538a5da31dfaf/c.html",
-      "src": "Xinhua",
-      "t": "2026-12-23T17:00:00-05:00",
-      "score": 3
-    },
-    {
-      "cat": "cripto",
-      "title": "PF indicia 15 por oferta ilegal de investimento em cripto sem aval da CVM e prevê 12 novos inquéritos na Operação Iznop",
-      "link": "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/pf-conclui-etapa-da-operacao-iznop-com-15-indiciamentos",
-      "src": "Polícia Federal",
-      "t": "2026-12-23T12:59:00-03:00",
-      "score": 3
     }
   ],
   "incidentes": [
