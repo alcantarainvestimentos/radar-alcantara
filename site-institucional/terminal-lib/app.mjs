@@ -1,6 +1,8 @@
 // Núcleo do Alcantara Terminal: rotas /api/t/*. Recebe o pedido e um "store" (Netlify Blobs).
 import { hashSenha, confereSenha, criaSessao, leSessao, novoSegredo2FA, confereTOTP, novoId } from "./seguranca.mjs";
 import { parceiro, PARCEIROS } from "./parceiros.mjs";
+import { VERSAO as CONTRATO_V, texto as contratoTexto } from "./contrato.mjs";
+import { createHash, createHmac, timingSafeEqual } from "node:crypto";
 
 const ATIVOS = ["USDT", "USDC", "BTC", "ETH", "SOL"];
 const MIN_ORDEM = 100, MAX_ORDEM = 1_000_000, TRAVA_S = 15;
@@ -15,7 +17,7 @@ const diaSP = () => new Date(Date.now() - 3 * 3600e3).toISOString().slice(0, 10)
 const num = (v) => { const n = typeof v === "number" ? v : parseFloat(String(v ?? "").replace(/\./g, "").replace(",", ".")); return Number.isFinite(n) ? n : NaN; };
 const r2 = (v) => Math.round(v * 100) / 100, r8 = (v) => Math.round(v * 1e8) / 1e8;
 const limpaEmail = (e) => String(e || "").trim().toLowerCase().slice(0, 120);
-const publico = (u) => u && ({ id: u.id, email: u.email, empresa: u.empresa, cnpj: u.cnpj, papel: u.papel, kyc: u.kyc, nivel: u.nivel, spread: u.spread, tem2fa: !!u.totp, saldos: u.saldos, criado: u.criado, kyb: u.kyb || null });
+const publico = (u) => u && ({ id: u.id, email: u.email, empresa: u.empresa, cnpj: u.cnpj, papel: u.papel, kyc: u.kyc, nivel: u.nivel, spread: u.spread, tem2fa: !!u.totp, saldos: u.saldos, criado: u.criado, kyb: u.kyb || null, didit: u.didit || null, contrato: u.contrato ? { versao: u.contrato.versao, em: u.contrato.em, nome: u.contrato.nome, cargo: u.contrato.cargo, hash: u.contrato.hash } : null });
 
 
 async function consultaCNPJ(cnpj) {
@@ -50,8 +52,10 @@ export async function app(req, store) {
   const url = new URL(req.url);
   const rota = url.pathname.replace(/^\/api\/t/, "") || "/";
   const met = req.method;
-  let corpo = {};
-  if (met !== "GET") { try { corpo = await req.json(); } catch {} }
+  let corpo = {}, bruto = "";
+  if (met !== "GET") { try { bruto = await req.text(); corpo = JSON.parse(bruto || "{}"); } catch {} }
+  const env = (k) => (typeof Netlify !== "undefined" && Netlify.env?.get?.(k)) || process.env[k] || "";
+  const ip = req.headers.get("x-nf-client-connection-ip") || req.headers.get("x-forwarded-for") || "";
 
   let m0;
   const get = (k) => store.get(k, { type: "json" });
@@ -117,6 +121,21 @@ export async function app(req, store) {
   }
   if (rota === "/sair" && met === "POST") return json({ ok: true }, 200, { "set-cookie": cookie("", 0) });
 
+  if (rota === "/webhook/didit" && met === "POST") {
+    const seg = env("DIDIT_WEBHOOK_SECRET"); if (!seg) return erro("Webhook da Didit não configurado.", 501);
+    const ts = +req.headers.get("x-timestamp"); if (!ts || Math.abs(Date.now() / 1000 - ts) > 300) return erro("Aviso fora do prazo.", 401);
+    const calc = createHmac("sha256", seg).update(bruto).digest("hex");
+    const okSig = [req.headers.get("x-signature"), req.headers.get("x-signature-previous")].some((h) => h && h.length === calc.length && timingSafeEqual(Buffer.from(h), Buffer.from(calc)));
+    if (!okSig) return erro("Assinatura inválida.", 401);
+    const uid = String(corpo.vendor_data || "").toUpperCase(), x = uid && (await get("u:" + uid));
+    if (!x) return json({ ok: true, ignorado: true });
+    x.didit = { ...(x.didit || {}), sessao: corpo.session_id || x.didit?.sessao, status: corpo.status, atualizado: agora() };
+    if (corpo.status === "Approved" && x.kyc !== "bloqueado") { x.kyc = "aprovado"; x.nivel = x.nivel === "V0" ? "V2" : x.nivel; }
+    else if (corpo.status === "Declined") x.kyc = "recusado";
+    else if (corpo.status === "In Review" && x.kyc !== "aprovado") x.kyc = "pendente";
+    await set("u:" + x.id, x);
+    return json({ ok: true });
+  }
   if (rota.startsWith("/webhook/") && met === "POST") {
     // Avisos do parceiro (Pix pago, cripto enviada). Cada parceiro terá sua assinatura conferida aqui.
     const nome = rota.split("/")[2];
@@ -128,7 +147,7 @@ export async function app(req, store) {
   const u = await usuario();
   if (!u) return erro("Entre na sua conta.", 401);
   const exige2fa = () => u.totp && !confereTOTP(u.totp, corpo.codigo) ? erro("Informe o código do autenticador (2FA).", 403) : null;
-  const liberado = () => u.kyc !== "aprovado" ? erro("Seu cadastro ainda está em análise pela mesa.", 403) : null;
+  const liberado = () => u.kyc !== "aprovado" ? erro("Seu cadastro ainda está em análise.", 403) : (u.papel !== "operador" && !u.contrato) ? erro("Falta assinar o contrato (Verificações → Contrato).", 403) : null;
 
   if (rota === "/eu") return json({ usuario: publico(u), uso: await uso(u.id), limites: LIM, config: { spread: u.spread ?? (await cfg()).spread, parceiro: (await cfg()).parceiro } });
 
@@ -149,6 +168,35 @@ export async function app(req, store) {
     if (cnpj && cnpj !== u.cnpj) { try { u.kyb = await consultaCNPJ(cnpj); } catch (e) { u.kyb = { erro: e.message }; } }
     u.empresa = emp; u.cnpj = cnpj; if (mudou && u.papel !== "operador" && u.kyc === "aprovado") u.kyc = "pendente";
     await salva(u); return json({ ok: true, usuario: publico(u) });
+  }
+  if (rota === "/kyb/iniciar" && met === "POST") {
+    const key = env("DIDIT_API_KEY"), wf = env("DIDIT_WORKFLOW_KYB");
+    if (!key || !wf) return erro("A verificação automática ainda não foi ligada. A mesa analisa seus documentos manualmente.", 501);
+    if (u.kyc === "aprovado") return erro("Seu cadastro já está aprovado.");
+    const r = await fetch("https://verification.didit.me/v3/session/", { method: "POST", headers: { "x-api-key": key, "content-type": "application/json" },
+      body: JSON.stringify({ workflow_id: wf, vendor_data: u.id, callback: "https://alcantarainvestimentos.com/terminal/#kyc", metadata: { cnpj: u.cnpj, empresa: u.empresa }, contact_details: { email: u.email, email_lang: "pt" } }), signal: AbortSignal.timeout(10000) });
+    const d = await r.json().catch(() => ({}));
+    if (!r.ok || !d.url) { console.log("didit", r.status, JSON.stringify(d).slice(0, 300)); return erro("Não foi possível abrir a verificação agora. Tente de novo.", 502); }
+    u.didit = { sessao: d.session_id, status: d.status || "Not Started", iniciado: agora() }; await salva(u);
+    return json({ url: d.url });
+  }
+  if (rota === "/contrato" && met === "GET") {
+    const dados = { razao: u.empresa || "{razão social}", cnpj: u.cnpj || "{CNPJ}", email: u.email, nome: u.contrato?.nome || "{nome de quem assina}", cargo: u.contrato?.cargo || "{cargo}" };
+    return json({ versao: CONTRATO_V, texto: u.contrato?.texto || contratoTexto(dados), assinado: u.contrato ? { em: u.contrato.em, nome: u.contrato.nome, cargo: u.contrato.cargo, ip: u.contrato.ip, hash: u.contrato.hash } : null });
+  }
+  if (rota === "/contrato/assinar" && met === "POST") {
+    if (u.contrato) return erro("Contrato já assinado.");
+    if (!u.empresa || !u.cnpj) return erro("Preencha razão social e CNPJ em Dados da conta antes de assinar.");
+    if (u.kyc !== "aprovado") return erro("O contrato é liberado depois da verificação da empresa.");
+    const nome = String(corpo.nome || "").trim().slice(0, 120), cargo = String(corpo.cargo || "").trim().slice(0, 60);
+    if (nome.length < 5 || !cargo) return erro("Informe o nome completo e o cargo de quem assina.");
+    if (corpo.aceite !== true) return erro("Marque que leu e aceita o contrato.");
+    const bl = exige2fa(); if (bl) return bl;
+    const txt = contratoTexto({ razao: u.empresa, cnpj: u.cnpj, email: u.email, nome, cargo }), hash = createHash("sha256").update(txt).digest("hex");
+    u.contrato = { versao: CONTRATO_V, texto: txt, hash, nome, cargo, em: agora(), ip, navegador: String(req.headers.get("user-agent") || "").slice(0, 200) };
+    await salva(u);
+    const reg = (await get("contratos")) || []; reg.unshift({ uid: u.id, empresa: u.empresa, versao: CONTRATO_V, hash, em: u.contrato.em, ip }); await set("contratos", reg.slice(0, 5000));
+    return json({ ok: true, assinado: { em: u.contrato.em, nome, cargo, ip, hash } });
   }
   if (rota === "/extrato") return json({ lancamentos: (await get("ext:" + u.id)) || [] });
   if (rota === "/ordens" && met === "GET") return json({ ordens: (await get("ords:" + u.id)) || [] });
@@ -312,6 +360,17 @@ export async function app(req, store) {
       if (!x.cnpj) return erro("Cliente sem CNPJ.");
       try { x.kyb = await consultaCNPJ(x.cnpj); } catch (e) { return erro(e.message); }
       await salva(x); return json({ ok: true, cliente: publico(x) });
+    }
+    if ((m = rota.match(/^\/op\/clientes\/([A-Z0-9]+)\/excluir$/)) && met === "POST") {
+      const x = await get("u:" + m[1]); if (!x) return erro("Cliente não encontrado.", 404);
+      if (x.papel === "operador") return erro("A conta da mesa não pode ser excluída.");
+      if (limpaEmail(corpo.confirmar) !== x.email) return erro("Para excluir, confirme digitando o e-mail do cliente.");
+      for (const k of ["u:", "ext:", "ords:", "cart:", "comp:"]) await store.delete(k + x.id);
+      await store.delete("e:" + x.email);
+      await set("usuarios", ((await get("usuarios")) || []).filter((i) => i !== x.id));
+      await set("cart:fila", ((await get("cart:fila")) || []).filter((i) => i.uid !== x.id));
+      const reg = (await get("excluidos")) || []; reg.unshift({ id: x.id, email: x.email, empresa: x.empresa, por: u.email, em: agora() }); await set("excluidos", reg.slice(0, 1000));
+      return json({ ok: true });
     }
     if (rota === "/op/config" && met === "POST") {
       const c = await cfg();
