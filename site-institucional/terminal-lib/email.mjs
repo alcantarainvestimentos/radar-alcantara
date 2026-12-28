@@ -6,9 +6,16 @@ import nodemailer from "nodemailer";
 export function smtpLigado(env) { return !!env("SMTP_SENHA"); }
 
 export async function enviaCodigo(env, para, codigo) {
+  // A Locaweb às vezes recusa na hora com 451 (erro temporário): tenta de novo pela porta 587 antes de desistir.
+  const portas = [+(env("SMTP_PORTA") || 465), 587];
+  let ult;
+  for (const porta of portas) { try { return await envia1(env, para, codigo, porta); } catch (e) { ult = e; console.log("smtp porta", porta, e.message); await new Promise((r) => setTimeout(r, 1200)); } }
+  throw ult;
+}
+
+async function envia1(env, para, codigo, porta) {
   const user = env("SMTP_USUARIO") || "contato@alcantarainvestimentos.com";
-  const porta = +(env("SMTP_PORTA") || 465);
-  const t = nodemailer.createTransport({ host: env("SMTP_HOST") || "email-ssl.com.br", port: porta, secure: porta === 465,
+  const t = nodemailer.createTransport({ host: env("SMTP_HOST") || "email-ssl.com.br", port: porta, secure: porta === 465, requireTLS: porta === 587,
     auth: { user, pass: env("SMTP_SENHA") }, connectionTimeout: 8000, greetingTimeout: 8000, socketTimeout: 10000 });
   const html = `<div style="font-family:Arial,sans-serif;background:#0b0a08;color:#e9e1cf;padding:28px;max-width:520px">
   <div style="color:#c9a54a;font-size:20px;font-weight:bold;letter-spacing:1px">ALCANTARA INVESTIMENTOS</div>

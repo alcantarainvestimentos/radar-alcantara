@@ -72,9 +72,12 @@ export async function app(req, store) {
   const salva = (u) => set("u:" + u.id, u);
   // Gera e envia o código de confirmação de e-mail (guardado só o hash). Devolve null se enviou, ou a mensagem de erro.
   const mandaCodigo = async (u) => {
+    // Só troca o código guardado se o e-mail realmente saiu (uma falha não invalida o código que já chegou).
     const cod = String(randomInt(0, 1e6)).padStart(6, "0"), hs = (u.emailCod?.envios || []).filter((t) => Date.now() - t < 3600e3);
+    try { await enviaCodigo(env, u.email, cod); }
+    catch (e) { console.log("smtp", e.message); u.emailCod = { ...(u.emailCod || {}), envios: [...hs, Date.now()] }; return "Não foi possível enviar o e-mail agora. Tente de novo em 1 minuto."; }
     u.emailCod = { hash: createHash("sha256").update(u.id + ":" + cod).digest("hex"), ate: Date.now() + 15 * 60e3, tent: 0, envios: [...hs, Date.now()] };
-    try { await enviaCodigo(env, u.email, cod); return null; } catch (e) { console.log("smtp", e.message); return "Não foi possível enviar o e-mail agora. Tente de novo em instantes."; }
+    return null;
   };
   const lanca = async (uid, l) => { const k = "ext:" + uid, x = (await get(k)) || []; x.unshift({ id: novoId(), t: agora(), ...l }); await set(k, x.slice(0, 2000)); };
   const uso = async (uid) => (await get(`uso:${uid}:${diaSP()}`)) || { pixIn: 0, saqueDia: 0, saqueNoite: 0, ordens: 0 };
@@ -170,7 +173,7 @@ export async function app(req, store) {
   }
   if (rota === "/email/confirmar" && met === "POST") {
     if (u.emailOk !== false) return json({ ok: true, usuario: publico(u) });
-    const c = u.emailCod; if (!c || c.ate < Date.now()) return erro("Código expirado. Peça um novo.");
+    const c = u.emailCod; if (!c || !c.hash || c.ate < Date.now()) return erro("Código expirado. Peça um novo.");
     if (c.tent >= 5) return erro("Muitas tentativas erradas. Peça um novo código.", 429);
     const h = createHash("sha256").update(u.id + ":" + String(corpo.codigo || "").replace(/\D/g, "")).digest("hex");
     if (!timingSafeEqual(Buffer.from(h), Buffer.from(c.hash))) { c.tent++; await salva(u); return erro(`Código incorreto. ${5 - c.tent} tentativa(s) restante(s).`); }
@@ -388,6 +391,11 @@ export async function app(req, store) {
       if (!x.cnpj) return erro("Cliente sem CNPJ.");
       try { x.kyb = await consultaCNPJ(x.cnpj); } catch (e) { return erro(e.message); }
       await salva(x); return json({ ok: true, cliente: publico(x) });
+    }
+    if ((m = rota.match(/^\/op\/clientes\/([A-Z0-9]+)\/email-ok$/)) && met === "POST") {
+      const x = await get("u:" + m[1]); if (!x) return erro("Cliente não encontrado.", 404);
+      x.emailOk = true; x.emailConfirmado = agora(); x.emailConfirmadoPor = u.email; delete x.emailCod; await set("u:" + x.id, x);
+      return json({ ok: true, cliente: publico(x) });
     }
     if ((m = rota.match(/^\/op\/clientes\/([A-Z0-9]+)\/excluir$/)) && met === "POST") {
       const x = await get("u:" + m[1]); if (!x) return erro("Cliente não encontrado.", 404);
