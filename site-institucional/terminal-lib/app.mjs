@@ -21,10 +21,19 @@ const publico = (u) => u && ({ id: u.id, email: u.email, empresa: u.empresa, cnp
 async function consultaCNPJ(cnpj) {
   const c = String(cnpj || "").replace(/\D/g, "");
   if (c.length !== 14) throw new Error("CNPJ precisa ter 14 dígitos.");
-  const r = await fetch(`https://brasilapi.com.br/api/cnpj/v1/${c}`, { signal: AbortSignal.timeout(8000) });
-  if (r.status === 404) throw new Error("CNPJ não encontrado na Receita.");
-  if (!r.ok) throw new Error("Consulta à Receita indisponível agora. Tente de novo.");
-  const d = await r.json();
+  // Fontes públicas gratuitas, em cadeia (se uma estiver fora ou bloquear, tenta a próxima). Mesmo formato de resposta.
+  const fontes = [`https://brasilapi.com.br/api/cnpj/v1/${c}`, `https://minhareceita.org/${c}`];
+  let d = null, naoExiste = 0;
+  for (const f of fontes) {
+    try {
+      const r = await fetch(f, { headers: { "user-agent": "AlcantaraTerminal/1.0 (+https://alcantarainvestimentos.com)", accept: "application/json" }, signal: AbortSignal.timeout(8000) });
+      if (r.status === 404) { naoExiste++; continue; }
+      if (!r.ok) { console.log("cnpj fonte falhou", f, r.status); continue; }
+      d = await r.json(); if (d && d.razao_social) break; d = null;
+    } catch (e) { console.log("cnpj fonte erro", f, e.message); }
+  }
+  if (!d && naoExiste === fontes.length) throw new Error("CNPJ não encontrado na Receita.");
+  if (!d) throw new Error("Consulta à Receita indisponível agora. Tente de novo.");
   const abertura = d.data_inicio_atividade || null, meses = abertura ? Math.floor((Date.now() - Date.parse(abertura)) / (30.44 * 864e5)) : null;
   const dados = { cnpj: c, razao: d.razao_social, fantasia: d.nome_fantasia || "", situacao: d.descricao_situacao_cadastral, abertura, cnae: `${d.cnae_fiscal} ${d.cnae_fiscal_descricao || ""}`.trim(),
     porte: d.porte || d.descricao_porte || "", capital: d.capital_social, uf: d.uf, municipio: d.municipio, socios: (d.qsa || []).map((s) => ({ nome: s.nome_socio, qualificacao: s.qualificacao_socio })) };
