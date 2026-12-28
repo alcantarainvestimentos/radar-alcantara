@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Alcantara Terminal</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="claude:search" content="Protótipo do terminal OTC da Alcantara Investimentos: mesa para comprar e vender USDT, USDC, bitcoin e outras criptos com Pix, com gráfico de velas, livro de ofertas, cotação travada, câmbio e remessa, carteira, extrato, Pix em etapas, conferência de comprovantes, painel do operador, limites, taxas, API e verificação KYC. Visual preto e dourado, como o app de uma corretora ou exchange. Tudo simulado.">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0b0a08;--bg2:#100e0b;--panel:#16140f;--line:#2b271e;--ink:#f3eee2;--mut:#9f9682;--gold:#d4af4f;--gold2:#f0cf73;--up:#2fc486;--dn:#ef6352;--sh:0 1px 0 rgba(255,255,255,.03)}
+:root[data-theme=light]{color-scheme:light;--bg:#f6f3eb;--bg2:#efebe0;--panel:#fff;--line:#e4dccb;--ink:#17140d;--mut:#6c6350;--gold:#a7811d;--gold2:#86650f;--up:#13895a;--dn:#c8372a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:14.5px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{margin:0;line-height:1.15}h1{font-size:28px}h2{font-size:17px}h3{font-size:15px}
+button,input,select,textarea{font:inherit;font-size:16px;color:inherit}
+button{cursor:pointer;min-height:42px;border-radius:10px;border:1px solid var(--line);background:var(--panel);padding:0 14px;font-size:14px;font-weight:500}
+button:hover{border-color:var(--gold)}
+:is(button,input,select,textarea,a):focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+input,select,textarea{width:100%;padding:11px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg2)}
+label{font-size:13px;color:var(--mut);display:block;margin:12px 0 5px}
+a{color:var(--gold2)}
+.gold{background:linear-gradient(180deg,var(--gold2),var(--gold));color:#1a1406;border:0;font-weight:700}
+.mut{color:var(--mut)}.sm{font-size:13px}.num{font-variant-numeric:tabular-nums}.up{color:var(--up)}.dn{color:var(--dn)}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px}
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.sp{justify-content:space-between}
+.g{display:grid;gap:16px}.g2{grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr))}.g3{grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr))}
+table{width:100%;border-collapse:collapse}th,td{padding:10px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}th{font-size:12px;color:var(--mut);font-weight:600}
+.scroll{overflow-x:auto}
+.pill{display:inline-block;font-size:12px;padding:2px 9px;border-radius:99px;border:1px solid var(--line);white-space:nowrap}
+.pill.ok{color:var(--up);border-color:var(--up)}.pill.w{color:var(--gold2);border-color:var(--gold)}.pill.no{color:var(--dn);border-color:var(--dn)}
+.seg{display:flex;background:var(--bg2);border:1px solid var(--line);border-radius:11px;padding:3px;gap:3px}
+.seg button{flex:1;border:0;background:none;min-height:38px}.seg button.act{background:var(--panel);color:var(--gold2);font-weight:700;box-shadow:0 0 0 1px var(--line)}
+.kv{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid var(--line)}.kv:last-child{border:0}
+.big{font-size:30px;font-weight:700;line-height:1.1}
+.hide-v .v{filter:blur(7px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+#login{min-height:100vh;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}
+#login .art{background:radial-gradient(110% 80% at 25% 35%,#3d2c09 0,#0b0a08 62%);color:#f3eee2;display:flex;flex-direction:column;justify-content:center;gap:16px;padding:56px}
+#login .art img{width:92px;border-radius:16px}
+#login .art h1{font-family:Cinzel,serif;font-size:46px;color:#f0cf73}
+#login .art p{font-size:18px;color:#d8cdb4;max-width:34ch;margin:0}
+#login .feat{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}#login .feat span{border:1px solid #4a3a18;border-radius:99px;padding:4px 12px;font-size:13px;color:#e7d6a8}
+#login .box{display:grid;place-items:center;padding:28px}
+#login form{width:min(380px,100%)}
+@media(max-width:780px){#login{grid-template-columns:1fr}#login .art{padding:32px 20px}#login .art h1{font-size:34px}}
+</style>
+<section id="login">
+ <div class="art">
+  <img src="data:image/jpeg;base64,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" alt="Emblema da Alcantara Investimentos">
+  <h1>Alcantara Terminal</h1>
+  <p>Mesa OTC, cripto com Pix e câmbio internacional na mesma tela. Liquidação no mesmo dia.</p>
+  <div class="feat"><span>USDT · USDC · BTC · ETH · SOL</span><span>USD · EUR · CNY</span><span>D+0</span><span>Atendimento de mesa</span></div>
+ </div>
+ <div class="box"><form id="lf">
+  <h1 style="font-size:24px">Entrar no terminal</h1>
+  <p class="mut" style="margin:6px 0 0">Use o e-mail da sua conta.</p>
+  <label for="lmail">E-mail</label><input id="lmail" type="email" placeholder="voce@empresa.com.br">
+  <label for="lemp">Empresa</label><input id="lemp" placeholder="Razão social" value="Importadora Exemplo Ltda">
+  <button class="gold" type="submit" style="width:100%;margin-top:16px">Entrar no modo demonstração</button>
+  <p class="sm mut" style="border:1px dashed var(--line);border-radius:10px;padding:10px 12px;margin-top:14px">Protótipo. Não pede senha, não movimenta dinheiro e não gera Pix de verdade. Preços simulados.</p>
+ </form></div>
+</section>
+
+<style>
+#app{display:none;min-height:100vh;grid-template-columns:262px minmax(0,1fr)}#app.on{display:grid}
+aside{background:var(--panel);border-right:1px solid var(--line);position:sticky;top:0;height:100vh;display:flex;flex-direction:column}
+aside .top{padding:16px 14px 8px}
+.brand{display:flex;gap:10px;align-items:center}.brand img{width:40px;border-radius:9px}.brand b{font-family:Cinzel,serif;color:var(--gold);font-size:17px;display:block;line-height:1}.brand small{color:var(--mut);font-size:12px}
+.srch{width:100%;margin-top:14px;justify-content:space-between;display:flex;align-items:center;color:var(--mut);background:var(--bg2)}
+aside nav{overflow:auto;flex:1;padding:4px 10px 10px}
+aside h4{font-size:11.5px;color:var(--mut);font-weight:600;margin:14px 8px 4px;letter-spacing:.02em}
+.nv{display:flex;width:100%;border:0;background:none;color:var(--ink);text-align:left;min-height:38px;align-items:center;gap:10px;font-weight:500}
+.nv.act{background:linear-gradient(90deg,rgba(212,175,79,.2),transparent);color:var(--gold2)}
+.nv .new{margin-left:auto;font-size:10.5px;color:#1a1406;background:var(--gold);border-radius:6px;padding:1px 6px;font-weight:700}
+.patb{margin:0 12px 10px;padding:14px;border:1px solid var(--line);border-radius:12px;background:var(--bg2)}
+.patb #pT{font-size:20px;font-weight:700}.patb .row .v{font-size:13px;font-weight:600}
+.me{display:flex;gap:10px;align-items:center;border-top:1px solid var(--line);padding:12px 14px}
+.av{width:36px;height:36px;border-radius:10px;background:var(--gold);color:#1a1406;display:grid;place-items:center;font-weight:700;flex:none}
+header{display:flex;align-items:center;gap:10px;padding:10px 18px;border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--bg);z-index:6}
+header .acct{display:flex;flex-direction:column;line-height:1.2}header .acct small{color:var(--mut)}
+header .r{margin-left:auto;display:flex;gap:8px;align-items:center}
+header .ib{min-height:38px;padding:0 10px}
+.ham{display:none}
+main{padding:20px 20px 110px;max-width:1320px;width:100%}
+.ph{display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap;margin-bottom:16px}
+.ph p{margin:4px 0 0}
+.demo{font-size:12.5px;color:var(--gold2);border:1px solid rgba(212,175,79,.35);background:rgba(212,175,79,.08);border-radius:10px;padding:7px 11px;margin-bottom:16px}
+.tabbar{display:none}
+#pal{position:fixed;inset:0;background:rgba(0,0,0,.55);display:none;place-items:start center;padding-top:12vh;z-index:40}#pal.on{display:grid}
+#pal .card{width:min(560px,94vw)}#pal ul{list-style:none;margin:10px 0 0;padding:0;max-height:50vh;overflow:auto}#pal li button{width:100%;text-align:left;border:0;background:none}#pal li button:hover,#pal li button.sel{background:var(--bg2)}
+#toast{position:fixed;bottom:84px;left:50%;transform:translateX(-50%);background:var(--panel);border:1px solid var(--gold);border-radius:12px;padding:10px 16px;z-index:50;display:none}
+@media(max-width:960px){#app.on{grid-template-columns:1fr}aside{position:fixed;left:0;top:0;width:284px;z-index:30;transform:translateX(-105%);transition:transform .2s}aside.open{transform:none}.ham{display:inline-flex;align-items:center}
+header .hm{display:none}.tabbar{display:grid;grid-template-columns:repeat(5,1fr);position:fixed;left:0;right:0;bottom:0;background:var(--panel);border-top:1px solid var(--line);z-index:8}.tabbar button{border:0;border-radius:0;background:none;min-height:58px;font-size:12px;color:var(--mut)}.tabbar button.act{color:var(--gold2)}main{padding:16px 14px 110px}}
+</style>
+<div id="app">
+<aside id="side">
+ <div class="top">
+  <div class="brand"><img src="data:image/jpeg;base64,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" alt=""><div><b>Alcantara</b><small>Terminal OTC</small></div></div>
+  <button class="srch" id="openPal"><span>Buscar ação…</span><span class="sm">Ctrl K</span></button>
+ </div>
+ <nav id="nav"></nav>
+ <div class="patb"><small class="mut">Patrimônio total</small><div class="v num" id="pT"></div>
+  <div class="row sm" style="margin:6px 0 10px"><div style="flex:1"><span class="mut">Reais</span><br><span class="v num" id="pR"></span></div><div style="flex:1"><span class="mut">Cripto</span><br><span class="v num" id="pC"></span></div></div>
+  <div class="row"><button class="gold" style="flex:1" data-go="receber">Depositar</button><button style="flex:1" data-go="extrato">Extrato</button></div></div>
+ <div class="me"><div class="av" id="meAv"></div><div style="min-width:0"><b id="meN" style="display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis"></b><small class="mut" id="meE"></small></div></div>
+</aside>
+<div>
+<header>
+ <button class="ham ib" id="ham" aria-label="Abrir menu">☰</button>
+ <div class="acct"><b>Conta Alcantara</b><small id="hEmp"></small></div>
+ <div class="r">
+  <span class="pill hm" id="mkt"></span>
+  <button class="ib" id="eye" aria-label="Ocultar valores">👁</button>
+  <button class="ib" id="thm" aria-label="Alternar tema">Tema</button>
+  <button class="ib hm" id="avis">Avisos <span class="pill w" id="avN">2</span></button>
+ </div>
+</header>
+<main id="main"></main>
+</div>
+<nav class="tabbar" id="tabbar"></nav>
+</div>
+<div id="pal"><div class="card"><input id="palIn" placeholder="Ir para… (mesa, pix, extrato, limites)"><ul id="palL"></ul></div></div>
+<div id="toast"></div>
+<script>
+{
+const $=i=>document.getElementById(i),q=(s,r=document)=>[...r.querySelectorAll(s)];
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const nf=(v,d=2)=>(+v).toLocaleString('pt-BR',{minimumFractionDigits:d,maximumFractionDigits:d});
+const brl=v=>'R$ '+nf(v,2);
+const pnum=s=>{s=String(s).trim();if(s.includes(','))s=s.replace(/\./g,'').replace(',','.');return parseFloat(s)||0};
+const stamp=()=>{const d=new Date();return d.toLocaleDateString('pt-BR')+' '+d.toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'})};
+const uid=()=>Math.random().toString(36).slice(2,8).toUpperCase()+Date.now().toString(36).slice(-4).toUpperCase();
+const toast=m=>{const t=$('toast');t.textContent=m;t.style.display='block';clearTimeout(toast.t);toast.t=setTimeout(()=>t.style.display='none',2600)};
+
+/* mercado simulado */
+const A={USDT:{n:'Tether',p:5.6985,d:4,q:2,vol:.0007,net:['TRON (TRC-20)','Ethereum (ERC-20)','BNB Chain (BEP-20)']},
+ USDC:{n:'USD Coin',p:5.6930,d:4,q:2,vol:.0007,net:['Ethereum (ERC-20)','Solana','Polygon']},
+ BTC:{n:'Bitcoin',p:281450,d:2,q:8,vol:.003,net:['Bitcoin']},
+ ETH:{n:'Ether',p:8960,d:2,q:6,vol:.004,net:['Ethereum (ERC-20)']},
+ SOL:{n:'Solana',p:342.6,d:2,q:4,vol:.005,net:['Solana']}};
+const FX={USD:{n:'Dólar americano',p:5.6610},EUR:{n:'Euro',p:6.6340},CNY:{n:'Yuan chinês',p:.7781}};
+const NETFEE={'TRON (TRC-20)':1,'Ethereum (ERC-20)':4,'BNB Chain (BEP-20)':.3,'Solana':.5,'Polygon':.2,'Bitcoin':.00005};
+for(const k in A){const a=A[k];a.o=a.p*(1+(Math.random()-.5)*.02);a.hi=Math.max(a.p,a.o)*1.004;a.lo=Math.min(a.p,a.o)*.996;a.v24=(k=='USDT'?19.8e6:k=='USDC'?2.1e6:k=='BTC'?41:k=='ETH'?380:2900)*(0.9+Math.random()*.2);a.tr=[]}
+const TF={'1m':60,'5m':300,'15m':900,'1H':3600,'4H':14400,'1D':86400};
+function candles(k,tf){const a=A[k],n=90,s=Math.sqrt(TF[tf]/60)*a.vol*.55;let p=a.p,out=[];for(let i=0;i<n;i++){const o=p*(1+(Math.random()-.5)*s*2),c=p,h=Math.max(o,c)*(1+Math.random()*s),l=Math.min(o,c)*(1-Math.random()*s);out.unshift({o,h,l,c,v:Math.random()});p=o}return out}
+let CND={};
+function book(k){const a=A[k],m=a.p,st=m*.00006,asks=[],bids=[];for(let i=8;i>=1;i--)asks.push([m+st*i*(1+Math.random()*.3),Math.random()**2*(k=='USDT'?60000:k=='BTC'?3:k=='ETH'?40:k=='SOL'?600:20000)]);for(let i=1;i<=8;i++)bids.push([m-st*i*(1+Math.random()*.3),Math.random()**2*(k=='USDT'?60000:k=='BTC'?3:k=='ETH'?40:k=='SOL'?600:20000)]);return{asks,bids}}
+
+/* estado */
+let S={route:'geral',pair:'USDT',side:'buy',tf:'15m',hide:false,theme:'dark',user:'',emp:'',
+ spread:.8,brl:0,cr:{USDT:0,USDC:0,BTC:0,ETH:0,SOL:0},ord:[],ext:[],pixIn:0,pixOut:0,
+ wl:[{a:'USDT',net:'TRON (TRC-20)',addr:'TXk9…Qa41',lab:'Carteira principal',st:'Aprovado'}],
+ comp:[],keys:[],hooks:[],
+ cli:[{n:'Importadora Sul Ltda',k:'N1',sp:.6,vol:842000},{n:'Tech Trade ME',k:'N1',sp:.8,vol:215300},{n:'Agro Export SA',k:'N2',sp:.5,vol:1930000},{n:'Loja Online Silva',k:'N1',sp:1.2,vol:48700}],
+ pend:[{c:'Agro Export SA',o:'Compra 120.000 USDT',v:684000},{c:'Tech Trade ME',o:'Remessa US$ 15.000',v:85900}],
+ notif:{pin:1,pout:1,fail:1,exe:1,cr:1,login:1,pw:1}};
+try{const s=JSON.parse(localStorage.getItem('alc-term2')||'null');if(s)S={...S,...s}}catch(e){}
+const save=()=>{try{localStorage.setItem('alc-term2',JSON.stringify(S))}catch(e){}};
+const cliPx=(k,side,sp=S.spread)=>A[k].p*(side=='buy'?1+sp/100:1-sp/100);
+const crBRL=()=>Object.keys(S.cr).reduce((s,k)=>s+S.cr[k]*A[k].p,0);
+const fmtA=(k,v)=>nf(v,A[k]?.q??2);
+const mktOpen=()=>{const d=new Date(),h=d.getHours(),w=d.getDay();return w>0&&w<6&&h>=9&&h<18};
+
+/* navegação */
+const NAV=[['Operar',[['mesa','Mesa Premium'],['cotacao','Cotação OTC'],['cambio','Câmbio e remessa',1]]],
+ ['Conta',[['geral','Visão geral'],['carteira','Carteira'],['extrato','Extrato'],['receber','Receber Pix'],['enviar','Enviar Pix'],['comprovantes','Conferir comprovantes',1]]],
+ ['Mesa Alcantara',[['operador','Painel do operador',1]]],
+ ['Configurações',[['conta','Dados da conta'],['usuarios','Usuários e cargos'],['sessoes','Acessos recentes'],['limites','Limites'],['taxas','Taxas e planos'],['api','Chave API'],['webhooks','Webhooks'],['seguranca','Segurança'],['notificacoes','Notificações'],['preferencias','Preferências'],['docs','Documentação da API'],['suporte','Suporte']]],
+ ['Verificações',[['kyc','Cadastro e níveis']]]];
+const TITLES=Object.fromEntries(NAV.flatMap(g=>g[1]).map(x=>[x[0],x[1]]));
+$('nav').innerHTML=NAV.map(([g,it])=>`<h4>${g}</h4>`+it.map(([r,t,n])=>`<button class="nv" data-r="${r}">${t}${n?'<span class="new">Novo</span>':''}</button>`).join('')).join('');
+$('tabbar').innerHTML=[['mesa','Mesa'],['cotacao','Comprar'],['receber','Pix'],['carteira','Carteira'],['extrato','Extrato']].map(([r,t])=>`<button data-r="${r}">${t}</button>`).join('');
+const V={};
+function go(r){if(!V[r])r='geral';S.route=r;if(location.hash!='#'+r)history.replaceState(null,'','#'+r);$('side').classList.remove('open');q('[data-r]').forEach(b=>b.classList.toggle('act',b.dataset.r==r));$('main').innerHTML='<div class="demo">Protótipo de demonstração: preços simulados, nenhuma ordem é executada e nenhum Pix é real.</div>'+V[r]();V[r].after?.();shell();save();window.scrollTo(0,0)}
+function shell(){$('pT').textContent=brl(S.brl+crBRL());$('pR').textContent=brl(S.brl);$('pC').textContent=brl(crBRL());$('mkt').textContent=mktOpen()?'Mesa aberta · 9h às 18h':'Off market · cotação de referência';$('mkt').className='pill hm '+(mktOpen()?'ok':'w');document.body.classList.toggle('hide-v',S.hide);document.documentElement.dataset.theme=S.theme;['pT','pR','pC'].forEach(i=>$(i).classList.add('v'))}
+const ph=(t,sub,btn='')=>`<div class="ph"><div><h1>${t}</h1><p class="mut">${sub}</p></div><div class="row">${btn}</div></div>`;
+const addExt=(d,ativo,val,ref)=>S.ext.unshift({t:stamp(),d,a:ativo,v:val,ref:ref||uid(),saldo:ativo=='BRL'?S.brl:S.cr[ativo]});
+/* VISÃO GERAL */
+V.geral=()=>{const tot=S.brl+crBRL(),k='USDT',open=S.ord.filter(o=>o.st!='Concluída').length;
+return ph('Visão geral','Saldos, movimentações e limites da sua conta.')+`
+<div class="g g2">
+ <div class="card"><div class="row sp"><h2>Resumo da conta</h2><span class="pill">${esc(S.emp)}</span></div>
+  <p class="mut sm" style="margin:10px 0 2px">Valor estimado em reais</p><div class="big num v">${brl(tot)}</div>
+  <p class="sm mut">Inclui saldo disponível, reservado e em entrega.</p>
+  <div class="g g3" style="margin:12px 0"><div><span class="mut sm">Disponível em reais</span><br><b class="num v">${brl(S.brl)}</b></div><div><span class="mut sm">Em cripto</span><br><b class="num v">${brl(crBRL())}</b></div><div><span class="mut sm">Ordens em andamento</span><br><b class="num">${open}</b></div></div>
+  <div class="row"><button class="gold" data-go="receber">Depositar Pix</button><button data-go="enviar">Enviar Pix</button><button data-go="cotacao">Comprar e vender</button><button data-go="cambio">Câmbio</button></div></div>
+ <div class="card"><div class="row sp"><h2>Referência USDT / BRL</h2><span class="pill ${mktOpen()?'ok':'w'}">${mktOpen()?'Mesa aberta':'Off market'}</span></div>
+  <div class="g g3" style="margin-top:12px"><div><span class="mut sm">Você compra por</span><div class="big num up" id="rfB">${'R$ '+nf(cliPx(k,'buy'),4)}</div></div><div><span class="mut sm">Você vende por</span><div class="big num dn" id="rfS">${'R$ '+nf(cliPx(k,'sell'),4)}</div></div></div>
+  <div class="kv sm"><span class="mut">Spread da mesa</span><b>${nf(S.spread)}%</b></div><div class="kv sm"><span class="mut">Liquidação</span><b>D+0, no mesmo dia</b></div><div class="kv sm"><span class="mut">Atualizado</span><b id="rfT">${new Date().toLocaleTimeString('pt-BR')}</b></div>
+  <button data-go="mesa" style="margin-top:10px">Negociar →</button></div>
+</div>
+<div class="g g2" style="margin-top:16px">
+ <div class="card"><div class="row sp"><h2>Distribuição por ativo</h2><button data-go="carteira">Carteira</button></div>
+  <div class="scroll"><table class="num"><thead><tr><th>Ativo</th><th>Saldo</th><th>Estimativa</th><th>Peso</th></tr></thead><tbody>
+  ${[['BRL','Real brasileiro',S.brl,S.brl],...Object.keys(S.cr).map(c=>[c,A[c].n,S.cr[c],S.cr[c]*A[c].p])].map(([c,n,s,e])=>`<tr><td><b>${c}</b><br><span class="mut sm">${n}</span></td><td class="v">${c=='BRL'?nf(s):fmtA(c,s)}</td><td class="v">${brl(e)}</td><td><div style="background:var(--bg2);border-radius:4px;height:8px;width:90px"><div style="height:8px;border-radius:4px;background:var(--gold);width:${tot?Math.round(e/tot*100):0}%"></div></div></td></tr>`).join('')}
+  </tbody></table></div></div>
+ <div class="card"><div class="row sp"><h2>Últimas movimentações</h2><button data-go="extrato">Extrato</button></div>
+  ${S.ext.length?'<table class="num sm"><tbody>'+S.ext.slice(0,6).map(e=>`<tr><td>${esc(e.t)}<br><span class="mut">${esc(e.d)}</span></td><td class="v ${e.v<0?'dn':'up'}" style="text-align:right">${e.v<0?'−':'+'}${e.a=='BRL'?brl(Math.abs(e.v)):fmtA(e.a,Math.abs(e.v))+' '+e.a}</td></tr>`).join('')+'</tbody></table>':'<p class="mut">Nenhum lançamento ainda. Faça um depósito Pix para começar.</p>'}</div>
+</div>
+<div class="g g2" style="margin-top:16px">
+ <div class="card"><h2>Conta e segurança</h2><div style="margin-top:8px">${[['Titular',esc(S.emp)],['Cadastro','<span class="pill ok">Aprovado</span>'],['Nível','V3 · risco N1'],['Plano','Regular'],['Instituição de liquidação','Parceiro autorizado'],['Senha financeira','<span class="pill w">Pendente</span>'],['Verificação em duas etapas','<span class="pill ok">Ativa</span>']].map(([a,b])=>`<div class="kv sm"><span class="mut">${a}</span><span>${b}</span></div>`).join('')}</div></div>
+ <div class="card"><h2>Limites de hoje</h2><div style="margin-top:8px">${limRows()}</div><button data-go="limites" style="margin-top:10px">Ver limites</button></div>
+</div>`};
+function limRows(){return [['Recebimentos Pix hoje',S.pixIn,25e6],['Envios Pix · diurno',S.pixOut,5e6],['Ordens na mesa hoje',S.ord.reduce((s,o)=>s+o.brl,0),1e6*10]].map(([n,u,l])=>`<div style="margin:8px 0"><div class="row sp sm"><span class="mut">${n}</span><span class="num v">${brl(u)} / ${brl(l)}</span></div><div style="background:var(--bg2);border-radius:4px;height:6px;margin-top:5px"><div style="height:6px;border-radius:4px;background:var(--gold);width:${Math.min(100,u/l*100).toFixed(1)}%"></div></div></div>`).join('')}
+
+/* MESA PREMIUM */
+V.mesa=()=>{const k=S.pair,a=A[k];
+return ph('Mesa Premium','Execução de ativos digitais a mercado.',`<span class="pill ${mktOpen()?'ok':'w'}">${mktOpen()?'Mesa aberta':'Off market'}</span>`)+`
+<style>.tk{display:flex;gap:22px;flex-wrap:wrap;align-items:center}.tk div span{display:block;font-size:12px;color:var(--mut)}
+.mz{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:16px;margin-top:16px}@media(max-width:1100px){.mz{grid-template-columns:1fr}}
+.ob{font-size:12.5px;width:100%}.ob td{padding:3px 6px;border:0}.ob td:last-child{text-align:right}
+#cv{width:100%;height:330px;display:block}.tfs button{min-height:32px;padding:0 9px;font-size:13px}.tfs button.act{color:var(--gold2);border-color:var(--gold)}</style>
+<div class="card tk num"><select id="pairSel" style="width:auto;font-weight:700">${Object.keys(A).map(x=>`<option ${x==k?'selected':''}>${x}</option>`).join('')}</select><span class="mut">/BRL</span>
+ <div><b class="big" id="mP"></b><span id="mC"></span></div><div><span>Máx. 24h</span><b id="mH"></b></div><div><span>Mín. 24h</span><b id="mL"></b></div><div><span>Você compra</span><b class="up" id="mB"></b></div><div><span>Você vende</span><b class="dn" id="mS"></b></div><div><span>Volume 24h (${k})</span><b>${nf(a.v24,k=='BTC'?2:0)}</b></div></div>
+<div class="mz">
+ <div class="g">
+  <div class="card"><div class="row sp"><div class="row tfs">${Object.keys(TF).map(t=>`<button data-tf="${t}" class="${t==S.tf?'act':''}">${t}</button>`).join('')}</div><span class="sm mut" id="ohlc"></span></div><svg id="cv" aria-label="Gráfico de velas"></svg></div>
+  <div class="g g2"><div class="card"><div class="row sp"><h3>Livro de ofertas</h3><span class="pill ok">Ao vivo</span></div><table class="ob num" id="obT"></table><div class="sm" style="margin-top:8px" id="obR"></div></div>
+   <div class="card"><h3>Últimas negociações</h3><table class="ob num" id="trT"></table></div></div>
+ </div>
+ <div class="card" style="align-self:start">
+  <div class="seg" id="sd"><button data-s="buy" class="${S.side=='buy'?'act':''}">Comprar</button><button data-s="sell" class="${S.side=='sell'?'act':''}">Vender</button></div>
+  <label for="tIn" id="tInL"></label><input id="tIn" inputmode="decimal" value="${S.side=='buy'?'10.000,00':'1.000'}">
+  <div class="row" style="margin-top:8px">${['25%','50%','75%','100%'].map(p=>`<button class="sm" style="flex:1;min-height:32px" data-pct="${parseInt(p)}">${p}</button>`).join('')}</div>
+  <label for="tNet">Rede de entrega</label><select id="tNet">${a.net.map(n=>`<option>${n}</option>`).join('')}</select>
+  <div style="margin-top:14px" class="num" id="tSum"></div>
+  <button class="gold" id="tGo" style="width:100%;margin-top:12px"></button>
+  <p class="sm mut">Preço tudo incluído: o spread da mesa já está na cotação, sem tarifa por fora. A cotação fica travada por 15 s depois de revisar.</p>
+  <div id="tRes"></div>
+ </div>
+</div>
+<div class="card" style="margin-top:16px"><div class="row sp"><h2>Ordens</h2><span class="sm mut">${S.ord.length} no histórico</span></div><div class="scroll">${ordTable(S.ord.slice(0,10))}</div></div>`};
+function ordTable(l){return l.length?`<table class="num sm"><thead><tr><th>Data</th><th>Ref.</th><th>Par</th><th>Lado</th><th>Quantidade</th><th>Preço</th><th>Total</th><th>Status</th></tr></thead><tbody>${l.map(o=>`<tr><td>${esc(o.t)}</td><td>${esc(o.id)}</td><td>${esc(o.k)}/BRL</td><td class="${o.side=='buy'?'up':'dn'}">${o.side=='buy'?'Compra':'Venda'}</td><td>${fmtA(o.k,o.qty)}</td><td>${nf(o.px,A[o.k].d)}</td><td class="v">${brl(o.brl)}</td><td><span class="pill ${o.st=='Concluída'?'ok':'w'}">${esc(o.st)}</span></td></tr>`).join('')}</tbody></table>`:'<p class="mut">Nenhuma ordem ainda.</p>'}
+function drawC(){const svg=$('cv');if(!svg)return;const w=svg.clientWidth||700,h=330,key=S.pair+S.tf,c=CND[key]||(CND[key]=candles(S.pair,S.tf));const l=c[c.length-1];l.c=A[S.pair].p;l.h=Math.max(l.h,l.c);l.l=Math.min(l.l,l.c);
+ const hi=Math.max(...c.map(x=>x.h)),lo=Math.min(...c.map(x=>x.l)),ph=h-70,y=v=>8+(hi-v)/(hi-lo||1)*(ph-16),bw=(w-56)/c.length;
+ let s='';for(let i=0;i<5;i++){const v=lo+(hi-lo)*i/4;s+=`<line x1="0" x2="${w-56}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)"/><text x="${w-52}" y="${y(v)+4}" font-size="11" fill="var(--mut)">${nf(v,A[S.pair].d)}</text>`}
+ c.forEach((x,i)=>{const X=i*bw+bw/2,up=x.c>=x.o,col=up?'var(--up)':'var(--dn)';s+=`<line x1="${X}" x2="${X}" y1="${y(x.h)}" y2="${y(x.l)}" stroke="${col}"/><rect x="${X-bw*.35}" y="${y(Math.max(x.o,x.c))}" width="${bw*.7}" height="${Math.max(1,Math.abs(y(x.o)-y(x.c)))}" fill="${col}"/><rect x="${X-bw*.35}" y="${h-x.v*50}" width="${bw*.7}" height="${x.v*50}" fill="${col}" opacity=".35"/>`});
+ const yl=y(l.c);s+=`<line x1="0" x2="${w-56}" y1="${yl}" y2="${yl}" stroke="var(--gold)" stroke-dasharray="4 3"/><rect x="${w-56}" y="${yl-9}" width="56" height="18" rx="3" fill="var(--gold)"/><text x="${w-52}" y="${yl+4}" font-size="11" font-weight="700" fill="#1a1406">${nf(l.c,A[S.pair].d)}</text>`;
+ svg.setAttribute('viewBox',`0 0 ${w} ${h}`);svg.innerHTML=s;$('ohlc').textContent=`Abert. ${nf(l.o,A[S.pair].d)} · Máx. ${nf(l.h,A[S.pair].d)} · Mín. ${nf(l.l,A[S.pair].d)} · Fech. ${nf(l.c,A[S.pair].d)}`}
+function mesaLive(){const k=S.pair,a=A[k];if(!$('mP'))return;const ch=(a.p/a.o-1)*100;
+ $('mP').textContent=nf(a.p,a.d);$('mC').innerHTML=` <span class="${ch>=0?'up':'dn'}">${ch>=0?'+':''}${nf(ch)}%</span>`;$('mH').textContent=nf(a.hi,a.d);$('mL').textContent=nf(a.lo,a.d);$('mB').textContent=nf(cliPx(k,'buy'),a.d);$('mS').textContent=nf(cliPx(k,'sell'),a.d);
+ const b=book(k),mx=Math.max(...b.asks.concat(b.bids).map(x=>x[1]));const r=(x,col)=>`<tr style="background:linear-gradient(90deg,transparent ${100-x[1]/mx*100}%,${col} 0)"><td class="${col.includes('239')?'dn':'up'}">${nf(x[0],a.d)}</td><td>${nf(x[1],k=='BTC'?4:2)}</td></tr>`;
+ $('obT').innerHTML=b.asks.map(x=>r(x,'rgba(239,99,82,.12)')).join('')+`<tr><td colspan="2" style="text-align:center;padding:6px"><b>${nf(a.p,a.d)}</b> <span class="mut">· spread da mesa ${nf(S.spread)}%</span></td></tr>`+b.bids.map(x=>r(x,'rgba(47,196,134,.12)')).join('');
+ const bs=b.bids.reduce((s,x)=>s+x[1],0),as=b.asks.reduce((s,x)=>s+x[1],0);$('obR').innerHTML=`<span class="up">Compra ${nf(bs/(bs+as)*100,1)}%</span> · <span class="dn">${nf(as/(bs+as)*100,1)}% Venda</span>`;
+ $('trT').innerHTML='<tr><td class="mut">Preço</td><td class="mut">Quantia</td><td class="mut" style="text-align:right">Hora</td></tr>'+a.tr.slice(0,12).map(t=>`<tr><td class="${t.u?'up':'dn'}">${nf(t.p,a.d)}</td><td>${nf(t.q,k=='BTC'?5:2)}</td><td>${t.h}</td></tr>`).join('');drawC();ticket()}
+function ticket(){if(!$('tSum'))return;const k=S.pair,a=A[k],v=pnum($('tIn').value),p=cliPx(k,S.side),fee=NETFEE[$('tNet').value]||0;
+ $('tInL').textContent=S.side=='buy'?'Você paga (BRL)':'Você vende ('+k+')';
+ const out=S.side=='buy'?Math.max(0,v/p-fee):v*p;
+ $('tSum').innerHTML=[['Cotação ao cliente','R$ '+nf(p,a.d)],['Spread da mesa',nf(S.spread)+'% incluso'],S.side=='buy'?['Taxa da rede',fee+' '+k]:['Saldo em '+k,fmtA(k,S.cr[k])],[S.side=='buy'?'Você recebe':'Você recebe no saldo',`<b style="color:var(--gold2)">${S.side=='buy'?fmtA(k,out)+' '+k:brl(out)}</b>`]].map(([x,y])=>`<div class="kv sm"><span class="mut">${x}</span><span>${y}</span></div>`).join('');
+ $('tGo').textContent=(S.side=='buy'?'Comprar ':'Vender ')+k}
+function execOrder(k,side,v,net,box){const a=A[k],p=cliPx(k,side);let qty,val;
+ if(side=='buy'){if(v<100)return box.innerHTML='<p class="dn sm">Mínimo de R$ 100,00 por ordem.</p>';if(v>S.brl)return box.innerHTML=`<p class="dn sm">Saldo insuficiente (${brl(S.brl)}). Deposite via Pix primeiro.</p><button data-go="receber">Depositar Pix</button>`;qty=v/p-(NETFEE[net]||0);val=v}
+ else{if(v<=0)return box.innerHTML='<p class="dn sm">Informe a quantidade.</p>';if(v>S.cr[k])return box.innerHTML=`<p class="dn sm">Saldo de ${k} insuficiente (${fmtA(k,S.cr[k])}).</p>`;qty=v;val=v*p}
+ const o={id:uid(),t:stamp(),k,side,qty,px:p,brl:val,net,st:'Em execução'};S.ord.unshift(o);
+ if(side=='buy'){S.brl-=val;S.cr[k]+=qty;addExt('Compra de '+k+' na mesa','BRL',-val,o.id);addExt('Crédito de '+k,k,qty,o.id)}else{S.cr[k]-=qty;S.brl+=val;addExt('Venda de '+k+' na mesa',k,-qty,o.id);addExt('Crédito da venda de '+k,'BRL',val,o.id)}
+ box.innerHTML=`<div class="card" style="margin-top:12px;border-color:var(--gold)"><b>Ordem ${o.id}</b><p class="sm mut" style="margin:4px 0">Executada a R$ ${nf(p,a.d)} · ${fmtA(k,qty)} ${k} · ${brl(val)}</p><span class="pill ok">Concluída</span></div>`;
+ setTimeout(()=>{o.st='Concluída';save()},800);save();shell();toast('Ordem '+o.id+' executada')}
+
+/* COTAÇÃO OTC (com trava) */
+let LOCK=null;
+V.cotacao=()=>ph('Cotação OTC','Trave o preço, confira e confirme. Entrega na sua carteira ou crédito no saldo.')+`
+<div class="g g2"><div class="card">
+ <div class="seg" id="oSd"><button data-s="buy" class="${S.side=='buy'?'act':''}">Comprar</button><button data-s="sell" class="${S.side=='sell'?'act':''}">Vender</button></div>
+ <label for="oA">Ativo</label><select id="oA">${Object.keys(A).map(x=>`<option ${x==S.pair?'selected':''}>${x}</option>`).join('')}</select>
+ <label for="oV" id="oVL">Valor</label><input id="oV" inputmode="decimal" value="50.000,00">
+ <label for="oN">Rede de entrega</label><select id="oN"></select>
+ <label for="oW">Carteira de destino (whitelist)</label><select id="oW"><option>Creditar no saldo da conta</option>${S.wl.filter(w=>w.st=='Aprovado').map(w=>`<option>${esc(w.lab)} · ${esc(w.addr)}</option>`).join('')}</select>
+ <div class="num" id="oSum" style="margin-top:14px"></div>
+ <div class="row" style="margin-top:12px"><button id="oLock" style="flex:1">Travar cotação</button><button class="gold" id="oGo" style="flex:1" disabled>Confirmar</button></div>
+ <p class="sm mut" id="oMsg">Mínimo US$ 10 equivalentes. Fora do horário da mesa (9h–18h), a cotação tem +0,08%.</p><div id="oRes"></div>
+</div>
+<div class="card"><h2>Tabela da mesa</h2><p class="sm mut">Preço ao cliente já com o spread.</p><div class="scroll"><table class="num sm"><thead><tr><th>Ativo</th><th>Referência</th><th>Compra</th><th>Venda</th></tr></thead><tbody id="cotT"></tbody></table></div>
+ <h3 style="margin-top:18px">Retomar operação pelo protocolo</h3><label for="prot">Protocolo</label><div class="row"><input id="prot" placeholder="Ex.: K3J9QA1B" style="flex:1"><button id="protGo">Consultar</button></div><div id="protRes" class="sm"></div>
+</div></div>`;
+function cotTable(){if(!$('cotT'))return;$('cotT').innerHTML=Object.keys(A).map(k=>`<tr><td><b>${k}</b></td><td>${nf(A[k].p,A[k].d)}</td><td class="up">${nf(cliPx(k,'buy'),A[k].d)}</td><td class="dn">${nf(cliPx(k,'sell'),A[k].d)}</td></tr>`).join('')}
+function otcSum(){if(!$('oSum'))return;const k=$('oA').value,v=pnum($('oV').value),adj=mktOpen()?0:.08,p=LOCK?LOCK.p:cliPx(k,S.side,S.spread+adj),fee=S.side=='buy'?(NETFEE[$('oN').value]||0):0;
+ $('oVL').textContent=S.side=='buy'?'Você paga (BRL)':'Você vende ('+k+')';
+ $('oSum').innerHTML=[['Cotação'+(LOCK?' travada':''),'R$ '+nf(p,A[k].d)],['Taxa da rede',S.side=='buy'?fee+' '+k:'—'],['Você recebe',`<b style="color:var(--gold2)">${S.side=='buy'?fmtA(k,Math.max(0,v/p-fee))+' '+k:brl(v*p)}</b>`]].map(([x,y])=>`<div class="kv sm"><span class="mut">${x}</span><span>${y}</span></div>`).join('')+(LOCK?`<p class="sm" style="color:var(--gold2)">Válida por mais ${LOCK.s} s</p>`:'')}
+
+/* CÂMBIO E REMESSA (novo) */
+V.cambio=()=>ph('Câmbio e remessa','Pague fornecedor ou envie dinheiro para fora em dólar, euro ou yuan. Entrega por stablecoin ou conta no exterior.')+`
+<div class="g g2"><div class="card">
+ <label for="xT">Tipo</label><select id="xT"><option>Pagamento a fornecedor (importação)</option><option>Recebimento de exportação</option><option>Remessa entre contas próprias</option></select>
+ <label for="xM">Moeda</label><select id="xM">${Object.keys(FX).map(m=>`<option value="${m}">${m} · ${FX[m].n}</option>`).join('')}</select>
+ <label for="xV">Valor na moeda</label><input id="xV" inputmode="decimal" value="25.000,00">
+ <label for="xE">Forma de entrega</label><select id="xE"><option>Stablecoin (USDT/USDC) na carteira do beneficiário</option><option>Conta bancária no exterior (SWIFT)</option></select>
+ <label for="xB">Beneficiário</label><input id="xB" placeholder="Nome da empresa no exterior">
+ <div id="xSum" class="num" style="margin-top:14px"></div>
+ <button class="gold" id="xGo" style="width:100%;margin-top:12px">Solicitar à mesa</button><div id="xRes"></div>
+ <p class="sm mut">A mesa confere a documentação (invoice, contrato) antes de fechar. Liquidação em D+0 quando o pedido chega até 14h.</p>
+</div>
+<div class="card"><h2>Moedas de hoje</h2><div class="scroll"><table class="num sm"><thead><tr><th>Moeda</th><th>Comercial</th><th>Cliente compra</th><th>Cliente vende</th></tr></thead><tbody>${Object.keys(FX).map(m=>`<tr><td><b>${m}</b><br><span class="mut">${FX[m].n}</span></td><td>${nf(FX[m].p,4)}</td><td class="up">${nf(FX[m].p*(1+S.spread/100+.004),4)}</td><td class="dn">${nf(FX[m].p*(1-S.spread/100-.004),4)}</td></tr>`).join('')}</tbody></table></div>
+ <h3 style="margin-top:18px">Como funciona</h3><ol class="sm" style="padding-left:18px;line-height:1.8"><li>Você pede o valor e envia a invoice.</li><li>A mesa trava a taxa e manda os dados do Pix.</li><li>Pix confirmado: entrega em stablecoin na hora ou SWIFT em D+0/D+1.</li><li>Comprovante e contrato ficam no Extrato.</li></ol></div></div>`;
+function fxSum(){if(!$('xSum'))return;const m=$('xM').value,v=pnum($('xV').value),r=FX[m].p*(1+S.spread/100+.004),iof=$('xE').value.startsWith('Conta')?.0038:0;
+ $('xSum').innerHTML=[['Taxa ao cliente','R$ '+nf(r,4)],['Valor em reais',brl(v*r)],['IOF estimado',iof?brl(v*r*iof):'Conforme enquadramento*'],['Total a pagar',`<b style="color:var(--gold2)">${brl(v*r*(1+iof))}</b>`]].map(([x,y])=>`<div class="kv sm"><span class="mut">${x}</span><span>${y}</span></div>`).join('')+'<p class="sm mut">*Confirme o enquadramento tributário com o seu contador.</p>'}
+/* CARTEIRA */
+V.carteira=()=>ph('Carteira','Saldos por ativo, depósito e saque de cripto, e endereços autorizados.')+`
+<div class="g g3">${[['Patrimônio estimado',brl(S.brl+crBRL())],['Disponível em reais',brl(S.brl)],['Em cripto',brl(crBRL())]].map(([a,b])=>`<div class="card"><span class="mut sm">${a}</span><div class="big num v">${b}</div></div>`).join('')}</div>
+<div class="card" style="margin-top:16px"><div class="row sp"><h2>Meus ativos</h2><div class="row"><button id="dpC">Depositar cripto</button><button id="sqC">Sacar cripto</button></div></div>
+<div class="scroll"><table class="num"><thead><tr><th>Ativo</th><th>Disponível</th><th>Preço</th><th>Estimativa</th></tr></thead><tbody>
+<tr><td><b>BRL</b><br><span class="mut sm">Real brasileiro</span></td><td class="v">${nf(S.brl)}</td><td>—</td><td class="v">${brl(S.brl)}</td></tr>
+${Object.keys(S.cr).map(k=>`<tr><td><b>${k}</b><br><span class="mut sm">${A[k].n}</span></td><td class="v">${fmtA(k,S.cr[k])}</td><td>${nf(A[k].p,A[k].d)}</td><td class="v">${brl(S.cr[k]*A[k].p)}</td></tr>`).join('')}</tbody></table></div><div id="wRes"></div></div>
+<div class="card" style="margin-top:16px"><div class="row sp"><h2>Endereços autorizados (whitelist)</h2><span class="sm mut">Saque de cripto só vai para endereço aprovado pelo compliance.</span></div>
+<div class="scroll"><table class="sm"><thead><tr><th>Nome</th><th>Ativo</th><th>Rede</th><th>Endereço</th><th>Situação</th></tr></thead><tbody>${S.wl.map(w=>`<tr><td>${esc(w.lab)}</td><td>${esc(w.a)}</td><td>${esc(w.net)}</td><td style="word-break:break-all">${esc(w.addr)}</td><td><span class="pill ${w.st=='Aprovado'?'ok':'w'}">${esc(w.st)}</span></td></tr>`).join('')}</tbody></table></div>
+<div class="g g3" style="margin-top:8px"><div><label for="wlL">Nome</label><input id="wlL" placeholder="Carteira do fornecedor"></div><div><label for="wlA">Ativo</label><select id="wlA">${Object.keys(A).map(k=>`<option>${k}</option>`).join('')}</select></div><div><label for="wlN">Rede</label><select id="wlN">${[...new Set(Object.values(A).flatMap(a=>a.net))].map(n=>`<option>${n}</option>`).join('')}</select></div></div>
+<label for="wlE">Endereço</label><input id="wlE" placeholder="Cole o endereço"><button id="wlGo" style="margin-top:10px">Enviar para aprovação</button></div>`;
+
+/* EXTRATO */
+let XF={a:'Todos',p:'Todo o período',s:''};
+V.extrato=()=>ph('Extrato','Todas as suas movimentações, com saldo após cada lançamento.',`<button id="csv">Copiar CSV</button>`)+`
+<div class="card"><div class="g g3"><div><label for="xfA">Ativo</label><select id="xfA">${['Todos','BRL',...Object.keys(A)].map(x=>`<option ${x==XF.a?'selected':''}>${x}</option>`).join('')}</select></div>
+<div><label for="xfP">Período</label><select id="xfP">${['Todo o período','Hoje','7 dias','30 dias'].map(x=>`<option ${x==XF.p?'selected':''}>${x}</option>`).join('')}</select></div>
+<div><label for="xfS">Buscar</label><input id="xfS" placeholder="Descrição ou referência" value="${esc(XF.s)}"></div></div>
+<div class="scroll" style="margin-top:12px" id="xtab"></div></div>`;
+function xRows(){const s=XF.s.toLowerCase();return S.ext.filter(e=>(XF.a=='Todos'||e.a==XF.a)&&(!s||(e.d+e.ref).toLowerCase().includes(s))&&(XF.p=='Todo o período'||XF.p!='Hoje'||e.t.startsWith(new Date().toLocaleDateString('pt-BR'))))}
+function xDraw(){const l=xRows();$('xtab').innerHTML=l.length?`<table class="num sm"><thead><tr><th>Data e hora</th><th>Descrição</th><th>Ativo</th><th>Valor</th><th>Saldo após</th><th>Referência</th></tr></thead><tbody>${l.map(e=>`<tr><td>${esc(e.t)}</td><td>${esc(e.d)}</td><td>${esc(e.a)}</td><td class="v ${e.v<0?'dn':'up'}">${e.v<0?'−':'+'}${e.a=='BRL'?nf(Math.abs(e.v)):fmtA(e.a,Math.abs(e.v))}</td><td class="v">${e.a=='BRL'?nf(e.saldo):fmtA(e.a,e.saldo)}</td><td>${esc(e.ref)}</td></tr>`).join('')}</tbody></table><p class="sm mut">${l.length} lançamento(s).</p>`:'<p class="mut">Nenhum lançamento neste recorte.</p>'}
+
+/* RECEBER PIX */
+let RX={st:1,v:0,id:'',msg:''};
+V.receber=()=>ph('Receber Pix','Gere uma cobrança. O crédito aparece quando o banco confirma.')+`
+<div class="card" style="max-width:720px"><div class="row sm" style="margin-bottom:14px">${['Conta','Valor','QR Code'].map((t,i)=>`<span class="pill ${RX.st>i+1?'ok':RX.st==i+1?'w':''}">${i+1} · ${t}</span>`).join('')}</div>
+${RX.st==1?`<h2>Conta de recebimento</h2><div class="card" style="margin-top:10px;border-color:var(--gold)"><b>Conta Alcantara · cobrança dinâmica</b><div class="kv sm"><span class="mut">Recebedor</span><span>${esc(S.emp)}</span></div><div class="kv sm"><span class="mut">Saldo atual</span><span class="v">${brl(S.brl)}</span></div></div><button class="gold" id="rx1" style="margin-top:14px">Continuar</button>`:
+RX.st==2?`<h2>Valor da cobrança</h2><label for="rxV">Valor (R$)</label><input id="rxV" inputmode="decimal" value="10.000,00"><div class="row" style="margin-top:8px">${[1000,10000,50000,250000].map(v=>`<button class="sm" data-rxv="${v}">${brl(v)}</button>`).join('')}</div>
+<label for="rxI">Identificação no extrato</label><input id="rxI" maxlength="25" placeholder="PEDIDO123"><label for="rxM">Mensagem ao pagador (opcional)</label><input id="rxM" maxlength="37">
+<label class="row" style="color:var(--ink)"><input type="checkbox" id="rxU" style="width:auto"> Converter automaticamente para USDT ao receber</label>
+<p class="sm mut">Mínimo R$ 5,00 · até R$ 25.000.000,00 por dia.</p><div class="row"><button id="rxB">Voltar</button><button class="gold" id="rx2">Gerar QR Code</button></div>`:
+`<h2>Cobrança gerada</h2><div class="g g2" style="margin-top:10px;align-items:center"><canvas id="qr" width="220" height="220" style="background:#fff;border-radius:12px;width:220px"></canvas>
+<div><div class="kv sm"><span class="mut">Valor</span><b>${brl(RX.v)}</b></div><div class="kv sm"><span class="mut">Protocolo</span><b>${RX.id}</b></div><div class="kv sm"><span class="mut">Validade</span><b>30 minutos</b></div>${RX.u?'<div class="kv sm"><span class="mut">Conversão</span><b>Para USDT ao receber</b></div>':''}</div></div>
+<label>Pix copia e cola</label><div class="sm" style="font-family:ui-monospace,monospace;word-break:break-all;background:var(--bg2);border:1px dashed var(--gold);border-radius:10px;padding:12px">DEMONSTRACAO-ALCANTARA-SEM-VALOR-${RX.id}</div>
+<div class="row" style="margin-top:12px"><button id="rxC">Copiar código</button><button class="gold" id="rxP">Simular pagamento recebido</button><button id="rxN">Nova cobrança</button></div>`}</div>`;
+function qr(id){const c=$('qr');if(!c)return;const x=c.getContext('2d'),n=29,s=220/n;let h=0;for(const ch of id)h=(h*31+ch.charCodeAt(0))>>>0;const r=()=>(h=(h*1103515245+12345)>>>0)/4294967296;x.fillStyle='#fff';x.fillRect(0,0,220,220);x.fillStyle='#111';for(let i=0;i<n;i++)for(let j=0;j<n;j++)if(r()>.52)x.fillRect(i*s,j*s,s,s);[[0,0],[n-7,0],[0,n-7]].forEach(([a,b])=>{x.fillStyle='#111';x.fillRect(a*s,b*s,7*s,7*s);x.fillStyle='#fff';x.fillRect((a+1)*s,(b+1)*s,5*s,5*s);x.fillStyle='#111';x.fillRect((a+2)*s,(b+2)*s,3*s,3*s)});x.fillStyle='rgba(212,175,79,.95)';x.fillRect(80,96,60,28);x.fillStyle='#1a1406';x.font='bold 11px Inter';x.fillText('DEMO',94,114)}
+
+/* ENVIAR PIX */
+let TX={st:1,k:'',v:0,d:'',id:''};
+V.enviar=()=>{const nt=new Date().getHours()>=20||new Date().getHours()<6,lim=nt?1000:5e6;return ph('Enviar Pix','Transferência para conta de mesma titularidade ou fornecedor cadastrado.')+`
+<div class="card" style="max-width:720px"><div class="row sm" style="margin-bottom:14px">${['Dados','Revisar','Confirmar','Comprovante'].map((t,i)=>`<span class="pill ${TX.st>i+1?'ok':TX.st==i+1?'w':''}">${i+1} · ${t}</span>`).join('')}</div>
+${TX.st==1?`<label for="txK">Chave Pix do beneficiário</label><input id="txK" placeholder="CNPJ, e-mail, telefone ou chave aleatória" value="${esc(TX.k)}">
+<label for="txV">Valor (R$)</label><div class="row"><input id="txV" inputmode="decimal" style="flex:1" value="${TX.v?nf(TX.v):''}"><button id="txAll">Usar tudo</button></div>
+<label for="txD">Descrição (opcional)</label><input id="txD" maxlength="140" value="${esc(TX.d)}">
+<p class="sm mut">Saldo disponível ${brl(S.brl)} · limite ${nt?'noturno (20h às 6h)':'diurno'}: ${brl(lim)} por período (Res. BCB 142/2021).</p><button class="gold" id="tx1">Continuar</button><div id="txE"></div>`:
+TX.st==2?`<h2>Revise o envio</h2>${[['Chave',esc(TX.k)],['Valor',brl(TX.v)],['Tarifa','R$ 0,00'],['Saldo após',brl(S.brl-TX.v)],['Descrição',esc(TX.d)||'—']].map(([a,b])=>`<div class="kv sm"><span class="mut">${a}</span><b>${b}</b></div>`).join('')}<div class="row" style="margin-top:12px"><button id="txB">Voltar</button><button class="gold" id="tx2">Continuar</button></div>`:
+TX.st==3?`<h2>Confirmação forte</h2><p class="mut">Na versão real, aqui entram a senha financeira e o código do autenticador (2FA). No protótipo, só confirme.</p><div class="row"><button id="txB2">Voltar</button><button class="gold" id="tx3">Confirmar envio de ${brl(TX.v)}</button></div>`:
+`<h2 class="up">Pix enviado</h2>${[['Protocolo',TX.id],['Valor',brl(TX.v)],['Para',esc(TX.k)],['Data',stamp()]].map(([a,b])=>`<div class="kv sm"><span class="mut">${a}</span><b>${b}</b></div>`).join('')}<button id="txN" style="margin-top:12px">Novo envio</button>`}</div>`};
+
+/* CONFERIR COMPROVANTES (novo) */
+V.comprovantes=()=>{const okC=['62.070.207/0001-90','56.392.149/0001-18'];const tot={};S.comp.filter(c=>c.st=='ok').forEach(c=>tot[c.dest]=(tot[c.dest]||0)+c.v);
+return ph('Conferir comprovantes','Confira em segundos se cada Pix foi para a conta certa, com o valor certo e sem duplicidade.')+`
+<div class="g g2"><div class="card"><h2>Lançar comprovante</h2>
+<label for="cpF">Arquivo (imagem ou PDF)</label><input type="file" id="cpF" accept="image/*,application/pdf">
+<div class="g g3"><div><label for="cpV">Valor no comprovante</label><input id="cpV" inputmode="decimal" placeholder="1.520,00"></div><div><label for="cpT">Valor digitado pelo cliente</label><input id="cpT" inputmode="decimal" placeholder="1.520,00"></div></div>
+<label for="cpD">CNPJ do destinatário</label><select id="cpD"><option>62.070.207/0001-90 · Alcantara</option><option>56.392.149/0001-18 · Zaya</option><option>Outro CNPJ / CPF</option></select>
+<label for="cpI">ID da transação (E2E)</label><input id="cpI" placeholder="E18236120...">
+<button class="gold" id="cpGo" style="margin-top:12px">Conferir</button>
+<p class="sm mut">Regras: destinatário autorizado, valor igual ao digitado e ID nunca repetido. Na versão integrada, a leitura do comprovante é automática.</p></div>
+<div class="card"><h2>Fechamento</h2>${Object.keys(tot).length?Object.entries(tot).map(([d,v])=>`<div class="kv"><span>${esc(d)}</span><b class="num">${brl(v)}</b></div>`).join('')+`<div class="kv"><b>Total conferido</b><b class="num" style="color:var(--gold2)">${brl(Object.values(tot).reduce((a,b)=>a+b,0))}</b></div>`:'<p class="mut">Nenhum comprovante conferido.</p>'}
+<label for="fcU">Fechamento em USDT (quantidade × cotação)</label><div class="row"><input id="fcU" inputmode="decimal" placeholder="7.277" style="flex:1"><input id="fcP" inputmode="decimal" placeholder="5,692" style="flex:1"></div><div id="fcR" class="num" style="margin-top:8px"></div></div></div>
+<div class="card" style="margin-top:16px"><div class="row sp"><h2>Comprovantes</h2>${S.comp.length?'<button id="cpClr">Limpar lista</button>':''}</div><div class="scroll">${S.comp.length?`<table class="num sm"><thead><tr><th>Hora</th><th>Arquivo</th><th>Destinatário</th><th>Valor</th><th>ID</th><th>Resultado</th></tr></thead><tbody>${S.comp.map(c=>`<tr><td>${esc(c.t)}</td><td>${esc(c.f||'—')}</td><td>${esc(c.dest)}</td><td>${brl(c.v)}</td><td style="word-break:break-all">${esc(c.id||'—')}</td><td><span class="pill ${c.st=='ok'?'ok':'no'}">${c.st=='ok'?'👍 Conferido':'❌ '+esc(c.why)}</span></td></tr>`).join('')}</tbody></table>`:'<p class="mut">Lance o primeiro comprovante ao lado.</p>'}</div></div>`};
+
+/* PAINEL DO OPERADOR (novo) */
+V.operador=()=>{const vol=S.ord.reduce((s,o)=>s+o.brl,0)+S.cli.reduce((s,c)=>s+c.vol,0)/30;
+return ph('Painel do operador','Visão da mesa Alcantara: clientes, spread por cliente, estoque e aprovações. Só a equipe vê.')+`
+<div class="g g3">${[['Volume do dia',brl(vol)],['Receita de spread estimada',brl(vol*S.spread/100)],['Estoque USDT',nf(184250,2)+' USDT'],['Caixa em reais',brl(1062400)]].map(([a,b])=>`<div class="card"><span class="mut sm">${a}</span><div class="big num">${b}</div></div>`).join('')}</div>
+<p class="sm mut">Números de exemplo.</p>
+<div class="g g2" style="margin-top:4px"><div class="card"><h2>Spread padrão</h2><label for="opSp">Spread do site (%)</label><input id="opSp" inputmode="decimal" value="${nf(S.spread)}"><p class="sm mut">Vale para quem opera sozinho no terminal. Cliente de mesa usa o spread individual ao lado.</p>
+ <h3 style="margin-top:14px">Aguardando aprovação</h3>${S.pend.length?S.pend.map((p,i)=>`<div class="kv sm"><span>${esc(p.c)}<br><span class="mut">${esc(p.o)} · ${brl(p.v)}</span></span><span class="row"><button data-ap="${i}">Aprovar</button><button data-rj="${i}">Recusar</button></span></div>`).join(''):'<p class="mut">Nada pendente.</p>'}</div>
+<div class="card"><h2>Clientes</h2><div class="scroll"><table class="num sm"><thead><tr><th>Cliente</th><th>Risco</th><th>Spread</th><th>Volume 30 dias</th></tr></thead><tbody>${S.cli.map((c,i)=>`<tr><td>${esc(c.n)}</td><td><span class="pill ${c.k=='N1'?'ok':'w'}">${c.k}</span></td><td><input data-csp="${i}" value="${nf(c.sp)}" style="width:80px;padding:6px 8px" inputmode="decimal" aria-label="Spread de ${esc(c.n)}">%</td><td>${brl(c.vol)}</td></tr>`).join('')}</tbody></table></div></div></div>
+<div class="card" style="margin-top:16px"><h2>Exposição por ativo</h2>${[['USDT',184250*A.USDT.p],['USDC',22100*A.USDC.p],['BTC',.84*A.BTC.p],['BRL',1062400]].map(([k,v],_,arr)=>{const t=arr.reduce((s,x)=>s+x[1],0);return `<div style="margin:10px 0"><div class="row sp sm"><b>${k}</b><span class="num">${brl(v)} · ${nf(v/t*100,1)}%</span></div><div style="background:var(--bg2);height:10px;border-radius:5px;margin-top:4px"><div style="height:10px;border-radius:5px;background:var(--gold);width:${v/t*100}%"></div></div></div>`}).join('')}</div>`};
+/* CONFIGURAÇÕES */
+const kvs=l=>l.map(([a,b])=>`<div class="kv sm"><span class="mut">${a}</span><span>${b}</span></div>`).join('');
+V.conta=()=>ph('Dados da conta','Empresa, situação cadastral e verificações periódicas.')+`<div class="g g2"><div class="card"><h2>Empresa</h2>${kvs([['Razão social',esc(S.emp)],['Tipo','Pessoa jurídica (KYB)'],['Nível','V3 · risco N1'],['Plano','Regular'],['Movimentado em 30 dias',`<span class="v">${brl(S.ord.reduce((s,o)=>s+o.brl,0))}</span>`]])}</div>
+<div class="card"><h2>Situação regulatória</h2><p class="sm mut">Verificações que a mesa refaz periodicamente.</p>${kvs([['KYC/KYB','<span class="pill ok">Aprovado</span>'],['Débitos federais','<span class="pill ok">Sem pendência</span>'],['Bloqueios Bacen (Sisbajud)','<span class="pill ok">Nenhum</span>'],['Listas restritivas (OFAC, ONU)','<span class="pill ok">Sem ocorrência</span>'],['Próxima revisão','em 180 dias']])}<p class="sm mut">Mudou contrato social, sócios ou endereço? Envie pelo Suporte para nova análise.</p></div></div>`;
+V.usuarios=()=>ph('Usuários e cargos','Cada pessoa com login próprio e permissões do cargo aplicadas em cada operação.',`<button class="gold" id="uAdd">Adicionar usuário</button>`)+`<div class="card"><table class="sm"><thead><tr><th>Usuário</th><th>Cargo</th><th>Situação</th></tr></thead><tbody><tr><td>${esc(S.user)}</td><td>Administrador · titular</td><td><span class="pill ok">Ativo</span></td></tr></tbody></table></div>
+<div class="card" style="margin-top:16px"><h2>Permissões por cargo</h2><div class="scroll"><table class="sm"><thead><tr><th>Permissão</th>${['Administrador','Operador da mesa','Financeiro','Compliance','Somente leitura'].map(c=>`<th>${c}</th>`).join('')}</tr></thead><tbody>${[['Operar na mesa',1,1,0,0,0],['Depositar e sacar',1,0,1,0,0],['Enviar cripto',1,0,1,0,0],['Aprovar whitelist',1,0,0,1,0],['Gerir usuários',1,0,0,0,0],['Configurar limites',1,0,0,0,0],['Ver extrato',1,1,1,1,1]].map(r=>`<tr><td>${r[0]}</td>${r.slice(1).map(x=>`<td>${x?'<span class="up">✓</span>':'<span class="mut">—</span>'}</td>`).join('')}</tr>`).join('')}</tbody></table></div><p class="sm mut">Melhor que o padrão do mercado: aprovação em dupla (quem pede não aprova) para saques acima de R$ 100 mil.</p></div>`;
+V.sessoes=()=>ph('Acessos recentes','Sessões abertas e tentativas de entrada. Encerre o que não reconhecer.',`<button id="killAll">Encerrar outras sessões</button>`)+`<div class="card"><table class="sm"><thead><tr><th>Dispositivo</th><th>Local</th><th>Quando</th><th></th></tr></thead><tbody>${[['Chrome no Windows','São Paulo, SP',stamp(),'Este dispositivo'],['Safari no iOS','São Paulo, SP','há 12 min','Sessão ativa']].map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td><td><span class="pill ${r[3]=='Este dispositivo'?'ok':'w'}">${r[3]}</span></td></tr>`).join('')}</tbody></table><p class="sm mut">Exemplo. Na versão real, cada login, senha errada e mudança de IP fica registrado aqui.</p></div>`;
+V.limites=()=>ph('Limites','Valem para a empresa e a conta ativas.',`<button id="limReq">Solicitar novo limite</button>`)+`<div class="g g2"><div class="card"><h2>Uso de hoje</h2>${limRows()}</div><div class="card"><h2>Tetos da conta</h2>${kvs([['Depósito Pix · diário','R$ 25.000.000,00'],['Saque Pix · diurno (6h às 20h)','R$ 5.000.000,00'],['Saque Pix · noturno (20h às 6h)','R$ 1.000,00'],['Ordem na mesa · mínimo','R$ 100,00'],['Ordem na mesa · máximo por operação','R$ 1.000.000,00'],['Envio de cripto · diário','US$ 200.000']])}<p class="sm mut">Teto de cripto = base do nível × fator do ativo × redutor de risco. O limite noturno segue a Res. BCB 142/2021. Aumentos passam pela mesa e pela análise de PLD/FT.</p></div></div>`;
+V.taxas=()=>ph('Taxas e planos','Tudo o que a mesa cobra, sem tarifa escondida.')+`<div class="g g2"><div class="card"><h2>Tarifas</h2>${kvs([['Mesa Premium','Spread de '+nf(S.spread)+'% no preço, nada por fora'],['Cotação OTC','Mesmo spread · +0,08% fora do horário'],['Câmbio e remessa','Spread + 0,4% · IOF quando houver'],['Depósito Pix','Grátis'],['Saque Pix','Grátis para conta de mesma titularidade'],['Depósito de cripto','Grátis'],['Envio de cripto','Só a taxa da rede (ex.: 1 USDT na TRC-20)']])}<p class="sm mut">Comparação: no mercado é comum cobrar 1% no depósito e 1% no saque Pix. Aqui o custo está todo no spread, visível antes de confirmar.</p></div>
+<div class="card"><h2>Planos por volume</h2><div class="scroll"><table class="num sm"><thead><tr><th>Plano</th><th>Volume 30 dias</th><th>Spread</th><th>Teto de envio cripto</th></tr></thead><tbody>${[['Regular','até R$ 500 mil','1,00%','US$ 10 mil'],['Ouro','R$ 500 mil a 2 mi','0,80%','US$ 50 mil'],['Platina','R$ 2 a 10 mi','0,60%','US$ 200 mil'],['Mesa','acima de R$ 10 mi','negociado','US$ 1 mi']].map(r=>`<tr>${r.map((x,i)=>`<td>${i==0?'<b>'+x+'</b>':x}</td>`).join('')}</tr>`).join('')}</tbody></table></div><p class="sm mut">Valores de exemplo para você ajustar.</p></div></div>`;
+V.api=()=>ph('Chave API','Integre o seu sistema: cotação, ordens, Pix e extrato.',`<button class="gold" id="kNew">Nova chave</button>`)+`<div class="card">${S.keys.length?`<table class="sm"><thead><tr><th>Nome</th><th>Escopo</th><th>Criada</th><th>Validade</th><th></th></tr></thead><tbody>${S.keys.map((k,i)=>`<tr><td>${esc(k.n)}</td><td>${esc(k.s)}</td><td>${esc(k.t)}</td><td>${k.s=='Somente leitura'?'1 ano':'90 dias'}</td><td><button data-kr="${i}">Revogar</button></td></tr>`).join('')}</tbody></table>`:'<p class="mut">Nenhuma chave. Crie uma para começar.</p>'}
+<div class="g g3" style="margin-top:6px"><div><label for="kN">Nome</label><input id="kN" placeholder="ERP da empresa"></div><div><label for="kS">Escopo</label><select id="kS"><option>Somente leitura</option><option>Operar na mesa</option><option>Operar e sacar</option></select></div><div><label for="kIp">IP autorizado</label><input id="kIp" placeholder="200.100.50.10"></div></div>
+<p class="sm mut">Assinatura Ed25519 em cada chamada, lista de IPs e aprovação do compliance antes do primeiro uso. A chave privada fica só com você.</p></div>`;
+V.webhooks=()=>ph('Webhooks','Receba avisos no seu sistema quando algo acontece na conta.',`<button class="gold" id="hNew">Adicionar webhook</button>`)+`<div class="card"><label for="hU">URL de destino (https)</label><input id="hU" placeholder="https://seusistema.com.br/alcantara/webhook"><label>Eventos</label><div class="g g3 sm">${['pix.recebido','pix.enviado','ordem.executada','cripto.recebida','cripto.enviada','cobranca.expirada'].map(e=>`<label class="row" style="color:var(--ink);margin:0"><input type="checkbox" style="width:auto" value="${e}" class="hE" checked> ${e}</label>`).join('')}</div>
+${S.hooks.length?`<table class="sm" style="margin-top:12px"><tbody>${S.hooks.map(h=>`<tr><td style="word-break:break-all">${esc(h.u)}</td><td>${esc(h.e)}</td><td><span class="pill ok">Ativo</span></td></tr>`).join('')}</tbody></table>`:''}<p class="sm mut">Cada aviso vai assinado (HMAC) e é reenviado até 6 vezes se o seu sistema não responder 200.</p></div>`;
+V.seguranca=()=>ph('Segurança','Proteções da sua conta.')+`<div class="card">${kvs([['Senha de acesso','Alterada há 12 dias'],['Senha financeira','<span class="pill w">Cadastrar</span>'],['Autenticador (2FA)','<span class="pill ok">Ativo</span>'],['Aprovação em dupla para saques grandes','<span class="pill ok">Ativa</span>'],['Novo dispositivo exige confirmação por e-mail','<span class="pill ok">Ativo</span>'],['Suspender sessão por inatividade','15 minutos']])}<p class="sm mut">A senha e o 2FA são pedidos no login e em toda operação que movimenta dinheiro.</p></div>`;
+V.notificacoes=()=>ph('Notificações','Escolha o que chega por e-mail e WhatsApp.')+`<div class="card">${[['pin','Pix recebido'],['pout','Pix enviado'],['fail','Falha em operação'],['exe','Ordem executada'],['cr','Cripto recebida'],['login','Novo login'],['pw','Alteração de senha']].map(([k,t])=>`<label class="row sp" style="color:var(--ink);margin:0;padding:10px 0;border-bottom:1px solid var(--line)">${t}<input type="checkbox" data-nt="${k}" style="width:auto" ${S.notif[k]?'checked':''}></label>`).join('')}<p class="sm mut">Avisos vão para ${esc(S.user)} e para o WhatsApp da conta.</p></div>`;
+V.preferencias=()=>ph('Preferências','Ficam guardadas neste navegador.')+`<div class="g g2"><div class="card"><h2>Tema</h2><div class="seg" style="margin-top:10px"><button data-th="dark" class="${S.theme=='dark'?'act':''}">Preto e dourado</button><button data-th="light" class="${S.theme=='light'?'act':''}">Claro</button></div>
+<h2 style="margin-top:18px">Exibição</h2><label class="row sp" style="color:var(--ink)">Ocultar valores na tela<input type="checkbox" id="pfH" style="width:auto" ${S.hide?'checked':''}></label></div>
+<div class="card"><h2>Idioma e fuso</h2><label for="pfL">Idioma</label><select id="pfL"><option>Português (Brasil)</option><option>English</option><option>Español</option><option>中文</option></select><label for="pfZ">Fuso de exibição</label><select id="pfZ"><option>São Paulo · GMT-3</option><option>Nova York · GMT-5</option><option>Londres · GMT+0</option><option>Dubai · GMT+4</option><option>Hong Kong · GMT+8</option></select><p class="sm mut">O horário da mesa segue São Paulo.</p></div></div>`;
+V.docs=()=>ph('Documentação da API','Base: https://api.alcantarainvestimentos.com/v1 · JSON · idempotência por UUID.')+`<div class="card"><div class="scroll"><table class="sm"><thead><tr><th>Método</th><th>Caminho</th><th>O que faz</th></tr></thead><tbody>${[['POST','/auth/token','Gera o token da sessão (JWT assinado)'],['GET','/saldo','Saldos por ativo'],['GET','/extrato','Lançamentos com filtros'],['GET','/mesa/{par}/precos','Preço, livro e negociações'],['POST','/ordens/previa','Trava a cotação por 15 s'],['POST','/ordens/{id}/execucao','Executa a ordem travada'],['GET','/ordens/{id}','Situação da ordem'],['POST','/otc/cotacoes','Cotação OTC para valores grandes'],['POST','/cambio/pedidos','Pedido de câmbio e remessa'],['POST','/pix/cobrancas','Cobrança Pix dinâmica'],['POST','/pix/envios','Envio Pix (exige chave_idempotencia)'],['POST','/cripto/saques','Saque para endereço da whitelist'],['GET','/conta/limites','Limites e uso']].map(r=>`<tr><td><span class="pill ${r[0]=='GET'?'ok':'w'}">${r[0]}</span></td><td style="font-family:ui-monospace,monospace">${r[1]}</td><td>${r[2]}</td></tr>`).join('')}</tbody></table></div>
+<pre style="background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:12px;font-size:12.5px;overflow-x:auto;margin-top:12px">curl -X POST https://api.alcantarainvestimentos.com/v1/ordens/previa \\
+  -H "Authorization: Bearer SEU_TOKEN" -H "Content-Type: application/json" \\
+  -d '{"par":"USDT/BRL","lado":"compra","valor_brl":"50000.00","chave_idempotencia":"uuid-v4"}'</pre></div>`;
+V.suporte=()=>ph('Suporte','A mesa responde na ordem de chegada, com prioridade para operação parada.')+`<div class="g g2"><div class="card"><h2>Abrir chamado</h2><label for="sA">Assunto</label><select id="sA">${['Depósito não creditado','Saque não recebido','Dúvida sobre cotação','Envio de cripto pendente','Cadastro de carteira na whitelist','Limites da conta','Integração e API','Documentos e compliance','Outro assunto'].map(x=>`<option>${x}</option>`).join('')}</select><label for="sM">Mensagem</label><textarea id="sM" rows="5" placeholder="Informe o protocolo, o horário e o valor."></textarea><button class="gold" id="sGo" style="margin-top:10px">Enviar chamado</button><div id="sRes"></div></div>
+<div class="card"><h2>Fale com a mesa</h2>${kvs([['WhatsApp','+55 16 99322-2225 · dias úteis, 8h às 17h'],['E-mail','contato@alcantarainvestimentos.com'],['Prazo de resposta','até 2 h em dia útil']])}<p class="sm mut">Atendimento humano de mesa: você fala com quem opera, não com robô.</p></div></div>`;
+V.kyc=()=>ph('Cadastro e níveis','Situação do cadastro, nível de verificação e nível de risco.')+`<div class="card">${kvs([['Cadastro (KYB)','<span class="pill ok">Aprovado</span>'],['Tipo','Pessoa jurídica'],['Nível de verificação','V3'],['Nível de risco','N1 · baixo']])}</div>
+<div class="g g3" style="margin-top:16px">${[['Nível 1','Cadastro básico','Identidade do responsável com prova de vida.','US$ 10 mil'],['Nível 2','Documentos','Contrato social, cartão CNPJ e comprovante de endereço.','US$ 200 mil'],['Nível 3 · atual','Completo','Balanço ou faturamento e origem dos recursos.','US$ 1 milhão']].map((l,i)=>`<div class="card" style="${i==2?'border-color:var(--gold)':''}"><h3>${l[0]}</h3><p class="mut sm">${l[1]}</p><p class="sm">${l[2]}</p><b>Teto base ${l[3]}</b></div>`).join('')}</div>
+<div class="card" style="margin-top:16px"><h2>Nível de risco (PLD/FT)</h2>${kvs([['Baixo (N1) · teto × 1,00','Sem PEP, capital nacional, origem declarada'],['Médio (N2) · teto × 0,75','Origem ou propósito do negócio não declarados'],['Alto (N3) · teto × 0,40','Pessoa exposta politicamente ou capital estrangeiro']])}</div>`;
+
+/* EVENTOS */
+document.addEventListener('click',e=>{const t=e.target.closest('button,[data-r]');if(!t)return;const d=t.dataset;
+ if(d.r)return go(d.r);if(d.go)return go(d.go);
+ if(d.tf){S.tf=d.tf;q('[data-tf]').forEach(b=>b.classList.toggle('act',b==t));return drawC()}
+ if(d.s&&t.closest('#sd')){S.side=d.s;return go('mesa')}
+ if(d.s&&t.closest('#oSd')){S.side=d.s;LOCK=null;q('#oSd button').forEach(b=>b.classList.toggle('act',b==t));$('oV').value=S.side=='buy'?'50.000,00':'1.000';return otcSum()}
+ if(d.pct){const p=+d.pct/100;$('tIn').value=nf(S.side=='buy'?S.brl*p:S.cr[S.pair]*p,S.side=='buy'?2:A[S.pair].q);return ticket()}
+ if(d.rxv){$('rxV').value=nf(+d.rxv);return}
+ if(d.ap||d.rj){const i=+(d.ap||d.rj),p=S.pend.splice(i,1)[0];toast((d.ap?'Aprovado: ':'Recusado: ')+p.c);return go('operador')}
+ if(d.kr){S.keys.splice(+d.kr,1);return go('api')}
+ if(d.th){S.theme=d.th;return go('preferencias')}
+ switch(t.id){
+ case 'tGo':return execOrder(S.pair,S.side,pnum($('tIn').value),$('tNet').value,$('tRes'));
+ case 'oLock':{const k=$('oA').value;LOCK={p:cliPx(k,S.side,S.spread+(mktOpen()?0:.08)),s:15};$('oGo').disabled=false;return otcSum()}
+ case 'oGo':{if(!LOCK)return;const k=$('oA').value,v=pnum($('oV').value);const sp=S.spread;S.spread=(LOCK.p/A[k].p-1)*100*(S.side=='buy'?1:-1);execOrder(k,S.side,v,$('oN').value,$('oRes'));S.spread=sp;LOCK=null;$('oGo').disabled=true;return otcSum()}
+ case 'protGo':{const p=$('prot').value.trim().toUpperCase(),o=S.ord.find(x=>x.id==p);$('protRes').innerHTML=o?`<p>${o.side=='buy'?'Compra':'Venda'} de ${fmtA(o.k,o.qty)} ${o.k} · ${brl(o.brl)} · <span class="pill ok">${o.st}</span></p>`:'<p class="dn">Protocolo não encontrado.</p>';return}
+ case 'xGo':{const m=$('xM').value,v=pnum($('xV').value);if(!$('xB').value.trim())return $('xRes').innerHTML='<p class="dn sm">Informe o beneficiário.</p>';const id=uid();S.pend.push({c:S.emp,o:'Câmbio '+m+' '+nf(v),v:v*FX[m].p});$('xRes').innerHTML=`<div class="card" style="margin-top:10px;border-color:var(--gold)"><b>Pedido ${id} enviado à mesa</b><p class="sm mut">A mesa confere a invoice e responde com a taxa travada e os dados do Pix.</p></div>`;save();return}
+ case 'dpC':$('wRes').innerHTML=`<div class="card" style="margin-top:12px"><b>Endereço de depósito USDT (TRC-20)</b><p class="sm" style="font-family:ui-monospace,monospace;word-break:break-all">DEMO-ALCANTARA-${uid()}</p><p class="sm mut">Endereço de demonstração. Não envie nada para ele.</p><button id="dpSim">Simular 1.000 USDT recebidos</button></div>`;return;
+ case 'dpSim':S.cr.USDT+=1000;addExt('Depósito de cripto','USDT',1000);save();toast('1.000 USDT creditados');return go('carteira');
+ case 'sqC':$('wRes').innerHTML='<p class="sm mut" style="margin-top:10px">Saque de cripto só para endereço aprovado na whitelist abaixo. Use a Cotação OTC ou a API para sacar.</p>';return;
+ case 'wlGo':{const a=$('wlE').value.trim();if(a.length<10)return toast('Endereço inválido');S.wl.push({a:$('wlA').value,net:$('wlN').value,addr:a.length>14?a.slice(0,6)+'…'+a.slice(-4):a,lab:$('wlL').value||'Sem nome',st:'Em análise'});save();toast('Enviado ao compliance');return go('carteira')}
+ case 'csv':{const c='data;descricao;ativo;valor;saldo;referencia\n'+xRows().map(e=>[e.t,e.d,e.a,e.v,e.saldo,e.ref].join(';')).join('\n');navigator.clipboard?.writeText(c).then(()=>toast('CSV copiado'),()=>toast('Não foi possível copiar'));return}
+ case 'rx1':RX.st=2;return go('receber');
+ case 'rxB':RX.st=1;return go('receber');
+ case 'rx2':{const v=pnum($('rxV').value);if(v<5)return toast('Mínimo R$ 5,00');RX={st:3,v,id:uid(),u:$('rxU').checked};return go('receber')}
+ case 'rxC':navigator.clipboard?.writeText('DEMONSTRACAO-ALCANTARA-SEM-VALOR-'+RX.id).then(()=>toast('Código copiado'),()=>{});return;
+ case 'rxP':{if(RX.u){const q2=RX.v/cliPx('USDT','buy');S.cr.USDT+=q2;addExt('Pix recebido convertido em USDT','USDT',q2,RX.id)}else{S.brl+=RX.v;addExt('Pix recebido','BRL',RX.v,RX.id)}S.pixIn+=RX.v;RX={st:1};save();toast('Pagamento creditado');return go('geral')}
+ case 'rxN':RX={st:1};return go('receber');
+ case 'txAll':$('txV').value=nf(S.brl);return;
+ case 'tx1':{const k=$('txK').value.trim(),v=pnum($('txV').value),nt=new Date().getHours()>=20||new Date().getHours()<6;if(k.length<5)return $('txE').innerHTML='<p class="dn sm">Informe a chave Pix.</p>';if(v<=0||v>S.brl)return $('txE').innerHTML=`<p class="dn sm">Valor inválido ou acima do saldo (${brl(S.brl)}).</p>`;if(v>(nt?1000:5e6))return $('txE').innerHTML='<p class="dn sm">Acima do limite do período.</p>';TX={st:2,k,v,d:$('txD').value};return go('enviar')}
+ case 'txB':TX.st=1;return go('enviar');case 'tx2':TX.st=3;return go('enviar');case 'txB2':TX.st=2;return go('enviar');
+ case 'tx3':TX.id=uid();S.brl-=TX.v;S.pixOut+=TX.v;addExt('Pix enviado · '+TX.k,'BRL',-TX.v,TX.id);TX.st=4;save();return go('enviar');
+ case 'txN':TX={st:1,k:'',v:0,d:''};return go('enviar');
+ case 'cpGo':{const v=pnum($('cpV').value),tv=pnum($('cpT').value),dd=$('cpD').value,id=$('cpI').value.trim(),f=$('cpF').files[0]?.name;let st='ok',why='';
+  if(!v)return toast('Informe o valor do comprovante');
+  if(dd.startsWith('Outro')){st='no';why='Destinatário não autorizado'}else if(tv&&Math.abs(v-tv)>.009){st='no';why='Valor diferente do digitado ('+brl(tv)+')'}else if(id&&S.comp.some(c=>c.id&&c.id==id)){st='no';why='ID repetido (duplicidade)'}
+  S.comp.unshift({t:stamp(),f,v,dest:dd.split(' · ')[1]||dd,id,st,why});save();toast(st=='ok'?'👍 Conferido':'❌ '+why);return go('comprovantes')}
+ case 'cpClr':S.comp=[];save();return go('comprovantes');
+ case 'uAdd':return toast('Convite enviado (demonstração)');case 'killAll':return toast('Outras sessões encerradas');case 'limReq':return toast('Pedido enviado à mesa');
+ case 'kNew':{const n=$('kN').value.trim()||'Chave '+(S.keys.length+1);S.keys.push({n,s:$('kS').value,t:stamp()});save();toast('Chave criada · aguarda aprovação do IP');return go('api')}
+ case 'hNew':{const u=$('hU').value.trim();if(!/^https:\/\//.test(u))return toast('Use uma URL https');S.hooks.push({u,e:q('.hE:checked').map(x=>x.value).join(', ')});save();return go('webhooks')}
+ case 'sGo':{if(($('sM').value||'').trim().length<20)return $('sRes').innerHTML='<p class="dn sm">Mínimo de 20 caracteres.</p>';$('sRes').innerHTML=`<p class="up sm">Chamado ${uid()} aberto. A mesa responde em até 2 h úteis.</p>`;return}
+ case 'eye':S.hide=!S.hide;return shell();case 'thm':S.theme=S.theme=='dark'?'light':'dark';save();return shell();
+ case 'avis':return toast('2 avisos: cadastre a senha financeira · novo limite noturno disponível');
+ case 'ham':return $('side').classList.toggle('open');case 'openPal':return pal(true)}});
+document.addEventListener('input',e=>{const t=e.target;
+ if(t.id=='tIn'||t.id=='tNet')ticket();
+ if(['oV','oN','oW'].includes(t.id)){LOCK=null;$('oGo').disabled=true;otcSum()}
+ if(['xM','xV','xE'].includes(t.id))fxSum();
+ if(['xfA','xfP','xfS'].includes(t.id)){XF={a:$('xfA').value,p:$('xfP').value,s:$('xfS').value};xDraw()}
+ if(t.id=='opSp'){S.spread=Math.max(0,pnum(t.value));save()}
+ if(t.dataset.csp){S.cli[+t.dataset.csp].sp=pnum(t.value);save()}
+ if(t.dataset.nt){S.notif[t.dataset.nt]=t.checked?1:0;save()}
+ if(t.id=='pfH'){S.hide=t.checked;save();shell()}
+ if(['fcU','fcP'].includes(t.id)){const u=pnum($('fcU').value),p=pnum($('fcP').value);$('fcR').innerHTML=u&&p?`${nf(u,2)} USDT × ${nf(p,4)} = <b style="color:var(--gold2)">${brl(u*p)}</b>`:''}});
+document.addEventListener('change',e=>{if(e.target.id=='pairSel'){S.pair=e.target.value;go('mesa')}if(e.target.id=='oA'){S.pair=e.target.value;LOCK=null;fillNet();otcSum()}});
+function fillNet(){if($('oN'))$('oN').innerHTML=A[$('oA').value].net.map(n=>`<option>${n}</option>`).join('')}
+V.mesa.after=()=>{mesaLive()};V.cotacao.after=()=>{fillNet();otcSum();cotTable()};V.cambio.after=fxSum;V.extrato.after=xDraw;V.receber.after=()=>RX.st==3&&qr(RX.id);
+/* paleta */
+const PAL=Object.entries(TITLES);let pSel=0;
+function pal(on){$('pal').classList.toggle('on',on);if(on){$('palIn').value='';palDraw();$('palIn').focus()}}
+function palDraw(){const s=$('palIn').value.toLowerCase(),l=PAL.filter(([r,t])=>(t+r).toLowerCase().includes(s));pSel=Math.min(pSel,Math.max(0,l.length-1));$('palL').innerHTML=l.map(([r,t],i)=>`<li><button data-r="${r}" class="${i==pSel?'sel':''}">${t}</button></li>`).join('')}
+$('palIn').addEventListener('input',()=>{pSel=0;palDraw()});
+$('pal').addEventListener('click',e=>{if(e.target.id=='pal'||e.target.closest('[data-r]'))pal(false)});
+document.addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()=='k'){e.preventDefault();pal(!$('pal').classList.contains('on'))}
+ if($('pal').classList.contains('on')){const l=q('#palL button');if(e.key=='Escape')pal(false);if(e.key=='ArrowDown'){pSel=Math.min(l.length-1,pSel+1);palDraw()}if(e.key=='ArrowUp'){pSel=Math.max(0,pSel-1);palDraw()}if(e.key=='Enter'&&l[pSel]){pal(false);go(l[pSel].dataset.r)}}});
+/* mercado ao vivo */
+setInterval(()=>{for(const k in A){const a=A[k],p0=a.p;a.p*=1+(Math.random()-.5)*a.vol*.5;a.hi=Math.max(a.hi,a.p);a.lo=Math.min(a.lo,a.p);a.tr.unshift({p:a.p,q:Math.random()**2*(k=='USDT'?5000:k=='BTC'?.3:k=='ETH'?4:k=='SOL'?60:2000),h:new Date().toLocaleTimeString('pt-BR'),u:a.p>=p0});a.tr.length=Math.min(a.tr.length,20)}
+ for(const m in FX)FX[m].p*=1+(Math.random()-.5)*.0003;
+ if(!$('app').classList.contains('on'))return;
+ if(S.route=='mesa')mesaLive();if(S.route=='cotacao'){if(LOCK&&--LOCK.s<=0){LOCK=null;$('oGo').disabled=true;toast('Cotação expirou, trave de novo')}otcSum();cotTable()}
+ if(S.route=='geral'&&$('rfB')){$('rfB').textContent='R$ '+nf(cliPx('USDT','buy'),4);$('rfS').textContent='R$ '+nf(cliPx('USDT','sell'),4);$('rfT').textContent=new Date().toLocaleTimeString('pt-BR')}
+ shell()},1500);
+let rT;const ro=new ResizeObserver(()=>{clearTimeout(rT);rT=setTimeout(()=>S.route=='mesa'&&drawC(),100)});ro.observe(document.body);
+/* entrada */
+function enter(){$('login').style.display='none';$('app').classList.add('on');$('meN').textContent=S.emp;$('meE').textContent=S.user;$('hEmp').textContent=S.emp;$('meAv').textContent=S.emp.split(' ').map(w=>w[0]).join('').slice(0,2).toUpperCase();go((location.hash||'').slice(1)||S.route)}
+$('lf').addEventListener('submit',e=>{e.preventDefault();S.user=$('lmail').value.trim()||'financeiro@empresa.com.br';S.emp=$('lemp').value.trim()||'Empresa Demonstração Ltda';if(!S.ext.length){S.brl=250000;S.cr.USDT=12500;addExt('Saldo inicial de demonstração','BRL',250000,'DEMO');addExt('Saldo inicial de demonstração','USDT',12500,'DEMO')}save();enter()});
+addEventListener('hashchange',()=>{const r=location.hash.slice(1);if(r&&r!=S.route&&$('app').classList.contains('on'))go(r)});
+document.documentElement.dataset.theme=S.theme;
+if(S.user)enter();
+}
+</script>
+</body></html>
