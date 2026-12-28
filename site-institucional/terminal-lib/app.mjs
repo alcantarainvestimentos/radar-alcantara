@@ -15,7 +15,27 @@ const diaSP = () => new Date(Date.now() - 3 * 3600e3).toISOString().slice(0, 10)
 const num = (v) => { const n = typeof v === "number" ? v : parseFloat(String(v ?? "").replace(/\./g, "").replace(",", ".")); return Number.isFinite(n) ? n : NaN; };
 const r2 = (v) => Math.round(v * 100) / 100, r8 = (v) => Math.round(v * 1e8) / 1e8;
 const limpaEmail = (e) => String(e || "").trim().toLowerCase().slice(0, 120);
-const publico = (u) => u && ({ id: u.id, email: u.email, empresa: u.empresa, cnpj: u.cnpj, papel: u.papel, kyc: u.kyc, nivel: u.nivel, spread: u.spread, tem2fa: !!u.totp, saldos: u.saldos, criado: u.criado });
+const publico = (u) => u && ({ id: u.id, email: u.email, empresa: u.empresa, cnpj: u.cnpj, papel: u.papel, kyc: u.kyc, nivel: u.nivel, spread: u.spread, tem2fa: !!u.totp, saldos: u.saldos, criado: u.criado, kyb: u.kyb || null });
+
+
+async function consultaCNPJ(cnpj) {
+  const c = String(cnpj || "").replace(/\D/g, "");
+  if (c.length !== 14) throw new Error("CNPJ precisa ter 14 dígitos.");
+  const r = await fetch(`https://brasilapi.com.br/api/cnpj/v1/${c}`, { signal: AbortSignal.timeout(8000) });
+  if (r.status === 404) throw new Error("CNPJ não encontrado na Receita.");
+  if (!r.ok) throw new Error("Consulta à Receita indisponível agora. Tente de novo.");
+  const d = await r.json();
+  const abertura = d.data_inicio_atividade || null, meses = abertura ? Math.floor((Date.now() - Date.parse(abertura)) / (30.44 * 864e5)) : null;
+  const dados = { cnpj: c, razao: d.razao_social, fantasia: d.nome_fantasia || "", situacao: d.descricao_situacao_cadastral, abertura, cnae: `${d.cnae_fiscal} ${d.cnae_fiscal_descricao || ""}`.trim(),
+    porte: d.porte || d.descricao_porte || "", capital: d.capital_social, uf: d.uf, municipio: d.municipio, socios: (d.qsa || []).map((s) => ({ nome: s.nome_socio, qualificacao: s.qualificacao_socio })) };
+  const alertas = [];
+  if (String(dados.situacao).toUpperCase() !== "ATIVA") alertas.push(`Situação na Receita: ${dados.situacao}`);
+  if (meses !== null && meses < 6) alertas.push(`Empresa aberta há ${meses} mês(es)`);
+  if (!dados.socios.length) alertas.push("Quadro de sócios não informado na Receita");
+  if (+dados.capital > 0 && +dados.capital < 10000) alertas.push(`Capital social baixo (R$ ${(+dados.capital).toLocaleString("pt-BR")})`);
+  if (/^(6612|6619|6499|6463|9200)/.test(String(d.cnae_fiscal))) alertas.push("CNAE de atividade financeira/apostas: análise reforçada");
+  return { dados, alertas, nota: alertas.length ? "revisar" : "ok", consultadoEm: new Date().toISOString() };
+}
 
 export async function app(req, store) {
   const url = new URL(req.url);
@@ -24,6 +44,7 @@ export async function app(req, store) {
   let corpo = {};
   if (met !== "GET") { try { corpo = await req.json(); } catch {} }
 
+  let m0;
   const get = (k) => store.get(k, { type: "json" });
   const set = (k, v) => store.setJSON(k, v);
   const cfg = async () => (await get("config")) || { spread: 0.8, parceiro: "simulado", foraHorario: 0.08 };
@@ -55,6 +76,10 @@ export async function app(req, store) {
     return json({ cotacoes: out, parceiro: (await cfg()).parceiro, hora: agora() });
   }
 
+  if ((m0 = rota.match(/^\/cnpj\/(\d{14})$/)) && met === "GET") {
+    try { const r = await consultaCNPJ(m0[1]); return json({ razao: r.dados.razao, fantasia: r.dados.fantasia, situacao: r.dados.situacao, municipio: r.dados.municipio, uf: r.dados.uf }); }
+    catch (e) { return erro(e.message, 404); }
+  }
   if (rota === "/cadastro" && met === "POST") {
     const email = limpaEmail(corpo.email), senha = String(corpo.senha || "");
     if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return erro("E-mail inválido.");
@@ -67,6 +92,7 @@ export async function app(req, store) {
     const u = { id: novoId(), email, senha: hashSenha(senha), empresa: String(corpo.empresa || "").slice(0, 120), cnpj: String(corpo.cnpj || "").replace(/\D/g, "").slice(0, 14),
       papel: ehMesa ? "operador" : "cliente", kyc: ehMesa ? "aprovado" : "pendente", nivel: ehMesa ? "V3" : "V0", spread: null, totp: null,
       saldos: { BRL: 0, USDT: 0, USDC: 0, BTC: 0, ETH: 0, SOL: 0 }, criado: agora() };
+    if (u.cnpj) { try { u.kyb = await consultaCNPJ(u.cnpj); if (!u.empresa) u.empresa = u.kyb.dados.razao; } catch (e) { u.kyb = { erro: e.message }; } }
     await salva(u); await set("e:" + email, { id: u.id }); idx.push(u.id); await set("usuarios", idx);
     return json({ ok: true, usuario: publico(u), aviso: u.papel === "operador" ? "Conta da mesa Alcantara criada (operador)." : "Cadastro recebido. A mesa analisa o KYB antes de liberar operações." }, 201);
   }
@@ -111,6 +137,7 @@ export async function app(req, store) {
     const emp = String(corpo.empresa || "").trim().slice(0, 120), cnpj = String(corpo.cnpj || "").replace(/\D/g, "").slice(0, 14);
     if (cnpj && cnpj.length !== 14) return erro("CNPJ precisa ter 14 dígitos.");
     const mudou = (u.empresa && emp !== u.empresa) || (u.cnpj && cnpj !== u.cnpj);
+    if (cnpj && cnpj !== u.cnpj) { try { u.kyb = await consultaCNPJ(cnpj); } catch (e) { u.kyb = { erro: e.message }; } }
     u.empresa = emp; u.cnpj = cnpj; if (mudou && u.papel !== "operador" && u.kyc === "aprovado") u.kyc = "pendente";
     await salva(u); return json({ ok: true, usuario: publico(u) });
   }
@@ -178,8 +205,8 @@ export async function app(req, store) {
 
   /* ---- carteiras de saque (whitelist): nasce em análise, a mesa aprova, e só libera 12 h depois do cadastro ---- */
   const CARENCIA = 12 * 3600e3;
-  const estadoCarteira = (c) => c.status === "aprovada" && Date.now() < Date.parse(c.criada) + CARENCIA ? "carencia" : c.status;
-  const vista = (c) => ({ ...c, estado: estadoCarteira(c), liberaEm: new Date(Date.parse(c.criada) + CARENCIA).toISOString() });
+  const estadoCarteira = (c) => c.status === "aprovada" && Date.now() < Date.parse(c.analisadaEm || c.criada) + CARENCIA ? "carencia" : c.status;
+  const vista = (c) => ({ ...c, estado: estadoCarteira(c), liberaEm: c.analisadaEm ? new Date(Date.parse(c.analisadaEm) + CARENCIA).toISOString() : null });
   if (rota === "/carteiras" && met === "GET") return json({ carteiras: ((await get("cart:" + u.id)) || []).map(vista) });
   if (rota === "/carteiras" && met === "POST") {
     const bl = exige2fa(); if (bl) return bl;
@@ -191,7 +218,7 @@ export async function app(req, store) {
     const c = { id: novoId(), ativo, rede, endereco: end, nome: nome || "Sem nome", status: "analise", criada: agora() };
     l.unshift(c); await set("cart:" + u.id, l);
     const fila = (await get("cart:fila")) || []; fila.unshift({ uid: u.id, id: c.id }); await set("cart:fila", fila.slice(0, 1000));
-    return json({ carteira: vista(c), aviso: "Endereço em análise. A mesa aprova e ele só fica liberado 12 h depois do cadastro." }, 201);
+    return json({ carteira: vista(c), aviso: "Endereço em análise. Depois que a mesa aprovar, ele libera para saque em 12 h." }, 201);
   }
   if ((m = rota.match(/^\/carteiras\/([A-Z0-9]+)\/remover$/)) && met === "POST") {
     const bl = exige2fa(); if (bl) return bl;
@@ -202,14 +229,15 @@ export async function app(req, store) {
   if (rota === "/cripto/saque" && met === "POST") {
     const bl = liberado() || exige2fa(); if (bl) return bl;
     const l = (await get("cart:" + u.id)) || [], c = l.find((x) => x.id === corpo.carteira);
-    if (!c || estadoCarteira(c) !== "aprovada") return erro("Saque só para endereço aprovado e fora da carência de 12 h.");
+    if (!c || estadoCarteira(c) !== "aprovada") return erro("Saque só para endereço aprovado pela mesa e depois das 12 h de carência.");
     const qtd = num(corpo.qtd);
     if (!(qtd > 0) || qtd > (u.saldos[c.ativo] || 0)) return erro(`Quantidade inválida ou acima do saldo de ${c.ativo}.`);
     u.saldos[c.ativo] = r8(u.saldos[c.ativo] - qtd); await salva(u);
-    const sq = { id: novoId(), uid: u.id, empresa: u.empresa || u.email, ativo: c.ativo, rede: c.rede, endereco: c.endereco, qtd: r8(qtd), status: "aguardando", t: agora() };
+    const id = novoId(), r = await parceiro((await cfg()).parceiro).enviarCripto({ ativo: c.ativo, rede: c.rede, endereco: c.endereco, qtd, id });
+    const sq = { id, uid: u.id, empresa: u.empresa || u.email, ativo: c.ativo, rede: c.rede, endereco: c.endereco, qtd: r8(qtd), status: "enviado", hash: r.hash, t: agora() };
     await set("saq:" + sq.id, sq); const f = (await get("saq:fila")) || []; f.unshift(sq.id); await set("saq:fila", f.slice(0, 1000));
-    await lanca(u.id, { desc: `Saque de ${c.ativo} (aguardando a mesa) · ${c.nome}`, ativo: c.ativo, valor: -qtd, saldo: u.saldos[c.ativo], ref: sq.id });
-    return json({ saque: sq, aviso: "Saque registrado. A mesa confere e libera o envio." });
+    await lanca(u.id, { desc: `Saque de ${c.ativo} · ${c.nome}`, ativo: c.ativo, valor: -qtd, saldo: u.saldos[c.ativo], ref: sq.id });
+    return json({ saque: sq, aviso: "Saque enviado para o endereço liberado." });
   }
 
   if (rota === "/comprovantes" && met === "POST") {
@@ -253,7 +281,7 @@ export async function app(req, store) {
       const fila = (await get("cart:fila")) || [], out = [];
       for (const it of fila.slice(0, 200)) { const l = (await get("cart:" + it.uid)) || [], c = l.find((x) => x.id === it.id); if (!c) continue; const x = await get("u:" + it.uid); out.push({ ...vista(c), uid: it.uid, empresa: x?.empresa || x?.email }); }
       const sf = (await get("saq:fila")) || [], saques = [];
-      for (const id of sf.slice(0, 100)) { const q = await get("saq:" + id); if (q && q.status === "aguardando") saques.push(q); }
+      for (const id of sf.slice(0, 30)) { const q = await get("saq:" + id); if (q) saques.push(q); }
       return json({ carteiras: out, saques });
     }
     if ((m = rota.match(/^\/op\/carteiras\/([A-Z0-9]+)\/([A-Z0-9]+)\/(aprovar|recusar)$/)) && met === "POST") {
@@ -269,6 +297,12 @@ export async function app(req, store) {
       if (m[2] === "recusar") { x.saldos[q.ativo] = r8(x.saldos[q.ativo] + q.qtd); await set("u:" + x.id, x); q.status = "recusado"; await lanca(x.id, { desc: `Saque de ${q.ativo} recusado (estorno)`, ativo: q.ativo, valor: q.qtd, saldo: x.saldos[q.ativo], ref: q.id }); }
       else { const r = await parceiro((await cfg()).parceiro).enviarCripto({ ativo: q.ativo, rede: q.rede, endereco: q.endereco, qtd: q.qtd, id: q.id }); q.status = "enviado"; q.hash = r.hash; }
       q.tratadoEm = agora(); q.tratadoPor = u.email; await set("saq:" + q.id, q); return json({ ok: true, saque: q });
+    }
+    if ((m = rota.match(/^\/op\/clientes\/([A-Z0-9]+)\/kyb$/)) && met === "POST") {
+      const x = await get("u:" + m[1]); if (!x) return erro("Cliente não encontrado.", 404);
+      if (!x.cnpj) return erro("Cliente sem CNPJ.");
+      try { x.kyb = await consultaCNPJ(x.cnpj); } catch (e) { return erro(e.message); }
+      await salva(x); return json({ ok: true, cliente: publico(x) });
     }
     if (rota === "/op/config" && met === "POST") {
       const c = await cfg();
