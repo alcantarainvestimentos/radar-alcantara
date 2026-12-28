@@ -955,6 +955,20 @@
   ],
   "incidentes": [
     {
+      "id": "eua-cuba-ataque-2026-12-28",
+      "tipo": "breaking",
+      "plataforma": "EUA · Cuba · Mercados",
+      "titulo": "Trump diz que os EUA lançaram um 'ataque de precisão' contra Cuba e avisa que 'não terminamos'; Cuba chama o ataque de injustificado e pede reunião na ONU",
+      "status": "confirmado por CNBC, NBC News e NPR (declaração de Trump); extensão dos danos e desdobramentos ainda em apuração",
+      "t_detectado": "2026-12-28T13:30:00-03:00",
+      "t_atualizado": "2026-12-28T13:30:00-03:00",
+      "efeito": "Aversão a risco: Nasdaq -0,8%, dólar em alta, ouro -1%, aéreas e cruzeiros em queda; bitcoin chegou a cair 4% (US$ 47,6 mil)",
+      "fontes": [
+        "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
+        "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike"
+      ]
+    },
+    {
       "id": "europa-ciberataques-2026-12-22",
       "tipo": "anomalia",
       "plataforma": "Europa · Caixa Geral de Depósitos (PT) · Correio e bancos na França",
