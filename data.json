@@ -898,6 +898,24 @@
   "noticias_radar": [
     {
       "cat": "acoes",
+      "title": "Ataque dos EUA a Cuba derruba Wall Street: Nasdaq cai 0,8%, dólar sobe, ouro perde 1% e aéreas e cruzeiros afundam",
+      "link": "https://finance.yahoo.com/markets/articles/wall-street-slips-dollar-rises-144540292.html",
+      "src": "Yahoo Finance",
+      "t": "2026-12-28T06:45:00-08:00",
+      "score": 4,
+      "viral": true
+    },
+    {
+      "cat": "cripto",
+      "title": "Bitcoin despenca até 4% para US$ 47,6 mil após Trump anunciar ataque aéreo dos EUA a Cuba; queda no ano já chega a 45%",
+      "link": "https://istoedinheiro.com.br/bitcoin-queda-ataque-eua-cuba-etfs",
+      "src": "IstoÉ Dinheiro",
+      "t": "2026-12-28T07:46:00-03:00",
+      "score": 5,
+      "viral": true
+    },
+    {
+      "cat": "acoes",
       "title": "Onda de ciberataques a bancos: indiano perde ₹ 92 crore, app do Crédit Agricole expõe 400 mil e Standard Chartered fica 45 h fora do ar",
       "link": "https://www.cryptotimes.io/2026/12/28/bitcoin-price-quantum-exposed-supply-falls-1-77m-btc/",
       "src": "The Crypto Times",
@@ -918,7 +936,8 @@
       "link": "https://www.businesstoday.in/technology/story/christmas-heist-hackers-exploit-coinbase-bug-to-drain-86-million-firm-says-customer-funds-safe-575767-2026-12-27",
       "src": "Business Today",
       "t": "2026-12-27T07:37:00+05:30",
-      "score": 4
+      "score": 4,
+      "viral": true
     },
     {
       "cat": "acoes",
@@ -934,23 +953,6 @@
       "link": "https://financefeeds.com/bitcoin-price-48900-saturday-christmas-climb-above-50000-fades-bull-51000-bear-46100/",
       "src": "FinanceFeeds",
       "t": "2026-12-26T09:57:00+03:00",
-      "score": 3
-    },
-    {
-      "cat": "cripto",
-      "title": "Coinbase é hackeada no Natal: falha em depósitos permitiu roubo de caixa da empresa; analista rastreia US$ 80 mi em saques",
-      "link": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe",
-      "src": "Cointelegraph",
-      "t": "2026-12-25T13:00:00+00:00",
-      "score": 5,
-      "viral": true
-    },
-    {
-      "cat": "cripto",
-      "title": "Bitcoin passa de US$ 50 mil no Natal, alta de 4%, com vencimento de US$ 9,6 bi em opções na Deribit",
-      "link": "https://www.kucoin.com/news/flash/bitcoin-surpasses-50-300-on-christmas-day-amid-9-6-billion-options-expiry",
-      "src": "KuCoin News",
-      "t": "2026-12-25T11:25:00+00:00",
       "score": 3
     }
   ],
