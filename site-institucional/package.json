@@ -4,6 +4,7 @@
   "type": "module",
   "dependencies": {
     "@netlify/blobs": "^8.1.0",
+    "fflate": "^0.8.4",
     "nodemailer": "^6.10.1"
   }
 }

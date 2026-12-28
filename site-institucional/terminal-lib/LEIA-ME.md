@@ -10,3 +10,8 @@
 - No cadastro o cliente recebe um código de 6 dígitos (vale 15 min, 5 tentativas, reenvio a cada 1 min, até 5 por hora). Só o hash do código fica guardado.
 - Até confirmar, só funcionam /eu, /email/enviar e /email/confirmar; o resto responde 403.
 - Envio pelo SMTP da Locaweb (email-ssl.com.br:465) com a caixa contato@. Variáveis na Netlify: SMTP_SENHA (obrigatória — sem ela a confirmação fica desligada e o cadastro funciona como antes), SMTP_USUARIO, SMTP_HOST, SMTP_PORTA (opcionais).
+
+## Dossiê e cliente avulso (27/12/2026)
+- Dossiê: quando a Didit decide (Approved/Declined/In Review) ou o contrato é assinado, o cliente fica com dossiê pendente. Ao abrir o painel do operador, o terminal monta sozinho: resumo, dados da Receita, contrato assinado, decisão completa da Didit (JSON), relatório PDF da empresa e de cada pessoa-chave, e os documentos enviados. Guardado no Blobs em "dos:<uid>:<arquivo>". Download por arquivo ou .zip (até 5,5 MB).
+- Cliente avulso: link alcantarainvestimentos.com/terminal/?c=avulso. Mostra só cadastro, verificação, contrato e status (sem mesa, carteira, Pix). Operações bloqueadas no servidor para tipo "avulso".
+- Didit: KYB exige Existência legal (cartão CNPJ/certidão) + Estrutura de propriedade (contrato social). Sócios (UBO, acionista), diretor, presidente, representante e signatário fazem o fluxo "KYC + AML" (documento, selfie, comparação facial, comprovante de endereço, AML, IP).

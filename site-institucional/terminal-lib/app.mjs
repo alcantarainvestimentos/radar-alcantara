@@ -4,6 +4,7 @@ import { parceiro, PARCEIROS } from "./parceiros.mjs";
 import { VERSAO as CONTRATO_V, texto as contratoTexto } from "./contrato.mjs";
 import { createHash, createHmac, timingSafeEqual, randomInt } from "node:crypto";
 import { smtpLigado, enviaCodigo } from "./email.mjs";
+import { avancaDossie, zipDossie } from "./dossie.mjs";
 
 const ATIVOS = ["USDT", "USDC", "BTC", "ETH", "SOL"];
 const MIN_ORDEM = 100, MAX_ORDEM = 1_000_000, TRAVA_S = 15;
@@ -18,7 +19,7 @@ const diaSP = () => new Date(Date.now() - 3 * 3600e3).toISOString().slice(0, 10)
 const num = (v) => { const n = typeof v === "number" ? v : parseFloat(String(v ?? "").replace(/\./g, "").replace(",", ".")); return Number.isFinite(n) ? n : NaN; };
 const r2 = (v) => Math.round(v * 100) / 100, r8 = (v) => Math.round(v * 1e8) / 1e8;
 const limpaEmail = (e) => String(e || "").trim().toLowerCase().slice(0, 120);
-const publico = (u) => u && ({ id: u.id, email: u.email, empresa: u.empresa, cnpj: u.cnpj, papel: u.papel, kyc: u.kyc, nivel: u.nivel, spread: u.spread, tem2fa: !!u.totp, emailOk: u.emailOk !== false, liberado: u.papel === "operador" || !!u.liberado, liberadoEm: u.liberadoEm || null, saldos: u.saldos, criado: u.criado, kyb: u.kyb || null, didit: u.didit || null, contrato: u.contrato ? { versao: u.contrato.versao, em: u.contrato.em, nome: u.contrato.nome, cargo: u.contrato.cargo, hash: u.contrato.hash } : null });
+const publico = (u) => u && ({ id: u.id, email: u.email, empresa: u.empresa, cnpj: u.cnpj, papel: u.papel, kyc: u.kyc, nivel: u.nivel, spread: u.spread, tem2fa: !!u.totp, emailOk: u.emailOk !== false, liberado: u.papel === "operador" || !!u.liberado, liberadoEm: u.liberadoEm || null, tipo: u.tipo || "mesa", dossie: u.dossie ? { arquivos: (u.dossie.arquivos || []).map((a) => ({ nome: a.nome, tamanho: a.tamanho })), concluidoEm: u.dossie.concluidoEm || null, pendente: !!u.dossiePendente || u.dossie.passo !== "pronto", erros: u.dossie.erros || [] } : (u.dossiePendente ? { arquivos: [], pendente: true } : null), saldos: u.saldos, criado: u.criado, kyb: u.kyb || null, didit: u.didit || null, contrato: u.contrato ? { versao: u.contrato.versao, em: u.contrato.em, nome: u.contrato.nome, cargo: u.contrato.cargo, hash: u.contrato.hash } : null });
 
 
 const tit = (t) => String(t || "").toLowerCase().replace(/(^|\s)(\S)/g, (m, a, b) => a + b.toUpperCase()).replace(/\b(De|Da|Do|Das|Dos|E)\b/g, (m) => m.toLowerCase());
@@ -30,6 +31,27 @@ function montaEndereco(d) {
 // Quem pode assinar pela empresa: administradores do quadro de sócios primeiro.
 const representantes = (k) => ((k && k.dados && k.dados.socios) || []).map((s) => ({ nome: tit(s.nome), cargo: String(s.qualificacao || "Sócio").replace(/^\d+-/, "") }))
   .sort((a, b) => (/administrador|diretor|presidente/i.test(b.cargo) ? 1 : 0) - (/administrador|diretor|presidente/i.test(a.cargo) ? 1 : 0));
+
+const brData = (iso) => iso ? new Date(iso).toLocaleString("pt-BR", { timeZone: "America/Sao_Paulo" }) : "—";
+function textosDossie(u) {
+  const k = u.kyb?.dados, out = {};
+  out["Resumo do cadastro.txt"] = [
+    "ALCANTARA INVESTIMENTOS — DOSSIÊ DE CADASTRO (KYC/KYB)", "",
+    `Empresa: ${u.empresa || "—"}`, `CNPJ: ${u.cnpj || "—"}`, `E-mail: ${u.email}`, `Tipo de cliente: ${u.tipo === "avulso" ? "avulso (link de cadastro)" : "mesa / terminal"}`,
+    `Conta criada em: ${brData(u.criado)}`, `E-mail confirmado: ${u.emailOk === false ? "não" : "sim"}${u.emailConfirmado ? " em " + brData(u.emailConfirmado) : ""}${u.emailConfirmadoPor ? " (manual por " + u.emailConfirmadoPor + ")" : ""}`,
+    `Verificação da empresa (KYB): ${u.kyc}${u.didit ? ` · Didit: ${u.didit.status || "—"} · sessão ${u.didit.sessao || "—"}` : ""}`,
+    `Contrato: ${u.contrato ? `assinado em ${brData(u.contrato.em)} por ${u.contrato.nome} (${u.contrato.cargo}) · IP ${u.contrato.ip || "—"} · SHA-256 ${u.contrato.hash}` : "não assinado"}`,
+    `Conta liberada pela mesa: ${u.liberado ? "sim em " + brData(u.liberadoEm) + (u.liberadoPor ? " por " + u.liberadoPor : "") : "não"}`,
+    "", `Dossiê gerado em ${brData(new Date().toISOString())}. Guardar por no mínimo 5 anos (Lei 9.613/98, art. 10).`].join("\n");
+  if (k) out["Receita Federal - dados do CNPJ.txt"] = [
+    "CONSULTA À RECEITA FEDERAL (dados públicos do CNPJ)", `Consultado em: ${brData(u.kyb.consultadoEm)}`, "",
+    `Razão social: ${k.razao}`, `Nome fantasia: ${k.fantasia || "—"}`, `CNPJ: ${k.cnpj}`, `Situação: ${k.situacao}`, `Abertura: ${k.abertura || "—"}`,
+    `Atividade principal (CNAE): ${k.cnae}`, `Porte: ${k.porte || "—"}`, `Capital social: R$ ${(+k.capital || 0).toLocaleString("pt-BR")}`,
+    `Endereço: ${k.endereco || `${k.municipio}/${k.uf}`}`, "", "Quadro de sócios e administradores:", ...(k.socios || []).map((s) => `- ${s.nome} (${s.qualificacao})`),
+    "", "Alertas da pré-análise:", ...((u.kyb.alertas || []).length ? u.kyb.alertas.map((a) => "- " + a) : ["- nenhum"])].join("\n");
+  if (u.contrato) out["Contrato assinado.txt"] = `${u.contrato.texto}\n\n——— REGISTRO DA ASSINATURA ELETRÔNICA ———\nAssinado por: ${u.contrato.nome} (${u.contrato.cargo})\nEm: ${brData(u.contrato.em)}\nIP: ${u.contrato.ip || "—"}\nNavegador: ${u.contrato.navegador || "—"}\nVersão: ${u.contrato.versao}\nCódigo de integridade (SHA-256 do texto acima): ${u.contrato.hash}\nBase legal: MP 2.200-2/2001, art. 10, § 2º, e Lei 14.063/2020.`;
+  return out;
+}
 
 async function consultaCNPJ(cnpj) {
   const c = String(cnpj || "").replace(/\D/g, "");
@@ -123,7 +145,7 @@ export async function app(req, store) {
     const ehMesa = email.endsWith("@alcantarainvestimentos.com") && !(await get("tem-operador"));
     if (ehMesa) await set("tem-operador", { email, t: agora() });
     const u = { id: novoId(), email, senha: hashSenha(senha), empresa: String(corpo.empresa || "").slice(0, 120), cnpj: String(corpo.cnpj || "").replace(/\D/g, "").slice(0, 14),
-      papel: ehMesa ? "operador" : "cliente", kyc: ehMesa ? "aprovado" : "pendente", nivel: ehMesa ? "V3" : "V0", spread: null, totp: null,
+      papel: ehMesa ? "operador" : "cliente", tipo: !ehMesa && corpo.tipo === "avulso" ? "avulso" : "mesa", kyc: ehMesa ? "aprovado" : "pendente", nivel: ehMesa ? "V3" : "V0", spread: null, totp: null,
       saldos: { BRL: 0, USDT: 0, USDC: 0, BTC: 0, ETH: 0, SOL: 0 }, criado: agora(), emailOk: ehMesa || !smtpLigado(env) };
     if (u.cnpj) { try { u.kyb = await consultaCNPJ(u.cnpj); if (!u.empresa) u.empresa = u.kyb.dados.razao; } catch (e) { u.kyb = { erro: e.message }; } }
     let envio = null; if (!u.emailOk) envio = await mandaCodigo(u);
@@ -155,6 +177,7 @@ export async function app(req, store) {
     if (corpo.status === "Approved" && x.kyc !== "bloqueado") { x.kyc = "aprovado"; x.nivel = x.nivel === "V0" ? "V2" : x.nivel; }
     else if (corpo.status === "Declined") x.kyc = "recusado";
     else if (corpo.status === "In Review" && x.kyc !== "aprovado") x.kyc = "pendente";
+    if (["Approved", "Declined", "In Review"].includes(corpo.status)) x.dossiePendente = true;
     await set("u:" + x.id, x);
     return json({ ok: true });
   }
@@ -169,7 +192,7 @@ export async function app(req, store) {
   const u = await usuario();
   if (!u) return erro("Entre na sua conta.", 401);
   const exige2fa = () => u.totp && !confereTOTP(u.totp, corpo.codigo) ? erro("Informe o código do autenticador (2FA).", 403) : null;
-  const liberado = () => u.kyc !== "aprovado" ? erro("Seu cadastro ainda está em análise.", 403) : (u.papel !== "operador" && !u.contrato) ? erro("Falta assinar o contrato (Verificações → Contrato).", 403) : (u.papel !== "operador" && !u.liberado) ? erro("Contrato assinado. Aguardando a liberação da conta pela mesa.", 403) : null;
+  const liberado = () => u.tipo === "avulso" ? erro("Cadastro avulso: as operações são combinadas direto com a mesa Alcantara.", 403) : u.kyc !== "aprovado" ? erro("Seu cadastro ainda está em análise.", 403) : (u.papel !== "operador" && !u.contrato) ? erro("Falta assinar o contrato (Verificações → Contrato).", 403) : (u.papel !== "operador" && !u.liberado) ? erro("Contrato assinado. Aguardando a liberação da conta pela mesa.", 403) : null;
 
   // Enquanto o e-mail não for confirmado, só /eu, /sair e /email/* funcionam.
   if (u.emailOk === false && smtpLigado(env) && !["/eu", "/email/enviar", "/email/confirmar"].includes(rota)) return erro("Confirme seu e-mail com o código que enviamos antes de continuar.", 403);
@@ -238,6 +261,7 @@ export async function app(req, store) {
     const txt = contratoTexto({ razao: u.empresa, cnpj: u.cnpj, endereco: u.kyb?.dados?.endereco || "", email: u.email, nome, cargo }), hash = createHash("sha256").update(txt).digest("hex");
     u.contrato = { versao: CONTRATO_V, texto: txt, hash, nome, cargo, em: agora(), ip, navegador: String(req.headers.get("user-agent") || "").slice(0, 200) };
     await salva(u);
+    u.dossiePendente = true; await salva(u);
     const reg = (await get("contratos")) || []; reg.unshift({ uid: u.id, empresa: u.empresa, versao: CONTRATO_V, hash, em: u.contrato.em, ip }); await set("contratos", reg.slice(0, 5000));
     return json({ ok: true, assinado: { em: u.contrato.em, nome, cargo, ip, hash } });
   }
@@ -374,6 +398,7 @@ export async function app(req, store) {
       const x = await get("u:" + m[1]); if (!x) return erro("Cliente não encontrado.", 404);
       if (corpo.kyc) x.kyc = ["aprovado", "pendente", "recusado", "bloqueado"].includes(corpo.kyc) ? corpo.kyc : x.kyc;
       if (corpo.nivel) x.nivel = String(corpo.nivel).slice(0, 4);
+      if (corpo.tipo === "avulso" || corpo.tipo === "mesa") x.tipo = corpo.tipo;
       if (corpo.spread !== undefined) x.spread = corpo.spread === null || corpo.spread === "" ? null : Math.max(0, Math.min(10, num(corpo.spread)));
       await salva(x); return json({ ok: true, cliente: publico(x) });
     }
@@ -404,6 +429,29 @@ export async function app(req, store) {
       try { x.kyb = await consultaCNPJ(x.cnpj); } catch (e) { return erro(e.message); }
       await salva(x); return json({ ok: true, cliente: publico(x) });
     }
+    if ((m = rota.match(/^\/op\/clientes\/([A-Z0-9]+)\/dossie(\.zip|\/arquivo)?$/))) {
+      const x = await get("u:" + m[1]); if (!x) return erro("Cliente não encontrado.", 404);
+      if (met === "POST") {
+        if (!x.dossie || x.dossiePendente || corpo.refazer) { for (const a of x.dossie?.arquivos || []) await store.delete(`dos:${x.id}:${a.nome}`); x.dossie = { arquivos: [], passo: "inicio" }; x.dossiePendente = false; }
+        const r = await avancaDossie({ env, store, u: x, extras: x.dossie.passo === "inicio" ? textosDossie(x) : null });
+        await set("u:" + x.id, x); return json({ ...r, cliente: publico(x) });
+      }
+      const nomeZip = `${(x.empresa || x.email).replace(/[^\w .-]+/g, "_").slice(0, 60)} - dossie.zip`;
+      if (m[2] === ".zip") {
+        if (!x.dossie?.arquivos?.length) return erro("Dossiê ainda não gerado.", 404);
+        const total = x.dossie.arquivos.reduce((s, a) => s + (a.tamanho || 0), 0);
+        if (total > 5.5e6) return erro("Dossiê grande demais para um único download. Baixe os arquivos um a um.", 413);
+        const z = await zipDossie(store, x);
+        return new Response(z, { headers: { "content-type": "application/zip", "content-disposition": `attachment; filename="${nomeZip}"; filename*=UTF-8''${encodeURIComponent(nomeZip)}`, "cache-control": "no-store" } });
+      }
+      if (m[2] === "/arquivo") {
+        const n = url.searchParams.get("n") || "", a = (x.dossie?.arquivos || []).find((f) => f.nome === n); if (!a) return erro("Arquivo não encontrado.", 404);
+        const b = await store.get(`dos:${x.id}:${a.nome}`, { type: "arrayBuffer" }); if (!b) return erro("Arquivo não encontrado.", 404);
+        const ct = /\.pdf$/i.test(n) ? "application/pdf" : /\.png$/i.test(n) ? "image/png" : /\.jpe?g$/i.test(n) ? "image/jpeg" : /\.json$/i.test(n) ? "application/json" : /\.txt$/i.test(n) ? "text/plain; charset=utf-8" : "application/octet-stream";
+        return new Response(b, { headers: { "content-type": ct, "content-disposition": `attachment; filename*=UTF-8''${encodeURIComponent(n)}`, "cache-control": "no-store" } });
+      }
+      return json({ dossie: publico(x).dossie });
+    }
     if ((m = rota.match(/^\/op\/clientes\/([A-Z0-9]+)\/liberar$/)) && met === "POST") {
       const x = await get("u:" + m[1]); if (!x) return erro("Cliente não encontrado.", 404);
       if (corpo.desfazer) { x.liberado = false; x.liberadoEm = null; await set("u:" + x.id, x); return json({ ok: true, cliente: publico(x) }); }
@@ -422,6 +470,7 @@ export async function app(req, store) {
       if (x.papel === "operador") return erro("A conta da mesa não pode ser excluída.");
       if (limpaEmail(corpo.confirmar) !== x.email) return erro("Para excluir, confirme digitando o e-mail do cliente.");
       for (const k of ["u:", "ext:", "ords:", "cart:", "comp:"]) await store.delete(k + x.id);
+      for (const a of x.dossie?.arquivos || []) await store.delete(`dos:${x.id}:${a.nome}`);
       await store.delete("e:" + x.email);
       await set("usuarios", ((await get("usuarios")) || []).filter((i) => i !== x.id));
       await set("cart:fila", ((await get("cart:fila")) || []).filter((i) => i.uid !== x.id));
