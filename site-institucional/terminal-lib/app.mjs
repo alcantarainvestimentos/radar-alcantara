@@ -19,7 +19,8 @@ const diaSP = () => new Date(Date.now() - 3 * 3600e3).toISOString().slice(0, 10)
 const num = (v) => { const n = typeof v === "number" ? v : parseFloat(String(v ?? "").replace(/\./g, "").replace(",", ".")); return Number.isFinite(n) ? n : NaN; };
 const r2 = (v) => Math.round(v * 100) / 100, r8 = (v) => Math.round(v * 1e8) / 1e8;
 const limpaEmail = (e) => String(e || "").trim().toLowerCase().slice(0, 120);
-const publico = (u) => u && ({ id: u.id, email: u.email, empresa: u.empresa, cnpj: u.cnpj, papel: u.papel, kyc: u.kyc, nivel: u.nivel, spread: u.spread, tem2fa: !!u.totp, emailOk: u.emailOk !== false, liberado: u.papel === "operador" || !!u.liberado, liberadoEm: u.liberadoEm || null, tipo: u.tipo || "mesa", dossie: u.dossie ? { arquivos: (u.dossie.arquivos || []).map((a) => ({ nome: a.nome, tamanho: a.tamanho })), concluidoEm: u.dossie.concluidoEm || null, pendente: !!u.dossiePendente || u.dossie.passo !== "pronto", erros: u.dossie.erros || [] } : (u.dossiePendente ? { arquivos: [], pendente: true } : null), saldos: u.saldos, criado: u.criado, kyb: u.kyb || null, didit: u.didit || null, contrato: u.contrato ? { versao: u.contrato.versao, em: u.contrato.em, nome: u.contrato.nome, cargo: u.contrato.cargo, hash: u.contrato.hash } : null });
+let TEL_ON = false;
+const publico = (u) => u && ({ id: u.id, email: u.email, telefone: u.telefone || u.telefoneInformado || "", telOk: u.papel === "operador" || u.telOk === true || !TEL_ON, empresa: u.empresa, cnpj: u.cnpj, papel: u.papel, kyc: u.kyc, nivel: u.nivel, spread: u.spread, tem2fa: !!u.totp, emailOk: u.emailOk !== false, liberado: u.papel === "operador" || !!u.liberado, liberadoEm: u.liberadoEm || null, tipo: u.tipo || "mesa", dossie: u.dossie ? { arquivos: (u.dossie.arquivos || []).map((a) => ({ nome: a.nome, tamanho: a.tamanho })), concluidoEm: u.dossie.concluidoEm || null, pendente: !!u.dossiePendente || u.dossie.passo !== "pronto", erros: u.dossie.erros || [] } : (u.dossiePendente ? { arquivos: [], pendente: true } : null), saldos: u.saldos, criado: u.criado, kyb: u.kyb || null, didit: u.didit || null, contrato: u.contrato ? { versao: u.contrato.versao, em: u.contrato.em, nome: u.contrato.nome, cargo: u.contrato.cargo, hash: u.contrato.hash } : null });
 
 
 const tit = (t) => String(t || "").toLowerCase().replace(/(^|\s)(\S)/g, (m, a, b) => a + b.toUpperCase()).replace(/\b(De|Da|Do|Das|Dos|E)\b/g, (m) => m.toLowerCase());
@@ -39,6 +40,7 @@ function textosDossie(u) {
     "ALCANTARA INVESTIMENTOS — DOSSIÊ DE CADASTRO (KYC/KYB)", "",
     `Empresa: ${u.empresa || "—"}`, `CNPJ: ${u.cnpj || "—"}`, `E-mail: ${u.email}`, `Tipo de cliente: ${u.tipo === "avulso" ? "avulso (link de cadastro)" : "mesa / terminal"}`,
     `Conta criada em: ${brData(u.criado)}`, `E-mail confirmado: ${u.emailOk === false ? "não" : "sim"}${u.emailConfirmado ? " em " + brData(u.emailConfirmado) : ""}${u.emailConfirmadoPor ? " (manual por " + u.emailConfirmadoPor + ")" : ""}`,
+    `Celular: ${u.telefone || u.telefoneInformado || "—"} · confirmado: ${u.telOk ? "sim" + (u.telConfirmado ? " em " + brData(u.telConfirmado) : "") + (u.telConfirmadoPor ? " (manual por " + u.telConfirmadoPor + ")" : "") : "não"}`,
     `Verificação da empresa (KYB): ${u.kyc}${u.didit ? ` · Didit: ${u.didit.status || "—"} · sessão ${u.didit.sessao || "—"}` : ""}`,
     `Contrato: ${u.contrato ? `assinado em ${brData(u.contrato.em)} por ${u.contrato.nome} (${u.contrato.cargo}) · IP ${u.contrato.ip || "—"} · SHA-256 ${u.contrato.hash}` : "não assinado"}`,
     `Conta liberada pela mesa: ${u.liberado ? "sim em " + brData(u.liberadoEm) + (u.liberadoPor ? " por " + u.liberadoPor : "") : "não"}`,
@@ -51,6 +53,14 @@ function textosDossie(u) {
     "", "Alertas da pré-análise:", ...((u.kyb.alertas || []).length ? u.kyb.alertas.map((a) => "- " + a) : ["- nenhum"])].join("\n");
   if (u.contrato) out["Contrato assinado.txt"] = `${u.contrato.texto}\n\n——— REGISTRO DA ASSINATURA ELETRÔNICA ———\nAssinado por: ${u.contrato.nome} (${u.contrato.cargo})\nEm: ${brData(u.contrato.em)}\nIP: ${u.contrato.ip || "—"}\nNavegador: ${u.contrato.navegador || "—"}\nVersão: ${u.contrato.versao}\nCódigo de integridade (SHA-256 do texto acima): ${u.contrato.hash}\nBase legal: MP 2.200-2/2001, art. 10, § 2º, e Lei 14.063/2020.`;
   return out;
+}
+
+// Celular no formato E.164 (+55DDDNÚMERO). Aceita "(11) 91234-5678", "11912345678", "+55 11 9...".
+function normTel(t) {
+  let d = String(t || "").replace(/\D/g, ""); if (!d) return "";
+  if (String(t).trim().startsWith("+")) return d.length >= 10 && d.length <= 15 ? "+" + d : "";
+  if (d.length === 10 || d.length === 11) d = "55" + d;
+  return /^55\d{10,11}$/.test(d) ? "+" + d : "";
 }
 
 async function consultaCNPJ(cnpj) {
@@ -88,6 +98,7 @@ export async function app(req, store) {
   let corpo = {}, bruto = "";
   if (met !== "GET") { try { bruto = await req.text(); corpo = JSON.parse(bruto || "{}"); } catch {} }
   const env = (k) => (typeof Netlify !== "undefined" && Netlify.env?.get?.(k)) || process.env[k] || "";
+  TEL_ON = !!env("DIDIT_API_KEY") && env("TELEFONE_DESLIGADO") !== "1";
   const ip = req.headers.get("x-nf-client-connection-ip") || req.headers.get("x-forwarded-for") || "";
 
   let m0;
@@ -145,7 +156,7 @@ export async function app(req, store) {
     const ehMesa = email.endsWith("@alcantarainvestimentos.com") && !(await get("tem-operador"));
     if (ehMesa) await set("tem-operador", { email, t: agora() });
     const u = { id: novoId(), email, senha: hashSenha(senha), empresa: String(corpo.empresa || "").slice(0, 120), cnpj: String(corpo.cnpj || "").replace(/\D/g, "").slice(0, 14),
-      papel: ehMesa ? "operador" : "cliente", tipo: !ehMesa && corpo.tipo === "avulso" ? "avulso" : "mesa", kyc: ehMesa ? "aprovado" : "pendente", nivel: ehMesa ? "V3" : "V0", spread: null, totp: null,
+      telefoneInformado: normTel(corpo.telefone) || "", papel: ehMesa ? "operador" : "cliente", tipo: !ehMesa && corpo.tipo === "avulso" ? "avulso" : "mesa", kyc: ehMesa ? "aprovado" : "pendente", nivel: ehMesa ? "V3" : "V0", spread: null, totp: null,
       saldos: { BRL: 0, USDT: 0, USDC: 0, BTC: 0, ETH: 0, SOL: 0 }, criado: agora(), emailOk: ehMesa || !smtpLigado(env) };
     if (u.cnpj) { try { u.kyb = await consultaCNPJ(u.cnpj); if (!u.empresa) u.empresa = u.kyb.dados.razao; } catch (e) { u.kyb = { erro: e.message }; } }
     let envio = null; if (!u.emailOk) envio = await mandaCodigo(u);
@@ -212,6 +223,40 @@ export async function app(req, store) {
     if (!timingSafeEqual(Buffer.from(h), Buffer.from(c.hash))) { c.tent++; await salva(u); return erro(`Código incorreto. ${5 - c.tent} tentativa(s) restante(s).`); }
     u.emailOk = true; u.emailConfirmado = agora(); delete u.emailCod; await salva(u);
     return json({ ok: true, usuario: publico(u) });
+  }
+  // Depois do e-mail, o celular (código por WhatsApp/SMS via Didit). Até confirmar, só /eu e /telefone/*.
+  if (u.papel !== "operador" && u.telOk !== true && TEL_ON && !["/eu", "/telefone/enviar", "/telefone/confirmar", "/email/enviar", "/email/confirmar"].includes(rota)) return erro("Confirme seu celular com o código que enviamos antes de continuar.", 403);
+  if (rota === "/telefone/enviar" && met === "POST") {
+    if (u.telOk === true) return erro("Seu celular já está confirmado.");
+    const num = normTel(corpo.telefone || u.telefoneInformado); if (!num) return erro("Celular inválido. Use DDD + número, ex.: (11) 91234-5678.");
+    const hs = (u.telEnvios || []).filter((t) => Date.now() - t < 3600e3);
+    if (hs.length && Date.now() - hs[hs.length - 1] < 60e3) return erro("Aguarde 1 minuto para pedir outro código.", 429);
+    if (hs.length >= 5) return erro("Muitos pedidos de código. Tente de novo em 1 hora.", 429);
+    const canal = corpo.canal === "sms" ? "sms" : "whatsapp";
+    let r, j = {};
+    try {
+      r = await fetch("https://verification.didit.me/v3/phone/send/", { method: "POST", headers: { "x-api-key": env("DIDIT_API_KEY"), "content-type": "application/json" }, signal: AbortSignal.timeout(8000),
+        body: JSON.stringify({ phone_number: num, vendor_data: u.id, options: { code_size: 6, locale: "pt-BR", preferred_channel: canal, sms_sender_name: "Alcantara" }, signals: { ip: req.headers.get("x-nf-client-connection-ip") || "", user_agent: (req.headers.get("user-agent") || "").slice(0, 500), device_platform: "web" } }) });
+      j = await r.json().catch(() => ({}));
+    } catch (e) { return erro("Não foi possível enviar o código agora. Tente de novo em instantes.", 502); }
+    u.telEnvios = [...hs, Date.now()];
+    if (!r.ok || j.status === "Blocked") { console.log("tel send", r.status, JSON.stringify(j).slice(0, 300)); await salva(u); return erro(j.status === "Blocked" ? "Este número foi bloqueado por tentativas repetidas. Use outro celular ou fale com a mesa." : r.status === 400 ? "Não conseguimos enviar para esse número. Confira o DDD e o número." : "Não foi possível enviar o código agora. Tente de novo em instantes.", 502); }
+    u.telPend = { numero: num, vid: j.verification_id || null, em: Date.now() }; await salva(u);
+    return json({ ok: true, aviso: `Enviamos um código de 6 dígitos ${canal === "sms" ? "por SMS" : "pelo WhatsApp (ou SMS)"} para ${num.replace(/^\+55(\d{2})(\d+)(\d{4})$/, "($1) $2-$3")}. Vale 5 minutos.` });
+  }
+  if (rota === "/telefone/confirmar" && met === "POST") {
+    if (u.telOk === true) return json({ ok: true, usuario: publico(u) });
+    const p = u.telPend; if (!p) return erro("Peça o código primeiro.");
+    let j = {};
+    try {
+      const r = await fetch("https://verification.didit.me/v3/phone/check/", { method: "POST", headers: { "x-api-key": env("DIDIT_API_KEY"), "content-type": "application/json" }, signal: AbortSignal.timeout(8000),
+        body: JSON.stringify({ phone_number: p.numero, code: String(corpo.codigo || "").replace(/\s/g, ""), verification_id: p.vid || undefined, disposable_number_action: "DECLINE", voip_number_action: "DECLINE" }) });
+      j = await r.json().catch(() => ({}));
+    } catch { return erro("Não foi possível conferir o código agora. Tente de novo.", 502); }
+    if (j.status === "Approved") { u.telefone = p.numero; u.telOk = true; u.telConfirmado = agora(); u.telInfo = { tipo: j.phone?.carrier?.type || null, operadora: j.phone?.carrier?.name || null }; delete u.telPend; await salva(u); return json({ ok: true, usuario: publico(u) }); }
+    if (j.status === "Failed") return erro(j.message ? j.message.replace("The verification code is incorrect. Attempts remaining:", "Código incorreto. Tentativas restantes:") : "Código incorreto.");
+    if (j.status === "Declined") { delete u.telPend; await salva(u); return erro("Número recusado (virtual, descartável ou tentativas esgotadas). Use outro celular ou fale com a mesa."); }
+    return erro("O código expirou. Peça um novo.");
   }
   if (rota === "/eu") return json({ usuario: publico(u), uso: await uso(u.id), limites: LIM, config: { spread: u.spread ?? (await cfg()).spread, parceiro: (await cfg()).parceiro } });
 
@@ -458,6 +503,11 @@ export async function app(req, store) {
       if (x.kyc !== "aprovado") return erro("A verificação da empresa ainda não foi aprovada.");
       if (!x.contrato) return erro("O cliente ainda não assinou o contrato.");
       x.liberado = true; x.liberadoEm = agora(); x.liberadoPor = u.email; await set("u:" + x.id, x);
+      return json({ ok: true, cliente: publico(x) });
+    }
+    if ((m = rota.match(/^\/op\/clientes\/([A-Z0-9]+)\/tel-ok$/)) && met === "POST") {
+      const x = await get("u:" + m[1]); if (!x) return erro("Cliente não encontrado.", 404);
+      x.telOk = true; x.telefone = x.telefone || x.telPend?.numero || x.telefoneInformado || ""; x.telConfirmado = agora(); x.telConfirmadoPor = u.email; delete x.telPend; await set("u:" + x.id, x);
       return json({ ok: true, cliente: publico(x) });
     }
     if ((m = rota.match(/^\/op\/clientes\/([A-Z0-9]+)\/email-ok$/)) && met === "POST") {

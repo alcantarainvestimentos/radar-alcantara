@@ -15,3 +15,9 @@
 - Dossiê: quando a Didit decide (Approved/Declined/In Review) ou o contrato é assinado, o cliente fica com dossiê pendente. Ao abrir o painel do operador, o terminal monta sozinho: resumo, dados da Receita, contrato assinado, decisão completa da Didit (JSON), relatório PDF da empresa e de cada pessoa-chave, e os documentos enviados. Guardado no Blobs em "dos:<uid>:<arquivo>". Download por arquivo ou .zip (até 5,5 MB).
 - Cliente avulso: link alcantarainvestimentos.com/terminal/?c=avulso. Mostra só cadastro, verificação, contrato e status (sem mesa, carteira, Pix). Operações bloqueadas no servidor para tipo "avulso".
 - Didit: KYB exige Existência legal (cartão CNPJ/certidão) + Estrutura de propriedade (contrato social). Sócios (UBO, acionista), diretor, presidente, representante e signatário fazem o fluxo "KYC + AML" (documento, selfie, comparação facial, comprovante de endereço, AML, IP).
+
+## Confirmação de celular (28/12/2026)
+- Depois do e-mail, o cliente confirma o celular com código de 6 dígitos via Didit (POST /v3/phone/send/ e /check/), WhatsApp primeiro e SMS como alternativa. Números virtuais (VoIP) e descartáveis são recusados.
+- Usa a mesma DIDIT_API_KEY. Para desligar sem deploy de código: variável TELEFONE_DESLIGADO=1 na Netlify.
+- Sandbox da Didit não envia mensagem de verdade: o código é sempre 123456. Envio real exige a aplicação em Produção e saldo (top-up) na Didit.
+- Mesa pode confirmar o celular manualmente no painel.
