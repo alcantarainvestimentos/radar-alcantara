@@ -56,14 +56,25 @@ table{width:100%;border-collapse:collapse}th,td{padding:10px 8px;border-bottom:1
   <p>Mesa OTC, cripto com Pix e câmbio internacional na mesma tela. Liquidação no mesmo dia.</p>
   <div class="feat"><span>USDT · USDC · BTC · ETH · SOL</span><span>USD · EUR · CNY</span><span>D+0</span><span>Atendimento de mesa</span></div>
  </div>
- <div class="box"><form id="lf">
-  <h1 style="font-size:24px">Entrar no terminal</h1>
-  <p class="mut" style="margin:6px 0 0">Use o e-mail da sua conta.</p>
-  <label for="lmail">E-mail</label><input id="lmail" type="email" placeholder="voce@empresa.com.br">
-  <label for="lemp">Empresa</label><input id="lemp" placeholder="Razão social" value="Importadora Exemplo Ltda">
-  <button class="gold" type="submit" style="width:100%;margin-top:16px">Entrar no modo demonstração</button>
-  <p class="sm mut" style="border:1px dashed var(--line);border-radius:10px;padding:10px 12px;margin-top:14px">Protótipo. Não pede senha, não movimenta dinheiro e não gera Pix de verdade. Preços simulados.</p>
- </form></div>
+ <div class="box"><div style="width:min(400px,100%)">
+  <div class="seg" id="lTabs"><button type="button" data-lt="in" class="act">Entrar</button><button type="button" data-lt="up">Criar conta</button></div>
+  <form id="fIn" style="margin-top:6px">
+   <label for="iE">E-mail</label><input id="iE" type="email" autocomplete="username" placeholder="voce@empresa.com.br">
+   <label for="iS">Senha</label><input id="iS" type="password" autocomplete="current-password">
+   <div id="i2" hidden><label for="iC">Código do autenticador (6 dígitos)</label><input id="iC" inputmode="numeric" autocomplete="one-time-code" maxlength="6"></div>
+   <button class="gold" type="submit" style="width:100%;margin-top:16px">Entrar</button><p class="sm" id="iM"></p>
+  </form>
+  <form id="fUp" hidden style="margin-top:6px">
+   <label for="uEmp">Razão social</label><input id="uEmp" placeholder="Importadora Exemplo Ltda">
+   <label for="uCnpj">CNPJ</label><input id="uCnpj" inputmode="numeric" placeholder="00.000.000/0001-00">
+   <label for="uE">E-mail</label><input id="uE" type="email" autocomplete="username">
+   <label for="uS">Senha (mínimo 10 caracteres)</label><input id="uS" type="password" autocomplete="new-password">
+   <button class="gold" type="submit" style="width:100%;margin-top:16px">Criar conta</button><p class="sm" id="uM"></p>
+   <p class="sm mut">A mesa analisa o cadastro da empresa (KYB) antes de liberar operações.</p>
+  </form>
+  <button type="button" id="demoBtn" style="width:100%;margin-top:6px">Ver demonstração, sem conta</button>
+  <p class="sm mut" style="margin-top:10px">A demonstração usa saldo fictício e não movimenta nada.</p>
+ </div></div>
 </section>
 
 <style>
@@ -160,7 +171,7 @@ let S={route:'geral',pair:'USDT',side:'buy',tf:'15m',hide:false,theme:'dark',use
  pend:[{c:'Agro Export SA',o:'Compra 120.000 USDT',v:684000},{c:'Tech Trade ME',o:'Remessa US$ 15.000',v:85900}],
  notif:{pin:1,pout:1,fail:1,exe:1,cr:1,login:1,pw:1}};
 try{const s=JSON.parse(localStorage.getItem('alc-term2')||'null');if(s)S={...S,...s}}catch(e){}
-const save=()=>{try{localStorage.setItem('alc-term2',JSON.stringify(S))}catch(e){}};
+const save=()=>{if(S.api)return;try{localStorage.setItem('alc-term2',JSON.stringify(S))}catch(e){}};
 const cliPx=(k,side,sp=S.spread)=>A[k].p*(side=='buy'?1+sp/100:1-sp/100);
 const crBRL=()=>Object.keys(S.cr).reduce((s,k)=>s+S.cr[k]*A[k].p,0);
 const fmtA=(k,v)=>nf(v,A[k]?.q??2);
@@ -176,7 +187,7 @@ const TITLES=Object.fromEntries(NAV.flatMap(g=>g[1]).map(x=>[x[0],x[1]]));
 $('nav').innerHTML=NAV.map(([g,it])=>`<h4>${g}</h4>`+it.map(([r,t,n])=>`<button class="nv" data-r="${r}">${t}${n?'<span class="new">Novo</span>':''}</button>`).join('')).join('');
 $('tabbar').innerHTML=[['mesa','Mesa'],['cotacao','Comprar'],['receber','Pix'],['carteira','Carteira'],['extrato','Extrato']].map(([r,t])=>`<button data-r="${r}">${t}</button>`).join('');
 const V={};
-function go(r){if(!V[r])r='geral';S.route=r;if(location.hash!='#'+r)history.replaceState(null,'','#'+r);$('side').classList.remove('open');q('[data-r]').forEach(b=>b.classList.toggle('act',b.dataset.r==r));$('main').innerHTML='<div class="demo">Protótipo de demonstração: preços simulados, nenhuma ordem é executada e nenhum Pix é real.</div>'+V[r]();V[r].after?.();shell();save();window.scrollTo(0,0)}
+function go(r){if(!V[r])r='geral';S.route=r;if(location.hash!='#'+r)history.replaceState(null,'','#'+r);$('side').classList.remove('open');q('[data-r]').forEach(b=>b.classList.toggle('act',b.dataset.r==r));$('main').innerHTML=(S.api?'':'<div class="demo">Modo demonstração: saldo fictício, preços simulados, nada é executado.</div>')+V[r]();V[r].after?.();shell();save();window.scrollTo(0,0)}
 function shell(){$('pT').textContent=brl(S.brl+crBRL());$('pR').textContent=brl(S.brl);$('pC').textContent=brl(crBRL());$('mkt').textContent=mktOpen()?'Mesa aberta · 9h às 18h':'Off market · cotação de referência';$('mkt').className='pill hm '+(mktOpen()?'ok':'w');document.body.classList.toggle('hide-v',S.hide);document.documentElement.dataset.theme=S.theme;['pT','pR','pC'].forEach(i=>$(i).classList.add('v'))}
 const ph=(t,sub,btn='')=>`<div class="ph"><div><h1>${t}</h1><p class="mut">${sub}</p></div><div class="row">${btn}</div></div>`;
 const addExt=(d,ativo,val,ref)=>S.ext.unshift({t:stamp(),d,a:ativo,v:val,ref:ref||uid(),saldo:ativo=='BRL'?S.brl:S.cr[ativo]});
@@ -402,6 +413,7 @@ V.kyc=()=>ph('Cadastro e níveis','Situação do cadastro, nível de verificaç�
 
 /* EVENTOS */
 document.addEventListener('click',e=>{const t=e.target.closest('button,[data-r]');if(!t)return;const d=t.dataset;
+ if(S.api&&t.id&&API_CLICK[t.id]){API_CLICK[t.id](t);return}if(S.api&&d.api){API_CLICK[d.api]?.(t);return}
  if(d.r)return go(d.r);if(d.go)return go(d.go);
  if(d.tf){S.tf=d.tf;q('[data-tf]').forEach(b=>b.classList.toggle('act',b==t));return drawC()}
  if(d.s&&t.closest('#sd')){S.side=d.s;return go('mesa')}
@@ -467,19 +479,74 @@ $('pal').addEventListener('click',e=>{if(e.target.id=='pal'||e.target.closest('[
 document.addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()=='k'){e.preventDefault();pal(!$('pal').classList.contains('on'))}
  if($('pal').classList.contains('on')){const l=q('#palL button');if(e.key=='Escape')pal(false);if(e.key=='ArrowDown'){pSel=Math.min(l.length-1,pSel+1);palDraw()}if(e.key=='ArrowUp'){pSel=Math.max(0,pSel-1);palDraw()}if(e.key=='Enter'&&l[pSel]){pal(false);go(l[pSel].dataset.r)}}});
 /* mercado ao vivo */
-setInterval(()=>{for(const k in A){const a=A[k],p0=a.p;a.p*=1+(Math.random()-.5)*a.vol*.5;a.hi=Math.max(a.hi,a.p);a.lo=Math.min(a.lo,a.p);a.tr.unshift({p:a.p,q:Math.random()**2*(k=='USDT'?5000:k=='BTC'?.3:k=='ETH'?4:k=='SOL'?60:2000),h:new Date().toLocaleTimeString('pt-BR'),u:a.p>=p0});a.tr.length=Math.min(a.tr.length,20)}
+setInterval(()=>{for(const k in A){const a=A[k],p0=a.p;if(!a.real)a.p*=1+(Math.random()-.5)*a.vol*.5;a.hi=Math.max(a.hi,a.p);a.lo=Math.min(a.lo,a.p);a.tr.unshift({p:a.p,q:Math.random()**2*(k=='USDT'?5000:k=='BTC'?.3:k=='ETH'?4:k=='SOL'?60:2000),h:new Date().toLocaleTimeString('pt-BR'),u:a.p>=p0});a.tr.length=Math.min(a.tr.length,20)}
  for(const m in FX)FX[m].p*=1+(Math.random()-.5)*.0003;
  if(!$('app').classList.contains('on'))return;
  if(S.route=='mesa')mesaLive();if(S.route=='cotacao'){if(LOCK&&--LOCK.s<=0){LOCK=null;$('oGo').disabled=true;toast('Cotação expirou, trave de novo')}otcSum();cotTable()}
  if(S.route=='geral'&&$('rfB')){$('rfB').textContent='R$ '+nf(cliPx('USDT','buy'),4);$('rfS').textContent='R$ '+nf(cliPx('USDT','sell'),4);$('rfT').textContent=new Date().toLocaleTimeString('pt-BR')}
  shell()},1500);
 let rT;const ro=new ResizeObserver(()=>{clearTimeout(rT);rT=setTimeout(()=>S.route=='mesa'&&drawC(),100)});ro.observe(document.body);
+/* ===== MODO CONTA REAL (API /api/t) ===== */
+const API=async(m,p,b)=>{const r=await fetch('/api/t'+p,{method:m,headers:{'content-type':'application/json'},credentials:'same-origin',body:b?JSON.stringify(b):undefined});let j={};try{j=await r.json()}catch(e){}if(!r.ok&&!j.precisa2fa)throw Object.assign(new Error(j.erro||('Erro '+r.status)),{st:r.status,j});return j};
+let ME=null,OP=null,OPC=[],PREV=null,COB=null,COMP=[],TF2=null;
+const brT=iso=>{const d=new Date(iso);return d.toLocaleDateString('pt-BR')+' '+d.toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'})};
+async function loadAll(){const e=await API('GET','/eu');ME=e.usuario;S.api=true;S.user=ME.email;S.emp=ME.empresa||ME.email;S.spread=e.config.spread;
+ S.brl=ME.saldos.BRL||0;for(const k in S.cr)S.cr[k]=ME.saldos[k]||0;S.pixIn=e.uso.pixIn||0;S.pixOut=(e.uso.saqueDia||0)+(e.uso.saqueNoite||0);
+ const x=await API('GET','/extrato');S.ext=x.lancamentos.map(l=>({t:brT(l.t),d:l.desc,a:l.ativo,v:l.valor,ref:l.ref,saldo:l.saldo}));
+ const o=await API('GET','/ordens');S.ord=o.ordens.map(o=>({id:o.id,t:brT(o.t),k:o.ativo,side:o.lado=='compra'?'buy':'sell',qty:o.qtd,px:o.preco,brl:o.brl,st:'Concluída'}));
+ if(ME.papel=='operador'){try{OP=await API('GET','/op/resumo');OPC=(await API('GET','/op/clientes')).clientes;S.pend=[]}catch(e){}}
+ q('[data-r="operador"]').forEach(b=>b.style.display=ME.papel=='operador'?'':'none')}
+async function prices(){try{const c=await API('GET','/cotacao');for(const k in c.cotacoes){const a=A[k];if(!a)continue;const r=c.cotacoes[k].ref;if(!a.real){a.o=r;a.hi=r*1.002;a.lo=r*.998;CND={}}a.real=1;a.p=r}S.fonte=Object.values(c.cotacoes)[0]?.fonte}catch(e){}}
+async function refresh(){try{await loadAll();go(S.route)}catch(e){if(e.st==401)logout()}}
+async function logout(){try{await API('POST','/sair')}catch(e){}S.api=false;ME=null;S.user='';localStorage.removeItem('alc-term2');location.hash='';location.reload()}
+const msg=(id,t,ok)=>{const el=$(id);if(el){el.className='sm '+(ok?'up':'dn');el.textContent=t}};
+
+/* telas que mudam no modo conta */
+const _ger=V.geral;V.geral=()=>(S.api&&ME&&ME.kyc!='aprovado'?`<div class="card" style="border-color:var(--gold);margin-bottom:16px"><b>Cadastro em análise</b><p class="sm mut" style="margin:4px 0 0">A mesa confere os documentos da empresa (KYB). Enquanto isso você vê tudo, mas ainda não opera. Dúvidas: WhatsApp +55 16 99322-2225.</p></div>`:'')+(S.api?`<div class="sm mut" style="margin-bottom:8px">Preços: ${esc(S.fonte||'Binance')} + spread da mesa · parceiro de liquidação: ${ME?.papel=='operador'?esc(OP?.config?.parceiro||''):'mesa Alcantara'}</div>`:'')+_ger();
+const _rec=V.receber;V.receber=()=>{if(!S.api)return _rec();if(COB)return ph('Receber Pix','Cobrança gerada. O crédito entra quando o pagamento é confirmado.')+`<div class="card" style="max-width:720px">${[['Valor',brl(COB.valor)],['Protocolo',COB.id],['Situação',COB.status=='paga'?'<span class="pill ok">Paga</span>':'<span class="pill w">Aguardando pagamento</span>']].map(([a,b])=>`<div class="kv sm"><span class="mut">${a}</span><b>${b}</b></div>`).join('')}<label>Pix copia e cola</label><div class="sm" style="font-family:ui-monospace,monospace;word-break:break-all;background:var(--bg2);border:1px dashed var(--gold);border-radius:10px;padding:12px">${esc(COB.copiaECola)}</div>${/^DEMONSTRACAO/.test(COB.copiaECola)?'<p class="sm" style="color:var(--gold2)">Parceiro de liquidação ainda em modo simulado: este código não recebe dinheiro. A mesa confirma manualmente no painel.</p>':''}<div class="row" style="margin-top:12px"><button data-api="cobCopy">Copiar código</button><button data-api="cobNova">Nova cobrança</button><button data-api="atualizar">Atualizar saldo</button></div></div>`;
+ return ph('Receber Pix','Gere uma cobrança. O crédito aparece quando o pagamento é confirmado.')+`<div class="card" style="max-width:720px"><label for="rxV">Valor (R$)</label><input id="rxV" inputmode="decimal" value="10.000,00"><label for="rxI">Identificação no extrato</label><input id="rxI" maxlength="25" placeholder="PEDIDO123"><button class="gold" data-api="cobGerar" style="margin-top:12px">Gerar cobrança</button><p class="sm" id="rxMsg"></p></div>`};
+const _env=V.enviar;V.enviar=()=>{const h=_env();return S.api&&TX.st==3&&ME?.tem2fa?h.replace('No protótipo, só confirme.','Digite o código do autenticador.</p><label for="tx2fa">Código (6 dígitos)</label><input id="tx2fa" inputmode="numeric" maxlength="6" style="max-width:200px"><p>'):S.api&&TX.st==3?h.replace('No protótipo, só confirme.','Ative o 2FA em Segurança para mais proteção.'):h};
+const _cmp=V.comprovantes;V.comprovantes=()=>{if(!S.api)return _cmp();S.comp=COMP.map(c=>({t:brT(c.t),f:c.arquivo,v:c.valor,dest:c.cnpj=='62070207000190'?'Alcantara':c.cnpj=='56392149000118'?'Zaya':c.cnpj,id:c.e2e,st:c.status=='ok'?'ok':'no',why:c.motivo}));return _cmp().replace(/<button id="cpClr">Limpar lista<\/button>/,'')};
+const _seg=V.seguranca;V.seguranca=()=>{if(!S.api)return _seg();return ph('Segurança','Proteções da sua conta.')+`<div class="g g2"><div class="card"><h2>Autenticador (2FA)</h2>${ME.tem2fa?'<p><span class="pill ok">Ativo</span> O código é pedido no login e em todo envio de Pix.</p>':TF2?`<p class="sm">No Google Authenticator ou Authy, toque em "+", escolha "inserir chave" e use:</p><div class="sm" style="font-family:ui-monospace,monospace;word-break:break-all;background:var(--bg2);border:1px dashed var(--gold);border-radius:10px;padding:12px">${esc(TF2)}</div><label for="t2c">Código de 6 dígitos que apareceu</label><input id="t2c" inputmode="numeric" maxlength="6" style="max-width:200px"><button class="gold" data-api="t2Ativar" style="margin-top:10px">Ativar</button><p class="sm" id="t2m"></p>`:'<p class="sm mut">Recomendado: protege login e envios de Pix.</p><button class="gold" data-api="t2Ini">Ativar 2FA</button>'}</div>
+<div class="card"><h2>Sessão</h2>${[['Conta',esc(ME.email)],['Papel',ME.papel=='operador'?'Operador da mesa':'Cliente'],['Sessão expira','12 horas após o login']].map(([a,b])=>`<div class="kv sm"><span class="mut">${a}</span><span>${b}</span></div>`).join('')}<button data-api="sair" style="margin-top:10px">Sair da conta</button></div></div>`};
+const _op=V.operador;V.operador=()=>{if(!S.api)return _op();if(ME?.papel!='operador')return ph('Painel do operador','Só a mesa Alcantara acessa.');const o=OP||{};
+ return ph('Painel do operador','Mesa Alcantara: clientes, aprovações, cobranças e spread.',`<button data-api="atualizar">Atualizar</button>`)+`
+<div class="g g3">${[['Volume hoje',brl(o.volumeHoje||0)],['Receita de spread hoje',brl(o.receitaHoje||0)],['Ordens hoje',o.ordensHoje||0],['Clientes',o.clientes||0]].map(([a,b])=>`<div class="card"><span class="mut sm">${a}</span><div class="big num">${b}</div></div>`).join('')}</div>
+<div class="g g2" style="margin-top:16px"><div class="card"><h2>Configuração da mesa</h2><label for="ocSp">Spread padrão (%)</label><input id="ocSp" inputmode="decimal" value="${nf(o.config?.spread??.8)}"><label for="ocPa">Parceiro de liquidação</label><select id="ocPa">${(o.parceiros||['simulado']).map(p=>`<option ${p==o.config?.parceiro?'selected':''}>${p}</option>`).join('')}</select><p class="sm mut">"simulado" usa preço real da Binance e não move dinheiro. Manteca e Transfero ficam disponíveis quando a API deles for ligada.</p><button class="gold" data-api="ocSalvar">Salvar</button><p class="sm" id="ocM"></p></div>
+<div class="card"><h2>Cobranças Pix em aberto</h2>${(o.cobrancasAbertas||[]).length?o.cobrancasAbertas.map(c=>`<div class="kv sm"><span>${esc(c.empresa)}<br><span class="mut">${brl(c.valor)} · ${esc(c.id)}${c.ident?' · '+esc(c.ident):''}</span></span><button data-api="cobConf" data-id="${esc(c.id)}">Confirmar pagamento</button></div>`).join(''):'<p class="mut">Nenhuma.</p>'}<p class="sm mut">Confirme só depois de ver o Pix na conta. Com parceiro ligado, isso vira automático.</p></div></div>
+<div class="card" style="margin-top:16px"><h2>Clientes</h2><div class="scroll"><table class="sm num"><thead><tr><th>Empresa</th><th>E-mail</th><th>KYB</th><th>Nível</th><th>Spread (%)</th><th>Saldo R$</th><th></th></tr></thead><tbody>${OPC.map(c=>`<tr><td>${esc(c.empresa)}<br><span class="mut">${esc(c.cnpj)}</span></td><td>${esc(c.email)}</td><td><select data-ck="${c.id}" style="padding:6px">${['pendente','aprovado','recusado','bloqueado'].map(k=>`<option ${k==c.kyc?'selected':''}>${k}</option>`).join('')}</select></td><td><input data-cn="${c.id}" value="${esc(c.nivel)}" style="width:60px;padding:6px"></td><td><input data-cs="${c.id}" value="${c.spread==null?'':nf(c.spread)}" placeholder="padrão" style="width:80px;padding:6px" inputmode="decimal"></td><td>${nf(c.saldos.BRL||0)}</td><td><button data-api="cSalvar" data-id="${c.id}">Salvar</button></td></tr>`).join('')}</tbody></table></div></div>
+<div class="card" style="margin-top:16px"><h2>Últimas ordens</h2><div class="scroll">${(o.ultimas||[]).length?`<table class="sm num"><thead><tr><th>Hora</th><th>Cliente</th><th>Operação</th><th>Valor</th><th>Spread</th></tr></thead><tbody>${o.ultimas.map(x=>`<tr><td>${brT(x.t)}</td><td>${esc(x.empresa)}</td><td>${x.lado=='compra'?'Compra':'Venda'} ${esc(x.ativo)}</td><td>${brl(x.brl)}</td><td>${nf(x.spread)}%</td></tr>`).join('')}</tbody></table>`:'<p class="mut">Nenhuma ordem ainda.</p>'}</div></div>`};
+
+/* ações no modo conta */
+const API_CLICK={
+ tGo:async()=>{const box=$('tRes');try{const v=pnum($('tIn').value),p=await API('POST','/ordens/previa',{ativo:S.pair,lado:S.side=='buy'?'compra':'venda',valor:v});const r=await API('POST','/ordens/'+p.previa.id+'/executar',{});toast('Ordem '+r.ordem.id+' executada');await loadAll();go('mesa')}catch(e){box.innerHTML=`<p class="dn sm">${esc(e.message)}</p>`}},
+ oLock:async()=>{try{const k=$('oA').value,p=await API('POST','/ordens/previa',{ativo:k,lado:S.side=='buy'?'compra':'venda',valor:pnum($('oV').value)});PREV=p.previa;LOCK={p:PREV.preco,s:p.travaSegundos};$('oGo').disabled=false;otcSum()}catch(e){$('oRes').innerHTML=`<p class="dn sm">${esc(e.message)}</p>`}},
+ oGo:async()=>{if(!PREV)return;try{const r=await API('POST','/ordens/'+PREV.id+'/executar',{});PREV=null;LOCK=null;toast('Ordem '+r.ordem.id+' executada');await loadAll();go('cotacao')}catch(e){$('oRes').innerHTML=`<p class="dn sm">${esc(e.message)}</p>`}},
+ tx3:async()=>{try{const r=await API('POST','/pix/envio',{chave:TX.k,valor:TX.v,codigo:$('tx2fa')?.value});TX.id=r.envio.id;TX.st=4;await loadAll();go('enviar')}catch(e){toast(e.message)}},
+ cpGo:async()=>{const d=$('cpD').value;try{const r=await API('POST','/comprovantes',{valor:$('cpV').value,digitado:$('cpT').value,cnpj:d.startsWith('Outro')?'0':d.split(' ')[0],e2e:$('cpI').value,arquivo:$('cpF').files[0]?.name});const c=r.comprovante;toast(c.status=='ok'?'👍 Conferido':'❌ '+c.motivo);COMP=(await API('GET','/comprovantes')).comprovantes;go('comprovantes')}catch(e){toast(e.message)}},
+ cobGerar:async()=>{try{COB=(await API('POST','/pix/cobranca',{valor:$('rxV').value,ident:$('rxI').value})).cobranca;go('receber')}catch(e){msg('rxMsg',e.message)}},
+ cobNova:()=>{COB=null;go('receber')},
+ cobCopy:()=>navigator.clipboard?.writeText(COB.copiaECola).then(()=>toast('Código copiado'),()=>{}),
+ atualizar:async()=>{await refresh();toast('Atualizado')},
+ cobConf:async t=>{try{await API('POST','/op/cobrancas/'+t.dataset.id+'/confirmar',{});toast('Pagamento confirmado e creditado');await refresh()}catch(e){toast(e.message)}},
+ ocSalvar:async()=>{try{await API('POST','/op/config',{spread:$('ocSp').value,parceiro:$('ocPa').value});msg('ocM','Salvo.',1);await loadAll()}catch(e){msg('ocM',e.message)}},
+ cSalvar:async t=>{const id=t.dataset.id;try{await API('POST','/op/clientes/'+id,{kyc:q(`[data-ck="${id}"]`)[0].value,nivel:q(`[data-cn="${id}"]`)[0].value,spread:q(`[data-cs="${id}"]`)[0].value});toast('Cliente atualizado');await refresh()}catch(e){toast(e.message)}},
+ t2Ini:async()=>{try{TF2=(await API('POST','/2fa/iniciar',{})).segredo;go('seguranca')}catch(e){toast(e.message)}},
+ t2Ativar:async()=>{try{await API('POST','/2fa/ativar',{codigo:$('t2c').value});TF2=null;await loadAll();toast('2FA ativo');go('seguranca')}catch(e){msg('t2m',e.message)}},
+ sair:()=>logout(),
+ dpC:()=>{$('wRes').innerHTML='<p class="sm mut" style="margin-top:10px">Depósito de cripto é liberado pela mesa quando o parceiro de liquidação estiver ligado. Fale com a mesa pelo Suporte.</p>'},
+ xGo:async()=>{if(!$('xB').value.trim())return $('xRes').innerHTML='<p class="dn sm">Informe o beneficiário.</p>';$('xRes').innerHTML='<div class="card" style="margin-top:10px;border-color:var(--gold)"><b>Pedido anotado</b><p class="sm mut">A mesa entra em contato pelo WhatsApp com a taxa travada e a documentação necessária.</p></div>'},
+};
+q('[data-lt]').forEach(b=>b.addEventListener('click',()=>{q('[data-lt]').forEach(x=>x.classList.toggle('act',x==b));$('fIn').hidden=b.dataset.lt!='in';$('fUp').hidden=b.dataset.lt!='up'}));
+$('fIn').addEventListener('submit',async e=>{e.preventDefault();msg('iM','Entrando…',1);try{const r=await API('POST','/login',{email:$('iE').value,senha:$('iS').value,codigo:$('iC').value});if(r.precisa2fa){$('i2').hidden=false;$('iC').focus();return msg('iM',r.erro||'Digite o código do autenticador.',!r.erro)}$('iS').value='';await loadAll();await prices();enter()}catch(e){msg('iM',e.message)}});
+$('fUp').addEventListener('submit',async e=>{e.preventDefault();try{const r=await API('POST','/cadastro',{empresa:$('uEmp').value,cnpj:$('uCnpj').value,email:$('uE').value,senha:$('uS').value});msg('uM',r.aviso+' Agora entre com o e-mail e a senha.',1);$('iE').value=$('uE').value;$('uS').value='';setTimeout(()=>q('[data-lt="in"]')[0].click(),1500)}catch(e){msg('uM',e.message)}});
+setInterval(()=>{if(S.api)prices()},5000);
 /* entrada */
-function enter(){$('login').style.display='none';$('app').classList.add('on');$('meN').textContent=S.emp;$('meE').textContent=S.user;$('hEmp').textContent=S.emp;$('meAv').textContent=S.emp.split(' ').map(w=>w[0]).join('').slice(0,2).toUpperCase();go((location.hash||'').slice(1)||S.route)}
-$('lf').addEventListener('submit',e=>{e.preventDefault();S.user=$('lmail').value.trim()||'financeiro@empresa.com.br';S.emp=$('lemp').value.trim()||'Empresa Demonstração Ltda';if(!S.ext.length){S.brl=250000;S.cr.USDT=12500;addExt('Saldo inicial de demonstração','BRL',250000,'DEMO');addExt('Saldo inicial de demonstração','USDT',12500,'DEMO')}save();enter()});
+function enter(){$('login').style.display='none';$('app').classList.add('on');$('meN').textContent=S.emp;$('meE').textContent=S.user;$('hEmp').textContent=S.emp+(S.api?'':' · demonstração');$('meAv').textContent=(S.emp||'?').split(' ').map(w=>w[0]).join('').slice(0,2).toUpperCase();q('.demo').forEach(d=>d.hidden=S.api);go((location.hash||'').slice(1)||S.route)}
+$('demoBtn').addEventListener('click',()=>{S.api=false;S.user='demo@alcantara';S.emp='Empresa Demonstração Ltda';if(!S.ext.length){S.brl=250000;S.cr.USDT=12500;addExt('Saldo inicial de demonstração','BRL',250000,'DEMO');addExt('Saldo inicial de demonstração','USDT',12500,'DEMO')}save();enter()});
 addEventListener('hashchange',()=>{const r=location.hash.slice(1);if(r&&r!=S.route&&$('app').classList.contains('on'))go(r)});
 document.documentElement.dataset.theme=S.theme;
-if(S.user)enter();
+(async()=>{try{await loadAll();await prices();try{COMP=(await API('GET','/comprovantes')).comprovantes}catch(e){}enter()}catch(e){S.api=false;if(S.user&&S.user.startsWith('demo'))enter()}})();
 }
 </script>
 </body></html>
