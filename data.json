@@ -897,6 +897,22 @@
   },
   "noticias_radar": [
     {
+      "cat": "acoes",
+      "title": "Onda de ciberataques a bancos: indiano perde ₹ 92 crore, app do Crédit Agricole expõe 400 mil e Standard Chartered fica 45 h fora do ar",
+      "link": "https://www.cryptotimes.io/2026/12/28/bitcoin-price-quantum-exposed-supply-falls-1-77m-btc/",
+      "src": "The Crypto Times",
+      "t": "2026-12-28T11:43:00+05:30",
+      "score": 3
+    },
+    {
+      "cat": "acoes",
+      "title": "Trump deixa virar lei aperto na exportação de chips de IA à China; bitcoin cai 1,8% para menos de US$ 48,5 mil e Kospi recua 1,5%",
+      "link": "https://analyticsinsight.net/news/bitcoin-falls-below-us48500-as-trump-allows-tighter-china-chip-export-restrictions",
+      "src": "Analytics Insight",
+      "t": "2026-12-28T06:30:00+05:30",
+      "score": 3
+    },
+    {
       "cat": "cripto",
       "title": "Hack de Natal na Coinbase pode ter levado US$ 86 mi, estimam analistas; Bybit congela US$ 604 mil ligados ao atacante",
       "link": "https://www.businesstoday.in/technology/story/christmas-heist-hackers-exploit-coinbase-bug-to-drain-86-million-firm-says-customer-funds-safe-575767-2026-12-27",
