@@ -1,6 +1,8 @@
 // Contrato padrão do cliente (base: v3 de 25/11/2026), versão para aceite eletrônico no terminal.
 // Revisar com o jurídico antes de abrir para clientes. Ao mudar o texto, mude VERSAO.
-export const VERSAO = "v3-terminal-2026-12-27";
+export const VERSAO = "v4-terminal-2026-12-27";
+
+const fmtCnpj = (v) => { const d = String(v || "").replace(/\D/g, ""); return d.length === 14 ? d.replace(/^(\d{2})(\d{3})(\d{3})(\d{4})(\d{2})$/, "$1.$2.$3/$4-$5") : v; };
 
 export const texto = (c) => `CONTRATO DE PRESTAÇÃO DE SERVIÇOS DE INTERMEDIAÇÃO DE ATIVOS VIRTUAIS E CÂMBIO
 Versão ${VERSAO}
@@ -9,7 +11,7 @@ Regido pelos arts. 593 a 609 e 722 a 729 do Código Civil, pela Lei nº 14.478/2
 
 CONTRATADA: ALCANTARA INVESTIMENTOS LTDA, CNPJ 62.070.207/0001-90, Rua João Perone, nº 130, Apto 62, Nova Aliança, Ribeirão Preto/SP, CEP 14.026-587, contato@alcantarainvestimentos.com, WhatsApp (16) 99322-2225, representada por seu procurador Kaynander Cesar Alcantara ("ALCANTARA").
 
-CONTRATANTE: ${c.razao}, CNPJ ${c.cnpj}, e-mail ${c.email}, representada por ${c.nome}, ${c.cargo} ("CLIENTE").
+CONTRATANTE: ${c.razao}, CNPJ ${fmtCnpj(c.cnpj)}, com sede em ${c.endereco || "{endereço da sede conforme a Receita Federal}"}, e-mail ${c.email}, representada por ${c.nome}, ${c.cargo} ("CLIENTE").
 
 CLÁUSULA 1 — DO OBJETO
 1.1. A ALCANTARA presta ao CLIENTE, pelo Alcantara Terminal e pelos canais oficiais, serviços de cotação, intermediação e liquidação de compra, venda e conversão de ativos virtuais (como USDT e USDC) contra reais e de operações de câmbio, aproximando o CLIENTE de mesas OTC, corretoras e instituições parceiras ("CONTRAPARTES").

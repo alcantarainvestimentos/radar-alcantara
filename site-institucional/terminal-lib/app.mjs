@@ -18,8 +18,18 @@ const diaSP = () => new Date(Date.now() - 3 * 3600e3).toISOString().slice(0, 10)
 const num = (v) => { const n = typeof v === "number" ? v : parseFloat(String(v ?? "").replace(/\./g, "").replace(",", ".")); return Number.isFinite(n) ? n : NaN; };
 const r2 = (v) => Math.round(v * 100) / 100, r8 = (v) => Math.round(v * 1e8) / 1e8;
 const limpaEmail = (e) => String(e || "").trim().toLowerCase().slice(0, 120);
-const publico = (u) => u && ({ id: u.id, email: u.email, empresa: u.empresa, cnpj: u.cnpj, papel: u.papel, kyc: u.kyc, nivel: u.nivel, spread: u.spread, tem2fa: !!u.totp, emailOk: u.emailOk !== false, saldos: u.saldos, criado: u.criado, kyb: u.kyb || null, didit: u.didit || null, contrato: u.contrato ? { versao: u.contrato.versao, em: u.contrato.em, nome: u.contrato.nome, cargo: u.contrato.cargo, hash: u.contrato.hash } : null });
+const publico = (u) => u && ({ id: u.id, email: u.email, empresa: u.empresa, cnpj: u.cnpj, papel: u.papel, kyc: u.kyc, nivel: u.nivel, spread: u.spread, tem2fa: !!u.totp, emailOk: u.emailOk !== false, liberado: u.papel === "operador" || !!u.liberado, liberadoEm: u.liberadoEm || null, saldos: u.saldos, criado: u.criado, kyb: u.kyb || null, didit: u.didit || null, contrato: u.contrato ? { versao: u.contrato.versao, em: u.contrato.em, nome: u.contrato.nome, cargo: u.contrato.cargo, hash: u.contrato.hash } : null });
 
+
+const tit = (t) => String(t || "").toLowerCase().replace(/(^|\s)(\S)/g, (m, a, b) => a + b.toUpperCase()).replace(/\b(De|Da|Do|Das|Dos|E)\b/g, (m) => m.toLowerCase());
+function montaEndereco(d) {
+  const cep = String(d.cep || "").replace(/\D/g, ""), lg = [d.descricao_tipo_de_logradouro, d.logradouro].filter(Boolean).join(" ");
+  if (!lg) return "";
+  return [tit(lg) + (d.numero ? ", nº " + d.numero : ""), d.complemento ? tit(d.complemento) : "", d.bairro ? tit(d.bairro) : "", d.municipio ? tit(d.municipio) + "/" + d.uf : "", cep.length === 8 ? "CEP " + cep.replace(/^(\d{5})(\d{3})$/, "$1-$2") : ""].filter(Boolean).join(", ");
+}
+// Quem pode assinar pela empresa: administradores do quadro de sócios primeiro.
+const representantes = (k) => ((k && k.dados && k.dados.socios) || []).map((s) => ({ nome: tit(s.nome), cargo: String(s.qualificacao || "Sócio").replace(/^\d+-/, "") }))
+  .sort((a, b) => (/administrador|diretor|presidente/i.test(b.cargo) ? 1 : 0) - (/administrador|diretor|presidente/i.test(a.cargo) ? 1 : 0));
 
 async function consultaCNPJ(cnpj) {
   const c = String(cnpj || "").replace(/\D/g, "");
@@ -39,7 +49,7 @@ async function consultaCNPJ(cnpj) {
   if (!d) throw new Error("Consulta à Receita indisponível agora. Tente de novo.");
   const abertura = d.data_inicio_atividade || null, meses = abertura ? Math.floor((Date.now() - Date.parse(abertura)) / (30.44 * 864e5)) : null;
   const dados = { cnpj: c, razao: d.razao_social, fantasia: d.nome_fantasia || "", situacao: d.descricao_situacao_cadastral, abertura, cnae: `${d.cnae_fiscal} ${d.cnae_fiscal_descricao || ""}`.trim(),
-    porte: d.porte || d.descricao_porte || "", capital: d.capital_social, uf: d.uf, municipio: d.municipio, socios: (d.qsa || []).map((s) => ({ nome: s.nome_socio, qualificacao: s.qualificacao_socio })) };
+    porte: d.porte || d.descricao_porte || "", capital: d.capital_social, uf: d.uf, municipio: d.municipio, endereco: montaEndereco(d), socios: (d.qsa || []).map((s) => ({ nome: s.nome_socio, qualificacao: s.qualificacao_socio })) };
   const alertas = [];
   if (String(dados.situacao).toUpperCase() !== "ATIVA") alertas.push(`Situação na Receita: ${dados.situacao}`);
   if (meses !== null && meses < 6) alertas.push(`Empresa aberta há ${meses} mês(es)`);
@@ -100,7 +110,7 @@ export async function app(req, store) {
   }
 
   if ((m0 = rota.match(/^\/cnpj\/(\d{14})$/)) && met === "GET") {
-    try { const r = await consultaCNPJ(m0[1]); return json({ razao: r.dados.razao, fantasia: r.dados.fantasia, situacao: r.dados.situacao, municipio: r.dados.municipio, uf: r.dados.uf }); }
+    try { const r = await consultaCNPJ(m0[1]); const x = r.dados; return json({ razao: x.razao, fantasia: x.fantasia, situacao: x.situacao, abertura: x.abertura, cnae: x.cnae, porte: x.porte, endereco: x.endereco, municipio: x.municipio, uf: x.uf, socios: representantes(r) }); }
     catch (e) { return erro(e.message, 404); }
   }
   if (rota === "/cadastro" && met === "POST") {
@@ -159,7 +169,7 @@ export async function app(req, store) {
   const u = await usuario();
   if (!u) return erro("Entre na sua conta.", 401);
   const exige2fa = () => u.totp && !confereTOTP(u.totp, corpo.codigo) ? erro("Informe o código do autenticador (2FA).", 403) : null;
-  const liberado = () => u.kyc !== "aprovado" ? erro("Seu cadastro ainda está em análise.", 403) : (u.papel !== "operador" && !u.contrato) ? erro("Falta assinar o contrato (Verificações → Contrato).", 403) : null;
+  const liberado = () => u.kyc !== "aprovado" ? erro("Seu cadastro ainda está em análise.", 403) : (u.papel !== "operador" && !u.contrato) ? erro("Falta assinar o contrato (Verificações → Contrato).", 403) : (u.papel !== "operador" && !u.liberado) ? erro("Contrato assinado. Aguardando a liberação da conta pela mesa.", 403) : null;
 
   // Enquanto o e-mail não for confirmado, só /eu, /sair e /email/* funcionam.
   if (u.emailOk === false && smtpLigado(env) && !["/eu", "/email/enviar", "/email/confirmar"].includes(rota)) return erro("Confirme seu e-mail com o código que enviamos antes de continuar.", 403);
@@ -212,8 +222,10 @@ export async function app(req, store) {
     return json({ url: d.url });
   }
   if (rota === "/contrato" && met === "GET") {
-    const dados = { razao: u.empresa || "{razão social}", cnpj: u.cnpj || "{CNPJ}", email: u.email, nome: u.contrato?.nome || "{nome de quem assina}", cargo: u.contrato?.cargo || "{cargo}" };
-    return json({ versao: CONTRATO_V, texto: u.contrato?.texto || contratoTexto(dados), assinado: u.contrato ? { em: u.contrato.em, nome: u.contrato.nome, cargo: u.contrato.cargo, ip: u.contrato.ip, hash: u.contrato.hash } : null });
+    if (!u.contrato && u.cnpj && !u.kyb?.dados?.endereco) { try { u.kyb = await consultaCNPJ(u.cnpj); await salva(u); } catch {} }
+    const reps = representantes(u.kyb);
+    const dados = { razao: u.empresa || "{razão social}", cnpj: u.cnpj || "{CNPJ}", endereco: u.kyb?.dados?.endereco || "", email: u.email, nome: u.contrato?.nome || "{nome de quem assina}", cargo: u.contrato?.cargo || "{cargo}" };
+    return json({ versao: CONTRATO_V, representantes: reps, texto: u.contrato?.texto || contratoTexto(dados), assinado: u.contrato ? { em: u.contrato.em, nome: u.contrato.nome, cargo: u.contrato.cargo, ip: u.contrato.ip, hash: u.contrato.hash } : null });
   }
   if (rota === "/contrato/assinar" && met === "POST") {
     if (u.contrato) return erro("Contrato já assinado.");
@@ -223,7 +235,7 @@ export async function app(req, store) {
     if (nome.length < 5 || !cargo) return erro("Informe o nome completo e o cargo de quem assina.");
     if (corpo.aceite !== true) return erro("Marque que leu e aceita o contrato.");
     const bl = exige2fa(); if (bl) return bl;
-    const txt = contratoTexto({ razao: u.empresa, cnpj: u.cnpj, email: u.email, nome, cargo }), hash = createHash("sha256").update(txt).digest("hex");
+    const txt = contratoTexto({ razao: u.empresa, cnpj: u.cnpj, endereco: u.kyb?.dados?.endereco || "", email: u.email, nome, cargo }), hash = createHash("sha256").update(txt).digest("hex");
     u.contrato = { versao: CONTRATO_V, texto: txt, hash, nome, cargo, em: agora(), ip, navegador: String(req.headers.get("user-agent") || "").slice(0, 200) };
     await salva(u);
     const reg = (await get("contratos")) || []; reg.unshift({ uid: u.id, empresa: u.empresa, versao: CONTRATO_V, hash, em: u.contrato.em, ip }); await set("contratos", reg.slice(0, 5000));
@@ -391,6 +403,14 @@ export async function app(req, store) {
       if (!x.cnpj) return erro("Cliente sem CNPJ.");
       try { x.kyb = await consultaCNPJ(x.cnpj); } catch (e) { return erro(e.message); }
       await salva(x); return json({ ok: true, cliente: publico(x) });
+    }
+    if ((m = rota.match(/^\/op\/clientes\/([A-Z0-9]+)\/liberar$/)) && met === "POST") {
+      const x = await get("u:" + m[1]); if (!x) return erro("Cliente não encontrado.", 404);
+      if (corpo.desfazer) { x.liberado = false; x.liberadoEm = null; await set("u:" + x.id, x); return json({ ok: true, cliente: publico(x) }); }
+      if (x.kyc !== "aprovado") return erro("A verificação da empresa ainda não foi aprovada.");
+      if (!x.contrato) return erro("O cliente ainda não assinou o contrato.");
+      x.liberado = true; x.liberadoEm = agora(); x.liberadoPor = u.email; await set("u:" + x.id, x);
+      return json({ ok: true, cliente: publico(x) });
     }
     if ((m = rota.match(/^\/op\/clientes\/([A-Z0-9]+)\/email-ok$/)) && met === "POST") {
       const x = await get("u:" + m[1]); if (!x) return erro("Cliente não encontrado.", 404);
