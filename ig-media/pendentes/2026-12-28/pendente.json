@@ -1,0 +1,13 @@
+{
+  "tema": "EUA atacam Cuba",
+  "resumo": "Trump diz que os EUA lançaram 'ataque de precisão' contra Cuba; Cuba pede reunião na ONU; Nasdaq -0,8%, ouro -1%, bitcoin até -4%.",
+  "legenda": "🚨 BREAKING NEWS: Trump diz que os EUA lançaram um 'ataque de precisão' contra Cuba. Cuba chama de injustificado e pede reunião na ONU. Mercado em aversão a risco. Responde com A ou B. Acompanhe ao vivo: radaralcantara.com.br\n\nInformativo, não é recomendação. @kaaka_alcantara",
+  "fontes": [
+    "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
+    "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike"
+  ],
+  "slot": "alerta",
+  "type": "story",
+  "tag": "kaaka_alcantara",
+  "autopublicar": true
+}
