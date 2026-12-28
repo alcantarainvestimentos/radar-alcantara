@@ -2,7 +2,8 @@
 import { hashSenha, confereSenha, criaSessao, leSessao, novoSegredo2FA, confereTOTP, novoId } from "./seguranca.mjs";
 import { parceiro, PARCEIROS } from "./parceiros.mjs";
 import { VERSAO as CONTRATO_V, texto as contratoTexto } from "./contrato.mjs";
-import { createHash, createHmac, timingSafeEqual } from "node:crypto";
+import { createHash, createHmac, timingSafeEqual, randomInt } from "node:crypto";
+import { smtpLigado, enviaCodigo } from "./email.mjs";
 
 const ATIVOS = ["USDT", "USDC", "BTC", "ETH", "SOL"];
 const MIN_ORDEM = 100, MAX_ORDEM = 1_000_000, TRAVA_S = 15;
@@ -17,7 +18,7 @@ const diaSP = () => new Date(Date.now() - 3 * 3600e3).toISOString().slice(0, 10)
 const num = (v) => { const n = typeof v === "number" ? v : parseFloat(String(v ?? "").replace(/\./g, "").replace(",", ".")); return Number.isFinite(n) ? n : NaN; };
 const r2 = (v) => Math.round(v * 100) / 100, r8 = (v) => Math.round(v * 1e8) / 1e8;
 const limpaEmail = (e) => String(e || "").trim().toLowerCase().slice(0, 120);
-const publico = (u) => u && ({ id: u.id, email: u.email, empresa: u.empresa, cnpj: u.cnpj, papel: u.papel, kyc: u.kyc, nivel: u.nivel, spread: u.spread, tem2fa: !!u.totp, saldos: u.saldos, criado: u.criado, kyb: u.kyb || null, didit: u.didit || null, contrato: u.contrato ? { versao: u.contrato.versao, em: u.contrato.em, nome: u.contrato.nome, cargo: u.contrato.cargo, hash: u.contrato.hash } : null });
+const publico = (u) => u && ({ id: u.id, email: u.email, empresa: u.empresa, cnpj: u.cnpj, papel: u.papel, kyc: u.kyc, nivel: u.nivel, spread: u.spread, tem2fa: !!u.totp, emailOk: u.emailOk !== false, saldos: u.saldos, criado: u.criado, kyb: u.kyb || null, didit: u.didit || null, contrato: u.contrato ? { versao: u.contrato.versao, em: u.contrato.em, nome: u.contrato.nome, cargo: u.contrato.cargo, hash: u.contrato.hash } : null });
 
 
 async function consultaCNPJ(cnpj) {
@@ -69,6 +70,12 @@ export async function app(req, store) {
     return uid ? get("u:" + uid) : null;
   };
   const salva = (u) => set("u:" + u.id, u);
+  // Gera e envia o código de confirmação de e-mail (guardado só o hash). Devolve null se enviou, ou a mensagem de erro.
+  const mandaCodigo = async (u) => {
+    const cod = String(randomInt(0, 1e6)).padStart(6, "0"), hs = (u.emailCod?.envios || []).filter((t) => Date.now() - t < 3600e3);
+    u.emailCod = { hash: createHash("sha256").update(u.id + ":" + cod).digest("hex"), ate: Date.now() + 15 * 60e3, tent: 0, envios: [...hs, Date.now()] };
+    try { await enviaCodigo(env, u.email, cod); return null; } catch (e) { console.log("smtp", e.message); return "Não foi possível enviar o e-mail agora. Tente de novo em instantes."; }
+  };
   const lanca = async (uid, l) => { const k = "ext:" + uid, x = (await get(k)) || []; x.unshift({ id: novoId(), t: agora(), ...l }); await set(k, x.slice(0, 2000)); };
   const uso = async (uid) => (await get(`uso:${uid}:${diaSP()}`)) || { pixIn: 0, saqueDia: 0, saqueNoite: 0, ordens: 0 };
   const somaUso = async (uid, campo, v) => { const u = await uso(uid); u[campo] = r2((u[campo] || 0) + v); await set(`uso:${uid}:${diaSP()}`, u); };
@@ -104,9 +111,11 @@ export async function app(req, store) {
     if (ehMesa) await set("tem-operador", { email, t: agora() });
     const u = { id: novoId(), email, senha: hashSenha(senha), empresa: String(corpo.empresa || "").slice(0, 120), cnpj: String(corpo.cnpj || "").replace(/\D/g, "").slice(0, 14),
       papel: ehMesa ? "operador" : "cliente", kyc: ehMesa ? "aprovado" : "pendente", nivel: ehMesa ? "V3" : "V0", spread: null, totp: null,
-      saldos: { BRL: 0, USDT: 0, USDC: 0, BTC: 0, ETH: 0, SOL: 0 }, criado: agora() };
+      saldos: { BRL: 0, USDT: 0, USDC: 0, BTC: 0, ETH: 0, SOL: 0 }, criado: agora(), emailOk: ehMesa || !smtpLigado(env) };
     if (u.cnpj) { try { u.kyb = await consultaCNPJ(u.cnpj); if (!u.empresa) u.empresa = u.kyb.dados.razao; } catch (e) { u.kyb = { erro: e.message }; } }
+    let envio = null; if (!u.emailOk) envio = await mandaCodigo(u);
     await salva(u); await set("e:" + email, { id: u.id }); idx.push(u.id); await set("usuarios", idx);
+    if (!u.emailOk) return json({ ok: true, usuario: publico(u), aviso: envio ? "Conta criada, mas não conseguimos enviar o código agora. Entre e peça um novo código." : `Conta criada. Enviamos um código de 6 dígitos para ${email}.` }, 201, { "set-cookie": cookie(criaSessao(await segredo(), u.id), 12 * 3600) });
     return json({ ok: true, usuario: publico(u), aviso: u.papel === "operador" ? "Conta da mesa Alcantara criada (operador)." : "Cadastro recebido. A mesa analisa o KYB antes de liberar operações." }, 201);
   }
 
@@ -149,6 +158,25 @@ export async function app(req, store) {
   const exige2fa = () => u.totp && !confereTOTP(u.totp, corpo.codigo) ? erro("Informe o código do autenticador (2FA).", 403) : null;
   const liberado = () => u.kyc !== "aprovado" ? erro("Seu cadastro ainda está em análise.", 403) : (u.papel !== "operador" && !u.contrato) ? erro("Falta assinar o contrato (Verificações → Contrato).", 403) : null;
 
+  // Enquanto o e-mail não for confirmado, só /eu, /sair e /email/* funcionam.
+  if (u.emailOk === false && smtpLigado(env) && !["/eu", "/email/enviar", "/email/confirmar"].includes(rota)) return erro("Confirme seu e-mail com o código que enviamos antes de continuar.", 403);
+  if (rota === "/email/enviar" && met === "POST") {
+    if (u.emailOk !== false) return erro("Seu e-mail já está confirmado.");
+    const ult = (u.emailCod?.envios || []).filter((t) => Date.now() - t < 3600e3);
+    if (ult.length && Date.now() - ult[ult.length - 1] < 60e3) return erro("Aguarde 1 minuto para pedir outro código.", 429);
+    if (ult.length >= 5) return erro("Muitos pedidos de código. Tente de novo em 1 hora.", 429);
+    const falha = await mandaCodigo(u); await salva(u);
+    return falha ? erro(falha, 502) : json({ ok: true, aviso: `Enviamos um novo código para ${u.email}.` });
+  }
+  if (rota === "/email/confirmar" && met === "POST") {
+    if (u.emailOk !== false) return json({ ok: true, usuario: publico(u) });
+    const c = u.emailCod; if (!c || c.ate < Date.now()) return erro("Código expirado. Peça um novo.");
+    if (c.tent >= 5) return erro("Muitas tentativas erradas. Peça um novo código.", 429);
+    const h = createHash("sha256").update(u.id + ":" + String(corpo.codigo || "").replace(/\D/g, "")).digest("hex");
+    if (!timingSafeEqual(Buffer.from(h), Buffer.from(c.hash))) { c.tent++; await salva(u); return erro(`Código incorreto. ${5 - c.tent} tentativa(s) restante(s).`); }
+    u.emailOk = true; u.emailConfirmado = agora(); delete u.emailCod; await salva(u);
+    return json({ ok: true, usuario: publico(u) });
+  }
   if (rota === "/eu") return json({ usuario: publico(u), uso: await uso(u.id), limites: LIM, config: { spread: u.spread ?? (await cfg()).spread, parceiro: (await cfg()).parceiro } });
 
   if (rota === "/2fa/iniciar" && met === "POST") {
