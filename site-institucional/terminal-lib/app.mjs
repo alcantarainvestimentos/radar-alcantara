@@ -107,6 +107,13 @@ export async function app(req, store) {
     u.totp = u.totpNovo; delete u.totpNovo; await salva(u); return json({ ok: true });
   }
 
+  if (rota === "/perfil" && met === "POST") {
+    const emp = String(corpo.empresa || "").trim().slice(0, 120), cnpj = String(corpo.cnpj || "").replace(/\D/g, "").slice(0, 14);
+    if (cnpj && cnpj.length !== 14) return erro("CNPJ precisa ter 14 dígitos.");
+    const mudou = (u.empresa && emp !== u.empresa) || (u.cnpj && cnpj !== u.cnpj);
+    u.empresa = emp; u.cnpj = cnpj; if (mudou && u.papel !== "operador" && u.kyc === "aprovado") u.kyc = "pendente";
+    await salva(u); return json({ ok: true, usuario: publico(u) });
+  }
   if (rota === "/extrato") return json({ lancamentos: (await get("ext:" + u.id)) || [] });
   if (rota === "/ordens" && met === "GET") return json({ ordens: (await get("ords:" + u.id)) || [] });
 
@@ -169,6 +176,42 @@ export async function app(req, store) {
     return json({ ok: true, envio: { id, chave, valor, ...r }, saldos: u.saldos });
   }
 
+  /* ---- carteiras de saque (whitelist): nasce em análise, a mesa aprova, e só libera 12 h depois do cadastro ---- */
+  const CARENCIA = 12 * 3600e3;
+  const estadoCarteira = (c) => c.status === "aprovada" && Date.now() < Date.parse(c.criada) + CARENCIA ? "carencia" : c.status;
+  const vista = (c) => ({ ...c, estado: estadoCarteira(c), liberaEm: new Date(Date.parse(c.criada) + CARENCIA).toISOString() });
+  if (rota === "/carteiras" && met === "GET") return json({ carteiras: ((await get("cart:" + u.id)) || []).map(vista) });
+  if (rota === "/carteiras" && met === "POST") {
+    const bl = exige2fa(); if (bl) return bl;
+    const ativo = String(corpo.ativo || "").toUpperCase(), rede = String(corpo.rede || "").slice(0, 40), end = String(corpo.endereco || "").trim().slice(0, 120), nome = String(corpo.nome || "").slice(0, 60);
+    if (!ATIVOS.includes(ativo)) return erro("Ativo não aceito.");
+    if (!/^[A-Za-z0-9:]{20,120}$/.test(end)) return erro("Endereço inválido.");
+    const l = (await get("cart:" + u.id)) || [];
+    if (l.some((c) => c.endereco === end && c.ativo === ativo && c.status !== "recusada")) return erro("Esse endereço já está cadastrado.");
+    const c = { id: novoId(), ativo, rede, endereco: end, nome: nome || "Sem nome", status: "analise", criada: agora() };
+    l.unshift(c); await set("cart:" + u.id, l);
+    const fila = (await get("cart:fila")) || []; fila.unshift({ uid: u.id, id: c.id }); await set("cart:fila", fila.slice(0, 1000));
+    return json({ carteira: vista(c), aviso: "Endereço em análise. A mesa aprova e ele só fica liberado 12 h depois do cadastro." }, 201);
+  }
+  if ((m = rota.match(/^\/carteiras\/([A-Z0-9]+)\/remover$/)) && met === "POST") {
+    const bl = exige2fa(); if (bl) return bl;
+    const l = (await get("cart:" + u.id)) || [], i = l.findIndex((c) => c.id === m[1]);
+    if (i < 0) return erro("Endereço não encontrado.", 404);
+    l.splice(i, 1); await set("cart:" + u.id, l); return json({ ok: true });
+  }
+  if (rota === "/cripto/saque" && met === "POST") {
+    const bl = liberado() || exige2fa(); if (bl) return bl;
+    const l = (await get("cart:" + u.id)) || [], c = l.find((x) => x.id === corpo.carteira);
+    if (!c || estadoCarteira(c) !== "aprovada") return erro("Saque só para endereço aprovado e fora da carência de 12 h.");
+    const qtd = num(corpo.qtd);
+    if (!(qtd > 0) || qtd > (u.saldos[c.ativo] || 0)) return erro(`Quantidade inválida ou acima do saldo de ${c.ativo}.`);
+    u.saldos[c.ativo] = r8(u.saldos[c.ativo] - qtd); await salva(u);
+    const sq = { id: novoId(), uid: u.id, empresa: u.empresa || u.email, ativo: c.ativo, rede: c.rede, endereco: c.endereco, qtd: r8(qtd), status: "aguardando", t: agora() };
+    await set("saq:" + sq.id, sq); const f = (await get("saq:fila")) || []; f.unshift(sq.id); await set("saq:fila", f.slice(0, 1000));
+    await lanca(u.id, { desc: `Saque de ${c.ativo} (aguardando a mesa) · ${c.nome}`, ativo: c.ativo, valor: -qtd, saldo: u.saldos[c.ativo], ref: sq.id });
+    return json({ saque: sq, aviso: "Saque registrado. A mesa confere e libera o envio." });
+  }
+
   if (rota === "/comprovantes" && met === "POST") {
     const valor = num(corpo.valor), digitado = num(corpo.digitado), cnpj = String(corpo.cnpj || "").replace(/\D/g, ""), e2e = String(corpo.e2e || "").trim().toUpperCase().slice(0, 40);
     if (!(valor > 0)) return erro("Informe o valor do comprovante.");
@@ -205,6 +248,27 @@ export async function app(req, store) {
       if (corpo.nivel) x.nivel = String(corpo.nivel).slice(0, 4);
       if (corpo.spread !== undefined) x.spread = corpo.spread === null || corpo.spread === "" ? null : Math.max(0, Math.min(10, num(corpo.spread)));
       await salva(x); return json({ ok: true, cliente: publico(x) });
+    }
+    if (rota === "/op/carteiras") {
+      const fila = (await get("cart:fila")) || [], out = [];
+      for (const it of fila.slice(0, 200)) { const l = (await get("cart:" + it.uid)) || [], c = l.find((x) => x.id === it.id); if (!c) continue; const x = await get("u:" + it.uid); out.push({ ...vista(c), uid: it.uid, empresa: x?.empresa || x?.email }); }
+      const sf = (await get("saq:fila")) || [], saques = [];
+      for (const id of sf.slice(0, 100)) { const q = await get("saq:" + id); if (q && q.status === "aguardando") saques.push(q); }
+      return json({ carteiras: out, saques });
+    }
+    if ((m = rota.match(/^\/op\/carteiras\/([A-Z0-9]+)\/([A-Z0-9]+)\/(aprovar|recusar)$/)) && met === "POST") {
+      const l = (await get("cart:" + m[1])) || [], c = l.find((x) => x.id === m[2]);
+      if (!c) return erro("Endereço não encontrado.", 404);
+      if (c.status !== "analise") return erro("Esse endereço já foi analisado.");
+      c.status = m[3] === "aprovar" ? "aprovada" : "recusada"; c.analisadaEm = agora(); c.analisadaPor = u.email;
+      await set("cart:" + m[1], l); return json({ ok: true, carteira: vista(c) });
+    }
+    if ((m = rota.match(/^\/op\/saques\/([A-Z0-9]+)\/(liberar|recusar)$/)) && met === "POST") {
+      const q = await get("saq:" + m[1]); if (!q || q.status !== "aguardando") return erro("Saque não encontrado ou já tratado.", 404);
+      const x = await get("u:" + q.uid);
+      if (m[2] === "recusar") { x.saldos[q.ativo] = r8(x.saldos[q.ativo] + q.qtd); await set("u:" + x.id, x); q.status = "recusado"; await lanca(x.id, { desc: `Saque de ${q.ativo} recusado (estorno)`, ativo: q.ativo, valor: q.qtd, saldo: x.saldos[q.ativo], ref: q.id }); }
+      else { const r = await parceiro((await cfg()).parceiro).enviarCripto({ ativo: q.ativo, rede: q.rede, endereco: q.endereco, qtd: q.qtd, id: q.id }); q.status = "enviado"; q.hash = r.hash; }
+      q.tratadoEm = agora(); q.tratadoPor = u.email; await set("saq:" + q.id, q); return json({ ok: true, saque: q });
     }
     if (rota === "/op/config" && met === "POST") {
       const c = await cfg();
