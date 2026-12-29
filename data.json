@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-12-28T18:40:00-03:00",
-  "referencia": "Fechamento de segunda, 28/12/2026",
+  "atualizado_em": "2026-12-29T09:08:00-03:00",
+  "referencia": "Fechamento de segunda, 28/12/2026 · pré-abertura de terça 29/12",
   "postura": {
     "estado": "NEUTRO",
     "positivos": 3,
@@ -362,8 +362,8 @@
     {
       "data": "2026-12-29",
       "hora": "—",
-      "evento": "Penúltimo pregão de 2026 na B3",
-      "peso": "baixo"
+      "evento": "Taxa de desemprego (PNAD) e contas públicas; penúltimo pregão de 2026 na B3",
+      "peso": "médio"
     },
     {
       "data": "2026-12-30",
