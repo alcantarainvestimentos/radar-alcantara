@@ -905,6 +905,14 @@
   "noticias_radar": [
     {
       "cat": "acoes",
+      "title": "Wall Street fecha em queda após ataques dos EUA a Cuba e recuo das big techs",
+      "link": "https://www.aol.com/articles/us-stocks-slip-following-us-214226000.html",
+      "src": "AP",
+      "t": "2026-12-28T16:10:00-05:00",
+      "score": 3
+    },
+    {
+      "cat": "acoes",
       "title": "Ataque dos EUA a Cuba derruba Wall Street: Nasdaq cai 0,8%, dólar sobe, ouro perde 1% e aéreas e cruzeiros afundam",
       "link": "https://finance.yahoo.com/markets/articles/wall-street-slips-dollar-rises-144540292.html",
       "src": "Yahoo Finance",
