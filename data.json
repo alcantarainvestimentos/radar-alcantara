@@ -910,6 +910,14 @@
   "noticias_radar": [
     {
       "cat": "cripto",
+      "title": "Corretora brasileira Brasil Bitcoin tira plataforma do ar após suspeita de hack de US$ 6,7 mi; sem prazo para reabrir",
+      "link": "https://cryptobriefing.com/brasil-bitcoin-halts-operations-suspected-hack/",
+      "src": "Crypto Briefing",
+      "t": "2026-12-29T12:51:00-05:00",
+      "score": 3
+    },
+    {
+      "cat": "cripto",
       "title": "Bitcoin reage após tombo com ataque dos EUA a Cuba: BTC, ether e SOL sobem com chips asiáticos; Zcash salta 5%",
       "link": "https://www.coindesk.com/markets/2026/12/29/zcash-jumps-5-as-bitcoin-ether-and-sol-climb-with-asian-chip-stocks",
       "src": "CoinDesk",
@@ -956,6 +964,14 @@
       "src": "CNN Brasil",
       "t": "2026-12-28T10:01:00-03:00",
       "score": 3
+    },
+    {
+      "cat": "cripto",
+      "title": "Coinbase confirma ataque no Natal: bug em depósitos permitiu tirar caixa da empresa; estimativas passam de US$ 86 mi",
+      "link": "https://www.techradar.com/pro/security/coinbase-confirms-attackers-hacked-its-systems-on-christmas-day",
+      "src": "TechRadar",
+      "t": "2026-12-28T12:05:00+00:00",
+      "score": 4
     },
     {
       "cat": "cripto",
