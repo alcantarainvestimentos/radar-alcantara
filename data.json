@@ -904,6 +904,22 @@
   },
   "noticias_radar": [
     {
+      "cat": "cripto",
+      "title": "Bitcoin reage após tombo com ataque dos EUA a Cuba: BTC, ether e SOL sobem com chips asiáticos; Zcash salta 5%",
+      "link": "https://www.coindesk.com/markets/2026/12/29/zcash-jumps-5-as-bitcoin-ether-and-sol-climb-with-asian-chip-stocks",
+      "src": "CoinDesk",
+      "t": "2026-12-29T06:00:00-05:00",
+      "score": 3
+    },
+    {
+      "cat": "acoes",
+      "title": "Ibovespa abre terça de olho no desemprego, nas contas públicas e na tensão entre EUA e Cuba",
+      "link": "https://exame.com/invest/mercados/ibovespa-hoje-29-12-2026/",
+      "src": "Exame",
+      "t": "2026-12-29T07:30:00-03:00",
+      "score": 2
+    },
+    {
       "cat": "acoes",
       "title": "Ásia ignora ataque dos EUA a Cuba: Kospi sobe 1,2%, Hang Seng 1,1% e petróleo Brent avança 1,1% a US$ 88,98",
       "link": "https://abcnews.com/Business/wireStory/asian-shares-advance-despite-losses-us-technology-stocks-139227787",
