@@ -1,30 +1,30 @@
 {
-  "atualizado_em": "2026-12-29T12:37:00-03:00",
-  "referencia": "Pregão de terça, 29/12/2026 (parcial às 12h37)",
+  "atualizado_em": "2026-12-29T18:37:00-03:00",
+  "referencia": "Fechamento de terça, 29/12/2026",
   "postura": {
     "estado": "NEUTRO",
     "positivos": 3,
     "total": 6,
     "desde": "2026-12-28",
     "conviccao": "MÉDIA",
-    "resumo": "Postura NEUTRO na parcial desta terça (29/12), com 3 de 6 sinais positivos e convicção MÉDIA (desde 28/12). O Ibovespa sobe 0,35%, a 167.588 pts às 10h30, e o dólar recua 0,05%, a R$ 5,677, depois do desemprego de 5,0%, o menor da série do IBGE. Em NY, abertura morna com o ataque dos EUA a Cuba no radar: S&P 500 −0,06%, Nasdaq −0,03% e Dow +0,03% às 11h36; Treasury de 10 anos a 5,06%. Brent sobe ~1%, a US$ 91, com ataques a petroleiros em Ormuz; BTC perto de US$ 48,6 mil (+0,9%)."
+    "resumo": "Postura NEUTRO no fechamento desta terça (29/12), com 3 de 6 sinais positivos e convicção MÉDIA (desde 28/12). O Ibovespa subiu 0,82%, a 168.361 pts, no penúltimo pregão de 2026, mesmo com o tombo de 19,4% de Magalu; o dólar fechou quase estável (−0,03%), a R$ 5,678, depois do desemprego de 5,0%, o menor da série. Em NY, S&P 500 −0,34%, Nasdaq −0,62% e Dow −0,05%, com chips em queda, o 10 anos a 5,06% e leilão fraco de papéis de 7 anos. Brent recua 0,9%, a US$ 87,18; BTC perto de US$ 48,1 mil (−0,9%). A Brasil Bitcoin saiu do ar após suspeita de hack."
   },
   "sinais": [
     {
       "nome": "Ibovespa 5 pregões",
-      "valor": "+1,53%",
+      "valor": "+2,00%",
       "estado": "pos",
       "regra": "Positivo se o índice subiu nos últimos 5 pregões"
     },
     {
       "nome": "Ibovespa 1 mês",
-      "valor": "−5,09%",
+      "valor": "−4,65%",
       "estado": "neg",
       "regra": "Positivo se o índice está acima de 1 mês atrás"
     },
     {
       "nome": "Dólar 5 pregões",
-      "valor": "+0,31%",
+      "valor": "+0,33%",
       "estado": "neg",
       "regra": "Positivo se o dólar caiu na semana (real mais forte)"
     },
@@ -36,13 +36,13 @@
     },
     {
       "nome": "VIX",
-      "valor": "15,9",
+      "valor": "15,6",
       "estado": "pos",
       "regra": "Positivo se o VIX está abaixo de 20"
     },
     {
       "nome": "S&P 500 no dia",
-      "valor": "−0,06%",
+      "valor": "−0,34%",
       "estado": "neg",
       "regra": "Positivo se o S&P 500 subiu no último pregão"
     }
@@ -52,21 +52,21 @@
       "codigo": "WIN",
       "nome": "Ibovespa",
       "vies": "alta",
-      "nivel": "167.588 pts",
-      "dia": 0.35,
-      "semana": 1.53,
-      "mes": -5.09,
-      "nota": "167.587,72 pts às 10h30 (A Rede), em alta no penúltimo pregão de 2026, após o desemprego de 5,0% no trimestre até novembro (menor da série). Às 10h37, destaque de alta para Assaí (+4,0%) e de baixa para Magalu (−8,9%, TradeMap), após notícia do Valor sobre negociação de fatia minoritária com empresa chinesa. Semana = vs 18/12 (165.061, 5 pregões); mês = vs 27/11 (176.573)."
+      "nivel": "168.361 pts",
+      "dia": 0.82,
+      "semana": 2.0,
+      "mes": -4.65,
+      "nota": "Fechou a 168.361,06 pts (+0,82%, BPMoney) no penúltimo pregão de 2026, após o desemprego de 5,0% (menor da série). Altas de Hapvida (+7,1%), Assaí (+4,3%) e Vibra (+4,2%); Magalu desabou 19,4% (R$ 8,12) após notícia de negociação de fatia minoritária com empresa chinesa, e Bradesco caiu ~2%. Semana = vs 18/12 (165.061, 5 pregões); mês = vs 27/11 (176.573)."
     },
     {
       "codigo": "WDO",
       "nome": "Dólar comercial",
       "vies": "neutro",
-      "nivel": "R$ 5,677",
-      "dia": -0.05,
-      "semana": 0.31,
-      "mes": 2.92,
-      "nota": "R$ 5,6766 (−0,05%) às 10h30 (A Rede), praticamente estável depois da alta de 0,57% de segunda com o ataque dos EUA a Cuba. Semana = vs 18/12 (R$ 5,659); mês = vs 27/11 (R$ 5,516)."
+      "nivel": "R$ 5,678",
+      "dia": -0.03,
+      "semana": 0.33,
+      "mes": 2.93,
+      "nota": "Fechou a R$ 5,6778 (−0,03%, BPMoney), praticamente estável depois da alta de 0,57% de segunda com o ataque dos EUA a Cuba. Semana = vs 18/12 (R$ 5,659); mês = vs 27/11 (R$ 5,516)."
     },
     {
       "codigo": "DI F31",
@@ -76,64 +76,64 @@
       "dia": 0.03,
       "semana": -0.58,
       "mes": null,
-      "nota": "Sem taxa de DI de hoje localizada até a parcial; mantido o último dado (jan/31 a 13,57% em 23/12, às 9h20, Valor). O Treasury de 10 anos sobe a 5,06% e o desemprego na mínima da série reforça a cautela com a inflação de serviços. Semana = vs 14,15% no ajuste de 10/12."
+      "nota": "Sem taxa de DI de hoje localizada até o fechamento; mantido o último dado (jan/31 a 13,57% em 23/12, às 9h20, Valor). O Treasury de 10 anos a 5,06% e o desemprego na mínima da série reforçam a cautela com a inflação de serviços. Semana = vs 14,15% no ajuste de 10/12."
     },
     {
       "codigo": "BTC",
       "nome": "Bitcoin",
       "vies": "neutro",
-      "nivel": "US$ 48.643",
-      "dia": 0.9,
-      "semana": 2.2,
+      "nivel": "US$ 48.122",
+      "dia": -0.9,
+      "semana": 1.1,
       "mes": null,
-      "nota": "US$ 48.643 (+0,9% em 24h) às 7h14 de Brasília (Investing.com), abaixo de US$ 49 mil e perto do preço realizado (~US$ 49,4 mil), com demanda à vista fraca. Semana = vs 22/12 (US$ 47.581)."
+      "nota": "Cerca de US$ 48.122 (−0,9% em 24h) às 14h31 de Brasília (TheStreet), de novo abaixo de US$ 49 mil depois de tocar US$ 49,2 mil de madrugada (CoinGecko). Semana = vs 22/12 (US$ 47.581)."
     }
   ],
   "fita": [
     {
       "nome": "IBOV",
-      "valor": "167.588",
-      "var": 0.35
+      "valor": "168.361",
+      "var": 0.82
     },
     {
       "nome": "USD/BRL",
-      "valor": "5,677",
-      "var": -0.05
-    },
-    {
-      "nome": "S&P 500",
-      "valor": "7.414",
-      "var": -0.06
-    },
-    {
-      "nome": "NASDAQ",
-      "valor": "25.082",
+      "valor": "5,678",
       "var": -0.03
     },
     {
+      "nome": "S&P 500",
+      "valor": "7.393",
+      "var": -0.34
+    },
+    {
+      "nome": "NASDAQ",
+      "valor": "24.936",
+      "var": -0.62
+    },
+    {
       "nome": "DOW",
-      "valor": "50.497",
-      "var": 0.03
+      "valor": "50.456",
+      "var": -0.05
     },
     {
       "nome": "VIX",
-      "valor": "15,9",
-      "var": 2.98
-    },
-    {
-      "nome": "BRENT",
-      "valor": "91,10",
+      "valor": "15,6",
       "var": 1.0
     },
     {
+      "nome": "BRENT",
+      "valor": "87,18",
+      "var": -0.92
+    },
+    {
       "nome": "OURO",
-      "valor": "3.606",
-      "var": -0.04
+      "valor": "3.568",
+      "var": -1.0
     },
     {
       "nome": "BTC",
-      "valor": "48.643",
-      "var": 0.9
+      "valor": "48.122",
+      "var": -0.9
     },
     {
       "nome": "ETH",
@@ -162,18 +162,18 @@
   "alertas": [
     {
       "nivel": "alerta",
-      "titulo": "Cuba: Trump fala em \"fase um\"; mercados seguem calmos",
-      "texto": "Trump chamou o ataque a Havana de \"fase um\" de uma campanha para mudar Cuba, sugerindo nova escalada, e o Conselho de Segurança da ONU faz reunião de emergência nesta terça. Por ora a reação é contida: S&P 500 −0,06% e Nasdaq −0,03% na abertura, VIX perto de 15,9 e Brent a US$ 91 (+1%), também pressionado por ataques a petroleiros em Ormuz. Aqui, Ibovespa +0,35% e dólar estável. Informativo, sem recomendação."
+      "titulo": "Brasil Bitcoin sai do ar após suspeita de hack",
+      "texto": "A corretora brasileira Brasil Bitcoin suspendeu o acesso à plataforma após suspeita de ataque de cerca de US$ 6,7 milhões em 15 blockchains, sem prazo para reabrir (Cointelegraph, Times Brasil). Quem tem saldo lá está sem acesso; cuidado com golpes de falso suporte. Informativo, sem recomendação."
     },
     {
       "nivel": "alerta",
       "titulo": "Binance: redes de 5 tokens encerradas desde 25/12",
-      "texto": "Desde 25/12, a Binance não aceita depósitos e saques de EUL, HYPER, MAV, ZBT e ACE em seis redes; depósitos enviados por essas redes podem ser perdidos. O caso do ataque de US$ 6,3 bi, de outubro, segue em aberto. Nenhum problema novo na Binance até a parcial de 29/12; BTC a US$ 48,6 mil (+0,9%). Informativo, sem recomendação."
+      "texto": "Desde 25/12, a Binance não aceita depósitos e saques de EUL, HYPER, MAV, ZBT e ACE em seis redes; depósitos enviados por essas redes podem ser perdidos. O caso do ataque de US$ 6,3 bi, de outubro, segue em aberto. Nenhum problema novo na Binance até o fechamento de 29/12; BTC a US$ 48,1 mil (−0,9%). Informativo, sem recomendação."
     },
     {
-      "nivel": "info",
-      "titulo": "Magalu despenca com notícia de venda de fatia a chineses",
-      "texto": "MGLU3 caía 8,9% às 10h37 (TradeMap) após o Valor Econômico noticiar negociações para vender uma participação minoritária a uma empresa chinesa; a companhia não comentou. Informativo, sem recomendação."
+      "nivel": "alerta",
+      "titulo": "Cuba e juros dos EUA no radar; Magalu desaba 19%",
+      "texto": "Trump chamou o ataque a Havana de \"fase um\" e a ONU fez reunião de emergência; em NY, S&P 500 −0,34% e Nasdaq −0,62%, com chips em queda, 10 anos a 5,06% e leilão fraco de títulos de 7 anos. A ata do Fomc sai na quarta. Aqui, Ibovespa +0,82%, mas MGLU3 caiu 19,4% com notícia de venda de fatia a chineses. Informativo, sem recomendação."
     }
   ],
   "indicadores": [
@@ -206,7 +206,7 @@
       "valor": "13,57%",
       "estado": "neg",
       "selo": "alta após IPCA-15 (manhã)",
-      "agora": "Jan/31 a 13,57% (de 13,54%) e jan/28 a 13,55% às 9h20 (Valor, via Times Brasil), em alta após o IPCA-15 de 0,67%; a curva perdeu força ao longo do dia (BPMoney). A cobrança de CBS, IBS e Imposto Seletivo foi adiada para 1º/3/2027.",
+      "agora": "Sem taxa de DI de hoje localizada até o fechamento; mantido o último dado: jan/31 a 13,57% (de 13,54%) e jan/28 a 13,55% às 9h20 de 23/12 (Valor, via Times Brasil), após o IPCA-15 de 0,67%.",
       "o_que_e": "A taxa de juros que o mercado cobra para emprestar ao governo até 2031. Mede o prêmio de risco de longo prazo.",
       "como_ler": "DI longo subindo encarece o valuation das ações, principalmente de empresas de crescimento e ligadas ao consumo. Queda costuma anteceder alta da bolsa."
     },
@@ -214,10 +214,10 @@
       "id": "cambio",
       "grupo": "Brasil",
       "nome": "Dólar comercial",
-      "valor": "R$ 5,677",
+      "valor": "R$ 5,678",
       "estado": "neutro",
-      "selo": "−0,05% (parcial)",
-      "agora": "R$ 5,6766 (−0,05%) às 10h30 (A Rede), estável após a alta de 0,57% de segunda com o ataque a Cuba; acumula cerca de +3,4% em 2026. Focus de 28/12 mantém R$ 5,68 para o fim de 2026.",
+      "selo": "−0,03% no dia",
+      "agora": "Fechou a R$ 5,6778 (−0,03%, BPMoney), estável após a alta de 0,57% de segunda com o ataque a Cuba; acumula cerca de +3,4% em 2026. Focus de 28/12 mantém R$ 5,68 para o fim de 2026.",
       "o_que_e": "A cotação do dólar no mercado à vista.",
       "como_ler": "Dólar subindo favorece exportadoras (Suzano, Embraer, petroleiras) e pressiona a inflação e as empresas endividadas em moeda estrangeira."
     },
@@ -260,8 +260,8 @@
       "nome": "Treasury 10 anos",
       "valor": "5,06%",
       "estado": "neg",
-      "selo": "parcial 29/12",
-      "agora": "O 10 anos sobe a 5,06% (de 5,04%) no início do pregão em NY (JBizNews, 11h36 de Brasília); o Tesouro vende US$ 44 bi em papéis de 7 anos às 15h de Brasília e a ata do Fomc sai na quarta. O FedWatch vê cerca de 82% de chance de alta de 0,25 p.p. em janeiro.",
+      "selo": "alta em 29/12",
+      "agora": "O 10 anos sobe a 5,06% (de 5,04%) à tarde (TheStreet, 14h31 de Brasília). O leilão de US$ 44 bi em papéis de 7 anos saiu fraco: taxa de 4,985%, cauda de 1,5 p.b. e a menor demanda desde dez/2021. A ata do Fomc sai na quarta; o FedWatch vê ~82% de chance de alta em janeiro.",
       "o_que_e": "O rendimento do título de 10 anos do governo americano, referência global de juros.",
       "como_ler": "Acima de 4,5% os juros pesam sobre as ações no mundo todo. Quedas costumam aliviar a bolsa brasileira e o real."
     },
@@ -269,10 +269,10 @@
       "id": "vix",
       "grupo": "Global",
       "nome": "VIX",
-      "valor": "15,9",
+      "valor": "15,6",
       "estado": "pos",
-      "selo": "+3% (manhã)",
-      "agora": "VIX a 15,89 (+3,0%) antes da abertura de NY (Yahoo Finance), com o mercado avaliando o próximo passo de Trump em Cuba. Segue abaixo de 20; S&P 500 −0,06% às 11h36.",
+      "selo": "+1% no dia",
+      "agora": "VIX a 15,59 (+1%) à tarde (TheStreet, 14h31 de Brasília), depois de tocar 16,05. Segue abaixo de 20 apesar de Cuba e da queda dos chips; S&P 500 fechou −0,34%.",
       "o_que_e": "O índice de volatilidade implícita do S&P 500, conhecido como o índice do medo.",
       "como_ler": "Abaixo de 15 indica calma, entre 15 e 20 é normal, e acima de 20 o mercado está estressado. Picos costumam vir com fuga de emergentes."
     },
@@ -280,10 +280,10 @@
       "id": "brent",
       "grupo": "Global",
       "nome": "Petróleo Brent",
-      "valor": "US$ 91,10",
+      "valor": "US$ 87,18",
       "estado": "neutro",
-      "selo": "+1% no dia",
-      "agora": "Brent a cerca de US$ 91,1 (+1%) e WTI a US$ 80,8 (+1,1%) (HDFC Sky); às 10h25 de Brasília o Brent marcava US$ 91,18. Novos ataques a petroleiros no Estreito de Ormuz reavivam o temor de oferta.",
+      "selo": "−0,9% no dia",
+      "agora": "Brent (março) a US$ 87,18 (−0,92%) e WTI (fevereiro) a US$ 78,93 (−1,2%) no fechamento (BPMoney), devolvendo a alta da manhã ligada aos ataques a petroleiros em Ormuz.",
       "o_que_e": "A referência internacional de preço do petróleo.",
       "como_ler": "Brent alto favorece PETR4, PRIO3 e BRAV3, mas pressiona a inflação e os custos de aéreas e logística."
     },
@@ -291,10 +291,10 @@
       "id": "ouro",
       "grupo": "Global",
       "nome": "Ouro",
-      "valor": "US$ 3.606",
+      "valor": "US$ 3.568",
       "estado": "neutro",
-      "selo": "estável",
-      "agora": "Ouro à vista a US$ 3.606 no início do pregão em NY (AFP, via Business Recorder); o futuro marcava −0,04% (Yahoo Finance), contido pelo dólar forte e pela aposta de alta do Fed em janeiro.",
+      "selo": "−1% no dia",
+      "agora": "Ouro a US$ 3.568 (−1%) à tarde (TheStreet, 14h31 de Brasília), pressionado pelo Treasury de 10 anos acima de 5% e pela aposta de alta do Fed em janeiro.",
       "o_que_e": "O preço da onça-troy de ouro.",
       "como_ler": "Ouro subindo sinaliza busca por proteção. Quedas fortes junto com bolsas podem indicar venda forçada para cobrir perdas."
     }
@@ -303,9 +303,9 @@
     "itens": [
       {
         "nome": "BTC",
-        "valor": "US$ 48.643",
-        "var": 0.9,
-        "nota": "Às 7h14 de Brasília (Investing.com): mínima de US$ 48.090 e máxima de US$ 49.400 no dia; sem força para firmar acima de US$ 49 mil, com USDT abaixo da paridade e prêmio da Coinbase levemente negativo."
+        "valor": "US$ 48.122",
+        "var": -0.9,
+        "nota": "Cerca de US$ 48.122 (−0,9% em 24h) às 14h31 de Brasília (TheStreet); chegou a US$ 49.189 de madrugada (CoinGecko, 4h42), mas voltou a perder US$ 49 mil com a queda das ações de chips em NY."
       },
       {
         "nome": "ETH",
@@ -653,43 +653,37 @@
       "ibov": 166996.88,
       "dolar": 5.681,
       "btc": 48715
+    },
+    {
+      "data": "2026-12-29",
+      "ibov": 168361.06,
+      "dolar": 5.6778,
+      "btc": 48122
     }
   ],
   "fontes": [
     {
-      "nome": "CNN Brasil — Ibovespa e dólar hoje (28/12, atualizado 17h23)",
-      "url": "https://cnnbrasil.com.br/economia/money/mercado/ibovespa-dolar-hoje-28-dezembr-2026"
+      "nome": "BPMoney — Ibovespa sobe 0,82% e termina aos 168 mil pontos (29/12)",
+      "url": "https://bpmoney.com.br/mercado/ibovespa-sobe-082-fecha-168-mil-pontos-dolar-recua/"
     },
     {
-      "nome": "Visno Invest — Ibovespa fecha estável em 166.996,88 pts (28/12)",
-      "url": "https://visnoinvest.com.br/news/17381/ibovespa-fecha-estavel-em-166-99688-pts-28-12-mglu3-sobe-124"
+      "nome": "TheStreet Pro — Stock market today (29/12)",
+      "url": "https://pro.thestreet.com/stock-market-today/2026-12-29"
     },
     {
-      "nome": "Yahoo Finance — Stock market today (28/12)",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"
+      "nome": "Stock Titan — Stock market today live (29/12)",
+      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
     },
     {
-      "nome": "GV Wire (Reuters) — Oil prices edge lower, shaking off US strike on Cuba",
-      "url": "https://gvwire.com/2026/12/28/oil-prices-edge-lower-shaking-off-us-strike-on-cuba/"
+      "nome": "Crypto Times — Crypto market today (29/12)",
+      "url": "https://cryptotimes.io/2026/12/29/crypto-market-today-btc-reclaims-49k-etf-inflows-return-zec-leads-gains"
     },
     {
-      "nome": "TradeMap — Bolsa opera em queda: destaques do pregão (28/12, 12h25)",
-      "url": "https://trademap.com.br/noticias/news-8751576"
-    },
-    {
-      "nome": "BPMoney — Ibovespa cai mais de 1% com tensão entre EUA e Cuba (28/12)",
-      "url": "https://bpmoney.com.br/noticias/ibovespa-cai-mais-de-1-com-tensao-entre-eua-e-cuba-dolar-sobe-a-r-567/"
-    },
-    {
-      "nome": "Yahoo Finance — Stock market today (28/12)",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"
-    },
-    {
-      "nome": "Yahoo Finance — Wall Street slips and dollar rises after US strikes on Cuba",
-      "url": "https://finance.yahoo.com/markets/articles/wall-street-slips-dollar-rises-144540292.html"
+      "nome": "Cointelegraph — Brasil Bitcoin suspende operações após suspeita de hack",
+      "url": "https://cointelegraph.com.br/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack"
     }
   ],
-  "notas": "Parcial de terça, 29/12 (horários de Brasília): Ibovespa e dólar às 10h30; bolsas de NY e Treasury às 11h36; VIX antes da abertura de NY; Brent e ouro na manhã; BTC e ETH às 7h14. DI mantém o último dado de 23/12 (taxa de hoje não localizada). Informação para estudo, não recomendação de investimento.",
+  "notas": "Fechamento de terça, 29/12 (horários de Brasília): Ibovespa, dólar, bolsas de NY e petróleo no fechamento; VIX, Treasury, ouro e BTC às 14h31; ETH às 7h14. DI mantém o último dado de 23/12 (taxa de hoje não localizada). Informação para estudo, não recomendação de investimento.",
   "juros_liquidez": {
     "brasil": {
       "selic": "13,75%",
