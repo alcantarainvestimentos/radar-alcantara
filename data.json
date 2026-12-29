@@ -1018,6 +1018,21 @@
   ],
   "incidentes": [
     {
+      "id": "brasil-bitcoin-hack-2026-12-29",
+      "tipo": "incidente",
+      "plataforma": "Brasil Bitcoin (exchange brasileira)",
+      "titulo": "Brasil Bitcoin tira a plataforma do ar após suspeita de hack de cerca de US$ 6,7 milhões em 15 blockchains; sem prazo para reabrir",
+      "status": "confirmado por Cointelegraph, Times Brasil e Space Money (suspensão do acesso e suspeita de ataque); causa, perda final e destino dos fundos dos clientes ainda em apuração",
+      "t_detectado": "2026-12-29T17:45:00-03:00",
+      "t_atualizado": "2026-12-29T17:45:00-03:00",
+      "efeito": "Quem tem saldo na corretora está sem acesso até a reabertura; sem informação oficial sobre ressarcimento. Cuidado com golpes de falso contato da exchange.",
+      "fontes": [
+        "https://timesbrasil.com.br/cripto-brasil/brasil-bitcoin-suspende-acesso-a-plataforma-apos-ataque-hacker/",
+        "https://cointelegraph.com.br/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack",
+        "https://www.spacemoney.com.br/investimentos/criptomoedas/brasil-bitcoin-suspende-acesso-apos-suspeita-de-hack"
+      ]
+    },
+    {
       "id": "eua-cuba-ataque-2026-12-28",
       "tipo": "breaking",
       "plataforma": "EUA · Cuba · Mercados",
