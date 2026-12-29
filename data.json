@@ -905,6 +905,14 @@
   "noticias_radar": [
     {
       "cat": "acoes",
+      "title": "Ásia ignora ataque dos EUA a Cuba: Kospi sobe 1,2%, Hang Seng 1,1% e petróleo Brent avança 1,1% a US$ 88,98",
+      "link": "https://abcnews.com/Business/wireStory/asian-shares-advance-despite-losses-us-technology-stocks-139227787",
+      "src": "AP",
+      "t": "2026-12-28T23:17:00-05:00",
+      "score": 2
+    },
+    {
+      "cat": "acoes",
       "title": "Wall Street fecha em queda após ataques dos EUA a Cuba e recuo das big techs",
       "link": "https://www.aol.com/articles/us-stocks-slip-following-us-214226000.html",
       "src": "AP",
@@ -968,14 +976,6 @@
       "link": "https://portal6.com.br/2026/12/26/nova-regra-do-pix-comeca-a-valer-em-2027-e-quem-receber-r-10-mil-em-um-sabado-pode-ter-de-esperar-ate-segunda-feira-para-usar-r-3-mil/",
       "src": "Portal 6",
       "t": "2026-12-26T17:45:00-03:00",
-      "score": 3
-    },
-    {
-      "cat": "cripto",
-      "title": "Bitcoin perde os US$ 50 mil do Natal e cai 2% para US$ 48,9 mil; índice de medo segue em 15, 'medo extremo'",
-      "link": "https://financefeeds.com/bitcoin-price-48900-saturday-christmas-climb-above-50000-fades-bull-51000-bear-46100/",
-      "src": "FinanceFeeds",
-      "t": "2026-12-26T09:57:00+03:00",
       "score": 3
     }
   ],
