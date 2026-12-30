@@ -1,24 +1,24 @@
 {
-  "atualizado_em": "2026-12-29T18:37:00-03:00",
-  "referencia": "Fechamento de terça, 29/12/2026",
+  "atualizado_em": "2026-12-30T09:15:00-03:00",
+  "referencia": "Pregão de quarta-feira, 30/12/2026 (parcial às 09h15, antes da abertura da B3)",
   "postura": {
     "estado": "NEUTRO",
     "positivos": 3,
     "total": 6,
     "desde": "2026-12-28",
     "conviccao": "MÉDIA",
-    "resumo": "Postura NEUTRO no fechamento desta terça (29/12), com 3 de 6 sinais positivos e convicção MÉDIA (desde 28/12). O Ibovespa subiu 0,82%, a 168.361 pts, no penúltimo pregão de 2026, mesmo com o tombo de 19,4% de Magalu; o dólar fechou quase estável (−0,03%), a R$ 5,678, depois do desemprego de 5,0%, o menor da série. Em NY, S&P 500 −0,34%, Nasdaq −0,62% e Dow −0,05%, com chips em queda, o 10 anos a 5,06% e leilão fraco de papéis de 7 anos. Brent recua 0,9%, a US$ 87,18; BTC perto de US$ 48,1 mil (−0,9%). A Brasil Bitcoin saiu do ar após suspeita de hack."
+    "resumo": "Postura NEUTRO antes da abertura do último pregão de 2026 (30/12), com 3 de 6 sinais positivos e convicção MÉDIA (desde 28/12). O Ibovespa fechou terça a 168.225 pts (+0,74%) e o dólar a R$ 5,678; às 6h os futuros de NY estavam estáveis (S&P −0,01%, Nasdaq +0,19%), a Europa subia ~0,2% e o Brent caía 1,06%, a US$ 86,26. No radar: Caged, contas públicas e a ata do Fomc às 16h."
   },
   "sinais": [
     {
       "nome": "Ibovespa 5 pregões",
-      "valor": "+2,00%",
+      "valor": "+1,92%",
       "estado": "pos",
       "regra": "Positivo se o índice subiu nos últimos 5 pregões"
     },
     {
       "nome": "Ibovespa 1 mês",
-      "valor": "−4,65%",
+      "valor": "−4,73%",
       "estado": "neg",
       "regra": "Positivo se o índice está acima de 1 mês atrás"
     },
@@ -52,11 +52,11 @@
       "codigo": "WIN",
       "nome": "Ibovespa",
       "vies": "alta",
-      "nivel": "168.361 pts",
-      "dia": 0.82,
-      "semana": 2.0,
-      "mes": -4.65,
-      "nota": "Fechou a 168.361,06 pts (+0,82%, BPMoney) no penúltimo pregão de 2026, após o desemprego de 5,0% (menor da série). Altas de Hapvida (+7,1%), Assaí (+4,3%) e Vibra (+4,2%); Magalu desabou 19,4% (R$ 8,12) após notícia de negociação de fatia minoritária com empresa chinesa, e Bradesco caiu ~2%. Semana = vs 18/12 (165.061, 5 pregões); mês = vs 27/11 (176.573)."
+      "nivel": "168.225 pts",
+      "dia": 0.74,
+      "semana": 1.92,
+      "mes": -4.73,
+      "nota": "Fechou a 168.225 pts (+0,74%, fechamento ajustado: Jovem Pan, Money Times), no penúltimo pregão de 2026, com a troca no comando do Banco do Brasil no radar; a prévia de 168.361 (+0,82%) foi revisada. Semana = vs 18/12 (165.061, 5 pregões); mês = vs 27/11 (176.573). Hoje é o último pregão do ano."
     },
     {
       "codigo": "WDO",
@@ -82,18 +82,18 @@
       "codigo": "BTC",
       "nome": "Bitcoin",
       "vies": "neutro",
-      "nivel": "US$ 48.122",
+      "nivel": "US$ 48.572",
       "dia": -0.9,
       "semana": 1.1,
       "mes": null,
-      "nota": "Cerca de US$ 48.122 (−0,9% em 24h) às 14h31 de Brasília (TheStreet), de novo abaixo de US$ 49 mil depois de tocar US$ 49,2 mil de madrugada (CoinGecko). Semana = vs 22/12 (US$ 47.581)."
+      "nota": "US$ 48.572 (+1,12%) às 5h03 de Brasília (SpaceMoney), antes da ata do Fed às 16h."
     }
   ],
   "fita": [
     {
       "nome": "IBOV",
-      "valor": "168.361",
-      "var": 0.82
+      "valor": "168.225",
+      "var": 0.74
     },
     {
       "nome": "USD/BRL",
@@ -122,8 +122,8 @@
     },
     {
       "nome": "BRENT",
-      "valor": "87,18",
-      "var": -0.92
+      "valor": "86,26",
+      "var": -1.06
     },
     {
       "nome": "OURO",
@@ -132,13 +132,13 @@
     },
     {
       "nome": "BTC",
-      "valor": "48.122",
-      "var": -0.9
+      "valor": "48.572",
+      "var": 1.12
     },
     {
       "nome": "ETH",
-      "valor": "1.557",
-      "var": 1.5
+      "valor": "1.573",
+      "var": 2.39
     }
   ],
   "valor_justo": [
@@ -303,15 +303,15 @@
     "itens": [
       {
         "nome": "BTC",
-        "valor": "US$ 48.122",
-        "var": -0.9,
-        "nota": "Cerca de US$ 48.122 (−0,9% em 24h) às 14h31 de Brasília (TheStreet); chegou a US$ 49.189 de madrugada (CoinGecko, 4h42), mas voltou a perder US$ 49 mil com a queda das ações de chips em NY."
+        "valor": "US$ 48.572",
+        "var": 1.12,
+        "nota": "US$ 48.572 (+1,12%) às 5h03 de Brasília (SpaceMoney); faixa de 24h entre US$ 47,7 mil e US$ 49 mil (TokenPost)."
       },
       {
         "nome": "ETH",
-        "valor": "US$ 1.557",
-        "var": 1.5,
-        "nota": "US$ 1.557,46 (+1,5% em 24h) às 7h14 de Brasília (Investing.com), ainda abaixo da resistência de US$ 1.600."
+        "valor": "US$ 1.573",
+        "var": 2.39,
+        "nota": "US$ 1.573 (+2,39%) às 5h03 de Brasília (SpaceMoney), ainda abaixo da resistência de US$ 1.600."
       }
     ]
   },
@@ -663,6 +663,22 @@
   ],
   "fontes": [
     {
+      "nome": "InfoMoney — Futuros de NY ficam estáveis na reta final de 2026 (30/12)",
+      "url": "https://www.infomoney.com.br/mercados/futuros-de-ny-ficam-estaveis-na-reta-final-das-negociacoes-de-2026/"
+    },
+    {
+      "nome": "SpaceMoney — Mercado hoje ao vivo (30/12)",
+      "url": "https://www.spacemoney.com.br/spacenow/spacenow-ao-vivo-30-12-2026"
+    },
+    {
+      "nome": "TokenPost — Bitcoin a US$ 48.542 antes da ata do Fed (30/12)",
+      "url": "https://www.tokenpost.com/news/investing/83948"
+    },
+    {
+      "nome": "Exame — Ibovespa acompanha contas públicas, Caged e ata do Fed (30/12)",
+      "url": "https://exame.com/invest/mercados/ibovespa-hoje-acompanha-contas-publicas-caged-e-ata-do-fed-no-ultimo-pregao-de-2026/"
+    },
+    {
       "nome": "BPMoney — Ibovespa sobe 0,82% e termina aos 168 mil pontos (29/12)",
       "url": "https://bpmoney.com.br/mercado/ibovespa-sobe-082-fecha-168-mil-pontos-dolar-recua/"
     },
@@ -673,17 +689,9 @@
     {
       "nome": "Stock Titan — Stock market today live (29/12)",
       "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
-    },
-    {
-      "nome": "Crypto Times — Crypto market today (29/12)",
-      "url": "https://cryptotimes.io/2026/12/29/crypto-market-today-btc-reclaims-49k-etf-inflows-return-zec-leads-gains"
-    },
-    {
-      "nome": "Cointelegraph — Brasil Bitcoin suspende operações após suspeita de hack",
-      "url": "https://cointelegraph.com.br/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack"
     }
   ],
-  "notas": "Fechamento de terça, 29/12 (horários de Brasília): Ibovespa, dólar, bolsas de NY e petróleo no fechamento; VIX, Treasury, ouro e BTC às 14h31; ETH às 7h14. DI mantém o último dado de 23/12 (taxa de hoje não localizada). Informação para estudo, não recomendação de investimento.",
+  "notas": "Parcial de quarta, 30/12, às 09h15 (horários de Brasília), antes da abertura da B3: Ibovespa, dólar, bolsas de NY e VIX seguem no fechamento de 29/12; Brent, BTC e ETH às 5h03 (SpaceMoney); futuros de NY às 5h58 (InfoMoney). DI mantém o último dado de 23/12. Informação para estudo, não recomendação de investimento.",
   "juros_liquidez": {
     "brasil": {
       "selic": "13,75%",
