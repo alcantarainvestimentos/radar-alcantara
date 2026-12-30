@@ -903,6 +903,15 @@
   },
   "noticias_radar": [
     {
+      "cat": "acoes",
+      "title": "Magalu despenca 19,8% em um dia após negar venda de fatia à chinesa JD.com; Ibovespa sobe 0,74% e dólar fica em R$ 5,68",
+      "link": "https://suno.com.br/noticias/ibovespa-hoje-29-dezembro-alta-bb-magalu",
+      "src": "Suno",
+      "t": "2026-12-29T19:18:00-03:00",
+      "score": 4,
+      "viral": true
+    },
+    {
       "cat": "cripto",
       "title": "Corretora brasileira Brasil Bitcoin tira plataforma do ar após suspeita de hack de US$ 6,7 mi; sem prazo para reabrir",
       "link": "https://cryptobriefing.com/brasil-bitcoin-halts-operations-suspected-hack/",
@@ -941,6 +950,14 @@
       "src": "AP",
       "t": "2026-12-28T16:10:00-05:00",
       "score": 3
+    },
+    {
+      "cat": "cripto",
+      "title": "Carteiras da Mt. Gox movem 34,3 mil BTC (US$ 1,67 bi) em meio à queda do bitcoin após ataque a Cuba",
+      "link": "https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks",
+      "src": "Cointelegraph",
+      "t": "2026-12-28T16:43:00+00:00",
+      "score": 4
     },
     {
       "cat": "acoes",
@@ -1000,14 +1017,6 @@
       "t": "2026-12-27T07:37:00+05:30",
       "score": 4,
       "viral": true
-    },
-    {
-      "cat": "acoes",
-      "title": "Nova regra do BC trava Pix à noite e no fim de semana: quem receber mais de R$ 7 mil só usa o resto no dia útil seguinte",
-      "link": "https://portal6.com.br/2026/12/26/nova-regra-do-pix-comeca-a-valer-em-2027-e-quem-receber-r-10-mil-em-um-sabado-pode-ter-de-esperar-ate-segunda-feira-para-usar-r-3-mil/",
-      "src": "Portal 6",
-      "t": "2026-12-26T17:45:00-03:00",
-      "score": 3
     }
   ],
   "incidentes": [
