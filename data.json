@@ -911,6 +911,22 @@
   },
   "noticias_radar": [
     {
+      "cat": "cripto",
+      "title": "Coinbase crava prejuízo de US$ 87,5 mi com bug de depósitos em Solana no Natal — acima do estimado por rastreadores; diz que clientes não perderam",
+      "link": "https://cryptonews.com/news/coinbase-87-5-million-solana-deposit-exploit",
+      "src": "Cryptonews",
+      "t": "2026-12-30T14:25:00+00:00",
+      "score": 3
+    },
+    {
+      "cat": "acoes",
+      "title": "Último pregão de 2026: Ibovespa sobe e dólar fica em R$ 5,68; dívida bruta vai a 83,6% do PIB com rombo de R$ 12,4 bi em novembro",
+      "link": "https://www.metropoles.com/mundo/dolar-bolsa-quarta-30-12",
+      "src": "Metrópoles",
+      "t": "2026-12-30T11:00:00-03:00",
+      "score": 3
+    },
+    {
       "cat": "acoes",
       "title": "Banco do Brasil troca o comando: Tarciana Medeiros sai e Rossano Maranhão é indicado à presidência; BBAS3 sobe 2,5%",
       "link": "https://www.spacemoney.com.br/investimentos/ibovespa-fecha-168-mil-pontos-magalu-cai",
