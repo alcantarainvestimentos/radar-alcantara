@@ -904,12 +904,28 @@
   "noticias_radar": [
     {
       "cat": "acoes",
+      "title": "Banco do Brasil troca o comando: Tarciana Medeiros sai e Rossano Maranhão é indicado à presidência; BBAS3 sobe 2,5%",
+      "link": "https://www.spacemoney.com.br/investimentos/ibovespa-fecha-168-mil-pontos-magalu-cai",
+      "src": "SpaceMoney",
+      "t": "2026-12-29T20:07:00-03:00",
+      "score": 3
+    },
+    {
+      "cat": "acoes",
       "title": "Magalu despenca 19,8% em um dia após negar venda de fatia à chinesa JD.com; Ibovespa sobe 0,74% e dólar fica em R$ 5,68",
       "link": "https://suno.com.br/noticias/ibovespa-hoje-29-dezembro-alta-bb-magalu",
       "src": "Suno",
       "t": "2026-12-29T19:18:00-03:00",
       "score": 4,
       "viral": true
+    },
+    {
+      "cat": "acoes",
+      "title": "Wall Street fecha em queda com tombo de 4,8% da Micron e juros dos EUA na máxima do mês; Nasdaq cai 0,6%",
+      "link": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html",
+      "src": "Yahoo Finance",
+      "t": "2026-12-29T16:13:00-05:00",
+      "score": 3
     },
     {
       "cat": "cripto",
@@ -1008,15 +1024,6 @@
       "src": "Analytics Insight",
       "t": "2026-12-28T06:30:00+05:30",
       "score": 3
-    },
-    {
-      "cat": "cripto",
-      "title": "Hack de Natal na Coinbase pode ter levado US$ 86 mi, estimam analistas; Bybit congela US$ 604 mil ligados ao atacante",
-      "link": "https://www.businesstoday.in/technology/story/christmas-heist-hackers-exploit-coinbase-bug-to-drain-86-million-firm-says-customer-funds-safe-575767-2026-12-27",
-      "src": "Business Today",
-      "t": "2026-12-27T07:37:00+05:30",
-      "score": 4,
-      "viral": true
     }
   ],
   "incidentes": [
