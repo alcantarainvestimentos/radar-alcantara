@@ -906,6 +906,23 @@
   "noticias_radar": [
     {
       "cat": "acoes",
+      "title": "Petróleo dispara 5,5% no último dia de 2026 com Trump avaliando novos ataques ao Irã; Brent a US$ 89 e juro de 10 anos dos EUA a 5,14%",
+      "link": "https://www.swissinfo.ch/eng/oil-surge-weighs-on-stocks-and-bonds-into-year-end:-markets-wrap/92616744",
+      "src": "Bloomberg",
+      "t": "2026-12-31T15:08:00+01:00",
+      "score": 5,
+      "viral": true
+    },
+    {
+      "cat": "cripto",
+      "title": "Crypto.com alerta que dados de transações de clientes podem ter vazado em invasão a fornecedor de banco de dados; empresa diz que fundos estão seguros",
+      "link": "https://cybersecuritynews.com/crypto-com-scylladb-hack/",
+      "src": "Cyber Security News",
+      "t": "2026-12-31T12:11:00+00:00",
+      "score": 3
+    },
+    {
+      "cat": "acoes",
       "title": "Dólar dispara 0,92% e fecha 2026 a R$ 5,73 (alta de 4,39% no ano); Ibovespa cai 0,07% no último pregão e Vale tomba 1,4%",
       "link": "https://www.suno.com.br/noticias/ibovespa-hoje-30-dezembro-2026-fechamento-vale/",
       "src": "Suno",
@@ -1026,40 +1043,6 @@
       "src": "Cointelegraph",
       "t": "2026-12-28T16:43:00+00:00",
       "score": 4
-    },
-    {
-      "cat": "acoes",
-      "title": "Ataque dos EUA a Cuba derruba Wall Street: Nasdaq cai 0,8%, dólar sobe, ouro perde 1% e aéreas e cruzeiros afundam",
-      "link": "https://finance.yahoo.com/markets/articles/wall-street-slips-dollar-rises-144540292.html",
-      "src": "Yahoo Finance",
-      "t": "2026-12-28T06:45:00-08:00",
-      "score": 4,
-      "viral": true
-    },
-    {
-      "cat": "acoes",
-      "title": "Dólar sobe a R$ 5,67 após ataque dos EUA a Havana; Focus projeta Selic em 12,75% só no fim de 2027",
-      "link": "https://www.cnnbrasil.com.br/economia/money/mercado/ibovespa-dolar-hoje-28-dezembr-2026/",
-      "src": "CNN Brasil",
-      "t": "2026-12-28T10:01:00-03:00",
-      "score": 3
-    },
-    {
-      "cat": "cripto",
-      "title": "Coinbase confirma ataque no Natal: bug em depósitos permitiu tirar caixa da empresa; estimativas passam de US$ 86 mi",
-      "link": "https://www.techradar.com/pro/security/coinbase-confirms-attackers-hacked-its-systems-on-christmas-day",
-      "src": "TechRadar",
-      "t": "2026-12-28T12:05:00+00:00",
-      "score": 4
-    },
-    {
-      "cat": "cripto",
-      "title": "Bitcoin despenca até 4% para US$ 47,6 mil após Trump anunciar ataque aéreo dos EUA a Cuba; queda no ano já chega a 45%",
-      "link": "https://istoedinheiro.com.br/bitcoin-queda-ataque-eua-cuba-etfs",
-      "src": "IstoÉ Dinheiro",
-      "t": "2026-12-28T07:46:00-03:00",
-      "score": 5,
-      "viral": true
     }
   ],
   "incidentes": [
