@@ -914,6 +914,23 @@
   "noticias_radar": [
     {
       "cat": "acoes",
+      "title": "Wall Street cai no último pregão de 2026: Nasdaq recua 1,4%, S&P 500 1,2% e Dow perde quase 600 pontos com petróleo +6% por risco de ataque ao Irã",
+      "link": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html",
+      "src": "Yahoo Finance",
+      "t": "2026-12-31T10:26:00-08:00",
+      "score": 4
+    },
+    {
+      "cat": "cripto",
+      "title": "Bitcoin dispara 4,5% e volta a passar de US$ 51 mil no último dia de 2026, mesmo com alerta da NSA sobre risco quântico às chaves cripto",
+      "link": "https://exame.com/future-of-money/bitcoin-hoje-31-12-2026/",
+      "src": "Exame",
+      "t": "2026-12-31T11:31:00-03:00",
+      "score": 4,
+      "viral": true
+    },
+    {
+      "cat": "acoes",
       "title": "Petróleo dispara 5,5% no último dia de 2026 com Trump avaliando novos ataques ao Irã; Brent a US$ 89 e juro de 10 anos dos EUA a 5,14%",
       "link": "https://www.swissinfo.ch/eng/oil-surge-weighs-on-stocks-and-bonds-into-year-end:-markets-wrap/92616744",
       "src": "Bloomberg",
@@ -1043,14 +1060,6 @@
       "src": "AP",
       "t": "2026-12-28T16:10:00-05:00",
       "score": 3
-    },
-    {
-      "cat": "cripto",
-      "title": "Carteiras da Mt. Gox movem 34,3 mil BTC (US$ 1,67 bi) em meio à queda do bitcoin após ataque a Cuba",
-      "link": "https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks",
-      "src": "Cointelegraph",
-      "t": "2026-12-28T16:43:00+00:00",
-      "score": 4
     }
   ],
   "incidentes": [
