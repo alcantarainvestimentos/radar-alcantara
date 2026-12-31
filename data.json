@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-31T12:37:00-03:00",
-  "referencia": "Pregão de quinta-feira, 31/12/2026 (parcial às 12h37) · B3 sem pregão; NY e cripto em tempo real",
+  "atualizado_em": "2026-12-31T18:37:00-03:00",
+  "referencia": "Fechamento de quinta-feira, 31/12/2026 · B3 sem pregão (dados do Brasil de 30/12); NY fechada e cripto às ~15h de Brasília",
   "postura": {
     "estado": "NEUTRO",
     "positivos": 3,
     "total": 6,
     "desde": "2026-12-28",
     "conviccao": "MÉDIA",
-    "resumo": "Postura NEUTRO, com 3 de 6 sinais positivos e convicção MÉDIA (desde 28/12). A B3 não opera hoje: Ibovespa (168.104 pts) e dólar (R$ 5,727) seguem no fechamento de 30/12 e voltam em 4/1/2027. No último pregão do ano em NY, às 12h31 de Brasília, S&P 500 (−0,68%), Nasdaq (−0,86%) e Dow (−0,70%) caíam pelo 4º dia, com o Brent saltando ~6,6% (US$ 89,9) após relato de que Trump avalia novos ataques ao Irã e o Treasury de 10 anos a 5,17%. Bitcoin sobe a ~US$ 50,3 mil."
+    "resumo": "Postura NEUTRO, com 3 de 6 sinais positivos e convicção MÉDIA (desde 28/12). A B3 não abriu hoje: Ibovespa (168.104 pts) e dólar (R$ 5,727) ficam no fechamento de 30/12 e voltam em 4/1/2027. No último pregão do ano em NY, S&P 500 (−0,90%, 7.266), Nasdaq (−0,96%) e Dow (−0,88%) caíram pelo 4º dia, com o Brent saltando 7,1% (US$ 90,33) após relato de que Trump avalia novos ataques ao Irã (ele disse que ainda não decidiu) e o Treasury de 10 anos fechando 2026 a 5,21%, maior nível de fim de ano desde 1999. Bitcoin devolveu parte da alta e está perto de US$ 49,1 mil."
   },
   "sinais": [
     {
@@ -36,13 +36,13 @@
     },
     {
       "nome": "VIX",
-      "valor": "17,5",
+      "valor": "18,8",
       "estado": "pos",
       "regra": "Positivo se o VIX está abaixo de 20"
     },
     {
       "nome": "S&P 500 no dia",
-      "valor": "−0,68%",
+      "valor": "−0,90%",
       "estado": "neg",
       "regra": "Positivo se o S&P 500 subiu no último pregão"
     }
@@ -82,11 +82,11 @@
       "codigo": "BTC",
       "nome": "Bitcoin",
       "vies": "neutro",
-      "nivel": "US$ 50.320",
-      "dia": 3.04,
-      "semana": 7.13,
+      "nivel": "US$ 49.086",
+      "dia": 1.85,
+      "semana": 4.5,
       "mes": null,
-      "nota": "US$ 50.320 (+3,04%) às ~12h30 de Brasília (Yahoo Finance), após voltar acima de US$ 51 mil de madrugada com liquidação de vendidos (The Crypto Basic, CoinGecko); ainda caminha para queda de ~42% em 2026. Semana = vs 23/12 (US$ 46.973)."
+      "nota": "US$ 49.086 às 15h17 de Brasília (EconoTimes); chegou a US$ 51.648 de madrugada (Bitstamp) e devolveu cerca de 74% da alta do dia (CryptoSlate). Dia = vs referência de 30/12 (US$ 48.194). Fecha 2026 com queda de cerca de 42–45%. Semana = vs 23/12 (US$ 46.973)."
     }
   ],
   "fita": [
@@ -102,38 +102,38 @@
     },
     {
       "nome": "S&P 500",
-      "valor": "7.281",
-      "var": -0.68
+      "valor": "7.266",
+      "var": -0.9
     },
     {
       "nome": "NASDAQ",
-      "valor": "24.516",
-      "var": -0.86
+      "valor": "24.493",
+      "var": -0.96
     },
     {
       "nome": "DOW",
-      "valor": "49.614",
-      "var": -0.7
+      "valor": "49.521",
+      "var": -0.88
     },
     {
       "nome": "VIX",
-      "valor": "17,5",
-      "var": 3.97
+      "valor": "18,8",
+      "var": 11.53
     },
     {
       "nome": "BRENT",
-      "valor": "89,90",
-      "var": 6.6
+      "valor": "90,33",
+      "var": 7.1
     },
     {
       "nome": "OURO",
-      "valor": "3.572",
-      "var": 1.33
+      "valor": "3.586",
+      "var": 1.49
     },
     {
       "nome": "BTC",
-      "valor": "50.320",
-      "var": 3.04
+      "valor": "49.086",
+      "var": 1.85
     },
     {
       "nome": "ETH",
@@ -168,12 +168,12 @@
     {
       "nivel": "alerta",
       "titulo": "Binance encerra hoje contas em 4 países da UE; redes de 5 tokens fechadas",
-      "texto": "Em 31/12 a Binance fecha as contas afetadas na França, Espanha, Itália e Polônia após não obter licença MiCA; quem não sacou paga taxas (crypto.news, 99Bitcoins). Clientes no Brasil não são afetados. Seguem encerrados desde 25/12 depósitos e saques de EUL, HYPER, MAV, ZBT e ACE em seis redes. Nenhuma falha operacional nova até as 12h37. Informativo, sem recomendação."
+      "texto": "Em 31/12 a Binance fecha as contas afetadas na França, Espanha, Itália e Polônia após não obter licença MiCA; quem não sacou paga taxas (crypto.news, 99Bitcoins). Clientes no Brasil não são afetados. Seguem encerrados desde 25/12 depósitos e saques de EUL, HYPER, MAV, ZBT e ACE em seis redes. Nenhuma falha operacional nova até as 18h37. Informativo, sem recomendação."
     },
     {
       "nivel": "alerta",
-      "titulo": "Petróleo salta ~6,6% com relato de novos ataques dos EUA ao Irã",
-      "texto": "O Brent subia cerca de 6,6%, a US$ 89,9, no último pregão do ano (Trading Economics), após o New York Times relatar que Trump avalia novos ataques ao Irã. Em NY, S&P 500 −0,68% e Nasdaq −0,86% às 12h31; Treasury de 10 anos a 5,17%. Na cripto, a Bittensor (TAO) sofreu ataque de ~US$ 39 mi. B3 só volta em 04/01. Informativo, sem recomendação."
+      "titulo": "Petróleo dispara 7% com relato de novos ataques dos EUA ao Irã",
+      "texto": "O Brent fechou a US$ 90,33 (+7,1%) no último pregão do ano (CNBC/ICE), após o New York Times relatar que Trump avalia novos ataques ao Irã; ele disse à Axios que ainda não decidiu. Em NY, S&P 500 −0,90% e Nasdaq −0,96% no fechamento; Treasury de 10 anos terminou o ano a 5,21%. Na cripto, a Bittensor (TAO) sofreu ataque de ~US$ 39 mi. B3 só volta em 04/01. Informativo, sem recomendação."
     }
   ],
   "indicadores": [
@@ -258,10 +258,10 @@
       "id": "treasury",
       "grupo": "EUA",
       "nome": "Treasury 10 anos",
-      "valor": "5,17%",
+      "valor": "5,21%",
       "estado": "neg",
-      "selo": "+11 p.b. no dia",
-      "agora": "O 10 anos subia a 5,17% (+0,11 p.p.) no fim da manhã de 31/12 (Yahoo Finance), com o salto do petróleo e a ata do Fed apontando mais altas em 2027. O mercado de títulos fecha mais cedo (16h de Brasília). Acima de 5%, pesa sobre ações e emergentes.",
+      "selo": "+15 p.b. no dia",
+      "agora": "O 10 anos fechou 2026 a 5,21% (Advisor Perspectives), contra 5,056% em 30/12, com o salto do petróleo e a ata do Fed apontando mais altas em 2027; é o maior nível de fim de ano desde 1999. O 2 anos terminou em 4,98%. Acima de 5%, pesa sobre ações e emergentes.",
       "o_que_e": "O rendimento do título de 10 anos do governo americano, referência global de juros.",
       "como_ler": "Acima de 4,5% os juros pesam sobre as ações no mundo todo. Quedas costumam aliviar a bolsa brasileira e o real."
     },
@@ -269,10 +269,10 @@
       "id": "vix",
       "grupo": "Global",
       "nome": "VIX",
-      "valor": "17,5",
+      "valor": "18,8",
       "estado": "pos",
-      "selo": "+4% no dia",
-      "agora": "VIX a 17,49 (+3,97%) no fim da manhã de 31/12 (Yahoo Finance), com as bolsas de NY no 4º dia de queda; ainda abaixo de 20.",
+      "selo": "+11,5% no dia",
+      "agora": "VIX a 18,76 (+11,5%) à tarde de 31/12 (Motley Fool), com as bolsas de NY no 4º dia de queda e o petróleo em disparada; ainda abaixo de 20.",
       "o_que_e": "O índice de volatilidade implícita do S&P 500, conhecido como o índice do medo.",
       "como_ler": "Abaixo de 15 indica calma, entre 15 e 20 é normal, e acima de 20 o mercado está estressado. Picos costumam vir com fuga de emergentes."
     },
@@ -280,10 +280,10 @@
       "id": "brent",
       "grupo": "Global",
       "nome": "Petróleo Brent",
-      "valor": "US$ 89,90",
+      "valor": "US$ 90,33",
       "estado": "neg",
-      "selo": "+6,6% no dia",
-      "agora": "Brent a ~US$ 89,9 (+6,6%) em 31/12 (Trading Economics), após o New York Times relatar que Trump avalia novos ataques ao Irã. Fecha 2026 com alta de mais de 45%, a maior em cinco anos; projeções ainda apontam excedente de oferta em 2027.",
+      "selo": "+7,1% no dia",
+      "agora": "O Brent (março) fechou a US$ 90,33 (+7,1%) e o WTI a US$ 80,87 (+5,9%) em 31/12 (CNBC/ICE, via Global Oil Shock), após o New York Times relatar que Trump avalia novos ataques ao Irã; Trump disse à Axios que ainda não decidiu. Fecha 2026 com alta de mais de 40%, a maior em cinco anos; projeções ainda apontam excedente de oferta em 2027.",
       "o_que_e": "A referência internacional de preço do petróleo.",
       "como_ler": "Brent alto favorece PETR4, PRIO3 e BRAV3, mas pressiona a inflação e os custos de aéreas e logística."
     },
@@ -291,10 +291,10 @@
       "id": "ouro",
       "grupo": "Global",
       "nome": "Ouro",
-      "valor": "US$ 3.572",
+      "valor": "US$ 3.586",
       "estado": "neutro",
-      "selo": "+1,3% no dia",
-      "agora": "Ouro a US$ 3.572 (+1,33%) em 31/12 (Matrix News); spot perto de US$ 3.576 às 12h11 de Brasília (24/7 Wall St.), sustentado pela tensão com o Irã. Caminha para o pior ano desde 2013.",
+      "selo": "+1,5% no dia",
+      "agora": "Ouro a US$ 3.586,20 (+1,49%) no fechamento de NY em 31/12 (Motley Fool), sustentado pela tensão com o Irã. Mesmo assim, caminha para o pior ano desde 2013.",
       "o_que_e": "O preço da onça-troy de ouro.",
       "como_ler": "Ouro subindo sinaliza busca por proteção. Quedas fortes junto com bolsas podem indicar venda forçada para cobrir perdas."
     }
@@ -303,15 +303,15 @@
     "itens": [
       {
         "nome": "BTC",
-        "valor": "US$ 50.320",
-        "var": 3.04,
-        "nota": "US$ 50.320 (+3,04%) às ~12h30 de Brasília (Yahoo Finance); de madrugada passou de US$ 51 mil, máxima de US$ 51.657 na Coinbase, com liquidação de vendidos (CryptoTicker). Ainda caminha para queda de ~42% em 2026, o pior ano desde 2022."
+        "valor": "US$ 49.086",
+        "var": 1.85,
+        "nota": "US$ 49.086 às 15h17 de Brasília (EconoTimes); de madrugada bateu US$ 51.648 (Bitstamp), com liquidação de vendidos, mas devolveu cerca de 74% da alta do dia (CryptoSlate). Termina 2026 com queda de cerca de 42–45%, o pior ano desde 2022."
       },
       {
         "nome": "ETH",
         "valor": "US$ 1.641",
         "var": 2.91,
-        "nota": "US$ 1.641 (+2,91% em 24h) às 4h de Brasília (SpaceMoney), acima da máxima de Natal (US$ 1.625). A Bittensor (TAO) parou após ataque de ~US$ 39 mi e o TAO cai ~14%. Atualização de nós do Ethereum exigida até 7/1/2027."
+        "nota": "US$ 1.641 (+2,91% em 24h) às 4h de Brasília (SpaceMoney); sem cotação confiável da tarde localizada (às 10h45 estava em US$ 1.635, Fortune). A Bittensor (TAO) parou após ataque de ~US$ 39 mi. Atualização de nós do Ethereum exigida até 7/1/2027."
       }
     ]
   },
@@ -348,12 +348,6 @@
     "leitura": "Fechamento (Bom Dia Mercado): frigoríficos (MBRF, Minerva) e Azzas lideram as altas; Brava cai com o petróleo, e Hapvida e Vale lideram as baixas."
   },
   "agenda": [
-    {
-      "data": "2026-12-31",
-      "hora": "—",
-      "evento": "Véspera de Ano Novo: sem pregão na B3",
-      "peso": "baixo"
-    },
     {
       "data": "2027-01-01",
       "hora": "—",
@@ -653,32 +647,36 @@
   ],
   "fontes": [
     {
-      "nome": "Yahoo Finance — Stock market today (31/12)",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
+      "nome": "Motley Fool — Stock Market Today, Dec. 31 (2026)",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-dow-s-and-p-500-and-nasdaq-tumble-as-oil-surges-and-copper-tariffs-shake-wall-street-on-2026-s-final-trading-day/"
     },
     {
-      "nome": "Trading Economics — Brent (31/12)",
-      "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
+      "nome": "Global Oil Shock — Brent fecha a US$ 90,33 (31/12)",
+      "url": "https://globaloilshock.com/en/news/brent-crude-price-trump-iran-strikes-red-sea-mines-31-december-2026/"
     },
     {
-      "nome": "24/7 Wall St. — Gold prices today (31/12)",
-      "url": "https://247wallst.com/investing/2026/12/31/gold-prices-today-what-the-precious-metals-latest-move-is-telling-investors/"
+      "nome": "Advisor Perspectives — Treasury Yields Snapshot (31/12)",
+      "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/31/treasury-yields-snapshot-december-31-2026"
     },
     {
-      "nome": "Matrix News — Gold rises 1.33% (31/12)",
-      "url": "https://web.matrixnews.in/news/cpvvuxzoeq4os/gold-rises-1-33-percent-to-3-572-16-an-ounce"
+      "nome": "StockTitan — Stock Market Today Live (31/12)",
+      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
     },
     {
-      "nome": "The Crypto Basic — Bitcoin reclaims $51,000 (31/12)",
-      "url": "https://thecryptobasic.com/2026/12/31/crypto-price-analysis-btc-eth-tao-strk-and-zec-dec-31-bitcoin-reclaims-51000-as-zcash-tests-1000-and-bittensor-falls-13-in-24-hours/"
+      "nome": "GlobalEye24 — Trump ainda não decidiu sobre o Irã (31/12)",
+      "url": "https://globaleye24.com/news/wall-street-slides-on-new-years-eve-as-trump-holds-off-on-iran-decision-7719"
     },
     {
-      "nome": "CryptoTicker — Crypto market December 31 (short squeeze, Bittensor hack)",
-      "url": "https://cryptoticker.io/en/crypto-market-december-31-2026/"
+      "nome": "EconoTimes — Bitcoin a US$ 49.086 (31/12)",
+      "url": "https://econotimes.com/Bitcoin-Stands-at-49-086-in-Dec-31-Price-Snapshot-1791212"
     },
     {
-      "nome": "SpaceMoney — Mercado hoje ao vivo (31/12)",
-      "url": "https://www.spacemoney.com.br/spacenow/spacenow-ao-vivo-31-12-2026/"
+      "nome": "CryptoSlate — Bitcoin devolve 74% da alta de Réveillon (31/12)",
+      "url": "https://cryptoslate.com/bitcoin-erases-74-of-its-new-years-eve-rally-with-50000-barely-holding/"
+    },
+    {
+      "nome": "Fortune — Preço do Ethereum (31/12)",
+      "url": "https://fortune.com/article/price-of-ethereum-12-31-2026/"
     },
     {
       "nome": "crypto.news — Binance to close affected EU accounts on Dec. 31",
@@ -693,7 +691,7 @@
       "url": "https://bpmoney.com.br/mercado/cambio/dolar-hoje-sobe-r-572-fecha-2026-alta-434/"
     }
   ],
-  "notas": "Parcial de quinta, 31/12/2026, às 12h37 de Brasília: sem pregão na B3 (Ibovespa, dólar, DI e setores no fechamento de 30/12). NY, VIX e Treasury por volta das 12h31 (Yahoo Finance); Brent pela Trading Economics; ouro pela Matrix News/24/7 Wall St.; BTC às ~12h30 e ETH às 4h. B3 volta em 4/1/2027. Informação para estudo, não recomendação de investimento.",
+  "notas": "Fechamento de quinta, 31/12/2026, às 18h37 de Brasília: sem pregão na B3 (Ibovespa, dólar, DI e setores no fechamento de 30/12), por isso o histórico não ganhou ponto hoje. NY no fechamento (Motley Fool); Treasury pela Advisor Perspectives; Brent e WTI pelo ajuste da ICE (via Global Oil Shock); VIX da tarde; BTC às 15h17 (EconoTimes); ETH da manhã. B3 volta em 4/1/2027. Informação para estudo, não recomendação de investimento.",
   "juros_liquidez": {
     "brasil": {
       "selic": "13,75%",
@@ -779,7 +777,7 @@
           }
         ]
       },
-      "leitura": "O Fed subiu os juros para 4,00–4,25%; a ata de dezembro (30/12) mostrou quase todos os membros vendo novas altas como provavelmente apropriadas em 2027. O FedWatch via ~82% de chance de alta em janeiro. Em 31/12 o 10 anos subia a 5,17% com o salto do petróleo."
+      "leitura": "O Fed subiu os juros para 4,00–4,25%; a ata de dezembro (30/12) mostrou quase todos os membros vendo novas altas como provavelmente apropriadas em 2027. O FedWatch via ~82% de chance de alta em janeiro. Em 31/12 o 10 anos fechou o ano a 5,21% e o 2 anos a 4,98%, com o salto do petróleo."
     },
     "credito_eua": {
       "hy_oas": 3.14,
