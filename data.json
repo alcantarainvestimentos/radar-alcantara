@@ -905,6 +905,14 @@
   },
   "noticias_radar": [
     {
+      "cat": "acoes",
+      "title": "Dólar dispara 0,92% e fecha 2026 a R$ 5,73 (alta de 4,39% no ano); Ibovespa cai 0,07% no último pregão e Vale tomba 1,4%",
+      "link": "https://www.suno.com.br/noticias/ibovespa-hoje-30-dezembro-2026-fechamento-vale/",
+      "src": "Suno",
+      "t": "2026-12-30T20:09:00-03:00",
+      "score": 3
+    },
+    {
       "cat": "cripto",
       "title": "Hackers levam US$ 39 mi da Bittensor: rede de IA suspende operações, TAO despenca 13,7% e cofundador promete reembolso",
       "link": "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack",
@@ -936,6 +944,15 @@
       "src": "Metrópoles",
       "t": "2026-12-30T11:00:00-03:00",
       "score": 3
+    },
+    {
+      "cat": "cripto",
+      "title": "Ano recorde de roubos: hackers levam US$ 9 bi em cripto em 2026, o triplo de 2025; só a Coreia do Norte ficou com cerca de US$ 7 bi",
+      "link": "https://www.theblock.co/news/web3/2026-12-30-record-crypto-hack-in-2026-defillama-454701",
+      "src": "The Block",
+      "t": "2026-12-30T04:01:00-05:00",
+      "score": 5,
+      "viral": true
     },
     {
       "cat": "acoes",
@@ -1050,14 +1067,6 @@
       "link": "https://www.cryptotimes.io/2026/12/28/bitcoin-price-quantum-exposed-supply-falls-1-77m-btc/",
       "src": "The Crypto Times",
       "t": "2026-12-28T11:43:00+05:30",
-      "score": 3
-    },
-    {
-      "cat": "acoes",
-      "title": "Trump deixa virar lei aperto na exportação de chips de IA à China; bitcoin cai 1,8% para menos de US$ 48,5 mil e Kospi recua 1,5%",
-      "link": "https://analyticsinsight.net/news/bitcoin-falls-below-us48500-as-trump-allows-tighter-china-chip-export-restrictions",
-      "src": "Analytics Insight",
-      "t": "2026-12-28T06:30:00+05:30",
       "score": 3
     }
   ],
