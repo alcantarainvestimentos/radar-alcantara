@@ -1008,8 +1008,7 @@
       "link": "https://suno.com.br/noticias/ibovespa-hoje-29-dezembro-alta-bb-magalu",
       "src": "Suno",
       "t": "2026-12-29T19:18:00-03:00",
-      "score": 4,
-      "viral": true
+      "score": 4
     },
     {
       "cat": "acoes",
@@ -1050,14 +1049,6 @@
       "src": "AP",
       "t": "2026-12-28T23:17:00-05:00",
       "score": 2
-    },
-    {
-      "cat": "acoes",
-      "title": "Wall Street fecha em queda após ataques dos EUA a Cuba e recuo das big techs",
-      "link": "https://www.aol.com/articles/us-stocks-slip-following-us-214226000.html",
-      "src": "AP",
-      "t": "2026-12-28T16:10:00-05:00",
-      "score": 3
     }
   ],
   "incidentes": [
