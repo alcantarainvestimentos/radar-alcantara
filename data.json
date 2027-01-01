@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "2026-12-31T18:37:00-03:00",
-  "referencia": "Fechamento de quinta-feira, 31/12/2026 · B3 sem pregão (dados do Brasil de 30/12); NY fechada e cripto às ~15h de Brasília",
+  "atualizado_em": "2027-01-01T12:37:00-03:00",
+  "referencia": "Feriado de Ano-Novo, sexta 01/01/2027 (parcial às 12h37) · sem pregão na B3 e em NY · último fechamento de NY 31/12 e da B3 30/12 · cripto às 10h10",
   "postura": {
     "estado": "NEUTRO",
     "positivos": 3,
     "total": 6,
     "desde": "2026-12-28",
     "conviccao": "MÉDIA",
-    "resumo": "Postura NEUTRO, com 3 de 6 sinais positivos e convicção MÉDIA (desde 28/12). A B3 não abriu hoje: Ibovespa (168.104 pts) e dólar (R$ 5,727) ficam no fechamento de 30/12 e voltam em 4/1/2027. No último pregão do ano em NY, S&P 500 (−0,90%, 7.266), Nasdaq (−0,96%) e Dow (−0,88%) caíram pelo 4º dia, com o Brent saltando 7,1% (US$ 90,33) após relato de que Trump avalia novos ataques ao Irã (ele disse que ainda não decidiu) e o Treasury de 10 anos fechando 2026 a 5,21%, maior nível de fim de ano desde 1999. Bitcoin devolveu parte da alta e está perto de US$ 49,1 mil."
+    "resumo": "Postura NEUTRO, com 3 de 6 sinais positivos e convicção MÉDIA (desde 28/12). A B3 não abriu hoje: Ibovespa (168.104 pts) e dólar (R$ 5,727) ficam no fechamento de 30/12 e voltam em 4/1/2027. No último pregão do ano em NY, S&P 500 (−0,90%, 7.266), Nasdaq (−0,96%) e Dow (−0,88%) caíram pelo 4º dia, com o Brent saltando 7,1% (US$ 90,33) após relato de que Trump avalia novos ataques ao Irã (ele disse que ainda não decidiu) e o Treasury de 10 anos fechando 2026 a 5,21%, maior nível de fim de ano desde 1999. Bitcoin devolveu a alta da virada e está perto de US$ 49,4 mil (−2,9% em 24h)."
   },
   "sinais": [
     {
@@ -82,11 +82,11 @@
       "codigo": "BTC",
       "nome": "Bitcoin",
       "vies": "neutro",
-      "nivel": "US$ 49.086",
-      "dia": 1.85,
-      "semana": 4.5,
+      "nivel": "US$ 49.400",
+      "dia": -2.9,
+      "semana": 5.17,
       "mes": null,
-      "nota": "US$ 49.086 às 15h17 de Brasília (EconoTimes); chegou a US$ 51.648 de madrugada (Bitstamp) e devolveu cerca de 74% da alta do dia (CryptoSlate). Dia = vs referência de 30/12 (US$ 48.194). Fecha 2026 com queda de cerca de 42–45%. Semana = vs 23/12 (US$ 46.973)."
+      "nota": "Cerca de US$ 49.400 às 10h10 de Brasília (Coinbase, via The Company Chronicle); dia = variação de 24h (−2,9%). Chegou a ~US$ 51,6 mil na virada do ano e devolveu a alta. Fecha 2026 com queda de cerca de 42–45%. Semana = vs 23/12 (US$ 46.973)."
     }
   ],
   "fita": [
@@ -132,13 +132,13 @@
     },
     {
       "nome": "BTC",
-      "valor": "49.086",
-      "var": 1.85
+      "valor": "49.400",
+      "var": -2.9
     },
     {
       "nome": "ETH",
-      "valor": "1.641",
-      "var": 2.91
+      "valor": "1.616",
+      "var": -1.4
     }
   ],
   "valor_justo": [
@@ -167,8 +167,8 @@
     },
     {
       "nivel": "alerta",
-      "titulo": "Binance encerra hoje contas em 4 países da UE; redes de 5 tokens fechadas",
-      "texto": "Em 31/12 a Binance fecha as contas afetadas na França, Espanha, Itália e Polônia após não obter licença MiCA; quem não sacou paga taxas (crypto.news, 99Bitcoins). Clientes no Brasil não são afetados. Seguem encerrados desde 25/12 depósitos e saques de EUL, HYPER, MAV, ZBT e ACE em seis redes. Nenhuma falha operacional nova até as 18h37. Informativo, sem recomendação."
+      "titulo": "Binance: contas fechadas em 4 países da UE; parte dos usuários migra para entidade no Butão",
+      "texto": "Desde 31/12 a Binance encerrou as contas afetadas na França, Espanha, Itália e Polônia por falta de licença MiCA (crypto.news). A partir de hoje (1/1), usuários notificados passam a ser atendidos pela Binance Asia, registrada no Butão; a corretora não disse quais regiões (Crypto Briefing). Sem indicação de impacto para clientes no Brasil. Seguem encerrados desde 25/12 depósitos e saques de EUL, HYPER, MAV, ZBT e ACE em seis redes. Nenhuma falha operacional relatada até as 12h37. Informativo, sem recomendação."
     },
     {
       "nivel": "alerta",
@@ -303,15 +303,15 @@
     "itens": [
       {
         "nome": "BTC",
-        "valor": "US$ 49.086",
-        "var": 1.85,
-        "nota": "US$ 49.086 às 15h17 de Brasília (EconoTimes); de madrugada bateu US$ 51.648 (Bitstamp), com liquidação de vendidos, mas devolveu cerca de 74% da alta do dia (CryptoSlate). Termina 2026 com queda de cerca de 42–45%, o pior ano desde 2022."
+        "valor": "US$ 49.400",
+        "var": -2.9,
+        "nota": "Cerca de US$ 49,4 mil (−2,9% em 24h) às 10h10 de Brasília (Coinbase, via The Company Chronicle), após pico perto de US$ 51,6 mil na virada do ano e devolução da alta. Fechou 2026 com queda de cerca de 42–45%, o pior ano desde 2022."
       },
       {
         "nome": "ETH",
-        "valor": "US$ 1.641",
-        "var": 2.91,
-        "nota": "US$ 1.641 (+2,91% em 24h) às 4h de Brasília (SpaceMoney); sem cotação confiável da tarde localizada (às 10h45 estava em US$ 1.635, Fortune). A Bittensor (TAO) parou após ataque de ~US$ 39 mi. Atualização de nós do Ethereum exigida até 7/1/2027."
+        "valor": "US$ 1.616",
+        "var": -1.4,
+        "nota": "Cerca de US$ 1.616 (−1,4% em 24h) às 10h10 de Brasília (Coinbase, via The Company Chronicle). A Bittensor (TAO) parou após ataque de ~US$ 39 mi. Atualização de nós do Ethereum exigida até 7/1/2027."
       }
     ]
   },
@@ -647,6 +647,10 @@
   ],
   "fontes": [
     {
+      "nome": "KuCoin — New Year 2027: Bitcoin begins quietly at ~$49,200",
+      "url": "https://www.kucoin.com/news/insight/BTC/6b3734757f54ca0007a1c30b"
+    },
+    {
       "nome": "Motley Fool — Stock Market Today, Dec. 31 (2026)",
       "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-dow-s-and-p-500-and-nasdaq-tumble-as-oil-surges-and-copper-tariffs-shake-wall-street-on-2026-s-final-trading-day/"
     },
@@ -691,7 +695,7 @@
       "url": "https://bpmoney.com.br/mercado/cambio/dolar-hoje-sobe-r-572-fecha-2026-alta-434/"
     }
   ],
-  "notas": "Fechamento de quinta, 31/12/2026, às 18h37 de Brasília: sem pregão na B3 (Ibovespa, dólar, DI e setores no fechamento de 30/12), por isso o histórico não ganhou ponto hoje. NY no fechamento (Motley Fool); Treasury pela Advisor Perspectives; Brent e WTI pelo ajuste da ICE (via Global Oil Shock); VIX da tarde; BTC às 15h17 (EconoTimes); ETH da manhã. B3 volta em 4/1/2027. Informação para estudo, não recomendação de investimento.",
+  "notas": "Feriado de Ano-Novo (01/01/2027): mercados fechados no Brasil, EUA, Europa, Japão, China e Hong Kong. Ibovespa, dólar, DI e setores no fechamento de 30/12; NY, VIX, Treasury, Brent e ouro no fechamento de 31/12; BTC na virada do ano (KuCoin); ETH do último dado confiável de 31/12. B3 volta em 4/1/2027. Informação para estudo, não recomendação de investimento.",
   "juros_liquidez": {
     "brasil": {
       "selic": "13,75%",
