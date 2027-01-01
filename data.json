@@ -924,6 +924,15 @@
     },
     {
       "cat": "acoes",
+      "title": "Trump abre 2027 com guerra comercial: tarifa sobre carros e autopeças do Canadá sobe para 35%; Carney chama medida de injustificada",
+      "link": "https://cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+      "src": "CNBC",
+      "t": "2026-12-31T21:30:00+00:00",
+      "score": 4,
+      "viral": true
+    },
+    {
+      "cat": "acoes",
       "title": "Wall Street cai no último pregão de 2026: Nasdaq recua 1,4%, S&P 500 1,2% e Dow perde quase 600 pontos com petróleo +6% por risco de ataque ao Irã",
       "link": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html",
       "src": "Yahoo Finance",
@@ -1028,14 +1037,6 @@
       "link": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html",
       "src": "Yahoo Finance",
       "t": "2026-12-29T16:13:00-05:00",
-      "score": 3
-    },
-    {
-      "cat": "cripto",
-      "title": "Corretora brasileira Brasil Bitcoin tira plataforma do ar após suspeita de hack de US$ 6,7 mi; sem prazo para reabrir",
-      "link": "https://cryptobriefing.com/brasil-bitcoin-halts-operations-suspected-hack/",
-      "src": "Crypto Briefing",
-      "t": "2026-12-29T12:51:00-05:00",
       "score": 3
     }
   ],
