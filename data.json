@@ -911,6 +911,14 @@
   },
   "noticias_radar": [
     {
+      "cat": "cripto",
+      "title": "Bitcoin devolve a alta do réveillon e volta para baixo de US$ 50 mil no 1º dia de 2027; ETFs à vista têm saída de US$ 32 mi",
+      "link": "https://crypto.news/bitcoin-price-50000-etf-outflows",
+      "src": "crypto.news",
+      "t": "2027-01-01T13:49:00+00:00",
+      "score": 3
+    },
+    {
       "cat": "acoes",
       "title": "Wall Street cai no último pregão de 2026: Nasdaq recua 1,4%, S&P 500 1,2% e Dow perde quase 600 pontos com petróleo +6% por risco de ataque ao Irã",
       "link": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html",
@@ -1025,22 +1033,6 @@
       "src": "Crypto Briefing",
       "t": "2026-12-29T12:51:00-05:00",
       "score": 3
-    },
-    {
-      "cat": "cripto",
-      "title": "Bitcoin reage após tombo com ataque dos EUA a Cuba: BTC, ether e SOL sobem com chips asiáticos; Zcash salta 5%",
-      "link": "https://www.coindesk.com/markets/2026/12/29/zcash-jumps-5-as-bitcoin-ether-and-sol-climb-with-asian-chip-stocks",
-      "src": "CoinDesk",
-      "t": "2026-12-29T06:00:00-05:00",
-      "score": 3
-    },
-    {
-      "cat": "acoes",
-      "title": "Ibovespa abre terça de olho no desemprego, nas contas públicas e na tensão entre EUA e Cuba",
-      "link": "https://exame.com/invest/mercados/ibovespa-hoje-29-12-2026/",
-      "src": "Exame",
-      "t": "2026-12-29T07:30:00-03:00",
-      "score": 2
     }
   ],
   "incidentes": [
