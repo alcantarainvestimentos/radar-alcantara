@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2027-01-01T12:37:00-03:00",
-  "referencia": "Feriado de Ano-Novo, sexta 01/01/2027 (parcial às 12h37) · sem pregão na B3 e em NY · último fechamento de NY 31/12 e da B3 30/12 · cripto às 10h10",
+  "atualizado_em": "2027-01-01T18:37:00-03:00",
+  "referencia": "Feriado de Ano-Novo, sexta, 01/01/2027 (atualização das 18h37) · sem pregão na B3 e em NY · último fechamento de NY 31/12 e da B3 30/12 · cripto às 10h10",
   "postura": {
     "estado": "NEUTRO",
     "positivos": 3,
@@ -168,7 +168,7 @@
     {
       "nivel": "alerta",
       "titulo": "Binance: contas fechadas em 4 países da UE; parte dos usuários migra para entidade no Butão",
-      "texto": "Desde 31/12 a Binance encerrou as contas afetadas na França, Espanha, Itália e Polônia por falta de licença MiCA (crypto.news). A partir de hoje (1/1), usuários notificados passam a ser atendidos pela Binance Asia, registrada no Butão; a corretora não disse quais regiões (Crypto Briefing). Sem indicação de impacto para clientes no Brasil. Seguem encerrados desde 25/12 depósitos e saques de EUL, HYPER, MAV, ZBT e ACE em seis redes. Nenhuma falha operacional relatada até as 12h37. Informativo, sem recomendação."
+      "texto": "Desde 31/12 a Binance encerrou as contas afetadas na França, Espanha, Itália e Polônia por falta de licença MiCA (crypto.news). A partir de hoje (1/1), usuários notificados passam a ser atendidos pela Binance Asia, registrada no Butão; a corretora não disse quais regiões (Crypto Briefing). Sem indicação de impacto para clientes no Brasil. Seguem encerrados desde 25/12 depósitos e saques de EUL, HYPER, MAV, ZBT e ACE em seis redes. Nenhuma falha operacional relatada até as 18h37. Informativo, sem recomendação."
     },
     {
       "nivel": "alerta",
