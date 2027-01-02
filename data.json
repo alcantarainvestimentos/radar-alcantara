@@ -916,6 +916,14 @@
   "noticias_radar": [
     {
       "cat": "cripto",
+      "title": "ETFs de bitcoin têm fuga recorde de US$ 7,29 bi em 2026, a 1ª saída anual desde a estreia; BTC abre 2027 abaixo de US$ 50 mil e liquida US$ 230 mi",
+      "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-starts-2027-below-50k-183300481.html",
+      "src": "Yahoo Finance",
+      "t": "2027-01-01T10:33:00-08:00",
+      "score": 3
+    },
+    {
+      "cat": "cripto",
       "title": "Bitcoin devolve a alta do réveillon e volta para baixo de US$ 50 mil no 1º dia de 2027; ETFs à vista têm saída de US$ 32 mi",
       "link": "https://crypto.news/bitcoin-price-50000-etf-outflows",
       "src": "crypto.news",
@@ -1014,30 +1022,6 @@
       "t": "2026-12-30T04:01:00-05:00",
       "score": 5,
       "viral": true
-    },
-    {
-      "cat": "acoes",
-      "title": "Banco do Brasil troca o comando: Tarciana Medeiros sai e Rossano Maranhão é indicado à presidência; BBAS3 sobe 2,5%",
-      "link": "https://www.spacemoney.com.br/investimentos/ibovespa-fecha-168-mil-pontos-magalu-cai",
-      "src": "SpaceMoney",
-      "t": "2026-12-29T20:07:00-03:00",
-      "score": 3
-    },
-    {
-      "cat": "acoes",
-      "title": "Magalu despenca 19,8% em um dia após negar venda de fatia à chinesa JD.com; Ibovespa sobe 0,74% e dólar fica em R$ 5,68",
-      "link": "https://suno.com.br/noticias/ibovespa-hoje-29-dezembro-alta-bb-magalu",
-      "src": "Suno",
-      "t": "2026-12-29T19:18:00-03:00",
-      "score": 4
-    },
-    {
-      "cat": "acoes",
-      "title": "Wall Street fecha em queda com tombo de 4,8% da Micron e juros dos EUA na máxima do mês; Nasdaq cai 0,6%",
-      "link": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html",
-      "src": "Yahoo Finance",
-      "t": "2026-12-29T16:13:00-05:00",
-      "score": 3
     }
   ],
   "incidentes": [
